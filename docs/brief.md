@@ -53,4 +53,6 @@
   - Réserves à écrire dans le livre blanc : S, P et E ne mesurent pas un service que le propriétaire améliore (on ne rémunère que les progrès) ; la nuit, le carbone du sol, le patrimoine et l'éducation, que le livre rattachait à TAR et TSL, n'ont pas d'indicateur dans le paquet et vont à l'annexe des écarts.
   - Idée non tranchée : faire de la famille T un garde-fou (une coupe rase détectée suspend l'émission) plutôt qu'une famille pondérée. À trancher par Pascal.
 
-_Autres contraintes : à trancher par Pascal._
+- **Sources hors dépôt** : le livre *L'Empire des Forêts* reste hors du dépôt, qui est public (« Oui effectivement il reste hors dépôt », Pascal, 28/11/2026, sur proposition de Claude). Le livre blanc le cite par chapitre ; Pascal le joint quand une mission en a besoin.
+
+_Autres contraintes (langue, terminologie, preuve, temps des verbes, formats, échéance) : proposées par Claude, à trancher par Pascal._
