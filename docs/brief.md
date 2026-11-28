@@ -24,8 +24,14 @@
 ## Ce que fait La monnaie du vivant
 
 - **En une phrase** : « La monnaie du vivant » décrit, en un seul document de référence, la méthode Néméton : comment on mesure la forêt en douze dimensions (VIVREENFORET), comment on la rémunère (JOURNAL, TAR et TSL) et comment on la gouverne (GFG), en donnant pour chaque affirmation sa source et son statut, afin que `nemeton` et `nemetonplateforme` puissent s'y conformer. *(Proposition de Claude, validée par Pascal le 28/11/2026. Le sujet est la méthode Néméton ; GroundForest y apparaît comme le système distinct qui portera la monnaie et les jetons.)*
-- **Les gestes sur le terrain** : _…_
-- **Ce qu'il produit** : _…_
+- **Les gestes sur le terrain** : *(proposition de Claude, validée par Pascal le 28/11/2026)*
+  - celui qui construit Néméton ouvre la section qui le concerne, y lit la définition qui fait foi et corrige le code ou la documentation qui s'en écarte ;
+  - celui qui rejoint une chambre lit la partie sur la mesure, puis celle sur la gouvernance, et sait ce sur quoi il votera ;
+  - celui qui envisage de financer lit l'état d'avancement et distingue ce qui existe de ce qui est projeté.
+- **Ce qu'il produit** : *(proposition de Claude, validée par Pascal le 28/11/2026)*
+  - le texte du livre blanc, écrit en Markdown dans ce dépôt, une section par fichier ;
+  - un PDF, produit à partir de ces fichiers, pour la lecture et la diffusion (l'outil est à trancher par une ADR au crible FRANCE) ;
+  - quatre annexes : le glossaire ; la table de passage entre les douze dimensions du livre et les familles du code ; la liste des écarts à corriger dans `nemeton` et `nemetonplateforme` (les corrections se font dans ces dépôts, pas ici) ; les questions ouvertes.
 
 ## Ce qu'il ne fait pas (hors périmètre)
 

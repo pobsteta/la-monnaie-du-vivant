@@ -32,3 +32,4 @@
 2026-11-28 · Claude (orchestrateur) · brief · rubrique « Problème » : proposition de Claude tirée de l'audit, retenue telle quelle par Pascal (« oui je retiens ce texte »).
 2026-11-28 · Claude (orchestrateur) · brief · rubrique « Bénéficiaires » : proposition de Claude validée par Pascal (« je valide ») ; premier lecteur : ceux qui construisent Néméton. Coût complet inscrit « inconnu », faute de source.
 2026-11-28 · Claude (orchestrateur) · brief · rubrique « En une phrase » : proposition de Claude validée par Pascal (« je valide »). Sujet du livre blanc : la méthode Néméton ; chaque affirmation porte source et statut.
+2026-11-28 · Claude (orchestrateur) · brief · rubriques « Les gestes » et « Ce qu'il produit » : proposition de Claude validée par Pascal (« je valide »). Markdown par section, PDF, quatre annexes dont la liste des écarts à corriger dans nemeton et nemetonplateforme.
