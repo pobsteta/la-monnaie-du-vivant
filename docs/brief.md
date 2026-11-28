@@ -74,7 +74,8 @@
 - **À la sortie**, le dividende cesse. Le solde du compte reste affecté au massif dont l'hectare dépendait.
 - **Le taux reste unique et fixe.** L'étude qui le fixera comparera deux durées : l'espérance de vie humaine et la durée d'existence d'un hectare forestier, à estimer d'après les statistiques de surface. Le livre blanc ne retient aucun chiffre. Bornes d'illustration calculées avec la formule du manuscrit de Bultot (§3.7) : 9,66 % par an pour 80 ans, 1,25 % par an pour 1000 ans.
 - **Le nom** *(proposition de Claude, retenue par Pascal le 28/11/2026)* : JOURNAL est la **monnaie du vivant**. Elle s'inspire de la théorie relative de la monnaie et en reprend le mécanisme, le Dividende Universel à taux fixe. Elle s'en écarte sur un point, dit clairement : ses membres ne sont pas seulement des humains, mais aussi les hectares de forêt. Le livre blanc ne l'appelle donc pas « monnaie libre » au sens de Laborde. Corrige le brief de mission de novembre 2026 sur ce mot.
-- **Restent à trancher par Pascal** : le plafond de parts par titulaire ; qui signe pour le compte d'une forêt.
+- **Pas de plafond de parts, verrou sur la dépense** *(proposition de Claude, validée par Pascal le 28/11/2026)* : chaque hectare de forêt inscrit reçoit son dividende, quel que soit son propriétaire ; aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif. Les dépenses de chaque compte de forêt sont publiées. Limite assumée : ce choix ne répond pas à l'inquiétude d'une monnaie créée surtout sur les terres de quelques grands propriétaires.
+- **Reste à trancher par Pascal** : qui signe pour le compte d'une forêt.
 
 ### Critiques 1, 3, 4, 5, 6
 
