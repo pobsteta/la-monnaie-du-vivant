@@ -94,6 +94,14 @@
 2. **Un avertissement en tête** : ce document n'est pas un livre blanc sur les crypto-actifs au sens du règlement MiCA ; il ne propose aucun jeton et ne précède aucune offre.
 3. **Une section « cadre réglementaire »** nomme les textes à examiner et inscrit la qualification de JOURNAL, TAR et TSL comme « à instruire par un juriste avant toute émission ». Le document ne conclut rien lui-même.
 
-### Critiques 4, 5, 6
+### Critique 4 — TAR et TSL face aux cadres de certification existants
+
+*(Proposition de Claude, retenue par Pascal le 28/11/2026. Les articles du Label Bas Carbone cités par le contradicteur n'ont pas été recontrôlés par l'orchestrateur.)*
+
+1. **Le profil de référence** : le document reprend la règle du livre (un profil initial par forêt, puis la mesure des écarts ; ch. 19 §3.1) et inscrit en question ouverte la façon de l'établir et de le faire vérifier.
+2. **Une annexe de correspondance** : un tableau qui met en face de chaque mécanisme de TAR et TSL son équivalent dans les cadres existants (Label Bas Carbone, paiements pour services environnementaux, cadres de crédits biodiversité), avec leurs sources vérifiées. À confier à un agent chargé des référentiels ; Pascal valide.
+3. **Un seuil de précision pour émettre** *(proposition de Claude, absente du livre et du code)* : TAR et TSL ne peuvent être émis qu'au-dessus d'un niveau de précision (NDP) minimal, à fixer par GFG ; au niveau 0 (données publiques seules), aucune émission n'est possible. Le dividende en JOURNAL ne dépend pas des scores et n'est pas concerné. Conséquence dite à Pascal : avec l'application telle qu'elle est aujourd'hui, aucun jeton TAR ou TSL ne pourrait être émis.
+
+### Critiques 5, 6
 
 _À trancher par Pascal, une question à la fois._
