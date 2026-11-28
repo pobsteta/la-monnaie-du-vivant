@@ -102,6 +102,17 @@
 2. **Une annexe de correspondance** : un tableau qui met en face de chaque mécanisme de TAR et TSL son équivalent dans les cadres existants (Label Bas Carbone, paiements pour services environnementaux, cadres de crédits biodiversité), avec leurs sources vérifiées. À confier à un agent chargé des référentiels ; Pascal valide.
 3. **Un seuil de précision pour émettre** *(proposition de Claude, absente du livre et du code)* : TAR et TSL ne peuvent être émis qu'au-dessus d'un niveau de précision (NDP) minimal, à fixer par GFG ; au niveau 0 (données publiques seules), aucune émission n'est possible. Le dividende en JOURNAL ne dépend pas des scores et n'est pas concerné. Conséquence dite à Pascal : avec l'application telle qu'elle est aujourd'hui, aucun jeton TAR ou TSL ne pourrait être émis.
 
-### Critiques 5, 6
+### Critique 5 — les douze familles dans TAR et TSL
 
-_À trancher par Pascal, une question à la fois._
+*(Règle proposée par Claude d'après la parole de Pascal : « À terme seule les familles comptent car les indicateurs les constituants vont évoluer avec le temps » ; retenue par Pascal le 28/11/2026. **Elle remplace**, dans les contraintes ci-dessus, la « première répartition proposée », les « réserves » sur S, P, E et l'« idée non tranchée » sur T.)*
+
+- **La vocation, par famille** (partie stable du document) : chacune des douze familles est rattachée à TAR, à TSL ou aux deux, d'après son sens.
+  - surtout TAR : C (Carbone & Vitalité), L (Paysage), S (Social & Usages), P (Production & Économie), E (Énergie & Climat) ;
+  - surtout TSL : W (Eau), F (Fertilité des sols), A (Air & Microclimat), N (Naturalité) ;
+  - partagées : B (Biodiversité), R (Risques & Résilience), T (Dynamique temporelle).
+- **L'ouverture à l'émission, par version** : une famille ne donne lieu à des jetons que si ses indicateurs du moment mesurent un service que le gestionnaire peut améliorer *(critère formulé par Claude d'après la règle du livre, ne rémunérer que les progrès)*. Ce constat est daté, refait à chaque version du paquet `nemeton`, et voté par GFG.
+- **L'état à la version d'aujourd'hui**, donné en annexe et non dans le corps du texte : S, P et E ne sont pas ouvertes à l'émission, parce que leurs indicateurs actuels décrivent un contexte ou du bois déjà payé par le marché ; T sert de garde-fou, une coupe rase détectée suspendant l'émission.
+
+### Critique 6
+
+_À trancher par Pascal._
