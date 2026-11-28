@@ -31,3 +31,4 @@
 2026-11-28 · Claude (orchestrateur) · brief · réponse d'abord de Pascal recopiée mot pour mot dans docs/brief.md, avant toute proposition. Branche `brief/porte-1` ouverte ; la PR sera proposée quand le brief sera rempli et relu par Pascal.
 2026-11-28 · Claude (orchestrateur) · brief · rubrique « Problème » : proposition de Claude tirée de l'audit, retenue telle quelle par Pascal (« oui je retiens ce texte »).
 2026-11-28 · Claude (orchestrateur) · brief · rubrique « Bénéficiaires » : proposition de Claude validée par Pascal (« je valide ») ; premier lecteur : ceux qui construisent Néméton. Coût complet inscrit « inconnu », faute de source.
+2026-11-28 · Claude (orchestrateur) · brief · rubrique « En une phrase » : proposition de Claude validée par Pascal (« je valide »). Sujet du livre blanc : la méthode Néméton ; chaque affirmation porte source et statut.

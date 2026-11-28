@@ -23,7 +23,7 @@
 
 ## Ce que fait La monnaie du vivant
 
-- **En une phrase** : _…_
+- **En une phrase** : « La monnaie du vivant » décrit, en un seul document de référence, la méthode Néméton : comment on mesure la forêt en douze dimensions (VIVREENFORET), comment on la rémunère (JOURNAL, TAR et TSL) et comment on la gouverne (GFG), en donnant pour chaque affirmation sa source et son statut, afin que `nemeton` et `nemetonplateforme` puissent s'y conformer. *(Proposition de Claude, validée par Pascal le 28/11/2026. Le sujet est la méthode Néméton ; GroundForest y apparaît comme le système distinct qui portera la monnaie et les jetons.)*
 - **Les gestes sur le terrain** : _…_
 - **Ce qu'il produit** : _…_
 
