@@ -86,6 +86,14 @@
 - **La vérification** : à chaque nouvelle version du paquet `nemeton`, l'orchestrateur compare la partie « mesure » du livre blanc au code et signale les écarts à Pascal, qui décide de la mise à jour.
 - **L'annexe des écarts** change d'objet : elle ne liste plus des corrections à imposer au code, mais les incohérences internes des dépôts que la rédaction révèle (numéros de version, décomptes d'indicateurs qui ne concordent pas).
 
-### Critiques 3, 4, 5, 6
+### Critique 3 — le cadre juridique et le mot « livre blanc »
+
+*(Proposition de Claude, validée par Pascal le 28/11/2026. Vérifié par l'orchestrateur sur le site de l'AMF, page « Émission / admission de crypto-actifs » : sous le règlement MiCA, le livre blanc d'une offre de crypto-actifs au public est notifié à l'AMF au moins 20 jours ouvrables avant sa publication. L'orchestrateur n'est pas juriste et ne conclut pas sur l'application de ce régime au présent document.)*
+
+1. **Le titre reste « La monnaie du vivant »**, avec pour sous-titre « Document de référence de la méthode Néméton ». Le mot « livre blanc » n'apparaît plus sur le document publié ; il reste le nom d'usage dans le dépôt.
+2. **Un avertissement en tête** : ce document n'est pas un livre blanc sur les crypto-actifs au sens du règlement MiCA ; il ne propose aucun jeton et ne précède aucune offre.
+3. **Une section « cadre réglementaire »** nomme les textes à examiner et inscrit la qualification de JOURNAL, TAR et TSL comme « à instruire par un juriste avant toute émission ». Le document ne conclut rien lui-même.
+
+### Critiques 4, 5, 6
 
 _À trancher par Pascal, une question à la fois._
