@@ -1,0 +1,30 @@
+# Journal de La monnaie du vivant
+
+> **Règle du sommier : on n'efface pas, on ajoute.**
+> Chaque inscription est datée et signée (agent ou personne). Une correction est une
+> nouvelle ligne qui renvoie à l'ancienne. Un hook refuse toute modification qui
+> supprimerait ou réécrirait une inscription existante.
+>
+> Format : `AAAA-MM-JJ · auteur · mission · ce qui a été fait / décidé / bloqué`
+>
+> **Le carnet des écarts** (fiche n° 3), en une ligne marquée `écart` :
+> `AAAA-MM-JJ · auteur · mission · écart · attendu : … · vu : … · vérifié : comment (ou « non ») · décision : …`
+> La décision est l'une des trois : **garder** (vérifié : on adopte), **creuser** (prochain
+> essai, daté), **abandonner** (vrai hasard : on le note).
+> Règle : on ne sanctionne pas un écart signalé ; on regarde d'abord, on corrige ensuite,
+> s'il le faut.
+>
+> **Les changements de cap** (fiche n° 13), en une ligne marquée `cap`, signée par qui l'a
+> décidé : `AAAA-MM-JJ · auteur · mission · cap · ancien → nouveau · pourquoi : … · fait : …`
+>
+> **La délégation**, en une ligne marquée `délégation`, signée de Pascal :
+> `AAAA-MM-JJ · Pascal · — · délégation · portée : … · jusqu'à : … · réservé : …`
+> Chaque décision prise par délégation :
+> `AAAA-MM-JJ · Claude (orchestrateur, par délégation) · mission · décidé : … · pourquoi : … · ce que Pascal peut défaire : …`
+
+2026-11-28 · Claude (orchestrateur) · — · méthode installée à la demande de Pascal (dépôt créé par lui le même jour). Créés : CLAUDE.md, docs/brief.md (gabarit non rempli), pilotage/equipe.md, kanban.md, journal.md, missions/, docs/adr/. Reste à remplir : la réponse d'abord de Pascal, le brief, la spec, l'équipe, la commande de vérification.
+2026-11-28 · Claude (orchestrateur) · — · versés dans docs/audit/ les six livrables de l'audit documentaire du 28/11/2026 (inventaire, matrice, registre des décisions, architecture, rapport, plan). Le registre porte les arbitrages de Pascal du jour (§0 et §0 bis). Les copies du projet Claude « Nemeton » ne font plus foi à partir de cette ligne.
+2026-11-28 · Claude (orchestrateur) · — · écart · attendu : l'audit classe chaque élément d'après toutes les sources · vu : le livre de Pascal n'a été lu qu'après l'audit ; matrice (L2) et rapport (L5) classent « à arbitrer » le 80/20, la réserve, les chambres, la règle de vote et PPP, que le livre fonde (ch. 17, 19, 20) · vérifié : oui, lecture des ch. 17, 19, 20 par reconnaissance de caractères · décision : creuser (corriger L2 et L5, mission à proposer à Pascal).
+2026-11-28 · Claude (orchestrateur) · — · titre retenu par Pascal : « La monnaie du vivant » (nom donné au dépôt) ; sous-titre proposé par Claude, non tranché : « Livre blanc GroundForest : mesurer, rémunérer et gouverner la forêt ».
+
+2026-11-28 · Pascal · — · autorise un seul premier commit direct sur `main`, limité à l'installation de la méthode et à l'audit, parce que le dépôt vide n'a pas de branche de base pour une PR. Exception nommée ; tout le reste passe par des PR. Inscrit par Claude (orchestrateur) à sa demande.
