@@ -8,9 +8,9 @@
 
 ## Ma réponse d'abord (fiche n° 15)
 
-> _Ce que j'attends, et pourquoi, en quelques lignes._
+> « J'attends de ce livre blanc une méthode parfaitement décrite pour être en cohérence totale avec Nemeton et nemetonplateforme »
 >
-> — _Pascal, le JJ mois AAAA, dit avant toute proposition de Claude, recopié mot pour mot._
+> — Pascal, le 28 novembre 2026, dit avant toute proposition de Claude, recopié mot pour mot.
 
 ## Le problème, et pour qui (Abstraction)
 

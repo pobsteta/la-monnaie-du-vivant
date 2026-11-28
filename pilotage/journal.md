@@ -28,3 +28,4 @@
 2026-11-28 · Claude (orchestrateur) · — · titre retenu par Pascal : « La monnaie du vivant » (nom donné au dépôt) ; sous-titre proposé par Claude, non tranché : « Livre blanc GroundForest : mesurer, rémunérer et gouverner la forêt ».
 
 2026-11-28 · Pascal · — · autorise un seul premier commit direct sur `main`, limité à l'installation de la méthode et à l'audit, parce que le dépôt vide n'a pas de branche de base pour une PR. Exception nommée ; tout le reste passe par des PR. Inscrit par Claude (orchestrateur) à sa demande.
+2026-11-28 · Claude (orchestrateur) · brief · réponse d'abord de Pascal recopiée mot pour mot dans docs/brief.md, avant toute proposition. Branche `brief/porte-1` ouverte ; la PR sera proposée quand le brief sera rempli et relu par Pascal.
