@@ -47,4 +47,7 @@
 
 ## Contraintes connues
 
-_…_
+- **Ce qui fait foi** : « ce qui fait foi, ce sont les 12 familles d'indicateurs, donc la méthode nemeton. Il faut donc aligner le livre blanc sur la méthode pas l'inverse » ; « oui les 12 familles sont celles du paquet nemeton » (Pascal, 28/11/2026). Le livre blanc décrit les douze familles que calcule le paquet `nemeton` ; il ne demande pas au code de changer. La liste du livre *L'Empire des Forêts* (Trame, Santé, Patrimoine, Éducation, Nuit) va en annexe historique, avec la table de passage.
+- **TAR et TSL** : à redéfinir pour que les douze familles du paquet s'y retrouvent ; propositions demandées à Claude par Pascal le 28/11/2026, à trancher par Pascal.
+
+_Autres contraintes : à trancher par Pascal._
