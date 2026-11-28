@@ -35,7 +35,15 @@
 
 ## Ce qu'il ne fait pas (hors périmètre)
 
-_…_
+*(Proposition de Claude, validée telle quelle par Pascal le 28/11/2026.)* Le livre blanc :
+
+- **ne modifie pas le code** de `nemeton` ni la documentation de `nemetonplateforme` : il liste les écarts, les corrections se font dans ces dépôts ;
+- **n'émet et ne vend aucun jeton**, et ne constitue ni une offre, ni une promesse de rendement, ni un avis juridique ;
+- **ne fixe aucun paramètre chiffré encore ouvert** : taux de création de JOURNAL, nombre de parts par hectare, pondérations de TAR et TSL, taux de la réserve. Les valeurs données par le livre (20 % de réserve, 60 % du carbone vers TAR) sont citées comme exemples du livre, pas comme règles ;
+- **ne choisit pas de blockchain** : le périmètre est décrit, la chaîne reste à instruire ;
+- **ne présente pas comme existant** ce qui est seulement projeté ;
+- **ne remplace pas le livre** *L'Empire des Forêts* : il en reprend la méthode, pas l'histoire forestière ;
+- **ne tranche pas** les questions que Pascal a laissées ouvertes : voix des non-humains dans les chambres, financement de l'aval.
 
 ## Contraintes connues
 
