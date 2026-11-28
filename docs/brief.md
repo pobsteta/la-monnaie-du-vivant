@@ -55,4 +55,10 @@
 
 - **Sources hors dépôt** : le livre *L'Empire des Forêts* reste hors du dépôt, qui est public (« Oui effectivement il reste hors dépôt », Pascal, 28/11/2026, sur proposition de Claude). Le livre blanc le cite par chapitre ; Pascal le joint quand une mission en a besoin.
 
-_Autres contraintes (langue, terminologie, preuve, temps des verbes, formats, échéance) : proposées par Claude, à trancher par Pascal._
+- **Autres contraintes** *(proposition de Claude, validée par Pascal le 28/11/2026)* :
+  - **Langue** : français. Les noms techniques du code restent tels quels (`nemeton`, noms de fonctions).
+  - **Terminologie imposée** : VIVREENFORET sans accent ; « théorie relative de la monnaie » en toutes lettres ; Ğ1 (June) ; chambres HUM, FOR, EXP ; GFG est la gouvernance.
+  - **Preuve** : chaque affirmation renvoie à une source (dépôt et chemin de fichier, chapitre du livre, ou décision datée de Pascal) et porte un statut.
+  - **Temps des verbes** : le présent est réservé à ce qui existe ; ce qui est projeté s'écrit au futur ou au conditionnel.
+  - **Formats** : Markdown dans le dépôt, formats ouverts, outils libres.
+  - **Pas de date de remise fixée** : on lance petit, une première version courte, puis des cycles.
