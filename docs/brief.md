@@ -77,6 +77,15 @@
 - **Pas de plafond de parts, verrou sur la dépense** *(proposition de Claude, validée par Pascal le 28/11/2026)* : chaque hectare de forêt inscrit reçoit son dividende, quel que soit son propriétaire ; aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif. Les dépenses de chaque compte de forêt sont publiées. Limite assumée : ce choix ne répond pas à l'inquiétude d'une monnaie créée surtout sur les terres de quelques grands propriétaires.
 - **Qui signe pour le compte d'une forêt** *(proposition de Claude, retenue par Pascal le 28/11/2026)* : celui qui a la charge légale de la forêt engage la dépense, c'est-à-dire son propriétaire ou le gestionnaire qu'il a désigné. Il ne peut dépenser que pour des usages admis, dont la liste est votée par GFG (par exemple travaux, protection, suivi, restauration). Chaque dépense est publiée, avec le massif concerné ; une chambre peut la contester, et la contestation est tranchée par GFG selon sa règle de vote. Reste ouvert : qui parle au nom des vivants non humains quand le propriétaire et l'intérêt de la forêt divergent (ici, les chambres, par le droit de contester).
 
-### Critiques 1, 3, 4, 5, 6
+### Critique 1 — qui fait foi, et qui vérifie
+
+*(Proposition de Claude, validée par Pascal le 28/11/2026. Elle précise la rubrique « Bénéficiaires » et la contrainte « Ce qui fait foi ».)*
+
+- **Pour la mesure, le code `nemeton` fait foi.** Le livre blanc décrit les douze familles et leurs indicateurs d'après une version précise du paquet, qu'il cite. Il ne recopie pas ce que le code sait dire lui-même : il y renvoie.
+- **Pour la monnaie et la gouvernance, le livre blanc fait foi.** JOURNAL, TAR, TSL et GFG n'existent nulle part ailleurs ; c'est ici qu'ils sont définis. « Une référence unique à laquelle se conformer » ne vaut que pour cette partie.
+- **La vérification** : à chaque nouvelle version du paquet `nemeton`, l'orchestrateur compare la partie « mesure » du livre blanc au code et signale les écarts à Pascal, qui décide de la mise à jour.
+- **L'annexe des écarts** change d'objet : elle ne liste plus des corrections à imposer au code, mais les incohérences internes des dépôts que la rédaction révèle (numéros de version, décomptes d'indicateurs qui ne concordent pas).
+
+### Critiques 3, 4, 5, 6
 
 _À trancher par Pascal, une question à la fois._
