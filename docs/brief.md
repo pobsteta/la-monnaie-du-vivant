@@ -62,3 +62,19 @@
   - **Temps des verbes** : le présent est réservé à ce qui existe ; ce qui est projeté s'écrit au futur ou au conditionnel.
   - **Formats** : Markdown dans le dépôt, formats ouverts, outils libres.
   - **Pas de date de remise fixée** : on lance petit, une première version courte, puis des cycles.
+
+## Arbitrages de Pascal après la critique du contradicteur
+
+> Critique rendue le 28/11/2026 (six points, voir `pilotage/journal.md`). Chaque arbitrage est de Pascal ; l'origine de la formulation est indiquée.
+
+### Critique 2 — le dividende étendu au vivant
+
+- **Fondement** : « Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie. » (Pascal, 28/11/2026.) Le nombre de parts est donc borné et vérifiable.
+- **L'hectare de forêt est un membre** *(proposition de Claude d'après la parole de Pascal : « L'hectare de forêt meurt si la forêt ne peut plus y pousser, montée des eaux par exemple » ; retenue par Pascal le 28/11/2026)*. Il entre quand la forêt y est constatée et inscrite. Il sort quand la forêt ne peut plus y pousser : submersion, défrichement, artificialisation. Un incendie ou une tempête ne le font pas sortir, puisque la forêt y repousse.
+- **À la sortie**, le dividende cesse. Le solde du compte reste affecté au massif dont l'hectare dépendait.
+- **Le taux reste unique et fixe.** L'étude qui le fixera comparera deux durées : l'espérance de vie humaine et la durée d'existence d'un hectare forestier, à estimer d'après les statistiques de surface. Le livre blanc ne retient aucun chiffre. Bornes d'illustration calculées avec la formule du manuscrit de Bultot (§3.7) : 9,66 % par an pour 80 ans, 1,25 % par an pour 1000 ans.
+- **Restent à trancher par Pascal** : la façon de nommer l'écart avec la théorie et le droit au nom « monnaie libre » ; le plafond de parts par titulaire ; qui signe pour le compte d'une forêt.
+
+### Critiques 1, 3, 4, 5, 6
+
+_À trancher par Pascal, une question à la fois._
