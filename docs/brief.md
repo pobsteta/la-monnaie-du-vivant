@@ -48,6 +48,9 @@
 ## Contraintes connues
 
 - **Ce qui fait foi** : « ce qui fait foi, ce sont les 12 familles d'indicateurs, donc la méthode nemeton. Il faut donc aligner le livre blanc sur la méthode pas l'inverse » ; « oui les 12 familles sont celles du paquet nemeton » (Pascal, 28/11/2026). Le livre blanc décrit les douze familles que calcule le paquet `nemeton` ; il ne demande pas au code de changer. La liste du livre *L'Empire des Forêts* (Trame, Santé, Patrimoine, Éducation, Nuit) va en annexe historique, avec la table de passage.
-- **TAR et TSL** : à redéfinir pour que les douze familles du paquet s'y retrouvent ; propositions demandées à Claude par Pascal le 28/11/2026, à trancher par Pascal.
+- **TAR et TSL** : redéfinis pour que les douze familles du paquet s'y retrouvent. Principe validé par Pascal le 28/11/2026, sur proposition de Claude : une répartition **qualitative** en trois colonnes (surtout TAR, surtout TSL, partagée), **sans chiffres** ; les pondérations sont laissées au vote de GFG. TAR reste « la forêt qui se montre », TSL « la forêt qui soutient » (livre, ch. 19).
+  - Première répartition proposée par Claude, à affiner indicateur par indicateur par une mission : surtout TAR : C, L, S, P, E ; surtout TSL : W, F, A, N ; partagées : B, R, T.
+  - Réserves à écrire dans le livre blanc : S, P et E ne mesurent pas un service que le propriétaire améliore (on ne rémunère que les progrès) ; la nuit, le carbone du sol, le patrimoine et l'éducation, que le livre rattachait à TAR et TSL, n'ont pas d'indicateur dans le paquet et vont à l'annexe des écarts.
+  - Idée non tranchée : faire de la famille T un garde-fou (une coupe rase détectée suspend l'émission) plutôt qu'une famille pondérée. À trancher par Pascal.
 
 _Autres contraintes : à trancher par Pascal._
