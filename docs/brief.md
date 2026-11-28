@@ -113,6 +113,21 @@
 - **L'ouverture à l'émission, par version** : une famille ne donne lieu à des jetons que si ses indicateurs du moment mesurent un service que le gestionnaire peut améliorer *(critère formulé par Claude d'après la règle du livre, ne rémunérer que les progrès)*. Ce constat est daté, refait à chaque version du paquet `nemeton`, et voté par GFG.
 - **L'état à la version d'aujourd'hui**, donné en annexe et non dans le corps du texte : S, P et E ne sont pas ouvertes à l'émission, parce que leurs indicateurs actuels décrivent un contexte ou du bois déjà payé par le marché ; T sert de garde-fou, une coupe rase détectée suspendant l'émission.
 
-### Critique 6
+### Critique 6 — qui décide des paramètres, et comment citer le livre
 
-_À trancher par Pascal._
+*(Proposition de Claude, retenue par Pascal le 28/11/2026.)*
+
+1. **Un tableau des paramètres ouverts.** Pour chacun, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur.
+
+   | Paramètre | Qui décide | Quand | Plage connue |
+   |---|---|---|---|
+   | Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe | Entre 1,25 % et 9,7 % par an (bornes d'illustration) |
+   | Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement | Aucune |
+   | Taux de la réserve | GFG | À chaque révision | 10, 20 ou 30 % (exemples du livre, ch. 20 §2.1) |
+   | Pondérations de TAR et TSL | GFG | À chaque révision | Aucune |
+   | Niveau de précision minimal pour émettre | GFG | Avant la première émission | Au-dessus du niveau 0 |
+   | Usages admis pour les comptes de forêt | GFG | Avant le premier dividende | Aucune |
+
+2. **L'amorçage.** Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, arrête les valeurs de départ pour les expérimentations. Elles sont marquées « provisoires » et GFG les confirme ou les révise dès qu'elle existe. Le taux de création et le nombre de parts restent à Pascal après l'amorçage, le taux étant hors de portée de la gouvernance.
+3. **Les citations du livre.** Chaque renvoi donne le chapitre et la section, l'ISBN (9798261956099) et une courte citation entre guillemets, pour que le lecteur sans le livre puisse juger sur pièce.
+
