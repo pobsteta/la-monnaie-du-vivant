@@ -73,7 +73,8 @@
 - **L'hectare de forêt est un membre** *(proposition de Claude d'après la parole de Pascal : « L'hectare de forêt meurt si la forêt ne peut plus y pousser, montée des eaux par exemple » ; retenue par Pascal le 28/11/2026)*. Il entre quand la forêt y est constatée et inscrite. Il sort quand la forêt ne peut plus y pousser : submersion, défrichement, artificialisation. Un incendie ou une tempête ne le font pas sortir, puisque la forêt y repousse.
 - **À la sortie**, le dividende cesse. Le solde du compte reste affecté au massif dont l'hectare dépendait.
 - **Le taux reste unique et fixe.** L'étude qui le fixera comparera deux durées : l'espérance de vie humaine et la durée d'existence d'un hectare forestier, à estimer d'après les statistiques de surface. Le livre blanc ne retient aucun chiffre. Bornes d'illustration calculées avec la formule du manuscrit de Bultot (§3.7) : 9,66 % par an pour 80 ans, 1,25 % par an pour 1000 ans.
-- **Restent à trancher par Pascal** : la façon de nommer l'écart avec la théorie et le droit au nom « monnaie libre » ; le plafond de parts par titulaire ; qui signe pour le compte d'une forêt.
+- **Le nom** *(proposition de Claude, retenue par Pascal le 28/11/2026)* : JOURNAL est la **monnaie du vivant**. Elle s'inspire de la théorie relative de la monnaie et en reprend le mécanisme, le Dividende Universel à taux fixe. Elle s'en écarte sur un point, dit clairement : ses membres ne sont pas seulement des humains, mais aussi les hectares de forêt. Le livre blanc ne l'appelle donc pas « monnaie libre » au sens de Laborde. Corrige le brief de mission de novembre 2026 sur ce mot.
+- **Restent à trancher par Pascal** : le plafond de parts par titulaire ; qui signe pour le compte d'une forêt.
 
 ### Critiques 1, 3, 4, 5, 6
 
