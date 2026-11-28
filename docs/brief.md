@@ -14,7 +14,7 @@
 
 ## Le problème, et pour qui (Abstraction)
 
-- **Problème** : _ce qui ne va pas aujourd'hui, constaté où et par qui._
+- **Problème** : la méthode est décrite à quatre endroits qui ne disent pas la même chose : le livre *L'Empire des Forêts*, le code `nemeton`, la documentation de `nemetonplateforme` et le livre blanc reconstruit. Les douze dimensions ont trois définitions, le nombre d'indicateurs trois valeurs (31, 41, 44), TAR, TSL et GFG deux sens chacun. La partie monnaie et gouvernance n'est écrite nulle part de façon suivie. Quelqu'un qui veut comprendre, financer ou rejoindre le projet ne peut pas savoir ce qui existe, ce qui est décidé et ce qui reste ouvert. Constaté par l'audit documentaire du 28/11/2026 ([`docs/audit/L5-rapport-audit.md`](audit/L5-rapport-audit.md)), à la demande de Pascal. *(Proposition de Claude, retenue par Pascal le 28/11/2026.)*
 - **Bénéficiaires** : _qui en profite d'abord, qui ensuite._
 - **Coût complet aujourd'hui** : _ce que le problème coûte, avec ses sources ; « inconnu »
   si Pascal ne le renseigne pas._
