@@ -39,56 +39,96 @@ Proposition : l'option F, avec ces règles.
 7. **Terminologie** : la recherche des termes interdits s'appuie sur une liste d'exceptions explicite (`outils/exceptions.json` : fichier, expression, nombre d'occurrences attendu), relue par Pascal. Elle permet d'écrire « livre blanc » dans l'avertissement et « monnaie libre » pour dire que JOURNAL n'en est pas une.
 8. **Vérification** : `outils/verifier.py`, Python 3, bibliothèque standard seule ; `.claude/test-command` contient `python3 outils/verifier.py`. Le script couvre les critères 1, 2 et 5 de la spécification : présence et forme des marqueurs, existence des clés, terminologie, liens internes. Il affiche en fin d'exécution : « forme vérifiée, fond non vérifié ». Le critère 4 (concordance avec le paquet `nemeton`) relève de l'ADR 0003 ; les critères 3, 6, 7 et 8 relèvent du relecteur. La spécification est corrigée en ce sens.
 
-## Complément n° 1 — précisions demandées par les cas d'essai
+## Complément n° 1 — la liste fermée des formes et le contrat du script
 
 - **Date :** 2026-11-29
-- **Statut :** proposé, à trancher par Pascal
-- **Origine :** le testeur de la mission 002 a relevé ce que les points 1 à 8 laissent dans le flou ([`pilotage/missions/002-cas-d-essai-du-verificateur.md`](../../pilotage/missions/002-cas-d-essai-du-verificateur.md)). Pascal attend de ces cas « l'exhaustivité des cas d'usage » : elle n'est atteignable que si la règle est complète. Ce complément ne change aucun des points 1 à 8 ; il les précise.
+- **Statut :** proposé (version 2, après la critique du contradicteur et sept décisions de Pascal du même jour) ; à accepter par Pascal
+- **Origine :** le testeur de la mission 002 a relevé ce que les points 1 à 8 laissent dans le flou ; Pascal attend de ses cas « l'exhaustivité des cas d'usage ». Une première version de ce complément prétendait ne rien changer aux points 1 à 8 : le contradicteur a montré qu'elle en modifiait trois et qu'elle laissait une douzaine de formes sans règle (`pilotage/journal.md`, 29/11/2026).
+- **Ce que ce complément fait aux points acceptés :** il **précise** les points 2, 3, 5 et 7 ; il **modifie** le point 4 (le grain s'étend à l'élément de liste), le point 6 (cinq formes héritent leur marqueur au lieu d'en porter un) et le point 8 (ce que le script couvre des critères 2 et 5 de la spécification, corrigée en ce sens).
+- **Ce qu'il protège :** qu'aucune affirmation du document ne s'écrive sans état ni source. Une règle qui simplifie le script en laissant passer une affirmation n'y a pas sa place.
 
-**A. Ce qui porte un marqueur.**
+### A. Les sept formes autorisées (décisions de Pascal du 29/11/2026)
 
-| Bloc | Règle proposée |
-|---|---|
-| Paragraphe | Un bloc de texte entre deux lignes vides, qui n'est ni un titre, ni un tableau, ni un bloc de code, ni une liste, ni une citation en retrait. Il porte un marqueur (point 2). |
-| Liste à puces ou numérotée | Le grain est l'élément de premier niveau, comme la ligne d'un tableau : chaque élément de premier niveau se termine par son marqueur. Les sous-éléments n'en portent pas ; ils relèvent du marqueur de leur élément. |
-| Phrase d'annonce | Un paragraphe terminé par « : » et suivi directement d'une liste, d'un tableau, d'un bloc de code ou d'une citation en retrait ne porte pas de marqueur : il n'affirme rien seul. |
-| Citation en retrait (`>`) | Elle porte un marqueur, sur sa dernière ligne, à l'intérieur du retrait. |
-| Bloc de code (formule, schéma Mermaid) | Ni marqueur, ni recherche de termes, ni liens vérifiés. L'affirmation est portée par le paragraphe qui l'annonce ou le commente. |
-| Cellule « État et sources » | L'état en italique puis les citations, sans tiret devant. |
+Le document ne s'écrit qu'avec ces sept formes. **Toute autre forme est une faute** (`forme-non-prevue`) ; en ajouter une demande une décision. Une ligne vide sépare toujours deux formes.
 
-**B. La section.** Une section est un fichier de `livre/` (spécification, §3). Le plafond de deux `— *transition*` se compte par fichier. Le résumé, sans marqueur, est le fichier `01-resume.md`.
-
-**C. Les termes interdits.** La liste n'est pas dans le script : elle vit dans `outils/termes.json`, relue par Pascal comme la liste d'exceptions. Règles de comparaison proposées :
-
-| Terme correct | Formes refusées | Comparaison |
+| Forme | Comment elle s'écrit | Règle de marqueur |
 |---|---|---|
-| VIVREENFORET | « VIVRE EN FORÊT », « VIVRE EN FORET », « VIVREENFORÊT », « Vivre en Forêt », « VivreEnForêt » | Sensible à la casse : « vivre en forêt » tout en minuscules est du français courant et reste permis |
-| théorie relative de la monnaie | « TRM » | Mot entier, sensible à la casse |
-| Ğ1 (June) | « G1 » ; et « Ğ1 » dont la première occurrence du fichier n'est pas suivie de « (June) » | Mot entier ; « (June) » exigé une fois par fichier, pas à chaque occurrence |
-| chambres HUM, FOR, EXP | « collège », « collèges », sauf dans « collège scientifique » | Insensible à la casse |
-| GFG, gouvernance | « jeton GFG », « jetons GFG », « token GFG », « GFG token » | Insensible à la casse. Toute autre façon de dire que GFG est un jeton échappe au script : elle relève du relecteur |
-| (JOURNAL n'est pas une) monnaie libre | « monnaie libre », « monnaies libres » | Insensible à la casse |
-| document de référence | « livre blanc », « livres blancs » | Insensible à la casse |
+| Titre | Une ligne qui commence par `#` (un à quatre) ; le fichier commence par un titre de niveau 1 | Aucun marqueur |
+| Paragraphe | Des lignes de texte entre deux lignes vides | Se termine par son marqueur (point 2), y compris quand il annonce une autre forme |
+| Liste | Un seul niveau ; chaque élément tient en un paragraphe et commence par `- ` ou par `1. `, `2. `… | La liste suit un paragraphe d'annonce. Ses éléments portent **tous** un marqueur en fin d'élément, ou **aucun** : la liste hérite alors de l'état et des sources du paragraphe d'annonce. Le mélange est une faute |
+| Tableau | Lignes qui commencent et finissent par une barre verticale | Dernière colonne « État et sources » : l'état en italique puis les citations, sans tiret (point 3) |
+| Citation en retrait | Chaque ligne commence par `> ` | Hérite du paragraphe d'annonce ; aucun marqueur à l'intérieur |
+| Bloc de code clos | Entre deux lignes de trois accents graves ; sert aux formules et aux schémas Mermaid | Hérite du paragraphe d'annonce |
+| Image | Seule sur sa ligne : `![légende](chemin)` | Hérite du paragraphe d'annonce ; le fichier doit exister |
 
-Les espaces multiples, les espaces insécables et les retours à la ligne à l'intérieur d'une expression comptent pour une espace.
+- **Le paragraphe d'annonce** est le paragraphe qui précède immédiatement, à une ligne vide près, une liste, une citation en retrait, un bloc de code ou une image. S'il manque, c'est une faute (`annonce-absente`).
+- **`— *transition*`** ne se pose que sur un paragraphe qui n'annonce rien ; ni dans une liste, ni dans un tableau. Le plafond de deux se compte par fichier.
+- **Sont donc des fautes**, entre autres : les notes de bas de page, les listes de définitions (le glossaire s'écrit en tableau), les formules en notation mathématique (`$$`), le HTML et les commentaires cachés, les listes imbriquées, les éléments de liste de plusieurs paragraphes, les titres soulignés, le code par retrait, les lignes horizontales, les en-têtes de métadonnées, une liste ou un tableau collé au paragraphe sans ligne vide.
 
-**D. Les exceptions.** Le chemin d'une exception est relatif au dossier vérifié (`livre/`). Une exception qui nomme un fichier absent, ou dont l'expression n'est trouvée aucune fois, est une faute (`exception-inexacte`) : une exception morte se retire.
+### B. La section
 
-**E. Le registre.** Chaque entrée porte au moins `id`, `type` et `title` (`registre-incomplet`). Une clé hors de la convention du point 5 est une faute (`cle-hors-convention`). Une clé présente deux fois est une faute (`cle-en-double`). Tout renvoi à `@livre` porte un localisateur qui commence par « ch. » (`localisateur-absent`) ; la présence de la courte citation et sa justesse relèvent du relecteur.
+Une section est un fichier `.md` placé directement dans `livre/` (spécification, §3) ; il n'y a pas de sous-dossier de texte, et tout fichier `.md` de `livre/` est une section. Le résumé, sans marqueur, est `01-resume.md`. Les fichiers sont en UTF-8.
 
-**F. Les liens.** Un lien interne est un lien Markdown `[texte](chemin)` dont le chemin n'a pas de schéma (`https:`, `mailto:`). Le script vérifie que le fichier existe ; il ne vérifie pas l'ancre (`#…`), dont la forme dépend de l'outil de rendu (ADR 0001, à venir). Un chemin entre accents graves n'est pas un lien et n'est pas vérifié.
+### C. Les termes
 
-**G. Ce que le script dit et rend.**
+Le texte est normalisé (forme Unicode NFC ; espaces multiples, espaces insécables et retours à la ligne comptés pour une espace) avant toute comparaison.
+
+**Où l'on cherche :** partout, titres, résumé, légendes d'images et blocs de code compris (le texte d'un schéma est publié). **Où l'on ne cherche pas :** les clés de citation, les adresses des liens, le code en ligne entre accents graves, et la courte citation entre guillemets « » à l'intérieur d'un crochet de source, qui reste telle que la source l'écrit (décision de Pascal ; le glossaire note une fois que le livre dit « collège » là où le document dit « chambre »).
+
+**La liste** vit dans `outils/termes.json`, relue par Pascal comme `outils/exceptions.json`. Chaque entrée dit : le terme correct, les expressions refusées, si la casse compte, si l'expression est un mot entier.
+
+| Terme correct | Expressions refusées | Comparaison |
+|---|---|---|
+| théorie relative de la monnaie | « TRM » | Mot entier, casse exacte |
+| Ğ1 | « G1 », « Ǧ1 » | Mot entier, casse exacte |
+| chambres HUM, FOR, EXP | « collège », « collèges », avec ou sans accent | Sans la casse ; « collège scientifique » est permis |
+| GFG, gouvernance | « jeton GFG », « token GFG », « jeton de gouvernance », au singulier et au pluriel | Sans la casse |
+| jetons de progrès | « jeton de services », « jetons de services » | Sans la casse |
+| (JOURNAL n'est pas une) monnaie libre | « monnaie libre », « monnaies libres » | Sans la casse |
+| document de référence | « livre blanc », « livres blancs » | Sans la casse |
+
+Deux règles ne sont pas des listes d'expressions et sont écrites dans le script :
+
+- **VIVREENFORET.** On réduit chaque suite de mots (sans accents, espaces ni traits d'union, en minuscules). Si elle donne « vivreenforet », deux graphies seulement sont acceptées : `VIVREENFORET`, et « vivre en forêt » en français courant (minuscules, ou seule majuscule initiale). Toute autre est refusée.
+- **Ğ1 (June)** (décision de Pascal). Dans chaque section, la première occurrence de « Ğ1 » dans le texte est suivie de « (June) » ; les suivantes s'écrivent « Ğ1 ». Un titre s'écrit « Ğ1 » et ne compte pas comme première occurrence.
+
+**Ce que le script ne voit pas** (décision de Pascal) : qu'une phrase présente GFG comme un jeton sous une autre forme que les expressions listées. Le relecteur le garantit, et sa consigne le dit. Une phrase juste qui contient une expression refusée (« GFG n'est pas un jeton de gouvernance », « la Ğ1 est une monnaie libre », « ce collège » pour le collège scientifique) passe par la liste d'exceptions.
+
+### D. Les exceptions
+
+Une exception nomme un fichier (chemin relatif au dossier vérifié), une expression et un nombre d'occurrences. Un nombre qui n'est pas le nombre trouvé, un fichier absent ou une expression trouvée aucune fois est une faute (`exception-inexacte`) : une exception morte se retire.
+
+### E. Le registre et les citations
+
+- **Clés.** Une clé a exactement l'une de ces formes, en minuscules sans accent : `livre` ; `nemeton-` ou `texte-` suivi de lettres, chiffres et traits d'union ; `pascal-AAAA-MM-JJ-` ou `claude-AAAA-MM-JJ-` suivi de même (`cle-hors-convention`). Une clé présente deux fois est une faute (`cle-en-double`).
+- **Champs exigés** (`registre-incomplet`), d'après le point 5 : pour toute entrée `id`, `type`, `title` ; pour `livre`, `ISBN` ; pour `texte-…`, `URL` et `accessed` ; pour `pascal-…` et `claude-…`, `issued` égal à la date de la clé ; pour `nemeton-…`, `version` et une `URL` qui porte le commit entier. Le registre fusionné le 29/11/2026 tient ces règles (contrôlé par l'orchestrateur).
+- **Une citation ne s'écrit que dans un marqueur**, entre crochets, les sources séparées par des points-virgules. Un `@clé` ailleurs est une faute (`citation-hors-marqueur`).
+- **Le renvoi au livre** porte toujours le chapitre et une courte citation : `[@livre, ch. 19 §3.2, « … »]`. Le script exige `ch. ` suivi d'un nombre et une citation non vide entre « » (`renvoi-au-livre-incomplet`). C'est une convention du projet, lue telle quelle par Pandoc ; la justesse de la citation relève du relecteur.
+
+### F. Les liens et les fichiers nommés (décision de Pascal)
+
+- On ne renvoie jamais à un fichier par son seul chemin. Un fichier de ce dépôt se désigne par un lien ; un fichier d'un autre dépôt par une citation, le registre portant dépôt, version et chemin.
+- Un lien s'écrit `[texte](chemin)` ; les liens par référence sont une faute (`forme-non-prevue`). Si le chemin n'a pas de schéma (`https:`, `mailto:`), le fichier doit exister dans le dépôt, le chemin étant lu depuis le fichier qui le porte (`lien-casse`) ; il en va de même pour une image. L'ancre (`#…`) n'est pas vérifiée ; un lien réduit à une ancre est une faute.
+- Un chemin entre accents graves est un nom, pas une preuve : le même paragraphe porte le lien ou la citation qui le prouve. Le relecteur le contrôle.
+
+### G. Ce que le script dit et rend
 
 | Situation | Code de retour | Dernière ligne |
 |---|---|---|
 | Aucune faute | 0 | « forme vérifiée, fond non vérifié » |
 | Au moins une faute | 1 | « forme non conforme : N fautes » ; jamais les mots « forme vérifiée » |
-| Vérification impossible : dossier introuvable, registre absent ou illisible, `exceptions.json` ou `termes.json` illisible | 2 | « vérification impossible : » suivi de la cause ; aucune autre règle n'est jugée |
+| Vérification impossible | 2 | « vérification impossible : » suivi de la cause ; aucune règle n'est jugée |
 
-Sans argument, le script vérifie `livre/` avec `livre/sources.json`, `outils/exceptions.json` et `outils/termes.json` ; avec un dossier en argument, il y cherche ces mêmes fichiers. Le script ne s'arrête pas à la première faute.
+- **Vérification impossible :** dossier introuvable ; aucun fichier `.md` ; `sources.json` ou `termes.json` absent ou illisible ; `exceptions.json` illisible ; fichier qui n'est pas en UTF-8 ; erreur d'appel ; toute panne du script lui-même. Un script qui plante ne rend jamais 1.
+- **Appel.** `python3 outils/verifier.py [dossier]`, par défaut `livre/`. Le registre est `sources.json` dans le dossier vérifié. `termes.json` et `exceptions.json` se lisent toujours dans `outils/` ; les options `--termes` et `--exceptions` désignent d'autres fichiers, pour les cas d'essai. `exceptions.json` absent vaut « aucune exception ».
+- Une ligne par faute, `fichier:ligne: règle: explication` ; le script ne s'arrête pas à la première.
 
-**Ce que ce complément coûte.** Les listes s'alourdissent d'un marqueur par élément. Quatre règles s'ajoutent (`registre-incomplet`, `cle-en-double`, `localisateur-absent`, et le troisième code de retour), donc des cas d'essai en plus et un script plus long. La règle « (June) une fois par fichier » est plus souple que la consigne de terminologie du dépôt, qui écrit « Ğ1 (June) » sans préciser.
+### Ce que ce complément coûte
+
+- **Au rédacteur :** sept formes seulement. Pas de note de bas de page, pas de liste imbriquée, pas de belle typographie pour les formules (l'ADR 0001 pourra y revenir). Un paragraphe d'annonce, avec son marqueur, devant chaque liste, citation, schéma ou image.
+- **Au lecteur :** une liste sans marqueurs vaut par celui de son paragraphe d'annonce ; l'avertissement (section 0) le dit.
+- **Au relecteur :** trois contrôles que le script ne fait pas, à écrire dans sa consigne : GFG présentée comme un jeton sous une forme non listée ; un chemin nommé sans lien ni citation dans son paragraphe ; la justesse de chaque courte citation.
+- **À l'équipe :** les trente cas de la mission 002 sont à compléter (un cas par forme, un par faute nommée, les trois codes de retour) et leur contrat d'appel à aligner sur la section G ; le script de la mission 003 est plus long.
 
 ## Le crible FRANCE
 
