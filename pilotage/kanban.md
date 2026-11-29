@@ -6,7 +6,7 @@
 > colonne ; on change ce numéro chaque fois qu'elle change de colonne.
 > **Une carte qui ne bouge pas est souvent la mauvaise nouvelle à dire tout de suite.**
 
-**Dernier cycle :** 0 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
+**Dernier cycle :** 1 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
 rien lancé. Une carte est immobile quand dernier cycle − N ≥ 2.)_
 
 _Modèle de carte :_
@@ -22,24 +22,28 @@ _Modèle de carte :_
 
 ## Validé
 
-- [001-registre-des-sources](missions/001-registre-des-sources.md) · depuis le cycle 0
+## Planifié
+
+- [003-script-de-verification](missions/003-script-de-verification.md) · depuis le cycle 1
+  - Homme : `dev`
+  - Mission : le script de vérification et sa commande ; vague 2 ; fiche écrite, réponse d'abord de Pascal attendue
+  - Moyens : ADR 0002 et son complément ; les 270 cas de la mission 002
+- 005 squelette · 006 section 3 · 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
+
+## Terminé
+
+- [001-registre-des-sources](missions/001-registre-des-sources.md) · depuis le cycle 1
   - Homme : `acquereur`
   - Mission : le registre des sources ; vague 1
   - Moyens : ADR 0002 ; le livre fourni par l'orchestrateur
-- [002-cas-d-essai-du-verificateur](missions/002-cas-d-essai-du-verificateur.md) · depuis le cycle 0
+- [002-cas-d-essai-du-verificateur](missions/002-cas-d-essai-du-verificateur.md) · depuis le cycle 1
   - Homme : `testeur`
   - Mission : les cas d'essai du vérificateur ; vague 1
   - Moyens : ADR 0002 ; Python standard
-- [004-reference-nemeton-et-controle-quotidien](missions/004-reference-nemeton-et-controle-quotidien.md) · depuis le cycle 0
+- [004-reference-nemeton-et-controle-quotidien](missions/004-reference-nemeton-et-controle-quotidien.md) · depuis le cycle 1
   - Homme : `dev`
   - Mission : la référence nemeton et le contrôle quotidien ; vague 1
   - Moyens : ADR 0003 ; dépôt public `nemeton`
-
-## Planifié
-
-- 003 script de vérification · 005 squelette · 006 section 3 · 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
-
-## Terminé
 
 ## Abandonné
 
@@ -61,3 +65,6 @@ l'inscrit avec ce qu'elle nous apprend._
 - bilan du AAAA-MM-JJ · livraison · pour qui · ce qu'elle apporte de plus que la précédente
 - bilan du AAAA-MM-JJ · mauvaise nouvelle : … · pour qui · ce qu'elle nous apprend
 ```
+
+- cycle 1 · le registre des sources (36 entrées), les 270 cas d'essai du vérificateur et le contrôle quotidien de concordance avec `nemeton` · pour ceux qui construisent Néméton et pour Pascal · premier cycle : rien avant lui. Aucune ligne du document n'est encore écrite.
+- cycle 1 · mauvaise nouvelle : le contrôle quotidien n'a pas pu être lancé à la main par l'orchestrateur (403) ; son premier essai réel sera l'exécution planifiée du 30/11/2026 · pour Pascal · un travail peut être relu deux fois et rester non essayé sur le terrain.
