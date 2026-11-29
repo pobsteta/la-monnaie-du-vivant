@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "nemeton-indicator-config",
+    "type": "software",
+    "title": "nemeton — R/indicator-config.R (familles et indicateurs)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/indicator-config.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicator-config.R. Lu dans un clone à cette étiquette le 29/11/2026. l. 1 : liste INDICATOR_FAMILIES, dont les douze champs name_fr se lisent des l. 4 à 470.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/indicator-config.R",
+      "reperes": [
+        {
+          "ligne": 1,
+          "mots": "INDICATOR_FAMILIES <- list("
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-indicators-core",
+    "type": "software",
+    "title": "nemeton — R/indicators-core.R (métadonnées des indicateurs)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/indicators-core.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicators-core.R. Lu dans un clone à cette étiquette le 29/11/2026. l. 458 : table .INDICATOR_META : 45 lignes comptées, dont 14 avec une source conditionnelle.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/indicators-core.R",
+      "reperes": [
+        {
+          "ligne": 458,
+          "mots": ".INDICATOR_META <- local({"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-ndp",
+    "type": "software",
+    "title": "nemeton — R/ndp.R (niveau de précision)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/ndp.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/ndp.R. Lu dans un clone à cette étiquette le 29/11/2026. l. 7 : pondération de Fibonacci et confiance ; l. 155 : fonction get_ndp_confidence.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/ndp.R",
+      "reperes": [
+        {
+          "ligne": 7,
+          "mots": "Fibonacci weighting (1, 1, 2, 3, 5)"
+        },
+        {
+          "ligne": 155,
+          "mots": "get_ndp_confidence <- function("
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-normalization",
+    "type": "software",
+    "title": "nemeton — R/normalization.R (normalisation)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/normalization.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/normalization.R. Lu dans un clone à cette étiquette le 29/11/2026. l. 74 : fonction normalize_indicators.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/normalization.R",
+      "reperes": [
+        {
+          "ligne": 74,
+          "mots": "normalize_indicators <- function("
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-family-system",
+    "type": "software",
+    "title": "nemeton — R/family-system.R (agrégation par famille)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/family-system.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/family-system.R. Lu dans un clone à cette étiquette le 29/11/2026. l. 164 : fonction create_family_index.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/family-system.R",
+      "reperes": [
+        {
+          "ligne": 164,
+          "mots": "create_family_index <- function("
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-news",
+    "type": "software",
+    "title": "nemeton — NEWS.md (journal des versions)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/NEWS.md",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin NEWS.md. Lu dans un clone à cette étiquette le 29/11/2026. l. 1 : version 2026.11.49 datée du 2026-11-28.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "NEWS.md",
+      "reperes": [
+        {
+          "ligne": 1,
+          "mots": "# nemeton 2026.11.49 (2026-11-28)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-claude-md",
+    "type": "software",
+    "title": "nemeton — CLAUDE.md (consignes du paquet ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/CLAUDE.md",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin CLAUDE.md. Lu dans un clone à cette étiquette le 29/11/2026. l. 7 : numéro de version annoncé « v0.15.1.9000 » ; l. 41 : famille W nommée « Eau & Régulation » ; l. 47 : famille S nommée « Social & Usages » ; l. 48 : famille P nommée « Production & Économie » ; l. 5 : « 45 indicateurs » ; l. 303 : « 44 indicateurs ».",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "CLAUDE.md",
+      "reperes": [
+        {
+          "ligne": 7,
+          "mots": "v0.15.1.9000"
+        },
+        {
+          "ligne": 41,
+          "mots": "Eau & Régulation"
+        },
+        {
+          "ligne": 47,
+          "mots": "Social & Usages"
+        },
+        {
+          "ligne": 48,
+          "mots": "Production & Économie"
+        },
+        {
+          "ligne": 5,
+          "mots": "45 indicateurs"
+        },
+        {
+          "ligne": 303,
+          "mots": "44 indicateurs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-description",
+    "type": "software",
+    "title": "nemeton — DESCRIPTION (fiche du paquet ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/DESCRIPTION",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin DESCRIPTION. Lu dans un clone à cette étiquette le 29/11/2026. l. 4 : version 2026.11.49 ; l. 11 : « 41 biophysical indicators » ; l. 20 : licence GPL-3.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "DESCRIPTION",
+      "reperes": [
+        {
+          "ligne": 4,
+          "mots": "Version: 2026.11.49"
+        },
+        {
+          "ligne": 11,
+          "mots": "41 biophysical indicators"
+        },
+        {
+          "ligne": 20,
+          "mots": "License: GPL-3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-citation-cff",
+    "type": "software",
+    "title": "nemeton — CITATION.cff (fiche de citation ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/CITATION.cff",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin CITATION.cff. Lu dans un clone à cette étiquette le 29/11/2026. l. 22 : licence MIT, alors que DESCRIPTION dit GPL-3.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "CITATION.cff",
+      "reperes": [
+        {
+          "ligne": 22,
+          "mots": "license: MIT"
+        }
+      ]
+    }
+  },
+  {
+    "id": "livre",
+    "type": "book",
+    "title": "L'Empire des Forêts — De Colbert au Néméton",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "ISBN": "9798261956099",
+    "language": "fr",
+    "note": "Hors dépôt. Lu le 29/11/2026 dans le texte fourni par l'orchestrateur (reconnaissance de caractères, avec coquilles) : titre, « Copyright © 2025 Pascal Obstétar » et ISBN en pages 1 et 2. L'éditeur n'y figure pas : champ laissé vide. Le tiret du titre suit l'usage du projet, la reconnaissance de caractères ne permettant pas d'en juger. Chapitre, section et courte citation se donnent à chaque renvoi (ADR 0002, point 5)."
+  },
+  {
+    "id": "pascal-2026-11-28-hors-perimetre",
+    "type": "personal_communication",
+    "title": "Ce que le document ne fait pas : sept exclusions",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : pilotage/journal.md l. 36 (« sept exclusions proposées par Claude ») ; docs/brief.md l. 41 (« n'émet et ne vend aucun jeton »). Les sept exclusions occupent les l. 38 à 46 du brief.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 36,
+          "mots": "sept exclusions proposées par Claude"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 41,
+          "mots": "n'émet et ne vend aucun jeton"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-ce-qui-fait-foi",
+    "type": "personal_communication",
+    "title": "Les douze familles qui font foi sont celles du paquet nemeton",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : pilotage/journal.md l. 38 (« les 12 familles qui font foi sont celles du paquet nemeton ») ; docs/brief.md l. 50 (« ce qui fait foi, ce sont les 12 familles »). Remplace Q1 bis du registre des décisions.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 38,
+          "mots": "les 12 familles qui font foi sont celles du paquet nemeton"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 50,
+          "mots": "ce qui fait foi, ce sont les 12 familles"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-autorite-code-document",
+    "type": "personal_communication",
+    "title": "Le code fait foi pour la mesure, le document pour la monnaie et la gouvernance ; l'annexe des écarts liste les incohérences internes des dépôts",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : pilotage/journal.md l. 53 (« partage d'autorité validé par Pascal ») ; docs/brief.md l. 84 (« Pour la mesure, le code `nemeton` fait foi. »). Brief, critique 1, l. 82 à 87.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 53,
+          "mots": "partage d'autorité validé par Pascal"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 84,
+          "mots": "Pour la mesure, le code `nemeton` fait foi."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-titre-et-avertissement",
+    "type": "personal_communication",
+    "title": "Titre, sous-titre, retrait du mot « livre blanc » du document publié et avertissement en tête",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : pilotage/journal.md l. 54 (« avertissement MiCA en tête ») ; docs/brief.md l. 93 (« Le titre reste « La monnaie du vivant » ») ; docs/brief.md l. 94 (« Un avertissement en tête »). Brief, critique 3, l. 89 à 95.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 54,
+          "mots": "avertissement MiCA en tête"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 93,
+          "mots": "Le titre reste « La monnaie du vivant »"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 94,
+          "mots": "Un avertissement en tête"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-terminologie",
+    "type": "personal_communication",
+    "title": "Langue, terminologie imposée, preuve, temps des verbes, formats",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : pilotage/journal.md l. 42 (« six autres contraintes ») ; docs/brief.md l. 60 (« Terminologie imposée »). Brief, « Autres contraintes », l. 58 à 64.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 42,
+          "mots": "six autres contraintes"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 60,
+          "mots": "Terminologie imposée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-livre-hors-depot",
+    "type": "personal_communication",
+    "title": "Le livre L'Empire des Forêts reste hors du dépôt, cité par chapitre",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : pilotage/journal.md l. 41 (« reste hors du dépôt public ») ; docs/brief.md l. 56 (« reste hors du dépôt »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 41,
+          "mots": "reste hors du dépôt public"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 56,
+          "mots": "reste hors du dépôt"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-citations-du-livre",
+    "type": "personal_communication",
+    "title": "Chaque renvoi au livre donne chapitre, section, ISBN et courte citation",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : pilotage/journal.md l. 58 (« citations du livre par chapitre, section, ISBN et courte citation ») ; docs/brief.md l. 132 (« Les citations du livre. »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 58,
+          "mots": "citations du livre par chapitre, section, ISBN et courte citation"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 132,
+          "mots": "Les citations du livre."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-monnaie-du-vivant",
+    "type": "personal_communication",
+    "title": "JOURNAL est la monnaie du vivant, et non une « monnaie libre » au sens de Laborde",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : pilotage/journal.md l. 50 (« JOURNAL est nommée « monnaie du vivant » ») ; docs/brief.md l. 76 (« JOURNAL est la **monnaie du vivant** »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 50,
+          "mots": "JOURNAL est nommée « monnaie du vivant »"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 76,
+          "mots": "JOURNAL est la **monnaie du vivant**"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-chambres",
+    "type": "personal_communication",
+    "title": "Chambres HUM, FOR, EXP ; « collège » réservé au collège scientifique",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 34 (« **Chambres** HUM, FOR, EXP ») ; docs/brief.md l. 60 (« chambres HUM, FOR, EXP »). Registre des décisions, §0 bis, Q13 bis.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 34,
+          "mots": "**Chambres** HUM, FOR, EXP"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 60,
+          "mots": "chambres HUM, FOR, EXP"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-gfg",
+    "type": "personal_communication",
+    "title": "GFG est l'architecture de gouvernance à trois chambres, pas un jeton",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 35 (« L'architecture de gouvernance à trois chambres ») ; docs/brief.md l. 60 (« GFG est la gouvernance »). Registre des décisions, §0 bis, Q14 bis.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 35,
+          "mots": "L'architecture de gouvernance à trois chambres"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 60,
+          "mots": "GFG est la gouvernance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-ppp",
+    "type": "personal_communication",
+    "title": "Produire, Protéger, Partager : la boussole dont les douze dimensions sont la déclinaison",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 39 (« Triangle Produire, Protéger, Partager »). Registre des décisions, §0 bis, ligne PPP ; ni le brief ni le journal ne portent cette décision. La source première est le livre, ch. 17 §1 (entrée « livre »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 39,
+          "mots": "Triangle Produire, Protéger, Partager"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-vivreenforet",
+    "type": "personal_communication",
+    "title": "VIVREENFORET, nom du système à douze dimensions ; l'acrostiche n'est pas une définition",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 38 (« Nom du système à douze dimensions ») ; docs/brief.md l. 60 (« VIVREENFORET sans accent »). Registre des décisions, §0 bis, Q17. Source première de l'acrostiche : le livre, ch. 17 §5.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 38,
+          "mots": "Nom du système à douze dimensions"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 60,
+          "mots": "VIVREENFORET sans accent"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-tar-tsl",
+    "type": "personal_communication",
+    "title": "TAR « Arbres & canopée » et TSL « Sols & eau » sont des jetons de services",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 14 (« TAR « Arbres & canopée », TSL « Sols & eau » »). Registre des décisions, §0, Q2 ; ni le brief ni le journal ne portent ces deux intitulés.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 14,
+          "mots": "TAR « Arbres & canopée », TSL « Sols & eau »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-29-autorite-des-decisions",
+    "type": "personal_communication",
+    "title": "Une décision est toujours celle de Pascal ; Claude n'apparaît que s'il a décidé par délégation",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 29/11/2026. Renvois : pilotage/journal.md l. 65 (« c'est toujours une décision de Pascal »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 65,
+          "mots": "c'est toujours une décision de Pascal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-29-marqueurs",
+    "type": "personal_communication",
+    "title": "ADR 0002 : état et sources en fin de paragraphe, registre CSL JSON, vérification de la forme",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 29/11/2026. Renvois : pilotage/journal.md l. 67 (« accepte l'ADR 0002 en version 2 »). Texte de la décision : docs/adr/0002-marqueurs-de-source-et-de-statut.md.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 67,
+          "mots": "accepte l'ADR 0002 en version 2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-29-version-nemeton",
+    "type": "personal_communication",
+    "title": "ADR 0003 : version étiquetée de nemeton citée par le document, contrôle quotidien de la concordance",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 29/11/2026. Renvois : pilotage/journal.md l. 73 (« retient le contrôle automatique quotidien ») ; pilotage/journal.md l. 75 (« accepte l'ADR 0003 en version 2 »). Texte de la décision : docs/adr/0003-version-de-nemeton-et-reverification.md.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 73,
+          "mots": "retient le contrôle automatique quotidien"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 75,
+          "mots": "accepte l'ADR 0003 en version 2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-29-noms-des-familles",
+    "type": "personal_communication",
+    "title": "Les noms des familles sont ceux du code (champ name_fr)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 29/11/2026. Renvois : docs/brief.md l. 136 (« Les noms des familles sont ceux du code ») ; pilotage/journal.md l. 74 (« Noms de familles du brief corrigés d'après le code ») ; pilotage/journal.md l. 75 (« accepte l'ADR 0003 en version 2 »). ADR 0003, point 4.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 136,
+          "mots": "Les noms des familles sont ceux du code"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 74,
+          "mots": "Noms de familles du brief corrigés d'après le code"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 75,
+          "mots": "accepte l'ADR 0003 en version 2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-29-pas-de-jeton-d-abord",
+    "type": "personal_communication",
+    "title": "Principe : on ne commence pas par vendre un jeton",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 29/11/2026. Renvois : pilotage/journal.md l. 85 (« on ne commence pas par vendre un jeton »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 85,
+          "mots": "on ne commence pas par vendre un jeton"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-29-gouvernance-ni-proprietaire-ni-droit",
+    "type": "personal_communication",
+    "title": "Principe : la gouvernance ne se substitue ni au propriétaire ni au droit",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 29/11/2026. Renvois : pilotage/journal.md l. 86 (« la gouvernance ne se substitue ni au propriétaire ni au droit »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 86,
+          "mots": "la gouvernance ne se substitue ni au propriétaire ni au droit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-25-tout-rendre-visible",
+    "type": "personal_communication",
+    "title": "« Tout rendre visible, sans croire que tout se chiffre »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 25/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 51 (« Tout rendre visible, sans croire que tout se chiffre »). Registre des décisions, §1.1, ligne C1, qui rapporte la validation de Pascal (« La formule me va ») dans une conversation du 25/11/2026. Cette conversation n'a pas été ouverte par l'acquéreur : le renvoi est le registre.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 51,
+          "mots": "Tout rendre visible, sans croire que tout se chiffre"
+        }
+      ]
+    }
+  },
+  {
+    "id": "texte-amf-crypto-actifs",
+    "type": "webpage",
+    "title": "Offres au public et admission à la négociation de crypto-actifs : modalités de notification à l'AMF à compter de l'entrée en application du Règlement MiCA",
+    "author": [
+      {
+        "literal": "Autorité des marchés financiers"
+      }
+    ],
+    "publisher": "Autorité des marchés financiers (AMF)",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          23
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://www.amf-france.org/fr/espace-professionnels/fintech/mes-relations-avec-lamf/emission-admission-de-crypto-actifs",
+    "note": "Page rouverte le 29/11/2026 par l'acquéreur à travers un extrait produit par un outil de lecture, et non dans son texte brut : titre, date et citations sont ceux que l'extrait a rendus et restent à recontrôler sur la page. Passage rendu : « au moins 20 jours ouvrables avant la date de publication du livre blanc ». Le brief et le journal désignent cette page par « Émission / admission de crypto-actifs », qui n'est pas le titre lu. Le règlement (UE) 2023/1114 que la page cite n'a pas pu être ouvert : il n'est pas dans ce registre."
+  },
+  {
+    "id": "texte-bultot-trm",
+    "type": "manuscript",
+    "title": "La théorie relative de la monnaie en détail",
+    "author": [
+      {
+        "family": "Bultot",
+        "given": "Emmanuel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "http://monnaie.ploc.be",
+    "note": "Hors dépôt. Lu le 29/11/2026 dans le texte fourni par l'orchestrateur : titre, auteur et date en tête ; note 1 de la page 1 : « Disponible sur http://monnaie.ploc.be et publié sous licence cc-by » ; section 3.7 « Déterminer un bon coefficent c » (orthographe du manuscrit). Le lien n'a pas été rouvert. Éditeur : aucun, manuscrit diffusé par son auteur."
+  }
+]
