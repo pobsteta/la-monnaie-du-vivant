@@ -369,8 +369,8 @@ RELECTURE_FAUTIFS = [
     ("quatre accents graves ouvrent un bloc", HEAD + ANN + "````\nx\n````\n", FORME, "ouverture"),
     ("barrière de trois accents graves dans un paragraphe", HEAD + "Un texte\n```\nsuite" + MQ + "\n", FORME, ""),
     # 2. tableaux sans barres extérieures
-    ("tableau sans barres extérieures", HEAD + ANN + "a | État et sources\n--|--\nx | *existe* [@nemeton-essai]\n", FORME, "séparation"),
-    ("séparation seule sans barres", HEAD + "Un texte\n---|---\n" + MQ.strip() + "\n", FORME, "séparation"),
+    ("tableau sans barres extérieures", HEAD + ANN + "a | État et sources\n--|--\nx | *existe* [@nemeton-essai]\n", FORME, "barre verticale"),
+    ("séparation seule sans barres", HEAD + "Un texte\n---|---\n" + MQ.strip() + "\n", FORME, "barre verticale"),
     ("en-tête et séparation sans ligne de données", HEAD + ANN + TAB, FORME, "aucune ligne de données"),
     # 3. accents graves non appariés
     ("accent grave seul", HEAD + "Un `texte" + MQ + "\n", FORME, "accent grave non apparié"),
@@ -392,7 +392,7 @@ RELECTURE_FAUTIFS = [
     ("séparateur de ligne U+2028", HEAD + "Un texte" + MQ + "\n", FORME, "U+2028"),
     ("mot latin et cyrillique", HEAD + "Le соllège scientifique" + MQ + "\n", FORME, "deux alphabets"),
     ("mot latin et grec", HEAD + "Le hêtre dαns" + MQ + "\n", FORME, "deux alphabets"),
-    ("tabulation dans un bloc de code", HEAD + ANN + "```\na\tb\n```\n", FORME, "U+0009"),
+    ("espace de remplissage dans un bloc de code", HEAD + ANN + "```\na\u3164b\n```\n", FORME, "U+3164"),
     # 6. liens et images
     ("crochets imbriqués dans le texte d'un lien", HEAD + "Voir [la note [1]](02-a.md)" + MQ + "\n", FORME, "imbriqués"),
     ("espace en tête de la cible", HEAD + "Voir [a]( 02-a.md)" + MQ + "\n", FORME, "espace"),
@@ -434,8 +434,12 @@ RELECTURE_FAUTIFS = [
     ("souligné en tête d'un mot dans la citation du livre", HEAD + "Un texte. — *existe* [@livre, ch. 19, « citation d'_x_essai »]\n", "renvoi-au-livre-incomplet", "souligné"),
     ("souligné autour d'un mot entre le chapitre et la citation", HEAD + "Un texte. — *existe* [@livre, ch. 19 §_x_3, « une phrase »]\n", "renvoi-au-livre-incomplet", "souligné"),
     ("souligné autour d'un mot dans un localisateur", HEAD + "Un texte. — *existe* [@texte-essai, _x_]\n", FORME, "soulignés"),
+    ("nom latin en fin d'élément : c'est un marqueur d'état inconnu",
+     HEAD + ANN + "- le hêtre — *Fagus sylvatica*\n- le chêne — *Quercus robur*\n", "etat-inconnu", ""),
+    ("état mal écrit en fin d'élément", HEAD + ANN + "- premier élément — *projete*\n- second élément — *Projeté*\n", "etat-inconnu", ""),
     # 12. messages qui disent la cause
-    ("initiale en tête de paragraphe : le message dit l'initiale", HEAD + "D. Didion a publié." + MQ + "\n", FORME, "« D. »"),
+    ("lettre minuscule suivie d'un point : le message dit le début", HEAD + "d. Didion a publié." + MQ + "\n", FORME, "« d. »"),
+    ("numéro romain suivi d'un point", HEAD + "IV. bis ne s'emploie pas." + MQ + "\n", FORME, "« IV. »"),
     ("localisateur refusé : le message dit le caractère", HEAD + "Un texte. — *existe* [@texte-essai, a*b]\n", "marqueur-absent", "« * »"),
     ("localisateur avec point-virgule", HEAD + "Un texte. — *existe* [@texte-essai, a;b]\n", "marqueur-absent", "« b »"),
     ("renvoi au livre sans chapitre : le message dit ce qui manque", HEAD + "Un texte. — *existe* [@livre, « une phrase »]\n", "renvoi-au-livre-incomplet", "chapitre"),
@@ -451,8 +455,12 @@ RELECTURE_JUSTES = [
     ("lien externe dont le texte est coupé à la ligne", HEAD + "Voir [le dépôt\nnemeton](https://example.org/depot) pour le code." + MQ + "\n"),
     ("tiret cadratin et italique au milieu d'un paragraphe", HEAD + "Le hêtre — *Fagus sylvatica* — domine." + MQ + "\n"),
     ("nom latin en italique au milieu d'un paragraphe", HEAD + "Le hêtre — *Fagus sylvatica* domine." + MQ + "\n"),
-    ("nom latin en fin d'élément d'une liste sans marqueur",
-     HEAD + ANN.replace("existe", "existe") + "- le hêtre — *Fagus sylvatica*\n- le chêne — *Quercus robur*\n"),
+    ("initiale et sigle entre parenthèses (aucun lecteur n'y voit une liste)", HEAD + "D. Didion a publié. (GFG) désigne la gouvernance." + MQ + "\n"),
+    ("sigle entre parenthèses en tête de paragraphe", HEAD + "(GFG) désigne la gouvernance." + MQ + "\n"),
+    ("initiale en tête de paragraphe", HEAD + "D. Didion a publié les EFM." + MQ + "\n"),
+    ("grec, alphabets mêlés, combinants et tabulation dans un bloc de code", HEAD + ANN + "```\nΔV = αD^2 ; x\u0304 = 3\ta\n```\n"),
+    ("nom latin en italique dans un titre", HEAD + "## Le hêtre — *Fagus sylvatica*\n\nUn texte." + MQ + "\n"),
+    ("attribution en citation en retrait", HEAD + ANN + "> La forêt est un bien commun.\n> — *L'Empire des Forêts*\n"),
     ("lettre grecque isolée", HEAD + "Le coefficient α vaut 2 et β aussi." + MQ + "\n"),
     ("mot tout en grec", HEAD + "Le mot δένδρο vient du grec." + MQ + "\n"),
     ("espaces insécables", HEAD + "Un texte : 12 %." + MQ + "\n"),
@@ -732,6 +740,143 @@ class JuneEtRegistre(unittest.TestCase):
                     self.assertEqual(code, attendu, sortie)
                     if attendu:
                         self.assertIn("registre-incomplet", regles(sortie), sortie)
+
+
+# --------------------------------------------------------------------------- seconde relecture
+# Liste d'autorisation : chaque ligne doit être d'une forme permise ; le contenu d'une citation et
+# d'un élément de liste se juge comme une ligne de paragraphe (ADR 0002, section I).
+B2 = "Voir ici." + MQ + "\n"
+SECONDE_FAUTIFS = [
+    # C : clôtures en retrait
+    ("clôture en retrait d'une espace", HEAD + ANN + "```\nx\n ```\n\n" + B2, FORME, "clôture"),
+    ("clôture en retrait de trois espaces avec un mot", HEAD + ANN + "```\nx\n   ```text\n\n" + B2, FORME, "clôture"),
+    ("ouverture en retrait", HEAD + ANN + " ```\nx\n```\n", FORME, "espace"),
+    # B : contenu d'une citation
+    ("définition de lien dans une citation", HEAD + ANN + "> [nom]: absente.md\n", FORME, "citation"),
+    ("définition de lien avec adresse dans une citation", HEAD + ANN + "> [nom]: https://exemple.org/x\n", FORME, ""),
+    ("tableau sans barres dans une citation", HEAD + ANN + "> Indicateur | Valeur\n> ---|---\n> Eau | Un\n", FORME, "barre verticale"),
+    ("titre souligné dans une citation", HEAD + ANN + "> Titre\n> ===\n", FORME, "citation"),
+    ("règle dans une citation", HEAD + ANN + "> texte\n>\n> ---\n>\n> suite\n", FORME, "citation"),
+    ("code en retrait dans une citation", HEAD + ANN + ">     code en retrait\n", FORME, "citation"),
+    ("puce plus dans une citation", HEAD + ANN + "> + un\n", FORME, "citation"),
+    ("numéro à parenthèse dans une citation", HEAD + ANN + "> 1) un\n", FORME, "citation"),
+    ("lettre et point dans une citation", HEAD + ANN + "> a. un\n", FORME, "citation"),
+    ("accents graves dans une citation", HEAD + ANN + "> ```\n", FORME, "citation"),
+    # B : contenu d'un élément de liste
+    ("définition de lien dans une liste", HEAD + ANN + "- [nom]: absente.md\n", FORME, "liste"),
+    ("numéro à parenthèse dans une liste", HEAD + ANN + "- 1) sous-élément\n- a. sous-élément\n", FORME, "liste"),
+    ("règle dans une liste", HEAD + ANN + "- ---\n- ===\n", FORME, "liste"),
+    ("tableau dans une liste", HEAD + ANN + "- | a | b |\n", FORME, "liste"),
+    ("accents graves dans une liste", HEAD + ANN + "- ```\n", FORME, "liste"),
+    # D : barre, crochet, lignes de signes
+    ("tableau sans barres extérieures et séparation en plus", HEAD + "a | b\n---+---\nc | d" + MQ + "\n", FORME, "barre verticale"),
+    ("ligne faite de plus et de tirets", HEAD + "Un texte\n---+---\nsuite" + MQ + "\n", FORME, "ligne faite seulement"),
+    ("ligne faite de signes deux-points et tirets", HEAD + "Un texte\n:--:\nsuite" + MQ + "\n", FORME, ""),
+    ("barre verticale dans de la prose", HEAD + "Le choix A | B reste ouvert." + MQ + "\n", FORME, "barre verticale"),
+    ("code en ligne qui enjambe des cellules",
+     HEAD + "| x | y | z | État et sources |\n|---|---|---|---|\n| `a | <b>gras</b> $x$ | c` | *existe* [@nemeton-essai] |\n", FORME, "accent grave"),
+    ("crochet seul dans de la prose", HEAD + "Un mot [sic] ici." + MQ + "\n", FORME, "crochet"),
+    ("crochets dans un titre", "# 2. S [sic]\n\nUn texte." + MQ + "\n", FORME, "crochet"),
+    # E : schémas de lien
+    ("« https: » sans deux barres est un chemin", HEAD + "Voir [x](https:absente.md)." + MQ + "\n", "lien-casse", ""),
+    ("« mailto: » sans adresse est un chemin", HEAD + "Voir [x](mailto:)." + MQ + "\n", "lien-casse", ""),
+    # F : marqueurs
+    ("état mal écrit en fin d'élément", HEAD + ANN + "- premier élément — *projete*\n", "etat-inconnu", ""),
+    ("nom latin en fin d'élément d'une liste", HEAD + ANN + "- le hêtre — *Fagus sylvatica*\n", "etat-inconnu", ""),
+    ("marqueur en gras au milieu d'un paragraphe", HEAD + "Début — **projeté** puis suite." + MQ + "\n", FORME, "marqueur mal écrit"),
+    ("marqueur sans espace au milieu d'un paragraphe", HEAD + "Début —*projeté* puis suite." + MQ + "\n", FORME, "marqueur mal écrit"),
+    ("marqueur au demi-cadratin au milieu d'un paragraphe", HEAD + "Début – *projeté* puis suite." + MQ + "\n", FORME, "marqueur mal écrit"),
+    ("vrai marqueur dans un titre", "# 2. S — *existe* [@nemeton-essai]\n\nUn texte." + MQ + "\n", FORME, "titre"),
+    ("vrai marqueur dans une citation", HEAD + ANN + "> un texte — *existe* [@nemeton-essai]\n", FORME, "citation"),
+    # G : exceptions
+    # H : alphabets en prose
+    ("mélange de grec et de latin en prose", HEAD + "Le coefficient αD vaut 2." + MQ + "\n", FORME, "deux alphabets"),
+    # J
+    ("souligné en tête de segment de chemin : Pandoc ne lit plus la citation", HEAD + "Un texte. — *existe* [@nemeton-essai, R/_utils.R]\n", "marqueur-absent", "souligné"),
+]
+
+SECONDE_JUSTES = [
+    ("initiale", HEAD + "D. Didion a publié les EFM." + MQ + "\n"),
+    ("sigle entre parenthèses", HEAD + "(GFG) désigne la gouvernance." + MQ + "\n"),
+    ("phrase entre parenthèses", HEAD + "(Voir la famille C.) Suite." + MQ + "\n"),
+    ("C point", HEAD + "C. Carbone est la première famille." + MQ + "\n"),
+    ("M point", HEAD + "M. Vallet a mesuré." + MQ + "\n"),
+    ("nom latin dans un titre", HEAD + "## Le hêtre — *Fagus sylvatica*\n\nUn texte." + MQ + "\n"),
+    ("attribution dans une citation", HEAD + ANN + "> La forêt est un bien commun.\n> — *L'Empire des Forêts*\n"),
+    ("nom latin dans une cellule qui n'est pas la dernière",
+     HEAD + "| Essence | État et sources |\n|---|---|\n| hêtre — *Fagus sylvatica* | *existe* [@nemeton-essai] |\n"),
+    ("nom latin au milieu d'un paragraphe", HEAD + "Le hêtre — *Fagus sylvatica* — domine." + MQ + "\n"),
+    ("lien externe d'adresse complète", HEAD + "Voir [le dépôt](https://example.org/depot)." + MQ + "\n"),
+    ("lien par courriel", HEAD + "Écrire à [nous](mailto:contact@example.org)." + MQ + "\n"),
+    ("souligné au milieu d'un nom de fichier dans un localisateur", HEAD + "Un texte. — *existe* [@nemeton-essai, tests/test_x.py::test_a]\n"),
+    ("grec et combinants dans un bloc de code", HEAD + ANN + "```\nΔV = αD ; x̄\ta\n```\n"),
+]
+
+
+class SecondeRelecture(unittest.TestCase):
+    def test_chaque_texte_est_refuse_avec_sa_cause(self):
+        with Arbre() as arbre:
+            for nom, texte, regle, cause in SECONDE_FAUTIFS:
+                arbre.ecrire("03-c.md", texte)
+                code, sortie = arbre.en_processus()
+                with self.subTest(nom):
+                    self.assertEqual(code, 1, sortie)
+                    self.assertIn(regle, regles(sortie), sortie)
+                    if cause:
+                        self.assertIn(cause, sortie, sortie)
+
+    def test_chaque_texte_juste_est_permis(self):
+        with Arbre() as arbre:
+            for nom, texte in SECONDE_JUSTES:
+                arbre.ecrire("03-c.md", texte)
+                code, sortie = arbre.en_processus()
+                with self.subTest(nom):
+                    self.assertEqual(code, 0, sortie)
+
+    def test_resume_avec_nom_latin_et_faux_marqueur(self):
+        with Arbre() as arbre:
+            arbre.ecrire("01-resume.md", "# 1. Résumé\n\nLe hêtre domine — *Fagus sylvatica*\n")
+            self.assertEqual(arbre.en_processus()[0], 0)
+            arbre.ecrire("01-resume.md", "# 1. Résumé\n\nLe hêtre domine — *existe* [@nemeton-essai]\n")
+            code, sortie = arbre.en_processus()
+            self.assertEqual(code, 1, sortie)
+
+    def test_une_exception_ne_couvre_que_des_termes_refuses(self):
+        exc = json.dumps([{"fichier": "03-c.md", "expression": "Ğ1", "occurrences": 2}]).encode()
+        with Arbre(exceptions=exc) as arbre:
+            arbre.ecrire("03-c.md", HEAD + "La ğ1 circule et la Ğ 1 aussi. Voir la Ğ1 (June)." + MQ + "\n")
+            r = arbre.lancer()
+            self.assertEqual(r.returncode, 1, r.stdout)
+            self.assertIn("exception-inexacte", r.stdout)
+            self.assertIn("n'est pas une expression refusée", r.stdout)
+            self.assertIn("terme-interdit", r.stdout)  # l'exception ne couvre rien
+        exc = json.dumps([{"fichier": "03-c.md", "expression": "ğ1", "occurrences": 1}]).encode()
+        with Arbre(exceptions=exc) as arbre:
+            arbre.ecrire("03-c.md", HEAD + "La ğ1 circule et la Ğ1 (June)." + MQ + "\n")
+            self.assertEqual(arbre.lancer().returncode, 0)
+
+    @unittest.skipUnless(shutil.which("pandoc"), "Pandoc absent")
+    def test_les_debuts_de_liste_refuses_sont_ceux_de_pandoc(self):
+        import itertools
+
+        sys.path.insert(0, str(OUTILS))
+        import verifier
+
+        def liste(texte, fmt):
+            r = subprocess.run(["pandoc", "-f", fmt, "-t", "json"], input=texte.encode(), capture_output=True)
+            return any(m in r.stdout.decode() for m in ('"t":"OrderedList"', '"t":"BulletList"'))
+
+        jetons = ["a", "d", "i", "x", "A", "D", "I", "V", "IV", "ii", "MM", "il", "DD", "C", "Z", "1", "12", "#", "@x", "cd", "XIV"]
+        formes = ["%s.", "%s)", "(%s)"]
+        for j in jetons:
+            for f in formes:
+                for fin in (" x", "  x", "\tx"):
+                    t = (f % j) + fin
+                    if j == "@x" and f != "(%s)":
+                        continue
+                    attendu = liste(t + "\n", "markdown") or liste(t + "\n", "gfm")
+                    with self.subTest(t):
+                        self.assertEqual(bool(verifier.RE_FANCY.match(t)), attendu)
 
 
 class InvarianceDuVerdict(unittest.TestCase):

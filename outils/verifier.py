@@ -11,6 +11,69 @@ impossible (jamais 1 quand c'est le script qui tombe en panne). Tout s'écrit su
 sortie standard. Python 3, bibliothèque standard seule.
 """
 
+# Refus au-delà de la lettre de l'ADR 0002 (section I et décisions de Pascal du 29/11/2026)
+# ----------------------------------------------------------------------------------------
+# Le script n'accepte que les lignes qu'il reconnaît comme permises ; dans le doute il refuse,
+# sous la règle la plus proche de la section H. Chaque refus ci-dessous va au-delà de la lettre
+# de l'ADR et figure dans la demande de fusion. Chacun a son essai (outils/test_verifier_situations.py).
+#
+# Blocs de code
+#  1. Toute ligne qui, espaces de tête retirées, commence par trois accents graves ou plus et n'est
+#     pas la clôture « ``` » exacte est forme-non-prevue, dans un bloc (elle le ferme) comme hors bloc.
+#  2. Une ouverture « ``` r » (espace avant le mot) ou à quatre accents graves est refusée.
+#  3. Dans un bloc de code : seuls les caractères de commande et les invisibles sont refusés ;
+#     grec, alphabets mêlés, signes combinants et tabulations passent. Les termes y sont cherchés.
+# Tableaux et barres verticales
+#  4. Un tableau sans barres extérieures, toute ligne « ---|--- », « ---+--- » ou faite seulement de
+#     « - + | : = » est refusé, ainsi qu'un tableau réduit à son en-tête et sa séparation.
+#  5. Une barre verticale n'existe pas hors d'une ligne de tableau et hors d'un code en ligne ;
+#     dans une ligne de tableau, un code en ligne ne contient pas de barre (chaque cellule est jugée seule).
+# Code en ligne, crochets, liens
+#  6. Un accent grave non apparié (même longueur, même ligne) est refusé.
+#  7. Un crochet n'est permis que pour un lien « [texte](cible) », une image ou le crochet d'un marqueur.
+#  8. Liens : crochets imbriqués, espace ou « ? » en tête de cible, cible vide ou réduite à une ancre,
+#     cible avec titre : refusés. Seuls « https://x », « http://x » et « mailto:a@b » sont des adresses ;
+#     tout autre « x: » est un chemin. Image sans fichier, réduite à une ancre ou externe : lien-casse.
+# Caractères et alphabets
+#  9. En prose : Cc (hors saut de ligne), Cf, Mn, Me, Co, Cn, Cs, Zl, Zp, tout blanc autre que l'espace,
+#     l'insécable et la fine insécable, les remplisseurs U+3164, U+2800, U+115F, U+1160, U+FFA0, et tout
+#     mot qui mêle latin, cyrillique ou grec sont refusés (une lettre grecque isolée passe).
+# Formes imbriquées
+# 10. Le contenu d'une ligne de citation et d'un élément de liste se juge comme une ligne de paragraphe :
+#     il ne commence par aucun début de forme (titre, « > », puce, numéro, « + », tableau, accents graves,
+#     retrait, ligne de signes, « [x]: », début de liste que Pandoc lirait). Deux espaces après la puce
+#     ou le numéro, et deux espaces en fin de ligne (saut forcé), sont refusés.
+# 11. Un début de ligne que Pandoc (markdown ou gfm) lit comme une liste est refusé (« d. », « IV. »,
+#     « (a) », « (@x) »...). « D. Didion », « C. » et « (GFG) » passent : aucun des deux n'y lit une liste.
+#     Les numéros romains de forme inhabituelle (« IVI. ») sont refusés par prudence.
+# Marqueurs
+# 12. En fin de paragraphe ou d'élément de liste, tout « — *x* » est un marqueur ; si x n'est pas un
+#     état : etat-inconnu (« - le hêtre — *Fagus sylvatica* » aussi : mettre des parenthèses).
+# 13. Au milieu d'un bloc, seul « — *état valide ou transition* » ou « — *x* [@ » est un marqueur.
+#     Dans un titre, une citation, le résumé, une cellule d'en-tête ou une cellule qui n'est pas la
+#     dernière, seul un vrai marqueur est une faute. « — *état* » mal écrit au milieu du texte
+#     (« —*état* », « – *état* », « — **état** ») est forme-non-prevue.
+# 14. Une citation « @clé » précédée de tout caractère qui n'est pas un mot est citation-hors-marqueur.
+# Localisateurs et courtes citations
+# 15. Interdits : « ; », « @ », « [ », « ] » (ADR), et « * », accent grave, « \ », « ~ », « ^ », accolades,
+#     « $ », « < », « > », entités. L'esperluette isolée est permise. Un souligné n'est permis qu'au
+#     milieu d'un mot ou d'un chemin (« R/_utils.R » est refusé : Pandoc ne lit plus alors le crochet
+#     comme une citation mais comme une citation dans le texte).
+# 16. « $ » suivi d'un caractère non blanc, « < » suivi d'une lettre, « / » ou « ! » sont refusés en ligne.
+# Termes (décision de Pascal)
+# 17. Un terme refusé l'est avec un trait d'union (U+002D, U+2010, U+2011) à la place de l'espace, en toute
+#     casse (« Trm » aussi), au pluriel en « s », en pleine chasse, « G 1 », « Ğ 1 », « T.R.M. » compris ;
+#     « TRMX » et « G12 » passent. Seule la graphie « Ğ1 » exacte est permise.
+# 18. L'expression d'une exception doit être un terme refusé de la liste (ou une graphie refusée de
+#     VIVREENFORET) ; « Ğ1 » n'en est pas une (exception-inexacte, elle ne couvre rien). Une exception
+#     couvre toutes les largeurs de son terme ; deux exceptions du même fichier qui ne diffèrent que par
+#     la largeur rendent le code 2. La graphie de VIVREENFORET s'apparie à la lettre.
+# 19. L'URL d'une entrée « texte-… » ou « nemeton-… » du registre commence par « https:// » ou « http:// ».
+# Fichiers et contrat
+# 20. Un .md en sous-dossier ou atteint par un lien symbolique est forme-non-prevue ; une ligne de plus de
+#     20 000 caractères est refusée ; termes.json vide, en double ou aux champs vides, et deux fois la même
+#     clé JSON, rendent le code 2 ; une clé de registre avec un blanc est hors convention.
+
 import datetime
 import html
 import json
@@ -323,9 +386,21 @@ RE_ITEM_AUTRE = re.compile(r"^(?:[*+] |[0-9]+\) |[-*+]$|[0-9]+[.)]$)")
 RE_IMAGE = re.compile(r"^!\[([^\]]*)\]\(([^()\s]*)\)$")
 RE_REGLE = re.compile(r"^[=*_\- ]+$")
 RE_REFDEF = re.compile(r"^\[[^\]]+\]:")
+# Début de ligne que Pandoc (format markdown) lit comme une liste numérotée ou à exemples.
+# Vérifié contre Pandoc 3.x, formats markdown et gfm, sur tous les motifs : un seul des deux suffit à refuser.
+_ROMAIN = r"(?=[ivxlcdm])m*(?:cm)?d?(?:cd)?c*(?:xc)?l?(?:xl)?x*(?:ix)?v?(?:iv)?i*"
+_ROMAIN_MAJ = _ROMAIN.upper()
 RE_FANCY = re.compile(
-    r"^(?:\(@[^)]*\) |\([A-Za-z0-9]{1,4}\) |[A-Za-z][.)](?: |$)|[ivxlcdm]+[.)](?: |$)|[IVXLCDM]+[.)](?: |$))"
+    r"^(?:\(@[A-Za-z0-9_-]*\)(?:[ \t]|$)"
+    r"|(?:\([0-9#]+\)|[0-9#]+[.)])(?:[ \t]|$)"
+    r"|(?:\([a-z]\)|[a-z][.)])(?:[ \t]|$)"
+    r"|(?:\([A-Z]\)|[A-Z]\))(?:[ \t]|$)"
+    r"|[A-Z]\.(?:[ \t]{2}|\t|[ \t]*$)"
+    r"|(?:\(" + _ROMAIN + r"\)|" + _ROMAIN + r"[.)])(?:[ \t]|$)"
+    r"|(?:\(" + _ROMAIN_MAJ + r"\)|" + _ROMAIN_MAJ + r"\))(?:[ \t]|$)"
+    r"|(?=[IVXLCDM]{2})" + _ROMAIN_MAJ + r"\.(?:[ \t]|$))"
 )
+RE_LIGNE_SIGNES = re.compile(r"^[ \t:|+=-]+$")
 RE_DEFINITION = re.compile(r"^(?::{1,} |:::|~ )")
 RE_SEPARATEUR = re.compile(r"^\|(?:\s*:?-+:?\s*\|)+\s*$")
 
@@ -336,30 +411,38 @@ RE_CELLULE = re.compile(r"^\*(?P<etat>[^*]*)\*(?: \[(?P<src>[^\[\]]*)\])?$")
 RE_TYPE_MARQUEUR = re.compile(r" — \*[^*]+\*(?: \[[^\[\]]*\])?$")
 _ETATS_VALIDES = "|".join(list(ETATS) + ["transition"])
 # Un marqueur au milieu du texte : un état valide (ou « transition »), ou n'importe quel état suivi d'un crochet.
-RE_MARQUEUR_DANS_CORPS = re.compile(r" — \*(?:%s)\*| — \*[^*]+\* \[" % _ETATS_VALIDES)
+RE_MARQUEUR_DANS_CORPS = re.compile(r" — \*(?:%s)\*| — \*[^*]+\* \[@" % _ETATS_VALIDES)
+RE_FAUX_MARQUEUR = re.compile(r"[—–][ ]?\*{1,3}(?:%s)\*{1,3}" % _ETATS_VALIDES)
 RE_MARQUEUR_VALIDE_DANS = re.compile(r" — \*(?:%s)\*" % _ETATS_VALIDES)
 RE_MARQUEUR_FIN = re.compile(r" — \*(?P<e>[^*]+)\*(?P<c> \[[^\[\]]*\])?$")
 
 
 def marqueur_final(t):
-    """Marqueur strict en fin d'élément : avec crochet, ou sans crochet si l'état est valide."""
-    m = RE_MARQUEUR_FIN.search(t.rstrip())
-    return bool(m and (m.group("c") or m.group("e") in _ETATS_VALIDES.split("|")))
+    """Un « — *x* » en fin d'élément (avec ou sans crochet) est un marqueur ; x peut ne pas être un état."""
+    return RE_TYPE_MARQUEUR.search(t.rstrip()) is not None
 
 
 def contient_marqueur(t):
-    """Vrai si le texte d'un bloc qui n'en porte pas contient quelque chose qui se lit comme un marqueur."""
-    return RE_TYPE_MARQUEUR.search(t.rstrip()) is not None or RE_MARQUEUR_VALIDE_DANS.search(t) is not None
+    """Un vrai marqueur dans un texte qui n'en porte pas : un état valide ou « transition », ou « — *x* [@ »."""
+    return RE_MARQUEUR_DANS_CORPS.search(t) is not None
 
 
-def fautes_caractere(t):
-    """Raison pour laquelle une ligne contient un caractère refusé (après NFC), ou None."""
+def fautes_caractere(t, code=False):
+    """Raison pour laquelle une ligne contient un caractère refusé (après NFC), ou None.
+
+    Dans un bloc de code, seuls les caractères de commande (la tabulation exceptée) et les
+    invisibles sont refusés : lettres grecques, alphabets mêlés, signes combinants et tabulations passent.
+    """
     for c in t:
         cat = unicodedata.category(c)
+        if code and (c == "\t" or cat in ("Mn", "Me")):
+            continue
         if cat in ("Cc", "Cf", "Mn", "Me", "Co", "Cn", "Cs", "Zl", "Zp") or c in "\u3164\u2800\u115f\u1160\uffa0":
             return "caractère invisible, de commande ou combinant (U+%04X)" % ord(c)
         if c.isspace() and c != " ":
             return "blanc qui n'est pas une espace ordinaire (U+%04X)" % ord(c)
+    if code:
+        return None
     for m in re.finditer(r"[^\W\d_]+", t):
         mot = m.group(0)
         if mot.isascii():
@@ -382,6 +465,8 @@ RE_CITATION = re.compile(r"(?<!\w)@[A-Za-z0-9]")
 RE_SOULIGNE = re.compile(r"(?<![\w])_{1,2}[^\s_](?:[^_]{0,2000}?[^\s_])?_{1,2}(?![\w])")
 RE_ENTITE = re.compile(r"&(?:#[0-9]+|#[xX][0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]*);")
 RE_LIEN = re.compile(r"(!?)\[([^\]]{0,2000})\]\(([^)]{0,2000})\)")
+RE_LIEN_IMAGE = re.compile(r"!?\[[^\[\]]*\]\([^()\s]*\)")
+RE_CROCHET_MARQUEUR = re.compile(r"\[@[^\[\]]*\]")
 RE_SEP_LACHE = re.compile(r"^[ \t:|-]*-[ \t:|-]*$")
 RE_ACCENTS = re.compile(r"`+")
 LIMITE_LIEN = 2000
@@ -453,8 +538,15 @@ def faute_en_ligne(ligne, en_tableau=False):
     if m:
         return "entité « %s » : écrire le caractère lui-même" % m.group(0)
     texte = s.replace("\\|", "") if en_tableau else s
+    if "|" in texte:
+        return "barre verticale hors d'une ligne de tableau ou d'un code en ligne"
     if "\\" in texte:
         return "barre oblique inverse hors du code"
+    for m in RE_FAUX_MARQUEUR.finditer(texte):
+        if re.fullmatch(r"(?: \[[^\[\]]*\])?\s*", texte[m.end():]):
+            continue  # en fin de bloc : jugé par les règles du marqueur (marqueur-absent)
+        if texte[max(0, m.start() - 1) : m.start()] != " " or not re.fullmatch(r"— \*[^*]+\*", m.group(0)):
+            return "marqueur mal écrit au milieu du texte (« %s ») : « — *état* » avec une espace de chaque côté" % m.group(0)
     # Le marqueur écrit avec des soulignés est jugé par la règle du marqueur (marqueur-absent).
     s_sm = re.sub(r" — _[^_\n]+_(?: \[[^\[\]]*\])?\s*$", "", s)
     if RE_SOULIGNE.search(s_sm):
@@ -473,6 +565,7 @@ def fautes_liens(texte, lns):
     """
     s = masquer(texte)[0]
     trous = []
+    liens = []
     for m in re.finditer(r"\]\(", s):
         i = m.start()
         profondeur, k, debut = 0, i - 1, None
@@ -496,6 +589,7 @@ def fautes_liens(texte, lns):
             return lns[i], "cible de lien non fermée"
         cible = s[i + 2 : fin]
         trous.append((i + 1, fin + 1))
+        liens.append((debut, fin + 1))
         if cible.strip() == "":
             return lns[i], "lien sans chemin (cible vide)"
         if cible[0] in " \t\n":
@@ -517,6 +611,14 @@ def fautes_liens(texte, lns):
     m = re.search(r"https?:", s, re.I)
     if m:
         return lns[m.start()], "adresse http hors d'un lien"
+    # Un crochet n'est permis que pour un lien, une image ou le crochet d'un marqueur.
+    t = list(masquer(texte)[0])
+    for a, b in liens:
+        t[a:b] = " " * (b - a)
+    t = RE_CROCHET_MARQUEUR.sub(lambda m: " " * len(m.group(0)), "".join(t))
+    m = re.search(r"[\[\]]", t)
+    if m:
+        return lns[m.start()], "crochet hors d'un lien, d'une image ou d'un marqueur"
     return None
 
 
@@ -554,6 +656,8 @@ def debut_autre_forme(texte):
         return "ligne d'accents graves au milieu d'un paragraphe"
     if "|" in texte and RE_SEP_LACHE.match(texte):
         return "ligne de séparation de tableau sans barre verticale en tête : un tableau commence et finit ses lignes par une barre verticale"
+    if texte.strip() and RE_LIGNE_SIGNES.match(texte):
+        return "ligne faite seulement de « - », « + », « | », « : » ou « = »"
     if texte.startswith("~~~"):
         return "bloc ouvert par « ~~~ »"
     if re.match(r"^(?:- |[0-9]+\. )", texte) or RE_ITEM_AUTRE.match(texte):
@@ -566,6 +670,23 @@ def debut_autre_forme(texte):
         return "définition de lien par référence"
     if texte.startswith("[^"):
         return "note de bas de page"
+    return None
+
+
+def raison_contenu(texte):
+    """Le contenu d'une ligne de citation ou d'un élément de liste se juge comme une ligne de paragraphe.
+
+    Il ne peut commencer par aucun début de forme : titre, citation, puce, numéro, tableau, accents
+    graves, retrait, ligne de signes, définition de lien, ni par un numéro de liste que Pandoc lirait.
+    """
+    r = debut_autre_forme(texte)
+    if r:
+        return r
+    m = RE_FANCY.match(texte)
+    if m:
+        return "contenu qui commence par « %s » : Pandoc y lit une liste" % m.group(0).strip()
+    if texte.startswith(("+", "*")) and RE_ITEM_AUTRE.match(texte):
+        return "puce « %s »" % texte[0]
     return None
 
 
@@ -617,7 +738,7 @@ def decouper(lignes, resume):
                 raison = "ouverture de bloc de code mal formée : trois accents graves, puis éventuellement un mot collé, rien d'autre"
             else:
                 j = i + 1
-                while j < n and not lignes[j].startswith("```"):
+                while j < n and not lignes[j].lstrip(" \t").startswith("```"):
                     j += 1
                 if j >= n:
                     b = Bloc("code_ouvert", [(k + 1, lignes[k]) for k in range(i, n)])
@@ -628,8 +749,7 @@ def decouper(lignes, resume):
                 if lignes[j] != "```":
                     b.forme(
                         j + 1,
-                        "clôture de bloc de code mal formée (%d accents graves ou espaces après) : seule la ligne « ``` » exacte ferme un bloc"
-                        % len(lignes[j].rstrip(" ")),
+                        "clôture de bloc de code mal formée (retrait, plus de trois accents graves ou texte après) : seule la ligne « ``` » exacte ferme un bloc",
                     )
                 blocs.append(b)
                 i = apres_forme_seule(j + 1)
@@ -645,8 +765,8 @@ def decouper(lignes, resume):
                     b.forme(j + 1, "ligne collée à une citation en retrait")
                 elif lignes[j] != ">" and not lignes[j].startswith("> "):
                     b.forme(j + 1, "« > » suivi d'autre chose qu'une espace")
-                elif lignes[j] != ">" and RE_IMBRIQUE.match(lignes[j][2:]):
-                    b.forme(j + 1, "forme imbriquée dans une citation en retrait (« > » ou liste ou titre après « > »)")
+                elif lignes[j] != ">" and raison_contenu(lignes[j][2:]):
+                    b.forme(j + 1, "dans une citation en retrait : " + raison_contenu(lignes[j][2:]))
                 j += 1
             blocs.append(b)
             i = j
@@ -689,8 +809,8 @@ def decouper(lignes, resume):
                         contenu = m.group(3)
                         if contenu.strip() == "" or contenu[0] in " \t":
                             b.forme(j + 1, "élément de liste vide ou séparé de sa puce par plus d'une espace")
-                        elif RE_IMBRIQUE.match(contenu):
-                            b.forme(j + 1, "forme imbriquée dans un élément de liste (liste, titre ou citation après la puce)")
+                        elif raison_contenu(contenu):
+                            b.forme(j + 1, "dans un élément de liste : " + raison_contenu(contenu))
                         b.items.append((j + 1, contenu))
                     j += 1
                 blocs.append(b)
@@ -702,6 +822,8 @@ def decouper(lignes, resume):
             raison = "ligne faite seulement de « = », « * », « _ » ou « - »"
         elif "|" in t and RE_SEP_LACHE.match(t):
             raison = "ligne de séparation de tableau sans barre verticale en tête"
+        elif RE_LIGNE_SIGNES.match(t):
+            raison = "ligne faite seulement de « - », « + », « | », « : » ou « = »"
         elif RE_REFDEF.match(t):
             raison = "définition de lien par référence"
         elif t.startswith("[^"):
@@ -710,8 +832,7 @@ def decouper(lignes, resume):
             raison = "liste de définitions"
         elif RE_FANCY.match(t):
             raison = (
-                "début de paragraphe « %s » : une lettre ou un chiffre romain suivi d'un point ouvre une liste chez Pandoc "
-                "(initiale comme « D. Didion » comprise) ; écrire le mot en entier" % RE_FANCY.match(t).group(0).strip()
+                "début de paragraphe « %s » : Pandoc y lit une liste numérotée ; écrire autrement" % RE_FANCY.match(t).group(0).strip()
             )
         if raison:
             i = run_forme(i, raison)
@@ -721,10 +842,9 @@ def decouper(lignes, resume):
         b = Bloc("p", [])
         while j < n and lignes[j].strip(" ") != "":
             b.lignes.append((j + 1, lignes[j]))
-            if j > i:
-                r = debut_autre_forme(lignes[j])
-                if r:
-                    b.forme(j + 1, r)
+            r = debut_autre_forme(lignes[j]) if j > i else raison_contenu(lignes[j])
+            if r:
+                b.forme(j + 1, r)
             if (
                 j + 1 < n
                 and "|" in sans_code(lignes[j])
@@ -775,7 +895,8 @@ def caractere_interdit(texte):
     if m:
         return "l'entité « %s »" % m.group(0)
     if re.search(r"(?<![^\W_])_|_(?![^\W_])", texte):
-        return "un souligné qui n'est pas au milieu d'un mot (« _ » peut se lire comme une italique)"
+        # Pandoc (format markdown) lit alors « [@clé, R/_x.R] » comme une citation dans le texte, plus comme un marqueur.
+        return "un souligné qui n'est pas au milieu d'un mot (Pandoc ne lit plus le crochet comme une citation)"
     return None
 
 
@@ -1052,6 +1173,19 @@ class Recherche:
         trouves.extend(self.vivreenforet(u, lns))
         return trouves
 
+    def expression_refusee(self, expr):
+        """Vrai si l'expression est refusée par la liste (largeur comprise) ou est une graphie refusée de VIVREENFORET."""
+        lu = largeur(norm_espaces(expr))
+        for e, refus, perm, exact in self.termes:
+            for etiquette, motif in refus:
+                if etiquette == e["terme"] and exact is not None:
+                    # la graphie exacte du terme n'est pas refusée ; ses variantes le sont
+                    if motif.fullmatch(lu) and lu != exact:
+                        return True
+                elif motif.fullmatch(lu):
+                    return True
+        return bool(self.vivreenforet(expr, [0] * len(expr)))
+
     @staticmethod
     def reduire(mot):
         d = unicodedata.normalize("NFD", largeur(mot))
@@ -1115,7 +1249,7 @@ def sans_code_texte(s):
 
 def verifier_cible(cible, ligne, dossier_fichier, borne, fichier, fautes, image=False):
     """Un lien sort du dépôt seulement par https, http ou mailto ; tout autre « x: » est un chemin."""
-    if re.match(r"^(?:https?|mailto):", cible, re.I):
+    if re.match(r"^(?:https?://\S|mailto:[^@\s]+@\S)", cible, re.I):
         if image:
             fautes.ajouter(fichier, ligne, "lien-casse", "image externe « %s » : une image est un fichier du dépôt" % cible)
         return
@@ -1175,9 +1309,13 @@ def juger_fichier(nom, lignes, cles, ctx):
         if len(t) > LIGNE_MAX:
             fautes.ajouter(nom, k + 1, "forme-non-prevue", "ligne de plus de %d caractères" % LIGNE_MAX)
             lignes = lignes[:k] + [""] + lignes[k + 1 :]
-    # Caractères refusés : partout, blocs de code compris.
+    # Caractères refusés : partout ; dans un bloc de code, seuls les invisibles et les commandes.
+    en_code = set()
+    for b0 in blocs:
+        if b0.genre in ("code", "code_ouvert"):
+            en_code.update(num for num, _ in b0.lignes)
     for k, t in enumerate(lignes):
-        raison = fautes_caractere(t)
+        raison = fautes_caractere(t, code=(k + 1) in en_code)
         if raison:
             fautes.ajouter(nom, k + 1, "forme-non-prevue", raison)
 
@@ -1197,7 +1335,16 @@ def juger_fichier(nom, lignes, cles, ctx):
                     pass
                 if b.genre == "forme" and t.startswith("```"):
                     continue
-                raison = faute_en_ligne(texte, en_tableau=b.genre == "tableau")
+                if b.genre == "tableau":
+                    if RE_SEPARATEUR.match(t.strip()):
+                        continue
+                    raison = None
+                    for cel in cellules(t):
+                        raison = faute_en_ligne(cel, en_tableau=True)
+                        if raison:
+                            break
+                else:
+                    raison = faute_en_ligne(texte)
                 if raison:
                     b.forme(num, raison)
                     break
@@ -1243,7 +1390,7 @@ def juger_fichier(nom, lignes, cles, ctx):
         if b.genre == "liste" and resume:
             pass
 
-        formes = sorted(b.formes)
+        formes = sorted(b.formes, key=lambda f: f[0])  # à ligne égale, la faute de structure d'abord
         faute_forme = formes[0] if formes else None
         if faute_forme:
             fautes.ajouter(nom, faute_forme[0], "forme-non-prevue", faute_forme[1])
@@ -1313,7 +1460,7 @@ def juger_bloc(nom, b, precedent, suivant, resume, cles, ctx, transitions):
                     cite_hors_marqueur(nom, b, jointure, len(corps), fautes)
     elif g == "liste":
         textes = [(n, t) for n, t in b.items]
-        marques = [marqueur_final(t) or RE_MARQUEUR_VALIDE_DANS.search(t) is not None for _, t in textes]
+        marques = [marqueur_final(t) or contient_marqueur(t) for _, t in textes]
         if any(marques) and not all(marques):
             n = next(num for (num, _), mq in zip(textes, marques) if not mq)
             fautes.ajouter(nom, n, "liste-melee", "des éléments portent un marqueur et d'autres non")
@@ -1396,7 +1543,7 @@ def juger_tableau(nom, b, cles, ctx):
             "la dernière colonne du tableau doit s'appeler « %s »" % CHAMP_ETAT,
         )
     for c in entete[:-1]:
-        if RE_MARQUEUR_VALIDE_DANS.search(c) or marqueur_final(c):
+        if contient_marqueur(c):
             fautes.ajouter(nom, lignes[0][0], "forme-non-prevue", "marqueur dans une cellule de l'en-tête")
     for c in entete:
         if RE_CITATION.search(sans_code(c)):
@@ -1407,7 +1554,7 @@ def juger_tableau(nom, b, cles, ctx):
             fautes.ajouter(nom, num, "tableau-barre-verticale", "la ligne n'a pas le nombre de cellules de l'en-tête (barre verticale dans une cellule ?)")
             continue
         for c in cs[:-1]:
-            if RE_MARQUEUR_VALIDE_DANS.search(c) or marqueur_final(c):
+            if contient_marqueur(c):
                 fautes.ajouter(nom, num, "forme-non-prevue", "marqueur dans une cellule qui n'est pas la dernière")
             if RE_CITATION.search(sans_code(c)):
                 fautes.ajouter(nom, num, "citation-hors-marqueur", "une citation hors d'un marqueur")
@@ -1561,6 +1708,11 @@ def verifier(dossier, termes, exceptions, chemin_exceptions, borne):
                            "l'exception nomme le fichier « %s », absent du dossier vérifié" % fichier)
             continue
         motif = motif_exception(expr)
+        if not recherche.expression_refusee(expr):
+            fautes.ajouter(chemin_exceptions, None, "exception-inexacte",
+                           "« %s » n'est pas une expression refusée de la liste (ni une graphie refusée de VIVREENFORET) : "
+                           "une exception ne couvre qu'un terme refusé" % expr)
+            continue
         trouve = [
             o for o in occurrences.get(fichier, [])
             if (o[3] == "vivre" and o[1] == expr) or (o[3] != "vivre" and motif.fullmatch(o[1]))
