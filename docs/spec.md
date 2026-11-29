@@ -63,10 +63,10 @@ Une section n'est proposée à Pascal que si elle passe ces critères. Les crit�
 | N° | Critère | Vérification |
 |---|---|---|
 | 1 | Chaque affirmation porte une source (dépôt et chemin, chapitre et section du livre avec ISBN et courte citation, ou décision datée de Pascal) et un état (existe, spécifié, projeté, ouvert, abandonné) | Automatique : présence et forme des marqueurs |
-| 2 | Terminologie : VIVREENFORET sans accent ; « théorie relative de la monnaie » en toutes lettres ; Ğ1 (June) ; « chambres » pour HUM, FOR, EXP ; GFG n'est jamais appelée jeton ; JOURNAL n'est jamais appelée « monnaie libre » ; pas de « livre blanc » dans le texte publié | Automatique : recherche de termes |
+| 2 | Terminologie : VIVREENFORET sans accent ; « théorie relative de la monnaie » en toutes lettres ; « Ğ1 (June) » à la première occurrence de chaque section, puis « Ğ1 » ; « chambres » pour HUM, FOR, EXP ; GFG n'est jamais appelée jeton ; TAR et TSL sont des « jetons de progrès », jamais « de services » ; JOURNAL n'est jamais appelée « monnaie libre » ; pas de « livre blanc » dans le texte publié | Automatique pour les expressions listées ; relecteur pour le sens (ADR 0002, complément n° 1, corrigé le 29/11/2026) |
 | 3 | Aucune valeur n'est fixée pour un paramètre du tableau de l'annexe D | Relecteur |
 | 4 | La section 3 concorde avec le paquet `nemeton` à la version épinglée : mêmes douze familles, même décompte d'indicateurs | Comparaison au dépôt (ADR 0003) |
-| 5 | Les liens internes et les renvois de fichiers existent | Automatique |
+| 5 | Les liens internes existent ; tout fichier nommé est prouvé par un lien ou une citation | Automatique pour les liens ; relecteur pour les fichiers nommés (corrigé le 29/11/2026) |
 | 6 | Le présent n'est employé que pour ce qui existe | Relecteur |
 | 7 | Un lecteur sans contexte peut dire, après lecture : ce qu'apporte Néméton, comment fonctionne VIVREENFORET, quelle place occupent JOURNAL, TAR, TSL et GFG, ce qui existe déjà, ce qui reste à développer, ce qui reste à décider | Relecteur lancé sans contexte |
 | 8 | Rien n'est attribué à Pascal qu'il n'ait dit ou validé | Relecteur, contre le brief et le journal |
