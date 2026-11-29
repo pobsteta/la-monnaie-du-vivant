@@ -52,7 +52,7 @@ chaque PR vers `main`) → `/imperatrice:bilan`.
 > Proposées par Claude le 28/11/2026 d'après l'audit et les arbitrages de Pascal du même jour ; à valider par Pascal.
 
 - **Ce dépôt produit un document, pas un logiciel.** « Coder » se lit « rédiger », « tests » se lit « vérifications » : chaque affirmation du livre blanc renvoie à une source et porte un statut.
-- **États** (ADR 0002, si Pascal l'accepte) : existe, spécifié, projeté, ouvert, abandonné. Une absence de preuve n'est jamais une preuve d'abandon.
+- **États** (ADR 0002, acceptée par Pascal le 29/11/2026) : existe, spécifié, projeté, ouvert, abandonné. Une absence de preuve n'est jamais une preuve d'abandon.
 - **Autorité** (parole de Pascal du 29/11/2026) : une décision est toujours celle de Pascal, qu'elle ait été proposée par Claude ou non ; on ne précise pas « sur proposition de Claude ». Claude n'apparaît comme auteur d'une décision que s'il a décidé par délégation de Pascal.
 - **Sources, dans cet ordre** :
   1. les décisions de Pascal : `docs/audit/L3-registre-decisions.md` (§0 et §0 bis, la ligne la plus récente prime), puis `pilotage/journal.md` pour tout ce qui est décidé après l'installation ;

@@ -1,7 +1,7 @@
 # ADR 0002 — Marqueurs d'état et de source, et commande de vérification
 
 - **Date :** 2026-11-29
-- **Statut :** proposée (version 2, après la critique du contradicteur et la correction de Pascal du même jour)
+- **Statut :** acceptée par Pascal le 2026-11-29 (version 2, après la critique du contradicteur et la correction de Pascal du même jour)
 - **Proposée par :** Claude (orchestrateur)
 - **Tranchée par :** Pascal
 
@@ -43,12 +43,12 @@ Proposition : l'option F, avec ces règles.
 
 | Lettre | Question | Réponse (une ligne) | Ce que ça coûte | Prêts à payer ? |
 |---|---|---|---|---|
-| **F**rugale | La solution la plus simple qui tienne ? | Du texte brut, une convention de citation qui existe, un script court | Un marqueur visible à chaque paragraphe | À trancher par Pascal |
-| **R**esponsable | Qui fait quoi ? | Le rédacteur pose le marqueur ; le script contrôle la forme ; le relecteur contrôle que la source dit bien ce qu'on lui fait dire ; Pascal valide | Une source mal citée passe le script : le fond reste à la charge du relecteur | À trancher par Pascal |
-| **A**nticiper | Et si l'imprévu arrive ? | Le texte reste lisible sans outil ; le registre est dans un format normalisé | Sans outil qui comprend les citations, le lecteur voit les clés brutes | À trancher par Pascal |
+| **F**rugale | La solution la plus simple qui tienne ? | Du texte brut, une convention de citation qui existe, un script court | Un marqueur visible à chaque paragraphe | Oui (Pascal, 29/11/2026) |
+| **R**esponsable | Qui fait quoi ? | Le rédacteur pose le marqueur ; le script contrôle la forme ; le relecteur contrôle que la source dit bien ce qu'on lui fait dire ; Pascal valide | Une source mal citée passe le script : le fond reste à la charge du relecteur | Oui (Pascal, 29/11/2026) |
+| **A**nticiper | Et si l'imprévu arrive ? | Le texte reste lisible sans outil ; le registre est dans un format normalisé | Sans outil qui comprend les citations, le lecteur voit les clés brutes | Oui (Pascal, 29/11/2026) |
 | **N**ovateur | Toutes les idées écoutées ? | Six options, dont la convention existante que la première version avait ignorée | Une version de l'ADR à refaire | Payé |
-| **C**oût | Que coûte la décision à l'ensemble ? | Un registre à tenir, des paragraphes plus courts | Rédaction plus lente ; lecture moins confortable pour le financeur et pour le membre d'une chambre, qui ne cherchent pas la preuve à chaque ligne | À trancher par Pascal |
-| **É**cologique | Que réutilise-t-on, qui pourra réutiliser ? | La syntaxe de citation de Pandoc et le format CSL JSON ; le registre est réutilisable par les dépôts voisins | Le vocabulaire d'états s'écarte de celui de l'audit du 28/11/2026, qui ne sera pas réutilisable tel quel | À trancher par Pascal |
+| **C**oût | Que coûte la décision à l'ensemble ? | Un registre à tenir, des paragraphes plus courts | Rédaction plus lente ; lecture moins confortable pour le financeur et pour le membre d'une chambre, qui ne cherchent pas la preuve à chaque ligne | Oui (Pascal, 29/11/2026) |
+| **É**cologique | Que réutilise-t-on, qui pourra réutiliser ? | La syntaxe de citation de Pandoc et le format CSL JSON ; le registre est réutilisable par les dépôts voisins | Le vocabulaire d'états s'écarte de celui de l'audit du 28/11/2026, qui ne sera pas réutilisable tel quel | Oui (Pascal, 29/11/2026) |
 
 ## Valeurs sacrifiées
 
