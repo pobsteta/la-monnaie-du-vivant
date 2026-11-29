@@ -52,7 +52,8 @@ chaque PR vers `main`) → `/imperatrice:bilan`.
 > Proposées par Claude le 28/11/2026 d'après l'audit et les arbitrages de Pascal du même jour ; à valider par Pascal.
 
 - **Ce dépôt produit un document, pas un logiciel.** « Coder » se lit « rédiger », « tests » se lit « vérifications » : chaque affirmation du livre blanc renvoie à une source et porte un statut.
-- **Statuts** (brief de mission de novembre 2026) : développé, spécifié, décidé conceptuellement, à arbitrer, abandonné. Une absence de preuve n'est jamais une preuve d'abandon.
+- **États** (ADR 0002, si Pascal l'accepte) : existe, spécifié, projeté, ouvert, abandonné. Une absence de preuve n'est jamais une preuve d'abandon.
+- **Autorité** (parole de Pascal du 29/11/2026) : une décision est toujours celle de Pascal, qu'elle ait été proposée par Claude ou non ; on ne précise pas « sur proposition de Claude ». Claude n'apparaît comme auteur d'une décision que s'il a décidé par délégation de Pascal.
 - **Sources, dans cet ordre** :
   1. les décisions de Pascal : `docs/audit/L3-registre-decisions.md` (§0 et §0 bis, la ligne la plus récente prime), puis `pilotage/journal.md` pour tout ce qui est décidé après l'installation ;
   2. le livre *L'Empire des Forêts — De Colbert au Néméton* (Pascal Obstétar, ISBN 9798261956099), ch. 16 à 21 — hors dépôt, à demander à Pascal ;
@@ -60,7 +61,7 @@ chaque PR vers `main`) → `/imperatrice:bilan`.
   4. les dépôts `pobsteta/nemeton`, `nemetonshiny`, `sommieR` et voisins pour ce qui existe (inventaire : `docs/audit/L1-inventaire-corpus.md`).
 - **L'audit du 28/11/2026** (`docs/audit/`) est antérieur à la lecture du livre : sa matrice et son rapport classent « à arbitrer » des éléments que le livre fonde. Le registre des décisions, lui, est à jour.
 - **Terminologie** : VIVREENFORET (sans accent) ; « théorie relative de la monnaie » en toutes lettres ; Ğ1 (June) ; **chambres** HUM, FOR, EXP (« collège » est réservé au collège scientifique) ; **GFG** est la gouvernance, pas un jeton ; TAR « Arbres & canopée », TSL « Sols & eau » ; PPP : Produire, Protéger, Partager.
-- **Ne rien inventer** : ni décision, ni fonctionnalité, ni preuve. Une proposition d'un agent n'est jamais attribuée à Pascal. Ce qui n'est pas tranché s'écrit « à trancher par Pascal ».
+- **Ne rien inventer** : ni décision, ni fonctionnalité, ni preuve. Une proposition d'un agent que Pascal n'a pas validée ne lui est jamais attribuée. Ce qui n'est pas tranché s'écrit « à trancher par Pascal ».
 - **Ne jamais présenter au présent** ce qui n'existe pas : JOURNAL, TAR, TSL, GFG et toute blockchain sont des projets.
 
 ## Règles techniques communes

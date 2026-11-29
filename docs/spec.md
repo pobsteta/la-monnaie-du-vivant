@@ -58,14 +58,14 @@ Les sept exclusions du brief (« Ce qu'il ne fait pas ») s'appliquent telles qu
 
 ## 6. Critères d'acceptation
 
-Une section n'est proposée à Pascal que si elle passe ces critères. Les critères 1 à 5 doivent pouvoir être vérifiés par la commande de vérification du dépôt ; les critères 6 à 8 par le relecteur.
+Une section n'est proposée à Pascal que si elle passe ces critères. Les critères 1, 2 et 5 sont vérifiés par la commande de vérification du dépôt, pour la forme seulement ; le critère 4 par une comparaison au dépôt `nemeton` (ADR 0003) ; les critères 3, 6, 7 et 8 par le relecteur (corrigé le 29/11/2026 d'après l'ADR 0002).
 
 | N° | Critère | Vérification |
 |---|---|---|
-| 1 | Chaque affirmation porte une source (dépôt et chemin, chapitre et section du livre avec ISBN et courte citation, ou décision datée de Pascal) et un statut | Automatique : présence des marqueurs |
+| 1 | Chaque affirmation porte une source (dépôt et chemin, chapitre et section du livre avec ISBN et courte citation, ou décision datée de Pascal) et un état (existe, spécifié, projeté, ouvert, abandonné) | Automatique : présence et forme des marqueurs |
 | 2 | Terminologie : VIVREENFORET sans accent ; « théorie relative de la monnaie » en toutes lettres ; Ğ1 (June) ; « chambres » pour HUM, FOR, EXP ; GFG n'est jamais appelée jeton ; JOURNAL n'est jamais appelée « monnaie libre » ; pas de « livre blanc » dans le texte publié | Automatique : recherche de termes |
-| 3 | Aucune valeur n'est fixée pour un paramètre du tableau de l'annexe D | Automatique en partie ; relecteur |
-| 4 | La section 3 concorde avec le paquet `nemeton` à la version épinglée : mêmes douze familles, même décompte d'indicateurs | Automatique : comparaison au dépôt |
+| 3 | Aucune valeur n'est fixée pour un paramètre du tableau de l'annexe D | Relecteur |
+| 4 | La section 3 concorde avec le paquet `nemeton` à la version épinglée : mêmes douze familles, même décompte d'indicateurs | Comparaison au dépôt (ADR 0003) |
 | 5 | Les liens internes et les renvois de fichiers existent | Automatique |
 | 6 | Le présent n'est employé que pour ce qui existe | Relecteur |
 | 7 | Un lecteur sans contexte peut dire, après lecture : ce qu'apporte Néméton, comment fonctionne VIVREENFORET, quelle place occupent JOURNAL, TAR, TSL et GFG, ce qui existe déjà, ce qui reste à développer, ce qui reste à décider | Relecteur lancé sans contexte |
