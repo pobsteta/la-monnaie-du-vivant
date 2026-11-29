@@ -1,66 +1,76 @@
 # ADR 0003 — Version du paquet `nemeton` citée par le document, et revérification
 
 - **Date :** 2026-11-29
-- **Statut :** proposée
+- **Statut :** proposée (version 2, après la critique du contradicteur ; le principe du contrôle automatique quotidien a été validé par Pascal le même jour)
 - **Proposée par :** Claude (orchestrateur)
 - **Tranchée par :** Pascal
 
 ## La décision en une phrase
 
-La section « Mesurer » cite une version étiquetée du paquet `nemeton` ; un instantané de ses familles et de ses indicateurs est gardé dans le dépôt, et la revérification se fait quand cet instantané ne concorde plus avec le paquet, contrôlé à chaque cycle de rédaction et avant chaque publication, et non à chaque version.
+La section « Mesurer » cite une version étiquetée du paquet `nemeton` ; chaque jour, un contrôle automatique tenu dans ce dépôt compare les fichiers du paquet que le document décrit, entre la version citée et la dernière version publiée, et ouvre un signalement à Pascal dès qu'ils diffèrent.
 
 ## Contexte
 
-Le brief dit que, pour la mesure, « le code `nemeton` fait foi », que le document décrit les familles et leurs indicateurs « d'après une version précise du paquet, qu'il cite », et qu'« à chaque nouvelle version du paquet `nemeton`, l'orchestrateur compare » ([`brief.md`](../brief.md), critique 1). La spécification en fait le critère d'acceptation 4 ([`spec.md`](../spec.md) §6).
+Le brief dit que, pour la mesure, « le code `nemeton` fait foi », que le document décrit les familles et leurs indicateurs « d'après une version précise du paquet, qu'il cite », et que la comparaison se refait « à chaque nouvelle version du paquet » ([`brief.md`](../brief.md), critiques 1 et 5). La spécification en fait le critère d'acceptation 4 ([`spec.md`](../spec.md) §6). **Cette ADR ne modifie pas le brief** : elle dit comment tenir sa règle.
 
-Constats faits le 29/11/2026 :
+Une première version proposait de ne comparer qu'à chaque cycle de rédaction. Le contradicteur l'a critiquée le 29/11/2026 (voir `pilotage/journal.md`), et Pascal a retenu à la place un contrôle automatique quotidien.
 
-- **Le paquet sort une version presque chaque jour.** Les étiquettes du dépôt vont jusqu'à `v2026.11.49` : quarante-neuf versions en novembre 2026 (versionnage calendaire). La copie lue pour l'audit du 28/11 était au commit `e7eea90`, version `2026.11.47.9000` ; le lendemain, la tête du dépôt est au commit `87bf35d`.
-- **Le dépôt annonce plusieurs numéros** : `2026.11.47.9000` dans `DESCRIPTION`, `v0.15.1.9000` dans son `CLAUDE.md`.
-- **Le décompte tient dans le code** : la table `.INDICATOR_META` de `R/indicators-core.R` déclare 44 indicateurs, dont 13 conditionnels, en 12 familles (C 2, B 5, W 4, A 5, F 2, L 3, T 4, R 7, S 3, P 3, E 2, N 4), au commit `e7eea90`. Le tableau du `CLAUDE.md` du paquet n'en liste que 42.
+Constats, chacun avec sa version :
 
-Comparer le document au code « à chaque nouvelle version » voudrait donc dire le faire presque chaque jour, le plus souvent pour rien : la plupart des versions ne touchent ni aux familles ni à la liste des indicateurs.
+| Constat | À quelle version | Source |
+|---|---|---|
+| 44 indicateurs, dont 13 conditionnels ; famille P : 3 | Commit `e7eea90`, version de développement `2026.11.47.9000`, non étiquetée | `R/indicators-core.R`, table `.INDICATOR_META` |
+| 45 indicateurs, dont 14 conditionnels ; famille P : 4 (P4 ajouté) | Étiquette `v2026.11.49`, commit `7e272f1` | Même table ; `NEWS.md` de l'étiquette |
+| Douze familles ; leur nom français est le champ `name_fr` | Les deux | `R/indicator-config.R`, liste `INDICATOR_FAMILIES`, que le paquet désigne comme source unique |
+| Fonctions officielles pour lister familles et indicateurs : `list_indicators()`, `indicator_families()`, `indicator_labels()` | `v2026.11.49` | `NAMESPACE` l. 227, 228, 244 |
+| 49 étiquettes `v2026.11.*`, sorties par rafales, jusqu'à plusieurs par jour ; chaque étiquette crée une publication GitHub | Relevé du 29/11/2026 | `git ls-remote --tags` ; `.github/workflows/release.yml` |
+| Le `CLAUDE.md` du paquet annonce `v0.15.1.9000` et nomme les familles autrement que le code (« Eau & Régulation », « Social & Usages », « Production & Économie » contre « Eau », « Social & Récréatif », « Production ») | `e7eea90` | `CLAUDE.md` du paquet ; `R/indicator-config.R` |
+
+Entre la lecture du paquet pour l'audit (28/11) et la rédaction de cette ADR (29/11), un indicateur est donc apparu. Un contrôle espacé ne tient pas la « cohérence totale » demandée par Pascal en tête du brief.
 
 Options envisagées :
 
 | Option | Forme | Pour | Contre |
 |---|---|---|---|
-| A | Citer une étiquette de version, et recomparer à chaque nouvelle version (lecture stricte du brief) | Fidèle à la lettre du brief | Une comparaison par jour, presque toujours vide ; l'orchestrateur n'est pas prévenu des sorties du paquet |
-| B | Citer une étiquette ; garder un instantané des familles et des codes d'indicateurs ; ne revérifier que si l'instantané diverge du paquet, contrôlé à chaque cycle de rédaction et avant chaque publication | Travail seulement quand quelque chose a changé ; contrôle automatisable | S'écarte de la lettre du brief ; entre deux contrôles, le document peut être en retard sans qu'on le sache |
-| C | Ne citer aucune version : renvoyer « à la version courante » | Rien à tenir | Le document n'est plus vérifiable ; contraire au brief |
-| D | Faire produire la section « Mesurer » par le paquet lui-même | Aucune divergence possible | Modifie `nemeton`, ce que le brief exclut |
-| E (la plus étrange) | Geler une copie du paquet dans ce dépôt | Tout sous la main | Copie de code : contraire à « un lien plutôt qu'une copie » |
+| A | Comparer à la main à chaque version | Lettre du brief | Jusqu'à plusieurs fois par jour ; repose sur la présence de l'orchestrateur |
+| B | Comparer à chaque cycle de rédaction (version 1 de cette ADR) | Peu de travail | Démentie le jour même par l'arrivée de P4 ; modifie le brief |
+| C | Appeler les fonctions officielles du paquet par `Rscript` et comparer leur sortie | Utilise le contrat stable du paquet | Installer R et les dépendances géospatiales du paquet à chaque contrôle : lourd et lent |
+| D | Analyser le fichier source R avec un script Python | Sans R | Analyse fragile d'un fichier qui n'est pas un contrat |
+| **E** | **Surveiller les fichiers décrits : comparer leur empreinte entre la version citée et la dernière version, chaque jour, sans les analyser ; en cas d'écart, signalement avec la différence et l'extrait de `NEWS.md`** | Simple, robuste, sans R ; voit aussi un calcul qui change | Signale aussi des changements sans effet sur le document : un humain doit juger |
+| F | Faire produire la section par le paquet, ou geler une copie du paquet ici | Aucune divergence | Modifie `nemeton` ou copie du code : exclus par le brief |
 
-Proposition : l'option B, avec ces règles.
+Proposition : l'option E, avec ces règles.
 
-1. **Version citée** : une étiquette publiée du dépôt `pobsteta/nemeton` (par exemple `v2026.11.49`), avec son commit. Jamais une version de développement en `.9000`.
-2. **Instantané** `livre/nemeton-reference.json` : l'étiquette, le commit, la date, les douze familles avec leur nom, et la liste des codes d'indicateurs avec leur caractère conditionnel, tirés de `.INDICATOR_META` et de la table des familles du paquet. C'est la seule chose recopiée du code ; le reste du document y renvoie.
-3. **Contrôle** : `outils/comparer_nemeton.py`, Python sans dépendance, lit le fichier `R/indicators-core.R` du paquet à une étiquette donnée et le compare à l'instantané. Il tient le critère d'acceptation 4.
-4. **Déclencheurs** : l'orchestrateur lance le contrôle au début de chaque cycle de rédaction et avant chaque publication du document, contre la dernière étiquette du paquet. S'il y a un écart, il le signale à Pascal, qui décide de la mise à jour.
-5. **Ce que le contrôle ne voit pas** : un indicateur dont le code ne change pas mais dont le calcul change. Le document ne décrit pas les calculs, il y renvoie ; le risque est donc assumé.
-6. **Correction du brief** : « à chaque nouvelle version du paquet » devient « à chaque cycle de rédaction et avant chaque publication ».
+1. **Version citée** : une étiquette publiée de `pobsteta/nemeton`, avec son commit, jamais une version de développement en `.9000`. Aucun chiffre du paquet n'est écrit sans son étiquette.
+2. **Fichiers surveillés**, ceux que la section « Mesurer » décrit : `R/indicator-config.R` (familles et indicateurs), `R/indicators-core.R` (métadonnées, caractère conditionnel), `R/ndp.R` (niveau de précision), `R/normalization.R` (normalisation), `R/family-system.R` (agrégation). La liste est tenue dans le fichier de référence et s'allonge si la section décrit autre chose.
+3. **Fichier de référence** `livre/nemeton-reference.json` : l'étiquette citée, son commit, la date, la liste des fichiers surveillés et leur empreinte à cette étiquette. Rien du code n'est recopié.
+4. **Les noms qui font foi** sont ceux du code (`name_fr`). Le brief sera corrigé sur trois noms de familles (W, S, P) ; l'écart entre le code et le `CLAUDE.md` du paquet va à l'annexe C.
+5. **Contrôle quotidien** : une automatisation planifiée dans ce dépôt (GitHub Actions) lit la dernière étiquette du paquet, compare les empreintes des fichiers surveillés à celles du fichier de référence et, en cas d'écart, ouvre un signalement (issue) avec la liste des fichiers changés, leur différence et les entrées de `NEWS.md` entre les deux étiquettes. Un seul signalement ouvert à la fois, mis à jour tant qu'il n'est pas traité.
+6. **Suite d'un signalement** : Pascal décide. Si la section doit changer, une mission la met à jour, le relecteur vérifie le tableau des familles et le décompte contre le fichier du paquet à la nouvelle étiquette (critère d'acceptation 4), et le fichier de référence passe à cette étiquette.
+7. **Rien n'est modifié dans `nemeton`.**
 
 ## Le crible FRANCE
 
 | Lettre | Question | Réponse (une ligne) | Ce que ça coûte | Prêts à payer ? |
 |---|---|---|---|---|
-| **F**rugale | La solution la plus simple qui tienne ? | Un fichier d'instantané et un script de comparaison | Un fichier de plus à tenir | À trancher par Pascal |
-| **R**esponsable | Qui fait quoi ? | L'orchestrateur lance le contrôle ; Pascal décide de la mise à jour | Si l'orchestrateur oublie un cycle, personne d'autre ne le fait | À trancher par Pascal |
-| **A**nticiper | Et si l'imprévu arrive ? | Si le paquet renomme sa table ou change de structure, le script échoue bruyamment plutôt que de dire « conforme » | Dépendance à la forme d'un fichier du paquet, qui n'est pas un contrat | À trancher par Pascal |
-| **N**ovateur | Toutes les idées écoutées ? | Cinq options, dont la génération par le paquet et la copie gelée | — | — |
-| **C**oût | Que coûte la décision à l'ensemble ? | Un contrôle par cycle au lieu d'un par jour | Le document peut retarder de plusieurs versions entre deux contrôles | À trancher par Pascal |
-| **É**cologique | Que réutilise-t-on, qui pourra réutiliser ? | La table du paquet, sans la modifier ; l'instantané peut servir à `nemetonplateforme` | — | — |
+| **F**rugale | La solution la plus simple qui tienne ? | Comparer des empreintes de fichiers, sans analyser le code | Des signalements pour des changements parfois sans effet sur le document | À trancher par Pascal |
+| **R**esponsable | Qui fait quoi ? | La machine détecte, Pascal décide, une mission met à jour, le relecteur vérifie | Un signalement à traiter par Pascal chaque fois que le paquet touche à ces fichiers : deux fois en deux jours fin novembre 2026 | À trancher par Pascal |
+| **A**nticiper | Et si l'imprévu arrive ? | Un fichier renommé ou supprimé dans le paquet est un écart, donc signalé | Dépendance à GitHub Actions, service non libre ; si l'automatisation tombe en panne en silence, plus personne ne contrôle | À trancher par Pascal |
+| **N**ovateur | Toutes les idées écoutées ? | Six options, dont l'appel des fonctions officielles du paquet | Les fonctions officielles, plus justes sur le fond, sont écartées pour leur poids | À trancher par Pascal |
+| **C**oût | Que coûte la décision à l'ensemble ? | Une exécution courte par jour | Une automatisation de plus à entretenir dans ce dépôt | À trancher par Pascal |
+| **É**cologique | Que réutilise-t-on, qui pourra réutiliser ? | Les étiquettes et le `NEWS.md` que le paquet publie déjà | Le fichier de référence ne sert qu'à ce dépôt | — |
 
 ## Valeurs sacrifiées
 
-- **La lettre du brief** (« à chaque nouvelle version »), au profit d'un contrôle qui a lieu réellement.
-- **La fraîcheur** : entre deux cycles, le document peut citer une version dépassée.
+- **La justesse fine** : on détecte qu'un fichier a changé, pas ce que le changement signifie. Le jugement revient à Pascal.
+- **L'indépendance** : le contrôle repose sur un service de GitHub.
 
 ## Sources
 
-- [`docs/brief.md`](../brief.md), « Critique 1 — qui fait foi, et qui vérifie ».
-- [`docs/spec.md`](../spec.md) §6, critère 4.
-- Dépôt `pobsteta/nemeton` : étiquettes relevées le 29/11/2026 par `git ls-remote --tags` (dernière : `v2026.11.49`) ; tête au commit `87bf35d` ; au commit `e7eea90` : `DESCRIPTION` (Version 2026.11.47.9000), `CLAUDE.md` (v0.15.1.9000, tableau des familles), `R/indicators-core.R` (table `.INDICATOR_META`, 44 lignes, 13 conditionnelles ; fonction `list_indicators()` l. 417), `NEWS.md` (première entrée : 2026.11.47, 28/11/2026).
+- [`docs/brief.md`](../brief.md), critiques 1 et 5 ; réponse d'abord de Pascal.
+- [`docs/spec.md`](../spec.md) §3 (contenu de la section 3) et §6 (critère 4).
+- Dépôt `pobsteta/nemeton` : étiquette `v2026.11.49` clonée et lue le 29/11/2026 (commit `7e272f1`, `DESCRIPTION`, `NAMESPACE`, `NEWS.md`, `R/indicators-core.R`, `R/indicator-config.R`) ; copie au commit `e7eea90` lue le 28/11/2026 ; `git ls-remote --tags` du 29/11/2026.
+- Critique du contradicteur du 29/11/2026 et décision de Pascal du même jour, dans `pilotage/journal.md`.
 
 ## Question de contrôle
 
