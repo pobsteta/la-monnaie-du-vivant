@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-formes-3",
+    "A-cit-1"
+  ],
+  "pourquoi": "Section I : une ligne « > » vide est permise dans une citation en retrait."
+}

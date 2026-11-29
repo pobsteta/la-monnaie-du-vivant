@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "I-formes-1",
+    "H-forme"
+  ],
+  "pourquoi": "Section I : « > » suivi d'autre chose qu'une espace ou la fin de ligne est forme-non-prevue."
+}

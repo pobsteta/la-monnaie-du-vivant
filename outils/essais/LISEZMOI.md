@@ -8,7 +8,7 @@ ce qu'ils jugent, les hypothèses que l'ADR ne fixe pas, et quelle phrase est ju
 
 Lancer les essais, depuis la racine du dépôt : `python3 -m unittest outils/test_verifier.py`
 
-227 cas : 39 conformes (`c-…`, code 0), 175 fautifs (`f-…`, code 1), 13 où la
+270 cas : 54 conformes (`c-…`, code 0), 200 fautifs (`f-…`, code 1), 16 où la
 vérification est impossible (`x-…`, code 2).
 
 ## Un cas = un dossier
@@ -34,15 +34,16 @@ contredisent, la question remonte à l'orchestrateur.
 | Champ | Sens |
 |---|---|
 | `verdict`, `code` | `conforme` (0), `fautif` (1) ou `impossible` (2) |
-| `violations` | Les fautes attendues : `regle`, et, quand ils sont écrits, `fichier` et `ligne`. Un champ absent n'est pas jugé |
-| `regles_jugees: false` | La faute est certaine mais l'ADR ne dit pas son nom : seuls le code et la dernière ligne sont jugés. Le `pourquoi` porte le mot FLOU |
-| `tolerees` | Règles que le script peut dire en plus sans faire échouer le cas, quand l'ADR laisse deux lectures. Le `pourquoi` porte le mot FLOU |
+| `violations` | Les fautes attendues : `regle`, `fichier`, `ligne`. Un champ absent n'est pas jugé ; `ligne` écrite à `null` exige une faute rendue sans numéro de ligne (registre, exceptions) |
+| `tolerees` | Règle que le script peut dire en plus sans faire échouer le cas : il ne reste que deux flous de ce genre, décrits plus bas. Le `pourquoi` porte les mots FLOU RESTANT |
 | `appel` | Les arguments du script quand ils ne sont pas ceux par défaut ; `{cas}` et `{essais}` sont remplacés par les chemins |
 | `provisoire` | Présent quand le cas dépend du plafond provisoire de deux transitions par fichier |
 | `juge` | Les phrases normatives que le cas juge (identifiants de la table de couverture) |
 | `pourquoi` | La raison du verdict, en clair |
 
-## Contrat d'appel (section G)
+Plus aucun cas n'est jugé sur le code seul : chaque cas fautif nomme sa règle et son fichier.
+
+## Contrat d'appel (sections G et I)
 
 **Appel par défaut des essais**, depuis la racine du dépôt :
 
@@ -51,44 +52,40 @@ contredisent, la question remonte à l'orchestrateur.
 où `<exceptions>` est `outils/essais/<cas>/exceptions.json` s'il existe, sinon
 `outils/essais/aucune-exception.json`.
 
-**Ce que les essais jugent**, dans cet ordre :
+**Ce que les essais jugent**, sur la sortie standard seule (section I), dans cet ordre :
 
 1. **Le code de retour** : 0, 1 ou 2.
-2. **La dernière ligne non vide** de la sortie standard (de la sortie d'erreur si la sortie standard est vide) :
-   - code 0 : exactement « forme vérifiée, fond non vérifié » ;
-   - code 1 : « forme non conforme : N fautes », où N est le nombre de lignes de faute rendues ; les mots « forme vérifiée » ne figurent nulle part dans la sortie ;
+2. **La dernière ligne non vide** :
+   - code 0 : exactement « forme vérifiée, fond non vérifié », et aucune ligne de faute ;
+   - code 1 : « forme non conforme : 1 faute » ou « forme non conforme : N fautes », où N est le nombre de lignes de faute rendues ; les mots « forme vérifiée » ne figurent nulle part ;
    - code 2 : « vérification impossible : » suivi d'une cause ; aucune ligne de faute.
-3. **Les lignes de faute**, `fichier:ligne: règle: explication`, lues sur les deux sorties. Chaque faute rendue doit répondre à une faute attendue (même règle ; même fichier et même ligne quand l'attendu les écrit), et chaque faute attendue doit être dite. Une règle hors de la section H fait échouer l'essai. Le nombre de lignes par faute attendue et le texte de l'explication ne sont pas jugés.
-
-La ligne est écrite dans l'attendu quand le bloc fautif tient sur une ligne ; elle ne l'est pas
-pour un bloc de plusieurs lignes, pour une faute de fichier entier (transitions, premier titre)
-ni pour une faute du registre ou des exceptions.
+3. **Les lignes de faute**, `fichier:ligne: règle: explication` (`fichier: règle: explication` pour le registre et les exceptions). Chaque faute rendue doit répondre à une faute attendue (même règle, même fichier, même ligne quand l'attendu l'écrit), et chaque faute attendue doit être dite. Une règle hors de la section H fait échouer l'essai. Le texte de l'explication et le nombre de lignes rendues pour une même faute attendue ne sont pas jugés.
 
 ## Hypothèses nommées
 
 L'ADR ne fixe pas ces points ; les essais en ont besoin. Chacune est à confirmer, et la mission 003 s'y conforme en attendant.
 
-- **H1 — format de `termes.json`.** Une liste d'objets. Champs fixés par l'ADR (section C) : `terme` (le terme correct, texte), `refusees` (liste des expressions refusées, chacune écrite en toutes lettres : singulier, pluriel, avec et sans accent), `casse` (vrai si la casse compte), `mot_entier` (vrai si l'expression est un mot entier). Champ ajouté par hypothèse : `permises` (liste d'expressions permises qui contiennent une expression refusée ; sert à « collège scientifique »). Les deux règles VIVREENFORET et « Ğ1 (June) » ne sont pas dans ce fichier : l'ADR les écrit dans le script.
-- **H2 — `mot_entier` pour les cinq dernières lignes de la table.** L'ADR ne donne « mot entier » que pour « TRM », « G1 » et « Ǧ1 ». Le fichier d'essai met `mot_entier` à vrai partout ; aucun cas n'en dépend pour ces cinq lignes.
-- **H3 — format d'`exceptions.json`.** Une liste d'objets `{"fichier", "expression", "occurrences"}`.
-- **H4 — sorties.** Les lignes de faute sont lues sur la sortie standard et la sortie d'erreur ; la dernière ligne est celle de la sortie standard, ou de la sortie d'erreur si la sortie standard est vide.
-- **H5 — « N fautes ».** Les essais acceptent « 1 faute » comme « 1 fautes » ; N est comparé au nombre de lignes de faute rendues.
-- **H6 — numéro de ligne.** Les essais tolèrent `fichier: règle: explication` sans numéro de ligne (fautes du registre, des exceptions, de fichier entier).
-- **H7 — dates du registre.** `issued` et `accessed` s'écrivent en `date-parts`, comme dans `livre/sources.json`.
+- **H1 — format de `termes.json`.** Une liste d'objets. Champs fixés par l'ADR (section C) : `terme` (le terme correct, texte), `refusees` (liste des expressions refusées, chacune écrite en toutes lettres : singulier, pluriel, avec et sans accent), `casse` (vrai si la casse compte), `mot_entier` (vrai partout, section I). Champ ajouté par hypothèse : `permises` (liste d'expressions permises qui contiennent une expression refusée ; sert à « collège scientifique », dont le pluriel est permis par la section I sans être écrit dans le fichier). Les règles VIVREENFORET et « Ğ1 (June) » ne sont pas dans ce fichier : l'ADR les écrit dans le script.
+- **H2 — format d'`exceptions.json`.** Une liste d'objets `{"fichier", "expression", "occurrences"}`.
+- **H3 — dates du registre.** `issued` et `accessed` s'écrivent en `date-parts`, comme dans `livre/sources.json`.
+- **H4 — nom de fichier.** Les essais comparent le nom du fichier sans son chemin (`02-boussole.md`, `sources.json`, `exceptions.json`).
 
-## Lectures à la lettre
+## Flous restants après la section I
 
-Deux cas conformes reposent sur une lecture stricte du texte ; ils sont signalés pour que Pascal les voie.
+Aucun n'est tranché ici ; chacun est remonté dans le rendu.
 
-- `c-transition-avant-tableau` : un paragraphe placé avant un tableau n'est pas un « paragraphe d'annonce » (l'ADR ne nomme que la liste, la citation en retrait, le bloc de code et l'image) ; il peut donc porter « transition ».
-- `c-gfg-jeton-sous-une-forme-non-listee` : « GFG serait un jeton comme un autre » passe le script (section C, « ce que le script ne voit pas ») ; c'est le relecteur qui la refuse.
+- **Les « @clé » d'un marqueur mal formé.** La section I dit `marqueur-absent` ; elle ne dit pas si `[@nemeton-essai]`, qui n'est alors plus dans un marqueur, est en outre `citation-hors-marqueur`. Les cas concernés exigent `marqueur-absent` et tolèrent `citation-hors-marqueur`.
+- **L'exception déclarée pour « Ğ1 ».** La faute de terme reste dite ; la section I ne dit pas si l'exception elle-même est `exception-inexacte`. Le cas `f-exception-pour-la-regle-june` la tolère.
+- **« Le bloc fautif ».** La section I nomme sa première ligne, sans dire ce qu'est le bloc pour une ligne de tableau ou un élément de liste qui n'est pas le premier, pour un terme au milieu d'un bloc de code, pour une ligne en retrait dans une liste, pour deux formes collées, pour une liste aérée, ni pour un fichier rangé dans un sous-dossier. Dans ces cas l'attendu juge la règle et le fichier, pas la ligne.
 
-## Cas dont le nom de règle n'est pas jugé, ou jugé avec tolérance
+Cas avec tolérance : `f-citation-sans-crochets`, `f-etat-sans-italique`, `f-exception-pour-la-regle-june`, `f-marqueur-demi-cadratin`, `f-marqueur-pas-en-fin`, `f-marqueur-point-apres-le-crochet`, `f-marqueur-sans-espace-avant-le-crochet`, `f-marqueur-soulignes`, `f-marqueur-tiret-court`, `f-marqueur-transition-suivie-d-un-crochet`, `f-sources-separees-par-une-virgule`, `f-tableau-cellule-avec-tiret`.
 
-- Nom non jugé (`regles_jugees: false`) : `f-citation-en-retrait-avec-marqueur`, `f-citation-sans-crochets`, `f-etat-sans-italique`, `f-liste-ligne-vide-entre-elements`, `f-sources-separees-par-une-virgule`, `f-tableau-barre-nue`, `f-tableau-cellule-avec-tiret`, `f-tableau-cellule-vide`, `f-titre-cinq-croisillons`, `f-titre-colle-au-paragraphe`, `f-titre-sans-espace`.
-- Règle tolérée en plus (`tolerees`) : `f-cle-hors-convention-pascal-date-a-l-envers`, `f-cle-hors-convention-pascal-sans-date`, `f-element-de-liste-de-plusieurs-paragraphes`, `f-exception-nombre-depasse`, `f-exception-nombre-insuffisant`, `f-lien-par-reference`, `f-liste-melee`.
+Cas dont la ligne n'est pas jugée : `f-cascade-bloc-de-code-non-referme`, `f-element-de-liste-sur-deux-lignes`, `f-etats-meles-dans-un-element`, `f-fichier-md-dans-un-sous-dossier`, `f-g1-sans-june-dans-un-element-de-liste`, `f-g1-sans-june-dans-une-cellule`, `f-ligne-de-paragraphe-trois-accents-graves`, `f-liste-element-etat-inconnu`, `f-liste-imbriquee`, `f-liste-ligne-vide-entre-elements`, `f-renvoi-au-livre-dans-une-cellule`, `f-tableau-barre-echappee`, `f-tableau-barre-nue`, `f-tableau-cellule-avec-tiret`, `f-tableau-cellule-vide`, `f-tableau-cle-absente`, `f-tableau-etat-inconnu`, `f-tableau-ligne-avec-une-cellule-de-moins`, `f-tableau-source-absente`, `f-terme-dans-un-bloc-de-code`, `f-terme-dans-une-cellule`, `f-terme-dans-une-liste`, `f-titre-colle-au-paragraphe`, `f-transition-dans-un-tableau`, `f-transition-dans-une-liste`.
 
-Chacun correspond à un flou de l'ADR, décrit dans son `pourquoi` et remonté dans le rendu de la mission 002.
+## Lectures confirmées par l'orchestrateur
+
+- `c-transition-avant-tableau` : un paragraphe placé avant un tableau n'annonce rien et peut porter « transition ».
+- `c-gfg-jeton-sous-une-forme-non-listee` : « GFG serait un jeton comme un autre » passe le script (décision de Pascal) ; le relecteur garantit le sens.
 
 ## Table de couverture : phrase normative → cas
 
@@ -96,8 +93,8 @@ Chacun correspond à un flou de l'ADR, décrit dans son `pourquoi` et remonté d
 |---|---|
 | **Points 1 à 8** | |
 | Point 1 : cinq états — existe, spécifié, projeté, ouvert, abandonné | `c-nominal`, `f-etat-inconnu`, `f-etat-sans-accent` |
-| Point 2 : en fin de paragraphe, un tiret, l'état en italique, puis les citations | `c-nominal`, `f-marqueur-absent`, `f-marqueur-absent-sur-plusieurs-lignes`, `f-marqueur-pas-en-fin`, `f-etat-sans-italique`, `f-source-absente` |
-| Point 3 : dernière colonne « État et sources », sans barre verticale dans la cellule | `c-tableau`, `f-tableau-sans-colonne`, `f-tableau-colonne-pas-en-dernier`, `f-tableau-barre-echappee`, `f-tableau-barre-nue` |
+| Point 2 : en fin de paragraphe, un tiret, l'état en italique, puis les citations | `c-nominal`, `f-marqueur-absent`, `f-marqueur-absent-sur-plusieurs-lignes`, `f-marqueur-pas-en-fin`, `f-etat-sans-italique`, `f-source-absente`, `f-marqueur-tiret-court`, `f-marqueur-demi-cadratin`, `f-marqueur-soulignes`, `f-marqueur-point-apres-le-crochet`, `f-marqueur-sans-espace-avant-le-crochet`, `f-marqueur-transition-suivie-d-un-crochet` |
+| Point 3 : dernière colonne « État et sources », sans barre verticale dans la cellule | `c-tableau`, `f-tableau-sans-colonne`, `f-tableau-colonne-pas-en-dernier`, `f-tableau-barre-echappee`, `f-tableau-barre-nue`, `f-tableau-ligne-avec-une-cellule-de-moins` |
 | Point 4 (modifié) : le grain est le paragraphe, la ligne de tableau et l'élément de liste ; un paragraphe qui mêle deux états est coupé en deux | `c-nominal`, `c-liste-marquee`, `f-etats-meles-dans-un-paragraphe`, `f-etats-meles-dans-un-element`, `f-liste-element-etat-inconnu` |
 | Point 5 : registre `sources.json`, CSL JSON, une entrée par source, convention de clés | `c-registre-cles-conformes`, `f-tableau-cle-absente`, `f-cle-absente` |
 | Point 6 : aucune exemption de section ; la section 0 est sourcée comme les autres | `f-section-0-sans-marqueur` |
@@ -120,25 +117,25 @@ Chacun correspond à un flou de l'ADR, décrit dans son `pourquoi` et remonté d
 | Liste : elle suit un paragraphe d'annonce | `c-liste-heritee` |
 | Liste : tous les éléments portent un marqueur, ou aucun (la liste hérite alors du paragraphe d'annonce) | `c-liste-heritee`, `c-liste-marquee` |
 | Liste : le mélange est une faute | `f-liste-melee` |
-| Tableau : lignes qui commencent et finissent par une barre verticale ; la deuxième est la ligne de séparation | `c-tableau`, `f-tableau-sans-ligne-de-separation`, `f-tableau-ligne-sans-barre-finale` |
+| Tableau : lignes qui commencent et finissent par une barre verticale ; la deuxième est la ligne de séparation | `c-tableau`, `f-tableau-sans-ligne-de-separation`, `f-tableau-ligne-sans-barre-finale`, `c-tableau-separation-avec-deux-points` |
 | Tableau : dans la dernière colonne, l'état en italique puis les citations, sans tiret | `c-tableau`, `f-tableau-etat-inconnu`, `f-tableau-source-absente`, `f-tableau-cellule-vide`, `f-tableau-cellule-avec-tiret` |
-| Citation en retrait : chaque ligne commence par `> ` | `c-citation-en-retrait` |
+| Citation en retrait : chaque ligne commence par `> ` | `c-citation-en-retrait`, `c-citation-en-retrait-avec-ligne-vide` |
 | Citation en retrait : hérite du paragraphe d'annonce ; aucun marqueur à l'intérieur | `c-citation-en-retrait`, `f-citation-en-retrait-avec-marqueur` |
-| Bloc de code clos : entre deux lignes de trois accents graves | `c-bloc-de-code`, `f-bloc-de-code-non-referme` |
+| Bloc de code clos : entre deux lignes de trois accents graves | `c-bloc-de-code`, `f-bloc-de-code-non-referme`, `c-bloc-de-code-mermaid` |
 | Bloc de code clos : hérite du paragraphe d'annonce | `c-bloc-de-code` |
 | Image : seule sur sa ligne, `![légende](chemin)` | `c-image` |
 | Image : hérite du paragraphe d'annonce ; le fichier doit exister | `c-image`, `f-image-absente` |
 | Dans une ligne, cinq formes seulement : italique, gras, code en ligne, lien sans titre, citation dans le marqueur | `c-formes-en-ligne`, `f-lien-avec-titre` |
-| Faute : `$` suivi d'un caractère autre qu'une espace | `c-motifs-voisins-permis`, `f-formule-en-ligne`, `f-formule-en-bloc` |
-| Faute : `<` suivi d'une lettre, de `/` ou de `!` | `c-motifs-voisins-permis`, `f-balise-html`, `f-commentaire-cache`, `f-lien-automatique` |
+| Faute : `$` suivi d'un caractère autre qu'une espace | `c-motifs-voisins-permis`, `f-formule-en-ligne`, `f-formule-en-bloc`, `c-motifs-refuses-dans-le-code-en-ligne`, `c-motifs-refuses-dans-un-bloc-de-code` |
+| Faute : `<` suivi d'une lettre, de `/` ou de `!` | `c-motifs-voisins-permis`, `f-balise-html`, `f-commentaire-cache`, `f-lien-automatique`, `c-motifs-refuses-dans-le-code-en-ligne`, `c-motifs-refuses-dans-un-bloc-de-code` |
 | Faute : `[^` (appel de note) | `f-appel-de-note` |
 | Faute : `![` ailleurs qu'en début de ligne | `f-image-dans-une-ligne` |
 | Faute : une adresse `http` hors d'un lien | `f-lien-automatique`, `f-adresse-nue` |
-| Une ligne de paragraphe autre que la première ne commence ni par `#`, ni par `>`, ni par une barre verticale, ni par `- `, ni par un nombre suivi d'un point, ni par trois accents graves | `c-motifs-voisins-permis`, `f-ligne-de-paragraphe-croisillon`, `f-ligne-de-paragraphe-chevron`, `f-ligne-de-paragraphe-barre-verticale`, `f-ligne-de-paragraphe-tiret`, `f-ligne-de-paragraphe-nombre-suivi-d-un-point`, `f-ligne-de-paragraphe-trois-accents-graves` |
+| Une ligne de paragraphe autre que la première ne commence ni par `#`, ni par `>`, ni par une barre verticale, ni par `- `, ni par un nombre suivi d'un point, ni par trois accents graves | `c-motifs-voisins-permis`, `f-ligne-de-paragraphe-croisillon`, `f-ligne-de-paragraphe-chevron`, `f-ligne-de-paragraphe-barre-verticale`, `f-ligne-de-paragraphe-tiret`, `f-ligne-de-paragraphe-nombre-suivi-d-un-point`, `f-ligne-de-paragraphe-trois-accents-graves`, `c-nombre-decimal-en-debut-de-ligne` |
 | Le paragraphe d'annonce précède immédiatement, à une ligne vide près, une liste, une citation en retrait, un bloc de code ou une image ; s'il manque : `annonce-absente` | `c-liste-heritee`, `c-citation-en-retrait`, `c-bloc-de-code`, `c-image`, `f-annonce-absente-liste`, `f-annonce-absente-citation-en-retrait`, `f-annonce-absente-bloc-de-code`, `f-annonce-absente-image`, `f-annonce-absente-apres-une-liste` |
 | `— *transition*` ne se pose que sur un paragraphe qui n'annonce rien ; ni dans une liste, ni dans un tableau | `c-transition-avant-tableau`, `f-transition-sur-un-paragraphe-d-annonce`, `f-transition-dans-une-liste`, `f-transition-dans-un-tableau` |
 | Le plafond de deux se compte par fichier (provisoire) | `c-deux-transitions-par-fichier`, `f-trois-transitions` |
-| Le résumé n'emploie que le titre et le paragraphe, sans marqueur ; les règles de termes et de liens s'y appliquent | `c-resume`, `f-resume-avec-une-liste`, `f-resume-terme-interdit`, `f-resume-lien-casse`, `f-resume-g1-sans-june` |
+| Le résumé n'emploie que le titre et le paragraphe, sans marqueur ; les règles de termes et de liens s'y appliquent | `c-resume`, `f-resume-avec-une-liste`, `f-resume-terme-interdit`, `f-resume-lien-casse`, `f-resume-g1-sans-june`, `f-resume-avec-marqueur`, `f-resume-avec-citation` |
 | Sont des fautes : les notes de bas de page | `f-appel-de-note` |
 | Sont des fautes : les listes de définitions | `f-liste-de-definitions` |
 | Sont des fautes : les formules en notation mathématique (`$$`) | `f-formule-en-bloc` |
@@ -152,11 +149,11 @@ Chacun correspond à un flou de l'ADR, décrit dans son `pourquoi` et remonté d
 | Sont des fautes : une liste ou un tableau collé au paragraphe sans ligne vide | `f-liste-collee-au-paragraphe`, `f-tableau-colle-au-paragraphe` |
 | **B. La section** | |
 | Une section est un fichier `.md` placé directement dans le dossier ; tout fichier `.md` est une section | `c-nominal`, `c-g1-june-dans-chaque-section`, `f-tout-fichier-md-est-une-section`, `f-g1-june-dans-une-autre-section` |
-| Il n'y a pas de sous-dossier de texte | Non jugée. FLOU : l'ADR ne dit pas ce que rend le script devant un `.md` rangé dans un sous-dossier (ignoré, faute, ou vérification impossible). |
+| Il n'y a pas de sous-dossier de texte | `f-fichier-md-dans-un-sous-dossier` |
 | Le résumé, sans marqueur, est `01-resume.md` | `c-resume` |
 | Les fichiers sont en UTF-8 | `x-fichier-md-pas-en-utf-8` |
 | **C. Les termes** | |
-| Le texte est normalisé : NFC ; espaces multiples, espaces insécables et retours à la ligne comptés pour une espace | `c-g1-june-sur-deux-lignes`, `c-g1-june-en-forme-decomposee`, `f-terme-en-forme-decomposee`, `f-terme-avec-espace-insecable`, `f-terme-avec-espaces-multiples`, `f-terme-sur-deux-lignes`, `f-terme-sur-deux-lignes-de-citation-en-retrait` |
+| Le texte est normalisé : NFC ; espaces multiples, espaces insécables et retours à la ligne comptés pour une espace | `c-g1-june-sur-deux-lignes`, `c-g1-june-en-forme-decomposee`, `f-terme-en-forme-decomposee`, `f-terme-avec-espace-insecable`, `f-terme-avec-espaces-multiples`, `f-terme-sur-deux-lignes`, `f-terme-sur-deux-lignes-de-citation-en-retrait`, `c-etat-en-forme-decomposee`, `f-terme-avec-espace-fine-insecable` |
 | On cherche partout : titres, résumé, légendes d'images et blocs de code compris | `f-resume-terme-interdit`, `f-terme-dans-un-titre`, `f-terme-dans-une-legende`, `f-terme-dans-un-bloc-de-code`, `f-terme-dans-une-cellule`, `f-terme-dans-une-liste`, `f-terme-dans-une-citation-en-retrait`, `f-cascade-bloc-de-code-non-referme` |
 | On ne cherche pas dans les clés de citation | `c-terme-dans-cle-de-citation` |
 | On ne cherche pas dans les adresses des liens | `c-terme-dans-adresse-de-lien` |
@@ -166,25 +163,25 @@ Chacun correspond à un flou de l'ADR, décrit dans son `pourquoi` et remonté d
 | La liste vit dans `termes.json` ; chaque entrée dit le terme correct, les expressions refusées, la casse, le mot entier | `f-terme-01-trm`, `f-terme-02-g1-sans-breve`, `f-terme-03-g1-avec-caron`, `f-terme-04-college`, `f-terme-05-colleges`, `f-terme-06-college-sans-accent`, `f-terme-07-colleges-sans-accent`, `f-terme-08-colleges-en-capitales`, `f-terme-09-jeton-gfg`, `f-terme-10-jetons-gfg`, `f-terme-11-token-gfg`, `f-terme-12-tokens-gfg`, `f-terme-13-jeton-de-gouvernance`, `f-terme-14-jetons-de-gouvernance`, `f-terme-15-jeton-de-gouvernance-autre-casse`, `f-terme-16-jeton-de-services`, `f-terme-17-jetons-de-services`, `f-terme-18-monnaie-libre`, `f-terme-19-monnaies-libres`, `f-terme-20-monnaie-libre-autre-casse`, `f-terme-21-livre-blanc`, `f-terme-22-livres-blancs`, `f-terme-23-livre-blanc-en-capitales` |
 | Table : « TRM », mot entier, casse exacte | `c-termes-corrects`, `c-casse-exacte-et-mot-entier`, `f-terme-01-trm` |
 | Table : « G1 », « Ǧ1 », mot entier, casse exacte | `c-termes-corrects`, `c-casse-exacte-et-mot-entier`, `f-terme-02-g1-sans-breve`, `f-terme-03-g1-avec-caron` |
-| Table : « collège », « collèges », avec ou sans accent, sans la casse ; « collège scientifique » est permis | `c-termes-corrects`, `c-college-scientifique`, `f-terme-04-college`, `f-terme-05-colleges`, `f-terme-06-college-sans-accent`, `f-terme-07-colleges-sans-accent`, `f-terme-08-colleges-en-capitales` |
+| Table : « collège », « collèges », avec ou sans accent, sans la casse ; « collège scientifique » est permis | `c-termes-corrects`, `c-college-scientifique`, `f-terme-04-college`, `f-terme-05-colleges`, `f-terme-06-college-sans-accent`, `f-terme-07-colleges-sans-accent`, `f-terme-08-colleges-en-capitales`, `c-colleges-scientifiques-au-pluriel` |
 | Table : « jeton GFG », « token GFG », « jeton de gouvernance », singulier et pluriel, sans la casse | `c-termes-corrects`, `f-terme-09-jeton-gfg`, `f-terme-10-jetons-gfg`, `f-terme-11-token-gfg`, `f-terme-12-tokens-gfg`, `f-terme-13-jeton-de-gouvernance`, `f-terme-14-jetons-de-gouvernance`, `f-terme-15-jeton-de-gouvernance-autre-casse` |
 | Table : « jeton de services », « jetons de services », sans la casse | `c-termes-corrects`, `f-terme-16-jeton-de-services`, `f-terme-17-jetons-de-services` |
-| Table : « monnaie libre », « monnaies libres », sans la casse | `f-terme-18-monnaie-libre`, `f-terme-19-monnaies-libres`, `f-terme-20-monnaie-libre-autre-casse` |
-| Table : « livre blanc », « livres blancs », sans la casse | `f-terme-21-livre-blanc`, `f-terme-22-livres-blancs`, `f-terme-23-livre-blanc-en-capitales` |
-| VIVREENFORET : deux graphies acceptées, `VIVREENFORET` et « vivre en forêt » en français courant ; toute autre est refusée | `c-termes-corrects`, `c-vivre-en-foret-graphies-acceptees`, `f-vivreenforet-capitales-avec-accent`, `f-vivreenforet-un-mot-avec-accent`, `f-vivreenforet-capitales-en-trois-mots`, `f-vivreenforet-un-mot-en-minuscules`, `f-vivreenforet-majuscules-initiales`, `f-vivreenforet-traits-d-union`, `f-vivreenforet-minuscules-sans-accent`, `f-vivreenforet-casse-melee` |
-| Ğ1 (June) : dans chaque section, la première occurrence dans le texte est suivie de « (June) » ; les suivantes s'écrivent « Ğ1 » | `c-termes-corrects`, `c-g1-june-premiere-occurrence`, `c-g1-june-dans-chaque-section`, `c-g1-june-sur-deux-lignes`, `f-resume-g1-sans-june`, `f-g1-sans-june`, `f-g1-june-a-la-seconde-occurrence`, `f-g1-june-dans-une-autre-section` |
-| Ğ1 (June) : un titre s'écrit « Ğ1 » et ne compte pas comme première occurrence | `c-g1-titre-ne-compte-pas`, `f-g1-titre-puis-texte-sans-june` |
-| Ğ1 (June) : ne comptent pas les occurrences des citations en retrait ni celles des endroits où l'on ne cherche pas | `c-g1-citation-en-retrait-ne-compte-pas`, `c-g1-code-en-ligne-ne-compte-pas`, `f-g1-citation-en-retrait-puis-texte-sans-june` |
+| Table : « monnaie libre », « monnaies libres », sans la casse | `f-terme-18-monnaie-libre`, `f-terme-19-monnaies-libres`, `f-terme-20-monnaie-libre-autre-casse`, `c-mot-entier-par-mot-entier` |
+| Table : « livre blanc », « livres blancs », sans la casse | `f-terme-21-livre-blanc`, `f-terme-22-livres-blancs`, `f-terme-23-livre-blanc-en-capitales`, `c-mot-entier-par-mot-entier` |
+| VIVREENFORET : deux graphies acceptées, `VIVREENFORET` et « vivre en forêt » en français courant ; toute autre est refusée | `c-termes-corrects`, `c-vivre-en-foret-graphies-acceptees`, `f-vivreenforet-capitales-avec-accent`, `f-vivreenforet-un-mot-avec-accent`, `f-vivreenforet-capitales-en-trois-mots`, `f-vivreenforet-un-mot-en-minuscules`, `f-vivreenforet-majuscules-initiales`, `f-vivreenforet-traits-d-union`, `f-vivreenforet-minuscules-sans-accent`, `f-vivreenforet-casse-melee`, `c-exception-pour-vivreenforet` |
+| Ğ1 (June) : dans chaque section, la première occurrence dans le texte est suivie de « (June) » ; les suivantes s'écrivent « Ğ1 » | `c-termes-corrects`, `c-g1-june-premiere-occurrence`, `c-g1-june-dans-chaque-section`, `c-g1-june-sur-deux-lignes`, `f-resume-g1-sans-june`, `f-g1-sans-june`, `f-g1-june-a-la-seconde-occurrence`, `f-g1-june-dans-une-autre-section`, `f-g1-sans-june-dans-un-element-de-liste`, `f-g1-sans-june-dans-une-cellule`, `f-g1-sans-june-dans-une-legende`, `f-exception-pour-la-regle-june` |
+| Ğ1 (June) : un titre s'écrit « Ğ1 » et ne compte pas comme première occurrence | `c-g1-titre-ne-compte-pas`, `f-g1-titre-puis-texte-sans-june`, `c-g1-june-dans-un-titre` |
+| Ğ1 (June) : ne comptent pas les occurrences des citations en retrait ni celles des endroits où l'on ne cherche pas | `c-g1-citation-en-retrait-ne-compte-pas`, `c-g1-code-en-ligne-ne-compte-pas`, `f-g1-citation-en-retrait-puis-texte-sans-june`, `c-g1-bloc-de-code-ne-compte-pas` |
 | Ğ1 (June) : répéter « (June) » plus loin n'est pas une faute | `c-g1-june-repete` |
 | Le script ne voit pas qu'une phrase présente GFG comme un jeton sous une autre forme que les expressions listées | `c-gfg-jeton-sous-une-forme-non-listee` |
 | Une phrase juste qui contient une expression refusée passe par la liste d'exceptions | `c-exception-declaree`, `c-exception-phrases-justes` |
 | **D. Les exceptions** | |
-| Une exception nomme un fichier (chemin relatif au dossier vérifié), une expression et un nombre d'occurrences | `c-exception-declaree`, `c-exception-phrases-justes`, `f-exception-pour-un-autre-fichier` |
-| Un nombre qui n'est pas le nombre trouvé est une faute | `f-exception-nombre-depasse`, `f-exception-nombre-insuffisant` |
+| Une exception nomme un fichier (chemin relatif au dossier vérifié), une expression et un nombre d'occurrences | `c-exception-declaree`, `c-exception-phrases-justes`, `f-exception-pour-un-autre-fichier`, `c-exception-pour-vivreenforet`, `c-exception-occurrence-permise-non-comptee` |
+| Un nombre qui n'est pas le nombre trouvé est une faute | `f-exception-nombre-depasse`, `f-exception-nombre-insuffisant`, `f-exception-occurrence-permise-comptee-a-tort` |
 | Un fichier absent est une faute | `f-exception-fichier-absent` |
 | Une expression trouvée aucune fois est une faute | `f-exception-expression-introuvable` |
 | **E. Le registre et les citations** | |
-| Formes de clé : `livre` ; `nemeton-…`, `texte-…` ; `pascal-AAAA-MM-JJ-…`, `claude-AAAA-MM-JJ-…` ; minuscules sans accent | `c-nominal`, `c-registre-cles-conformes`, `f-cle-hors-convention-citee`, `f-cle-hors-convention-majuscule`, `f-cle-hors-convention-accent`, `f-cle-hors-convention-prefixe-inconnu`, `f-cle-hors-convention-soulignement`, `f-cle-hors-convention-livre-avec-suffixe`, `f-cle-hors-convention-pascal-sans-date`, `f-cle-hors-convention-pascal-date-a-l-envers` |
+| Formes de clé : `livre` ; `nemeton-…`, `texte-…` ; `pascal-AAAA-MM-JJ-…`, `claude-AAAA-MM-JJ-…` ; minuscules sans accent | `c-nominal`, `c-registre-cles-conformes`, `f-cle-hors-convention-citee`, `f-cle-hors-convention-majuscule`, `f-cle-hors-convention-accent`, `f-cle-hors-convention-prefixe-inconnu`, `f-cle-hors-convention-soulignement`, `f-cle-hors-convention-livre-avec-suffixe`, `f-cle-hors-convention-pascal-sans-date`, `f-cle-hors-convention-pascal-date-a-l-envers`, `f-cle-hors-convention-pascal-date-impossible` |
 | Une clé présente deux fois est une faute | `f-cle-en-double` |
 | Champs exigés pour toute entrée : `id`, `type`, `title` | `c-registre-cles-conformes`, `f-registre-sans-title`, `f-registre-sans-type`, `f-registre-sans-id` |
 | Champs exigés pour `livre` : `ISBN` | `f-registre-livre-sans-isbn` |
@@ -197,18 +194,18 @@ Chacun correspond à un flou de l'ADR, décrit dans son `pourquoi` et remonté d
 | **F. Les liens et les fichiers nommés** | |
 | On ne renvoie jamais à un fichier par son seul chemin | `c-chemin-entre-accents-graves` — Non jugée par le script : contrôle du relecteur (section F). Le cas cité montre seulement que le script laisse passer un chemin nommé. |
 | Un lien s'écrit `[texte](chemin)` ; les liens par référence sont une faute | `c-lien-interne`, `f-lien-avec-titre`, `f-lien-par-reference` |
-| Sans schéma, le fichier doit exister dans le dépôt, le chemin étant lu depuis le fichier qui le porte ; de même pour une image | `c-image`, `c-lien-interne`, `c-lien-externe`, `c-lien-lu-depuis-le-fichier-porteur`, `f-image-absente`, `f-lien-casse` |
+| Sans schéma, le fichier doit exister dans le dépôt, le chemin étant lu depuis le fichier qui le porte ; de même pour une image | `c-image`, `c-lien-interne`, `c-lien-externe`, `c-lien-lu-depuis-le-fichier-porteur`, `f-image-absente`, `f-lien-casse`, `c-adresse-de-courriel` |
 | L'ancre n'est pas vérifiée ; un lien réduit à une ancre est une faute | `c-lien-avec-ancre`, `f-lien-reduit-a-une-ancre`, `f-lien-casse-avec-ancre` |
 | Un chemin entre accents graves est un nom, pas une preuve ; le relecteur le contrôle | `c-chemin-entre-accents-graves` |
 | **G. Ce que le script dit et rend** | |
 | Aucune faute : code 0, dernière ligne « forme vérifiée, fond non vérifié » | `c-nominal`, `c-lien-externe` |
 | Au moins une faute : code 1, dernière ligne « forme non conforme : N fautes », jamais les mots « forme vérifiée » | `f-fautes-dans-plusieurs-fichiers` |
-| Vérification impossible : code 2, dernière ligne « vérification impossible : » suivie de la cause ; aucune règle n'est jugée | `x-dossier-introuvable`, `x-dossier-qui-est-un-fichier`, `x-aucun-fichier-md`, `x-sources-absent`, `x-sources-illisible`, `x-sources-pas-en-utf-8`, `x-termes-absent`, `x-termes-illisible`, `x-exceptions-illisible`, `x-fichier-md-pas-en-utf-8`, `x-appel-option-inconnue`, `x-appel-option-sans-valeur`, `x-appel-deux-dossiers` |
+| Vérification impossible : code 2, dernière ligne « vérification impossible : » suivie de la cause ; aucune règle n'est jugée | `x-dossier-introuvable`, `x-dossier-qui-est-un-fichier`, `x-aucun-fichier-md`, `x-sources-absent`, `x-sources-illisible`, `x-sources-pas-en-utf-8`, `x-termes-absent`, `x-termes-illisible`, `x-exceptions-illisible`, `x-fichier-md-pas-en-utf-8`, `x-appel-option-inconnue`, `x-appel-option-sans-valeur`, `x-appel-deux-dossiers`, `x-sources-pas-une-liste`, `x-sources-liste-de-textes`, `x-exceptions-absent` |
 | Cause : dossier introuvable | `x-dossier-introuvable`, `x-dossier-qui-est-un-fichier` |
 | Cause : aucun fichier `.md` | `x-aucun-fichier-md` |
-| Cause : `sources.json` absent ou illisible | `x-sources-absent`, `x-sources-illisible`, `x-sources-pas-en-utf-8` |
+| Cause : `sources.json` absent ou illisible | `x-sources-absent`, `x-sources-illisible`, `x-sources-pas-en-utf-8`, `x-sources-pas-une-liste`, `x-sources-liste-de-textes` |
 | Cause : `termes.json` absent ou illisible | `x-termes-absent`, `x-termes-illisible` |
-| Cause : `exceptions.json` illisible | `x-exceptions-illisible` |
+| Cause : `exceptions.json` illisible | `x-exceptions-illisible`, `x-exceptions-absent` |
 | Cause : fichier qui n'est pas en UTF-8 | `x-sources-pas-en-utf-8`, `x-fichier-md-pas-en-utf-8` |
 | Cause : erreur d'appel | `x-dossier-qui-est-un-fichier`, `x-appel-option-inconnue`, `x-appel-option-sans-valeur`, `x-appel-deux-dossiers` |
 | Cause : toute panne du script lui-même ; un script qui plante ne rend jamais 1 | Non jugée : une panne du script ne se provoque pas du dehors sans lire son code, ce que le testeur ne fait pas. |
@@ -221,13 +218,31 @@ Chacun correspond à un flou de l'ADR, décrit dans son `pourquoi` et remonté d
 | Un bloc `forme-non-prevue` n'est jugé pour aucune autre règle que les termes et les liens | `f-cascade-forme-non-prevue` |
 | Un bloc de code non refermé arrête le jugement des formes pour la fin du fichier | `f-bloc-de-code-non-referme`, `f-cascade-bloc-de-code-non-referme` |
 | Hors ces deux cas, toutes les fautes d'un bloc sont dites | `f-cascade-toutes-les-fautes-d-un-bloc` |
+| **I. Précisions techniques** | |
+| Marqueur : la forme est exacte ; tiret court, soulignés, état sans italique, point après le crochet, virgule ou sources sans crochets, `— *transition*` suivi d'un crochet sont `marqueur-absent` | `f-marqueur-pas-en-fin`, `f-etat-sans-italique`, `f-sources-separees-par-une-virgule`, `f-citation-sans-crochets`, `f-marqueur-tiret-court`, `f-marqueur-demi-cadratin`, `f-marqueur-soulignes`, `f-marqueur-point-apres-le-crochet`, `f-marqueur-sans-espace-avant-le-crochet`, `f-marqueur-transition-suivie-d-un-crochet` |
+| Cellule vide ou qui commence par un tiret : `marqueur-absent` ; ligne qui n'a pas le nombre de cellules de l'en-tête, ou barre échappée dans la dernière cellule : `tableau-barre-verticale` | `f-tableau-barre-echappee`, `f-tableau-barre-nue`, `f-tableau-cellule-vide`, `f-tableau-cellule-avec-tiret`, `f-tableau-ligne-avec-une-cellule-de-moins` |
+| Une liste dont certains éléments seulement portent un marqueur est `liste-melee`, et rien d'autre | `f-liste-melee` |
+| La normalisation NFC porte sur tout le fichier ; un état en forme décomposée est reconnu | `c-etat-en-forme-decomposee` |
+| Sont `forme-non-prevue` : `#` sans être un titre ; deux formes sans ligne vide ; liste aérée ; ligne qui commence par une espace ; puce `* ` ou `+ `, numérotation `1) ` ; liste qui mêle `- ` et numéros ; `>` suivi d'autre chose qu'une espace ; marqueur dans une citation en retrait ou dans le résumé ; `.md` dans un sous-dossier | `f-titre-sans-espace`, `f-titre-cinq-croisillons`, `f-titre-colle-au-paragraphe`, `f-ligne-de-paragraphe-croisillon`, `f-ligne-de-paragraphe-chevron`, `f-ligne-de-paragraphe-barre-verticale`, `f-ligne-de-paragraphe-tiret`, `f-ligne-de-paragraphe-nombre-suivi-d-un-point`, `f-ligne-de-paragraphe-trois-accents-graves`, `f-liste-collee-au-paragraphe`, `f-element-de-liste-sur-deux-lignes`, `f-element-de-liste-de-plusieurs-paragraphes`, `f-liste-ligne-vide-entre-elements`, `f-citation-en-retrait-avec-marqueur`, `f-code-par-retrait`, `f-puce-asterisque`, `f-puce-plus`, `f-numerotation-avec-parenthese`, `f-liste-melant-tirets-et-numeros`, `f-chevron-sans-espace`, `f-ligne-commencant-par-une-espace`, `f-resume-avec-marqueur`, `f-fichier-md-dans-un-sous-dossier` |
+| Un élément numéroté commence par un nombre, un point et une espace : « 1.5 hectare » n'en est pas un | `c-nombre-decimal-en-debut-de-ligne` |
+| Bloc de code ouvert par trois accents graves suivis ou non d'un mot ; ligne de séparation avec deux-points ; ligne `>` vide permise | `c-bloc-de-code-mermaid`, `c-tableau-separation-avec-deux-points`, `c-citation-en-retrait-avec-ligne-vide` |
+| Dans un bloc de code et dans le code en ligne, les motifs refusés ne sont pas cherchés et les liens ne sont pas vérifiés ; les termes sont cherchés dans les blocs de code, pas dans le code en ligne | `c-terme-dans-code-en-ligne`, `f-terme-dans-un-bloc-de-code`, `c-motifs-refuses-dans-le-code-en-ligne`, `c-motifs-refuses-dans-un-bloc-de-code` |
+| Mot entier par mot entier ; « collèges scientifiques » permis ; l'espace fine insécable compte pour une espace | `c-college-scientifique`, `c-mot-entier-par-mot-entier`, `c-colleges-scientifiques-au-pluriel`, `f-terme-avec-espace-fine-insecable` |
+| « Ğ1 (June) » : la première occurrence est celle d'un paragraphe, d'un élément de liste, d'une cellule ou d'une légende ; un titre « Ğ1 (June) » n'est pas une faute | `c-g1-june-dans-un-titre`, `c-g1-bloc-de-code-ne-compte-pas`, `c-g1-june-premiere-occurrence-dans-une-cellule`, `f-g1-sans-june-dans-un-element-de-liste`, `f-g1-sans-june-dans-une-cellule`, `f-g1-sans-june-dans-une-legende` |
+| Exception : pour une expression de la liste ou une graphie refusée de VIVREENFORET, pas pour « (June) » ; une occurrence permise ne compte pas ; nombre inexact : seule `exception-inexacte` est dite | `f-exception-nombre-depasse`, `f-exception-nombre-insuffisant`, `c-exception-pour-vivreenforet`, `c-exception-occurrence-permise-non-comptee`, `f-exception-occurrence-permise-comptee-a-tort`, `f-exception-pour-la-regle-june` |
+| Les fautes du registre nomment `sources.json` ; une clé hors convention n'est pas jugée pour `registre-incomplet` ; une clé citée absente est `cle-absente`, quelle que soit sa forme | `f-cle-hors-convention-citee`, `f-cle-hors-convention-pascal-sans-date`, `f-cle-hors-convention-pascal-date-a-l-envers`, `f-cle-hors-convention-pascal-date-impossible`, `f-cle-en-double`, `f-registre-sans-title`, `f-cle-citee-absente-et-mal-formee` |
+| Un `@` est une citation après un début de ligne, une espace, un crochet, une parenthèse ou un point-virgule, suivi d'une lettre ou d'un chiffre ; pas une adresse de courriel ; dans un titre ou le résumé : `citation-hors-marqueur` | `f-citation-dans-le-texte`, `f-citation-dans-un-titre`, `f-resume-avec-citation`, `c-adresse-de-courriel`, `f-citation-apres-une-parenthese` |
+| Un `sources.json` qui n'est pas une liste d'objets est illisible : code 2 | `x-sources-pas-une-liste`, `x-sources-liste-de-textes` |
+| Tout s'écrit sur la sortie standard ; « 1 faute », « N fautes » ; N est le nombre de lignes de faute | `c-nominal`, `f-marqueur-absent`, `f-fautes-dans-plusieurs-fichiers` — Jugée par tous les cas : les essais ne lisent que la sortie standard, et tout cas fautif juge l'accord et le nombre N. |
+| La ligne nommée est la première du bloc fautif ; celle de la troisième transition ; registre et exceptions nomment leur fichier, sans numéro de ligne | `f-fichier-sans-titre`, `f-titre-souligne`, `f-marqueur-absent-sur-plusieurs-lignes`, `f-ligne-de-paragraphe-croisillon`, `f-ligne-de-paragraphe-chevron`, `f-ligne-de-paragraphe-barre-verticale`, `f-ligne-de-paragraphe-tiret`, `f-ligne-de-paragraphe-nombre-suivi-d-un-point`, `f-ligne-de-paragraphe-trois-accents-graves`, `f-liste-melee`, `f-annonce-absente-liste`, `f-trois-transitions`, `f-tableau-sans-colonne`, `f-terme-sur-deux-lignes`, `f-exception-nombre-depasse`, `f-exception-fichier-absent` |
+| `--termes` ou `--exceptions` vers un fichier absent : code 2 | `x-termes-absent`, `x-exceptions-absent` |
 
 ## Table de couverture : règle → cas
 
 | Règle (section H) | Cas fautifs qui l'attendent |
 |---|---|
-| `forme-non-prevue` | `f-adresse-nue`, `f-appel-de-note`, `f-balise-html`, `f-bloc-de-code-non-referme`, `f-cascade-bloc-de-code-non-referme`, `f-cascade-forme-non-prevue`, `f-code-par-retrait`, `f-commentaire-cache`, `f-element-de-liste-de-plusieurs-paragraphes`, `f-element-de-liste-sur-deux-lignes`, `f-en-tete-de-metadonnees`, `f-fichier-commence-par-un-titre-de-niveau-2`, `f-fichier-sans-titre`, `f-formule-en-bloc`, `f-formule-en-ligne`, `f-image-dans-une-ligne`, `f-lien-automatique`, `f-lien-avec-titre`, `f-lien-par-reference`, `f-lien-reduit-a-une-ancre`, `f-ligne-de-paragraphe-barre-verticale`, `f-ligne-de-paragraphe-chevron`, `f-ligne-de-paragraphe-croisillon`, `f-ligne-de-paragraphe-nombre-suivi-d-un-point`, `f-ligne-de-paragraphe-tiret`, `f-ligne-de-paragraphe-trois-accents-graves`, `f-ligne-horizontale`, `f-liste-collee-au-paragraphe`, `f-liste-de-definitions`, `f-liste-imbriquee`, `f-resume-avec-une-liste`, `f-tableau-colle-au-paragraphe`, `f-tableau-ligne-sans-barre-finale`, `f-tableau-sans-ligne-de-separation`, `f-titre-souligne` |
-| `marqueur-absent` | `f-annonce-sans-marqueur`, `f-fautes-dans-plusieurs-fichiers`, `f-marqueur-absent`, `f-marqueur-absent-sur-plusieurs-lignes`, `f-marqueur-pas-en-fin`, `f-section-0-sans-marqueur`, `f-tout-fichier-md-est-une-section` |
+| `forme-non-prevue` | `f-adresse-nue`, `f-appel-de-note`, `f-balise-html`, `f-bloc-de-code-non-referme`, `f-cascade-bloc-de-code-non-referme`, `f-cascade-forme-non-prevue`, `f-chevron-sans-espace`, `f-citation-en-retrait-avec-marqueur`, `f-code-par-retrait`, `f-commentaire-cache`, `f-element-de-liste-de-plusieurs-paragraphes`, `f-element-de-liste-sur-deux-lignes`, `f-en-tete-de-metadonnees`, `f-fichier-commence-par-un-titre-de-niveau-2`, `f-fichier-md-dans-un-sous-dossier`, `f-fichier-sans-titre`, `f-formule-en-bloc`, `f-formule-en-ligne`, `f-image-dans-une-ligne`, `f-lien-automatique`, `f-lien-avec-titre`, `f-lien-par-reference`, `f-lien-reduit-a-une-ancre`, `f-ligne-commencant-par-une-espace`, `f-ligne-de-paragraphe-barre-verticale`, `f-ligne-de-paragraphe-chevron`, `f-ligne-de-paragraphe-croisillon`, `f-ligne-de-paragraphe-nombre-suivi-d-un-point`, `f-ligne-de-paragraphe-tiret`, `f-ligne-de-paragraphe-trois-accents-graves`, `f-ligne-horizontale`, `f-liste-collee-au-paragraphe`, `f-liste-de-definitions`, `f-liste-imbriquee`, `f-liste-ligne-vide-entre-elements`, `f-liste-melant-tirets-et-numeros`, `f-numerotation-avec-parenthese`, `f-puce-asterisque`, `f-puce-plus`, `f-resume-avec-marqueur`, `f-resume-avec-une-liste`, `f-tableau-colle-au-paragraphe`, `f-tableau-ligne-sans-barre-finale`, `f-tableau-sans-ligne-de-separation`, `f-titre-cinq-croisillons`, `f-titre-colle-au-paragraphe`, `f-titre-sans-espace`, `f-titre-souligne` |
+| `marqueur-absent` | `f-annonce-sans-marqueur`, `f-citation-sans-crochets`, `f-etat-sans-italique`, `f-fautes-dans-plusieurs-fichiers`, `f-marqueur-absent`, `f-marqueur-absent-sur-plusieurs-lignes`, `f-marqueur-demi-cadratin`, `f-marqueur-pas-en-fin`, `f-marqueur-point-apres-le-crochet`, `f-marqueur-sans-espace-avant-le-crochet`, `f-marqueur-soulignes`, `f-marqueur-tiret-court`, `f-marqueur-transition-suivie-d-un-crochet`, `f-section-0-sans-marqueur`, `f-sources-separees-par-une-virgule`, `f-tableau-cellule-avec-tiret`, `f-tableau-cellule-vide`, `f-tout-fichier-md-est-une-section` |
 | `liste-melee` | `f-liste-melee` |
 | `annonce-absente` | `f-annonce-absente-apres-une-liste`, `f-annonce-absente-bloc-de-code`, `f-annonce-absente-citation-en-retrait`, `f-annonce-absente-image`, `f-annonce-absente-liste` |
 | `etat-inconnu` | `f-cascade-toutes-les-fautes-d-un-bloc`, `f-etat-inconnu`, `f-etat-sans-accent`, `f-fautes-dans-plusieurs-fichiers`, `f-liste-element-etat-inconnu`, `f-tableau-etat-inconnu` |
@@ -236,13 +251,13 @@ Chacun correspond à un flou de l'ADR, décrit dans son `pourquoi` et remonté d
 | `source-absente` | `f-source-absente`, `f-tableau-source-absente` |
 | `etats-meles` | `f-etats-meles-dans-un-element`, `f-etats-meles-dans-un-paragraphe` |
 | `tableau-sans-colonne` | `f-tableau-colonne-pas-en-dernier`, `f-tableau-sans-colonne` |
-| `tableau-barre-verticale` | `f-tableau-barre-echappee` |
-| `cle-absente` | `f-cascade-toutes-les-fautes-d-un-bloc`, `f-cle-absente`, `f-tableau-cle-absente` |
-| `cle-hors-convention` | `f-cle-hors-convention-accent`, `f-cle-hors-convention-citee`, `f-cle-hors-convention-livre-avec-suffixe`, `f-cle-hors-convention-majuscule`, `f-cle-hors-convention-pascal-date-a-l-envers`, `f-cle-hors-convention-pascal-sans-date`, `f-cle-hors-convention-prefixe-inconnu`, `f-cle-hors-convention-soulignement` |
+| `tableau-barre-verticale` | `f-tableau-barre-echappee`, `f-tableau-barre-nue`, `f-tableau-ligne-avec-une-cellule-de-moins` |
+| `cle-absente` | `f-cascade-toutes-les-fautes-d-un-bloc`, `f-cle-absente`, `f-cle-citee-absente-et-mal-formee`, `f-tableau-cle-absente` |
+| `cle-hors-convention` | `f-cle-hors-convention-accent`, `f-cle-hors-convention-citee`, `f-cle-hors-convention-livre-avec-suffixe`, `f-cle-hors-convention-majuscule`, `f-cle-hors-convention-pascal-date-a-l-envers`, `f-cle-hors-convention-pascal-date-impossible`, `f-cle-hors-convention-pascal-sans-date`, `f-cle-hors-convention-prefixe-inconnu`, `f-cle-hors-convention-soulignement` |
 | `cle-en-double` | `f-cle-en-double` |
 | `registre-incomplet` | `f-registre-claude-issued-autre-date`, `f-registre-claude-sans-issued`, `f-registre-livre-sans-isbn`, `f-registre-nemeton-commit-abrege`, `f-registre-nemeton-sans-url`, `f-registre-nemeton-sans-version`, `f-registre-pascal-issued-annee-seule`, `f-registre-pascal-issued-autre-date`, `f-registre-pascal-sans-issued`, `f-registre-sans-id`, `f-registre-sans-title`, `f-registre-sans-type`, `f-registre-texte-sans-accessed`, `f-registre-texte-sans-url` |
-| `citation-hors-marqueur` | `f-citation-dans-le-texte`, `f-citation-dans-un-titre`, `f-citation-entre-crochets-dans-le-texte` |
+| `citation-hors-marqueur` | `f-citation-apres-une-parenthese`, `f-citation-dans-le-texte`, `f-citation-dans-un-titre`, `f-citation-entre-crochets-dans-le-texte`, `f-resume-avec-citation` |
 | `renvoi-au-livre-incomplet` | `f-renvoi-au-livre-apres-une-autre-source`, `f-renvoi-au-livre-chapitre-sans-espace`, `f-renvoi-au-livre-chapitre-sans-nombre`, `f-renvoi-au-livre-citation-avec-arobase`, `f-renvoi-au-livre-citation-avec-point-virgule`, `f-renvoi-au-livre-citation-vide`, `f-renvoi-au-livre-dans-une-cellule`, `f-renvoi-au-livre-sans-chapitre`, `f-renvoi-au-livre-sans-citation`, `f-renvoi-au-livre-sans-rien` |
-| `terme-interdit` | `f-cascade-bloc-de-code-non-referme`, `f-cascade-forme-non-prevue`, `f-cascade-toutes-les-fautes-d-un-bloc`, `f-exception-pour-un-autre-fichier`, `f-g1-citation-en-retrait-puis-texte-sans-june`, `f-g1-june-a-la-seconde-occurrence`, `f-g1-june-dans-une-autre-section`, `f-g1-sans-june`, `f-g1-titre-puis-texte-sans-june`, `f-resume-g1-sans-june`, `f-resume-terme-interdit`, `f-terme-01-trm`, `f-terme-02-g1-sans-breve`, `f-terme-03-g1-avec-caron`, `f-terme-04-college`, `f-terme-05-colleges`, `f-terme-06-college-sans-accent`, `f-terme-07-colleges-sans-accent`, `f-terme-08-colleges-en-capitales`, `f-terme-09-jeton-gfg`, `f-terme-10-jetons-gfg`, `f-terme-11-token-gfg`, `f-terme-12-tokens-gfg`, `f-terme-13-jeton-de-gouvernance`, `f-terme-14-jetons-de-gouvernance`, `f-terme-15-jeton-de-gouvernance-autre-casse`, `f-terme-16-jeton-de-services`, `f-terme-17-jetons-de-services`, `f-terme-18-monnaie-libre`, `f-terme-19-monnaies-libres`, `f-terme-20-monnaie-libre-autre-casse`, `f-terme-21-livre-blanc`, `f-terme-22-livres-blancs`, `f-terme-23-livre-blanc-en-capitales`, `f-terme-avec-espace-insecable`, `f-terme-avec-espaces-multiples`, `f-terme-avec-gras`, `f-terme-avec-italique`, `f-terme-dans-la-citation-d-une-autre-source`, `f-terme-dans-le-texte-d-un-lien`, `f-terme-dans-un-bloc-de-code`, `f-terme-dans-un-titre`, `f-terme-dans-une-cellule`, `f-terme-dans-une-citation-en-retrait`, `f-terme-dans-une-legende`, `f-terme-dans-une-liste`, `f-terme-en-forme-decomposee`, `f-terme-sur-deux-lignes`, `f-terme-sur-deux-lignes-de-citation-en-retrait`, `f-vivreenforet-capitales-avec-accent`, `f-vivreenforet-capitales-en-trois-mots`, `f-vivreenforet-casse-melee`, `f-vivreenforet-majuscules-initiales`, `f-vivreenforet-minuscules-sans-accent`, `f-vivreenforet-traits-d-union`, `f-vivreenforet-un-mot-avec-accent`, `f-vivreenforet-un-mot-en-minuscules` |
-| `exception-inexacte` | `f-exception-expression-introuvable`, `f-exception-fichier-absent`, `f-exception-nombre-depasse`, `f-exception-nombre-insuffisant` |
+| `terme-interdit` | `f-cascade-bloc-de-code-non-referme`, `f-cascade-forme-non-prevue`, `f-cascade-toutes-les-fautes-d-un-bloc`, `f-exception-pour-la-regle-june`, `f-exception-pour-un-autre-fichier`, `f-g1-citation-en-retrait-puis-texte-sans-june`, `f-g1-june-a-la-seconde-occurrence`, `f-g1-june-dans-une-autre-section`, `f-g1-sans-june`, `f-g1-sans-june-dans-un-element-de-liste`, `f-g1-sans-june-dans-une-cellule`, `f-g1-sans-june-dans-une-legende`, `f-g1-titre-puis-texte-sans-june`, `f-resume-g1-sans-june`, `f-resume-terme-interdit`, `f-terme-01-trm`, `f-terme-02-g1-sans-breve`, `f-terme-03-g1-avec-caron`, `f-terme-04-college`, `f-terme-05-colleges`, `f-terme-06-college-sans-accent`, `f-terme-07-colleges-sans-accent`, `f-terme-08-colleges-en-capitales`, `f-terme-09-jeton-gfg`, `f-terme-10-jetons-gfg`, `f-terme-11-token-gfg`, `f-terme-12-tokens-gfg`, `f-terme-13-jeton-de-gouvernance`, `f-terme-14-jetons-de-gouvernance`, `f-terme-15-jeton-de-gouvernance-autre-casse`, `f-terme-16-jeton-de-services`, `f-terme-17-jetons-de-services`, `f-terme-18-monnaie-libre`, `f-terme-19-monnaies-libres`, `f-terme-20-monnaie-libre-autre-casse`, `f-terme-21-livre-blanc`, `f-terme-22-livres-blancs`, `f-terme-23-livre-blanc-en-capitales`, `f-terme-avec-espace-fine-insecable`, `f-terme-avec-espace-insecable`, `f-terme-avec-espaces-multiples`, `f-terme-avec-gras`, `f-terme-avec-italique`, `f-terme-dans-la-citation-d-une-autre-source`, `f-terme-dans-le-texte-d-un-lien`, `f-terme-dans-un-bloc-de-code`, `f-terme-dans-un-titre`, `f-terme-dans-une-cellule`, `f-terme-dans-une-citation-en-retrait`, `f-terme-dans-une-legende`, `f-terme-dans-une-liste`, `f-terme-en-forme-decomposee`, `f-terme-sur-deux-lignes`, `f-terme-sur-deux-lignes-de-citation-en-retrait`, `f-vivreenforet-capitales-avec-accent`, `f-vivreenforet-capitales-en-trois-mots`, `f-vivreenforet-casse-melee`, `f-vivreenforet-majuscules-initiales`, `f-vivreenforet-minuscules-sans-accent`, `f-vivreenforet-traits-d-union`, `f-vivreenforet-un-mot-avec-accent`, `f-vivreenforet-un-mot-en-minuscules` |
+| `exception-inexacte` | `f-exception-expression-introuvable`, `f-exception-fichier-absent`, `f-exception-nombre-depasse`, `f-exception-nombre-insuffisant`, `f-exception-occurrence-permise-comptee-a-tort` |
 | `lien-casse` | `f-cascade-forme-non-prevue`, `f-cascade-toutes-les-fautes-d-un-bloc`, `f-fautes-dans-plusieurs-fichiers`, `f-image-absente`, `f-lien-casse`, `f-lien-casse-avec-ancre`, `f-resume-lien-casse` |

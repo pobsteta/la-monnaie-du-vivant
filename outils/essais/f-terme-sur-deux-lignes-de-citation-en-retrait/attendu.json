@@ -4,7 +4,8 @@
   "violations": [
     {
       "regle": "terme-interdit",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 5
     }
   ],
   "juge": [

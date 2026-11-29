@@ -4,15 +4,14 @@
   "violations": [
     {
       "regle": "cle-hors-convention",
-      "fichier": "sources.json"
+      "fichier": "sources.json",
+      "ligne": null
     }
-  ],
-  "tolerees": [
-    "registre-incomplet"
   ],
   "juge": [
     "E-cles",
-    "H-cles"
+    "H-cles",
+    "I-reg-1"
   ],
-  "pourquoi": "Section E : une clé du registre porte une date qui n'est pas AAAA-MM-JJ (« pascal-29-11-2026-essai »). Elle n'est citée nulle part : la règle porte sur le registre. FLOU : « issued égal à la date de la clé » ne peut pas être jugé quand la clé n'a pas de date lisible ; registre-incomplet est tolérée."
+  "pourquoi": "Sections E et I : une clé du registre porte une date qui n'est pas AAAA-MM-JJ (« pascal-29-11-2026-essai »). La faute nomme sources.json ; une entrée dont la clé est hors convention n'est pas jugée pour registre-incomplet."
 }

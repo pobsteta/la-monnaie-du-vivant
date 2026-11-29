@@ -12,7 +12,8 @@
   "juge": [
     "G-imp-termes",
     "G-appel-3",
-    "G-2"
+    "G-2",
+    "I-sortie-3"
   ],
   "pourquoi": "Section G : le fichier désigné par --termes n'existe pas ; termes.json est obligatoire."
 }

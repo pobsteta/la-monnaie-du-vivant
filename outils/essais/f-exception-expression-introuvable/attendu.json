@@ -3,7 +3,9 @@
   "code": 1,
   "violations": [
     {
-      "regle": "exception-inexacte"
+      "regle": "exception-inexacte",
+      "fichier": "exceptions.json",
+      "ligne": null
     }
   ],
   "juge": [

@@ -12,5 +12,5 @@
     "A-f-imbriquees",
     "H-forme"
   ],
-  "pourquoi": "Section A : un seul niveau ; les listes imbriquées sont des fautes."
+  "pourquoi": "Section A : un seul niveau ; les listes imbriquées sont des fautes. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

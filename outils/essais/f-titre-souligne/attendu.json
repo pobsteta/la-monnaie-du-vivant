@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 3
     }
   ],
   "juge": [
     "A-f-titres-soulignes",
-    "H-forme"
+    "H-forme",
+    "I-sortie-2"
   ],
   "pourquoi": "Section A, « sont donc des fautes » : les titres soulignés."
 }

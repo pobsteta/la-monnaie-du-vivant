@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "registre-incomplet",
-      "fichier": "sources.json"
+      "fichier": "sources.json",
+      "ligne": null
     }
   ],
   "juge": [
     "E-champs",
-    "H-cles"
+    "H-cles",
+    "I-reg-1"
   ],
   "pourquoi": "Section E, champs exigés : une entrée sans « title »."
 }

@@ -4,17 +4,17 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 5
     },
     {
       "regle": "terme-interdit",
-      "fichier": "02-boussole.md",
-      "ligne": 7
+      "fichier": "02-boussole.md"
     }
   ],
   "juge": [
     "H-cascade-2",
     "C-ou"
   ],
-  "pourquoi": "Section H, cascade : un bloc de code non refermé arrête le jugement des formes pour la fin du fichier ; les termes restent cherchés (blocs de code compris)."
+  "pourquoi": "Section H, cascade : un bloc de code non refermé arrête le jugement des formes pour la fin du fichier ; les termes restent cherchés (blocs de code compris). La ligne du terme n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » pour un terme au milieu d'un bloc de code)."
 }

@@ -1,10 +1,15 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "A-liste-4"
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
   ],
-  "pourquoi": "Section A : aucune ligne vide entre deux éléments. Faute certaine. FLOU : forme-non-prevue (liste aérée) ou annonce-absente (seconde liste sans paragraphe d'annonce) ? Le nom n'est pas jugé."
+  "juge": [
+    "A-liste-4",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : une liste dont deux éléments sont séparés par une ligne vide est forme-non-prevue. La ligne n'est pas jugée (FLOU RESTANT sans tolérance de règle : premier ou second élément ?)."
 }

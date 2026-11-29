@@ -4,7 +4,8 @@
   "violations": [
     {
       "regle": "registre-incomplet",
-      "fichier": "sources.json"
+      "fichier": "sources.json",
+      "ligne": null
     }
   ],
   "juge": [

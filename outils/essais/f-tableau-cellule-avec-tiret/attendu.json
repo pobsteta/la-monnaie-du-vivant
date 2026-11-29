@@ -1,10 +1,18 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "A-tab-2"
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "08-avancement.md"
+    }
   ],
-  "pourquoi": "Section A : dans la cellule, l'état puis les citations, « sans tiret ». Faute certaine. FLOU : la section H ne nomme pas cette faute ; le nom n'est pas jugé."
+  "tolerees": [
+    "citation-hors-marqueur"
+  ],
+  "juge": [
+    "A-tab-2",
+    "I-marq-2"
+  ],
+  "pourquoi": "Section I : une cellule « État et sources » qui commence par un tiret est marqueur-absent. FLOU RESTANT : la section I dit marqueur-absent, mais ne dit pas si les « @clé » d'un marqueur mal formé sont en outre des citations hors marqueur ; citation-hors-marqueur est tolérée. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

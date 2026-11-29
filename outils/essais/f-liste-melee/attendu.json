@@ -4,15 +4,15 @@
   "violations": [
     {
       "regle": "liste-melee",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 5
     }
-  ],
-  "tolerees": [
-    "marqueur-absent"
   ],
   "juge": [
     "A-liste-7",
-    "H-liste-melee"
+    "H-liste-melee",
+    "I-marq-3",
+    "I-sortie-2"
   ],
-  "pourquoi": "Sections A et H : certains éléments portent un marqueur et d'autres non. FLOU : la section H nomme aussi marqueur-absent pour « un élément d'une liste marquée, sans marqueur » ; les deux règles décrivent la même liste. liste-melee est exigée, marqueur-absent est tolérée."
+  "pourquoi": "Sections A, H et I : certains éléments seulement portent un marqueur ; c'est liste-melee, et rien d'autre. La ligne nommée est la première de la liste."
 }

@@ -1,10 +1,19 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "P2"
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
   ],
-  "pourquoi": "Point 2 : « l'état en italique ». Faute certaine. FLOU : marqueur-absent, ou autre règle ? Le nom n'est pas jugé."
+  "tolerees": [
+    "citation-hors-marqueur"
+  ],
+  "juge": [
+    "P2",
+    "I-marq-1"
+  ],
+  "pourquoi": "Section I : un état sans italique est marqueur-absent. FLOU RESTANT : la section I dit marqueur-absent, mais ne dit pas si les « @clé » d'un marqueur mal formé sont en outre des citations hors marqueur ; citation-hors-marqueur est tolérée."
 }

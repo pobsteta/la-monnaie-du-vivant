@@ -20,7 +20,8 @@
   ],
   "juge": [
     "G-ligne",
-    "G-1"
+    "G-1",
+    "I-sortie-1"
   ],
   "pourquoi": "Section G : le script ne s'arrête pas à la première faute ; trois fautes, de trois règles, dans deux fichiers."
 }

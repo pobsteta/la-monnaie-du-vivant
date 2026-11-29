@@ -1,10 +1,15 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "A-tab-2"
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "08-avancement.md"
+    }
   ],
-  "pourquoi": "Point 4 : la ligne de tableau porte son état et ses sources. Faute certaine. FLOU : la section H ne nomme marqueur-absent que pour le paragraphe et l'élément de liste ; le nom n'est pas jugé."
+  "juge": [
+    "A-tab-2",
+    "I-marq-2"
+  ],
+  "pourquoi": "Section I : une cellule « État et sources » vide est marqueur-absent. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

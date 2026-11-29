@@ -11,7 +11,8 @@
   "juge": [
     "P2",
     "A-par",
-    "H-marqueur-absent"
+    "H-marqueur-absent",
+    "I-sortie-1"
   ],
   "pourquoi": "Point 2 : le second paragraphe n'a aucun marqueur."
 }

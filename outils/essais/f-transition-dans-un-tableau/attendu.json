@@ -4,13 +4,12 @@
   "violations": [
     {
       "regle": "transition-mal-placee",
-      "fichier": "08-avancement.md",
-      "ligne": 6
+      "fichier": "08-avancement.md"
     }
   ],
   "juge": [
     "A-trans-1",
     "H-transition-mal-placee"
   ],
-  "pourquoi": "Sections A et H : pas de « transition » dans un tableau."
+  "pourquoi": "Sections A et H : pas de « transition » dans un tableau. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

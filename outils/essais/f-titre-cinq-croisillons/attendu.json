@@ -1,10 +1,16 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "A-titre-3"
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
   ],
-  "pourquoi": "Section A : cinq « # » n'est pas un titre. Faute certaine ; même FLOU que pour le croisillon sans espace : le nom de la règle n'est pas jugé."
+  "juge": [
+    "A-titre-3",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : une ligne qui commence par plus de quatre « # » est forme-non-prevue."
 }

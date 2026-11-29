@@ -10,7 +10,8 @@
     "E-cles",
     "E-cit",
     "G-0",
-    "B-1"
+    "B-1",
+    "I-sortie-1"
   ],
   "pourquoi": "Cas nominal : les cinq états, un paragraphe sur plusieurs lignes, deux sources séparées par un point-virgule, une transition, un tableau, un lien interne, deux sections."
 }

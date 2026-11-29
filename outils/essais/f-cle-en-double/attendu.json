@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "cle-en-double",
-      "fichier": "sources.json"
+      "fichier": "sources.json",
+      "ligne": null
     }
   ],
   "juge": [
     "E-double",
-    "H-cles"
+    "H-cles",
+    "I-reg-1"
   ],
   "pourquoi": "Section E : la clé « nemeton-essai » est présente deux fois dans le registre."
 }

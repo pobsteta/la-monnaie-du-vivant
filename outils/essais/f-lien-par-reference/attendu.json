@@ -4,15 +4,13 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 3
     }
-  ],
-  "tolerees": [
-    "marqueur-absent"
   ],
   "juge": [
     "F-2",
     "H-forme"
   ],
-  "pourquoi": "Sections F et H : les liens par référence sont une faute. FLOU : la ligne de définition « [suite]: … » n'est aucune des sept formes, mais ressemble à un paragraphe sans marqueur ; marqueur-absent est tolérée."
+  "pourquoi": "Sections F et H : les liens par référence sont une faute. La ligne de définition (« [suite]: … ») n'est pas écrite dans ce cas : FLOU RESTANT, listé dans le rendu."
 }

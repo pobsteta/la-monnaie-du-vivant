@@ -4,13 +4,12 @@
   "violations": [
     {
       "regle": "etats-meles",
-      "fichier": "02-boussole.md",
-      "ligne": 6
+      "fichier": "02-boussole.md"
     }
   ],
   "juge": [
     "P4",
     "H-etats-meles"
   ],
-  "pourquoi": "Section H : deux marqueurs dans un même élément de liste."
+  "pourquoi": "Section H : deux marqueurs dans un même élément de liste. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

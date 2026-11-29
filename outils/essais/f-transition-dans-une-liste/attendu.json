@@ -4,13 +4,12 @@
   "violations": [
     {
       "regle": "transition-mal-placee",
-      "fichier": "02-boussole.md",
-      "ligne": 6
+      "fichier": "02-boussole.md"
     }
   ],
   "juge": [
     "A-trans-1",
     "H-transition-mal-placee"
   ],
-  "pourquoi": "Sections A et H : pas de « transition » dans une liste."
+  "pourquoi": "Sections A et H : pas de « transition » dans une liste. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

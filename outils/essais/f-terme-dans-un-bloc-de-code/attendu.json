@@ -4,13 +4,13 @@
   "violations": [
     {
       "regle": "terme-interdit",
-      "fichier": "02-boussole.md",
-      "ligne": 7
+      "fichier": "02-boussole.md"
     }
   ],
   "juge": [
     "C-ou",
-    "H-terme"
+    "H-terme",
+    "I-formes-4"
   ],
-  "pourquoi": "Section C : on cherche partout, blocs de code compris (le texte d'un schéma est publié)."
+  "pourquoi": "Section C : on cherche partout, blocs de code compris (le texte d'un schéma est publié). La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

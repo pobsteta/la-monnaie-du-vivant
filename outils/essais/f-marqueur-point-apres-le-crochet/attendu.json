@@ -1,0 +1,19 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "tolerees": [
+    "citation-hors-marqueur"
+  ],
+  "juge": [
+    "I-marq-1",
+    "P2"
+  ],
+  "pourquoi": "Section I : la forme du marqueur est exacte ; un point après le crochet : marqueur-absent. FLOU RESTANT : la section I dit marqueur-absent, mais ne dit pas si les « @clé » d'un marqueur mal formé sont en outre des citations hors marqueur ; citation-hors-marqueur est tolérée."
+}

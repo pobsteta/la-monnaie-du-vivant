@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "annonce-absente",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 3
     }
   ],
   "juge": [
     "A-annonce",
-    "H-annonce-absente"
+    "H-annonce-absente",
+    "I-sortie-2"
   ],
   "pourquoi": "Sections A et H : une liste placée juste après un titre, sans paragraphe d'annonce."
 }

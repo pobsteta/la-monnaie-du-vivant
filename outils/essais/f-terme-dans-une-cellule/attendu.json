@@ -4,13 +4,12 @@
   "violations": [
     {
       "regle": "terme-interdit",
-      "fichier": "08-avancement.md",
-      "ligne": 5
+      "fichier": "08-avancement.md"
     }
   ],
   "juge": [
     "C-ou",
     "H-terme"
   ],
-  "pourquoi": "Section C : on cherche partout, tableaux compris."
+  "pourquoi": "Section C : on cherche partout, tableaux compris. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

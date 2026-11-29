@@ -4,7 +4,8 @@
   "violations": [
     {
       "regle": "annonce-absente",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 3
     }
   ],
   "juge": [

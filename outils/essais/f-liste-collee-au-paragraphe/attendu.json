@@ -4,13 +4,15 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 3
     }
   ],
   "juge": [
     "A-f-colle",
     "A-0b",
-    "H-forme"
+    "H-forme",
+    "I-formes-1"
   ],
   "pourquoi": "Section A, « sont donc des fautes » : une liste collée au paragraphe sans ligne vide."
 }

@@ -4,15 +4,14 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 7
     }
-  ],
-  "tolerees": [
-    "marqueur-absent"
   ],
   "juge": [
     "A-f-plusieurs-paragraphes",
-    "H-forme"
+    "H-forme",
+    "I-formes-1"
   ],
-  "pourquoi": "Section A, « sont donc des fautes » : les éléments de liste de plusieurs paragraphes. FLOU : le paragraphe en retrait de deux espaces peut aussi être lu comme un paragraphe sans marqueur ; marqueur-absent est tolérée."
+  "pourquoi": "Sections A et I : les éléments de liste de plusieurs paragraphes sont des fautes ; le second paragraphe est une ligne qui commence par une espace."
 }

@@ -1,10 +1,19 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "E-cit"
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
   ],
-  "pourquoi": "Section E : « les sources séparées par des points-virgules ». Faute certaine. FLOU : la section H ne nomme pas cette faute ; le nom n'est pas jugé."
+  "tolerees": [
+    "citation-hors-marqueur"
+  ],
+  "juge": [
+    "E-cit",
+    "I-marq-1"
+  ],
+  "pourquoi": "Section I : des sources séparées par une virgule sont marqueur-absent. FLOU RESTANT : la section I dit marqueur-absent, mais ne dit pas si les « @clé » d'un marqueur mal formé sont en outre des citations hors marqueur ; citation-hors-marqueur est tolérée."
 }

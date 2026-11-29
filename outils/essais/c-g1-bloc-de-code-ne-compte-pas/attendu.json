@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-termes-2",
+    "C-june-3"
+  ],
+  "pourquoi": "Section I : la première occurrence « dans le texte » est la première d'un paragraphe, d'un élément de liste, d'une cellule ou d'une légende d'image ; celle d'un bloc de code ne compte pas."
+}

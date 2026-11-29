@@ -9,7 +9,8 @@
   ],
   "juge": [
     "A-liste-2",
-    "H-forme"
+    "H-forme",
+    "I-formes-1"
   ],
-  "pourquoi": "Section A : chaque élément tient sur une seule ligne."
+  "pourquoi": "Section A : chaque élément tient sur une seule ligne. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

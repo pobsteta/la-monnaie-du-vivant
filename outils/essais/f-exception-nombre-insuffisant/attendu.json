@@ -3,15 +3,15 @@
   "code": 1,
   "violations": [
     {
-      "regle": "exception-inexacte"
+      "regle": "exception-inexacte",
+      "fichier": "exceptions.json",
+      "ligne": null
     }
-  ],
-  "tolerees": [
-    "terme-interdit"
   ],
   "juge": [
     "D-2",
-    "H-exception"
+    "H-exception",
+    "I-termes-3"
   ],
-  "pourquoi": "Section D : l'exception déclare deux occurrences, il y en a une. Même FLOU : terme-interdit est tolérée."
+  "pourquoi": "Sections D et I : l'exception déclare deux occurrences, il y en a une ; seule exception-inexacte est dite."
 }

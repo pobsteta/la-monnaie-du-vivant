@@ -4,13 +4,12 @@
   "violations": [
     {
       "regle": "source-absente",
-      "fichier": "08-avancement.md",
-      "ligne": 5
+      "fichier": "08-avancement.md"
     }
   ],
   "juge": [
     "A-tab-2",
     "H-source-absente"
   ],
-  "pourquoi": "Section H : un état sans citation, ici dans une cellule."
+  "pourquoi": "Section H : un état sans citation, ici dans une cellule. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

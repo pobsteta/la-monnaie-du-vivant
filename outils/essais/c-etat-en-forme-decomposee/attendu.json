@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-marq-4",
+    "C-norm"
+  ],
+  "pourquoi": "Section I : la normalisation NFC porte sur tout le fichier, avant toute règle ; un état écrit en forme décomposée (e suivi d'un accent combinant) est reconnu."
+}

@@ -1,10 +1,15 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "A-0b"
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
   ],
-  "pourquoi": "Section A : une ligne vide sépare toujours deux formes. Faute certaine. FLOU : l'ADR ne nomme la règle que pour la liste et le tableau collés à un paragraphe ; le nom n'est pas jugé ici."
+  "juge": [
+    "A-0b",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : deux formes sans ligne vide entre elles sont forme-non-prevue. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
 }

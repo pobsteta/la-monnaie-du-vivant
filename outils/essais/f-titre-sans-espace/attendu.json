@@ -1,10 +1,16 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "A-titre-3"
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
   ],
-  "pourquoi": "Section A : « # » sans espace n'est pas un titre. La ligne est donc autre chose, sans marqueur : faute certaine. FLOU : l'ADR ne dit pas si c'est un paragraphe sans marqueur (marqueur-absent) ou une forme non prévue ; le nom de la règle n'est pas jugé."
+  "juge": [
+    "A-titre-3",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : une ligne qui commence par « # » sans être un titre (pas d'espace) est forme-non-prevue."
 }

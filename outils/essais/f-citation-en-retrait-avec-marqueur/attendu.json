@@ -1,10 +1,16 @@
 {
   "verdict": "fautif",
   "code": 1,
-  "regles_jugees": false,
-  "violations": [],
-  "juge": [
-    "A-cit-2"
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
   ],
-  "pourquoi": "Section A : aucun marqueur à l'intérieur d'une citation en retrait. Faute certaine. FLOU : la section H ne nomme pas cette faute ; le nom n'est pas jugé."
+  "juge": [
+    "A-cit-2",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : un marqueur dans une citation en retrait est forme-non-prevue."
 }
