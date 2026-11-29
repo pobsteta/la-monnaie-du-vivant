@@ -11,7 +11,8 @@
   "juge": [
     "C-t6",
     "H-terme",
-    "C-liste"
+    "C-liste",
+    "I-var-1"
   ],
   "pourquoi": "Section C, table des termes : l'expression « monnaies libres » est refusée."
 }

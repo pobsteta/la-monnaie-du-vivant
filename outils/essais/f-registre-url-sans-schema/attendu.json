@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "registre-incomplet",
+      "fichier": "sources.json",
+      "ligne": null
+    }
+  ],
+  "juge": [
+    "I-var-3",
+    "E-champs-texte",
+    "H-cles"
+  ],
+  "pourquoi": "Section I : le champ « URL » du registre commence par « https:// » ou « http:// » ; ici il n'a pas de schéma."
+}

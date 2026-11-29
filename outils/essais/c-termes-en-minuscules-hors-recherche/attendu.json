@@ -1,0 +1,12 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-var-1",
+    "C-non-cle",
+    "C-non-adresse",
+    "C-non-code"
+  ],
+  "pourquoi": "Sections C et I : les variantes sont refusées là où l'on cherche ; on ne cherche toujours pas dans le code en ligne, les adresses des liens ni les clés de citation."
+}

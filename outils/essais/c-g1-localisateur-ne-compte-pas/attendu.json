@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-var-3",
+    "C-june-3"
+  ],
+  "pourquoi": "Section I : l'occurrence de « Ğ1 » dans un localisateur ne compte pas comme première occurrence ; la première du texte porte « (June) »."
+}
