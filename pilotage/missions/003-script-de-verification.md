@@ -22,7 +22,11 @@
 
 ## Ma réponse d'abord
 
-> _à dire par Pascal avant de lire le plan de l'agent, recopié mot pour mot._
+> « Qu'il ne laisse rien passer »
+>
+> — Pascal, le 29 novembre 2026, avant le plan de l'agent. Pascal a demandé des formulations (« fais moi une proposition ») ; l'orchestrateur en a donné trois, de sens différents ; Pascal a retenu la première (« le 1ere proposition »).
+>
+> Ce que cela fait regarder d'abord : les 270 cas au vert sans qu'un seul ait été touché, puis la recherche d'un texte fautif que le script accepte. Prix dit à Pascal : un script sévère, qui refusera parfois un texte juste et demandera une exception.
 
 ## L'Homme
 

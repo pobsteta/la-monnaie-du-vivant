@@ -26,7 +26,7 @@ _Modèle de carte :_
 
 - [003-script-de-verification](missions/003-script-de-verification.md) · depuis le cycle 1
   - Homme : `dev`
-  - Mission : le script de vérification et sa commande ; vague 2 ; fiche écrite, réponse d'abord de Pascal attendue
+  - Mission : le script de vérification et sa commande ; vague 2 ; plan demandé au dev
   - Moyens : ADR 0002 et son complément ; les 270 cas de la mission 002
 - 005 squelette · 006 section 3 · 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 
