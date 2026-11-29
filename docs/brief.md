@@ -107,9 +107,9 @@
 *(Règle proposée par Claude d'après la parole de Pascal : « À terme seule les familles comptent car les indicateurs les constituants vont évoluer avec le temps » ; retenue par Pascal le 28/11/2026. **Elle remplace**, dans les contraintes ci-dessus, la « première répartition proposée », les « réserves » sur S, P, E et l'« idée non tranchée » sur T.)*
 
 - **La vocation, par famille** (partie stable du document) : chacune des douze familles est rattachée à TAR, à TSL ou aux deux, d'après son sens.
-  - surtout TAR : C (Carbone & Vitalité), L (Paysage), S (Social & Usages), P (Production & Économie), E (Énergie & Climat) ;
-  - surtout TSL : W (Eau), F (Fertilité des sols), A (Air & Microclimat), N (Naturalité) ;
-  - partagées : B (Biodiversité), R (Risques & Résilience), T (Dynamique temporelle).
+  - surtout TAR : C (Carbone & Vitalité), L (Paysage), S (Social & Récréatif), P (Production), E (Énergie & Climat) ;
+  - surtout TSL : W (Eau), F (Fertilité des Sols), A (Air & Microclimat), N (Naturalité) ;
+  - partagées : B (Biodiversité), R (Risques & Résilience), T (Dynamique Temporelle).
 - **L'ouverture à l'émission, par version** : une famille ne donne lieu à des jetons que si ses indicateurs du moment mesurent un service que le gestionnaire peut améliorer *(critère formulé par Claude d'après la règle du livre, ne rémunérer que les progrès)*. Ce constat est daté, refait à chaque version du paquet `nemeton`, et voté par GFG.
 - **L'état à la version d'aujourd'hui**, donné en annexe et non dans le corps du texte : S, P et E ne sont pas ouvertes à l'émission, parce que leurs indicateurs actuels décrivent un contexte ou du bois déjà payé par le marché ; T sert de garde-fou, une coupe rase détectée suspendant l'émission.
 
@@ -131,3 +131,6 @@
 2. **L'amorçage.** Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, arrête les valeurs de départ pour les expérimentations. Elles sont marquées « provisoires » et GFG les confirme ou les révise dès qu'elle existe. Le taux de création et le nombre de parts restent à Pascal après l'amorçage, le taux étant hors de portée de la gouvernance.
 3. **Les citations du livre.** Chaque renvoi donne le chapitre et la section, l'ISBN (9798261956099) et une courte citation entre guillemets, pour que le lecteur sans le livre puisse juger sur pièce.
 
+### Correction du 29/11/2026 — noms des familles
+
+Les noms des familles sont ceux du code (`R/indicator-config.R`, champ `name_fr`), puisque le code fait foi pour la mesure : « Eau », « Fertilité des Sols », « Dynamique Temporelle », « Social & Récréatif », « Production ». Les noms « Social & Usages » et « Production & Économie », pris dans le `CLAUDE.md` du paquet, ont été remplacés dans la critique 5 (ADR 0003).
