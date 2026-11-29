@@ -4,13 +4,15 @@
   "violations": [
     {
       "regle": "liste-melee",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 6
     }
   ],
   "juge": [
     "A-liste-7",
     "H-liste-melee",
-    "I-marq-3"
+    "I-marq-3",
+    "I-sortie-5"
   ],
-  "pourquoi": "Sections A, H et I : certains éléments seulement portent un marqueur ; c'est liste-melee, et rien d'autre. La ligne n'est pas jugée (FLOU RESTANT : première ligne de la liste, ou premier élément sans marqueur ?)."
+  "pourquoi": "Sections A, H et I : certains éléments seulement portent un marqueur ; c'est liste-melee, et rien d'autre. La ligne nommée est celle du premier élément sans marqueur."
 }

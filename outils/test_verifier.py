@@ -119,8 +119,7 @@ def convient(rendue, attendue):
 
     Un fichier est nommé par son chemin relatif au dossier vérifié (section I) ;
     le fichier d'exceptions, qui n'est pas dans ce dossier, est reconnu à son nom.
-    « ligne » absente de l'attendu n'est pas jugée ; écrite à null, elle exige
-    une faute rendue sans numéro de ligne.
+    « ligne » écrite à null exige une faute rendue sans numéro de ligne.
     """
     regle, fichier, ligne = rendue
     if attendue["fichier"] == "exceptions.json":
@@ -128,7 +127,7 @@ def convient(rendue, attendue):
     return (
         regle == attendue["regle"]
         and attendue["fichier"] == fichier
-        and ("ligne" not in attendue or attendue["ligne"] == ligne)
+        and attendue["ligne"] == ligne
     )
 
 
@@ -272,6 +271,7 @@ class CoherenceDesCas(unittest.TestCase):
                 for v in attendu["violations"]:
                     self.assertIn(v["regle"], REGLES)
                     self.assertTrue((dossier / v["fichier"]).is_file(), v["fichier"])
+                    self.assertIn("ligne", v, "la ligne de chaque faute est jugée")
                     if v.get("ligne") is not None:
                         with open(dossier / v["fichier"], encoding="utf-8") as f:
                             self.assertLessEqual(v["ligne"], len(f.read().split("\n")))

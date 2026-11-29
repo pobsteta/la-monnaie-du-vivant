@@ -34,7 +34,7 @@ contredisent, la question remonte à l'orchestrateur.
 | Champ | Sens |
 |---|---|
 | `verdict`, `code` | `conforme` (0), `fautif` (1) ou `impossible` (2) |
-| `violations` | Les fautes attendues : `regle`, `fichier` (chemin relatif au dossier vérifié), `ligne`. `ligne` écrite à `null` exige une faute rendue sans numéro de ligne (registre, exceptions, fichier en sous-dossier) ; `ligne` absente n'est pas jugée, et le `pourquoi` porte alors les mots FLOU RESTANT |
+| `violations` | Les fautes attendues : `regle`, `fichier` (chemin relatif au dossier vérifié), `ligne`. `ligne` écrite à `null` exige une faute rendue sans numéro de ligne (registre, exceptions, fichier en sous-dossier) ; plus aucun attendu n'omet la ligne |
 | `appel` | Les arguments du script quand ils ne sont pas ceux par défaut ; `{cas}` et `{essais}` sont remplacés par les chemins |
 | `provisoire` | Présent quand le cas dépend du plafond provisoire de deux transitions par fichier |
 | `juge` | Les phrases normatives que le cas juge (identifiants de la table de couverture) |
@@ -69,16 +69,9 @@ Les quatre hypothèses de ce contrat sont confirmées par la section I du compl�
 - **H3 — dates du registre** : `issued` et `accessed` en `date-parts`, comme dans `livre/sources.json`.
 - **H4 — nom de fichier** : un fichier est nommé par son chemin relatif au dossier vérifié (`02-boussole.md`, `annexes/annexe-a.md`, `sources.json`). Le fichier d'exceptions, qui n'est pas dans le dossier vérifié, est reconnu par les essais à son nom, `exceptions.json`.
 
-## Flous restants après la section I
+## Flous restants
 
-Aucun n'est tranché ici ; chacun est remonté dans le rendu. Ils ne portent plus que sur le numéro de ligne : dans ces cas l'attendu juge la règle et le fichier, pas la ligne.
-
-- **Bloc de code non refermé** : la ligne d'ouverture, ou la fin du fichier ?
-- **`liste-melee`** : la première ligne de la liste, ou le premier élément sans marqueur ?
-- **Tableau sans ligne de séparation** : la première ligne, ou la deuxième, qui devrait être la séparation ?
-- **Terme à cheval sur deux lignes** (« livre », retour à la ligne, « blanc ») : la première ou la seconde ?
-
-Cas dont la ligne n'est pas jugée : `f-bloc-de-code-non-referme`, `f-cascade-bloc-de-code-non-referme`, `f-liste-melee`, `f-tableau-sans-ligne-de-separation`, `f-terme-sur-deux-lignes`, `f-terme-sur-deux-lignes-de-citation-en-retrait`.
+Aucun : la section I du complément (« Cas particuliers » compris) fixe la règle, le fichier et la ligne de chaque cas fautif.
 
 ## Lectures confirmées par l'orchestrateur
 
@@ -234,6 +227,7 @@ Cas dont la ligne n'est pas jugée : `f-bloc-de-code-non-referme`, `f-cascade-bl
 | Un `sources.json` qui n'est pas une liste d'objets est illisible : code 2 | `x-sources-pas-une-liste`, `x-sources-liste-de-textes` |
 | Tout s'écrit sur la sortie standard ; « 1 faute », « N fautes » ; N est le nombre de lignes de faute | `c-nominal`, `f-marqueur-absent`, `f-fautes-dans-plusieurs-fichiers` — Jugée par tous les cas : les essais ne lisent que la sortie standard, et tout cas fautif juge l'accord et le nombre N. |
 | La ligne nommée est celle qui porte la faute : cellule, élément de liste, terme ; dernière ligne d'un paragraphe sans marqueur ; première ligne qui rompt la forme ; troisième transition ; sous-dossier, registre et exceptions sans numéro de ligne | `f-fichier-sans-titre`, `f-titre-colle-au-paragraphe`, `f-titre-souligne`, `f-marqueur-absent-sur-plusieurs-lignes`, `f-etats-meles-dans-un-element`, `f-ligne-de-paragraphe-croisillon`, `f-ligne-de-paragraphe-chevron`, `f-ligne-de-paragraphe-barre-verticale`, `f-ligne-de-paragraphe-tiret`, `f-ligne-de-paragraphe-nombre-suivi-d-un-point`, `f-ligne-de-paragraphe-trois-accents-graves`, `f-annonce-absente-liste`, `f-liste-imbriquee`, `f-element-de-liste-sur-deux-lignes`, `f-liste-element-etat-inconnu`, `f-transition-dans-une-liste`, `f-transition-dans-un-tableau`, `f-trois-transitions`, `f-tableau-sans-colonne`, `f-tableau-barre-echappee`, `f-tableau-barre-nue`, `f-tableau-etat-inconnu`, `f-tableau-source-absente`, `f-tableau-cle-absente`, `f-tableau-cellule-vide`, `f-tableau-cellule-avec-tiret`, `f-terme-dans-un-bloc-de-code`, `f-terme-dans-une-cellule`, `f-terme-dans-une-liste`, `f-terme-sur-deux-lignes`, `f-exception-nombre-depasse`, `f-exception-fichier-absent`, `f-renvoi-au-livre-dans-une-cellule`, `f-tableau-ligne-avec-une-cellule-de-moins`, `f-fichier-md-dans-un-sous-dossier`, `f-g1-sans-june-dans-un-element-de-liste`, `f-g1-sans-june-dans-une-cellule` |
+| Cas particuliers : ligne d'ouverture d'un bloc de code non refermé ; premier élément sans marqueur pour `liste-melee` ; deuxième ligne d'un tableau sans séparation, d'un titre souligné, d'une liste de définitions ; ligne où commence un terme coupé par un retour à la ligne | `f-titre-souligne`, `f-liste-melee`, `f-liste-de-definitions`, `f-tableau-sans-ligne-de-separation`, `f-bloc-de-code-non-referme`, `f-terme-sur-deux-lignes`, `f-terme-sur-deux-lignes-de-citation-en-retrait`, `f-cascade-bloc-de-code-non-referme` |
 | Formats confirmés : `termes.json`, `exceptions.json`, dates en `date-parts`, fichier nommé par son chemin relatif au dossier vérifié | `c-exception-declaree`, `c-registre-cles-conformes`, `f-fautes-dans-plusieurs-fichiers`, `f-fichier-md-dans-un-sous-dossier` |
 | `--termes` ou `--exceptions` vers un fichier absent : code 2 | `x-termes-absent`, `x-exceptions-absent` |
 
