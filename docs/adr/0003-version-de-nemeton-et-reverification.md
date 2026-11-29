@@ -1,7 +1,7 @@
 # ADR 0003 — Version du paquet `nemeton` citée par le document, et revérification
 
 - **Date :** 2026-11-29
-- **Statut :** proposée (version 2, après la critique du contradicteur ; le principe du contrôle automatique quotidien a été validé par Pascal le même jour)
+- **Statut :** acceptée par Pascal le 2026-11-29 (version 2, après la critique du contradicteur)
 - **Proposée par :** Claude (orchestrateur)
 - **Tranchée par :** Pascal
 
@@ -53,11 +53,11 @@ Proposition : l'option E, avec ces règles.
 
 | Lettre | Question | Réponse (une ligne) | Ce que ça coûte | Prêts à payer ? |
 |---|---|---|---|---|
-| **F**rugale | La solution la plus simple qui tienne ? | Comparer des empreintes de fichiers, sans analyser le code | Des signalements pour des changements parfois sans effet sur le document | À trancher par Pascal |
-| **R**esponsable | Qui fait quoi ? | La machine détecte, Pascal décide, une mission met à jour, le relecteur vérifie | Un signalement à traiter par Pascal chaque fois que le paquet touche à ces fichiers : deux fois en deux jours fin novembre 2026 | À trancher par Pascal |
-| **A**nticiper | Et si l'imprévu arrive ? | Un fichier renommé ou supprimé dans le paquet est un écart, donc signalé | Dépendance à GitHub Actions, service non libre ; si l'automatisation tombe en panne en silence, plus personne ne contrôle | À trancher par Pascal |
-| **N**ovateur | Toutes les idées écoutées ? | Six options, dont l'appel des fonctions officielles du paquet | Les fonctions officielles, plus justes sur le fond, sont écartées pour leur poids | À trancher par Pascal |
-| **C**oût | Que coûte la décision à l'ensemble ? | Une exécution courte par jour | Une automatisation de plus à entretenir dans ce dépôt | À trancher par Pascal |
+| **F**rugale | La solution la plus simple qui tienne ? | Comparer des empreintes de fichiers, sans analyser le code | Des signalements pour des changements parfois sans effet sur le document | Oui (Pascal, 29/11/2026) |
+| **R**esponsable | Qui fait quoi ? | La machine détecte, Pascal décide, une mission met à jour, le relecteur vérifie | Un signalement à traiter par Pascal chaque fois que le paquet touche à ces fichiers : deux fois en deux jours fin novembre 2026 | Oui (Pascal, 29/11/2026) |
+| **A**nticiper | Et si l'imprévu arrive ? | Un fichier renommé ou supprimé dans le paquet est un écart, donc signalé | Dépendance à GitHub Actions, service non libre ; si l'automatisation tombe en panne en silence, plus personne ne contrôle | Oui (Pascal, 29/11/2026) |
+| **N**ovateur | Toutes les idées écoutées ? | Six options, dont l'appel des fonctions officielles du paquet | Les fonctions officielles, plus justes sur le fond, sont écartées pour leur poids | Oui (Pascal, 29/11/2026) |
+| **C**oût | Que coûte la décision à l'ensemble ? | Une exécution courte par jour | Une automatisation de plus à entretenir dans ce dépôt | Oui (Pascal, 29/11/2026) |
 | **É**cologique | Que réutilise-t-on, qui pourra réutiliser ? | Les étiquettes et le `NEWS.md` que le paquet publie déjà | Le fichier de référence ne sert qu'à ce dépôt | — |
 
 ## Valeurs sacrifiées
