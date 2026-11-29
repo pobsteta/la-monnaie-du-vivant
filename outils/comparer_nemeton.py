@@ -9,18 +9,22 @@ publiée, aux empreintes tenues dans `livre/nemeton-reference.json`.
     python3 outils/comparer_nemeton.py
 
 Codes de retour :
-    0  à jour : aucun fichier surveillé n'a changé ;
+    0  à jour : aucun fichier surveillé n'a changé (ou : ligne « vu » inscrite) ;
     1  écart : au moins un fichier surveillé a changé, disparu ou été renommé ;
     2  panne : le contrôle n'a pas pu se faire (réseau, GitHub indisponible,
-       format d'étiquette inattendu, référence illisible) ;
-    3  le script n'a pas pu faire ce qu'on lui demandait (mauvais appel,
-       signalement impossible à écrire sur GitHub).
+       format d'étiquette inattendu, référence illisible ou incohérente,
+       erreur inattendue du script) ;
+    3  le script n'a pas pu faire ce qu'on lui demandait (mauvais appel, --vu
+       refusé ou sans objet, signalement impossible à écrire sur GitHub).
 
 Options utiles :
     --etiquette vX   compare à cette étiquette au lieu de la dernière publiée ;
-    --vu "texte"     inscrit dans la référence « vu, sans effet sur le
-                     document » pour l'écart constaté (décision de Pascal du
-                     29/11/2026) ; le fichier modifié passe ensuite par une PR ;
+    --vu "texte"     avec --etiquette vX (celle du signalement lu) : inscrit
+                     dans la référence « vX vu, sans effet sur le document »
+                     (décision de Pascal du 29/11/2026) ; le fichier modifié
+                     passe ensuite par une PR. Refusé si un fichier surveillé
+                     est absent à vX : un renommage se traite en mettant à
+                     jour la liste des fichiers dans la référence ;
     --signaler       tient le signalement unique sur GitHub (réservé à
                      l'automatisation : demande l'outil gh et un jeton).
 
@@ -38,6 +42,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import traceback
 
 A_JOUR, ECART, PANNE, IMPOSSIBLE = 0, 1, 2, 3
 
@@ -48,15 +53,20 @@ REFERENCE = os.path.join(
 )
 ETIQUETTE_GITHUB = "controle-nemeton"
 TITRE_PANNE = "contrôle en panne depuis le "
+TITRE_A_JOUR = "À jour : "
+# Marque cachée du signalement unique : seul un signalement qui la porte est
+# modifié ou fermé par ce script.
+MARQUE_SIGNALEMENT = "<!-- controle-nemeton : signalement unique, tenu par outils/comparer_nemeton.py -->"
 MARQUE_AVANT_PANNE = "<!-- etat-avant-panne -->"
 NOUVELLES = "NEWS.md"
 MAX_NOUVELLES = 8000
 MAX_DIFFERENCE = 30000
 
 # Les trois formes d'étiquette connues du paquet. Toute autre forme est une panne.
-_PUBLIEE = re.compile(r"^v(\d+)\.(\d+)\.(\d+)$")
-_DEVELOPPEMENT = re.compile(r"^v\d+\.\d+\.\d+\.9\d{3}$")
-_PREVERSION = re.compile(r"^v\d+\.\d+\.\d+(\.\d+)?-.+$")
+_PUBLIEE = re.compile(r"v(\d+)\.(\d+)\.(\d+)\Z")
+_DEVELOPPEMENT = re.compile(r"v\d+\.\d+\.\d+\.9\d{3}\Z")
+_PREVERSION = re.compile(r"v\d+\.\d+\.\d+(\.\d+)?-[^\s]+\Z")
+_EMPREINTE = re.compile(r"[0-9a-f]{64}\Z")
 
 
 class Panne(Exception):
@@ -76,32 +86,54 @@ class Resultat:
 # --- étiquettes ---------------------------------------------------------------
 
 
+def version(nom):
+    """Le numéro d'une étiquette publiée, en triplet d'entiers ; None sinon."""
+    trouve = _PUBLIEE.match(nom) if isinstance(nom, str) else None
+    return tuple(int(x) for x in trouve.groups()) if trouve else None
+
+
 def classer_etiquettes(noms):
     """Rend (publiées triées par version, écartées, inattendues)."""
     publiees, ecartees, inattendues = [], [], []
     for nom in noms:
-        if _PUBLIEE.match(nom):
+        if version(nom):
             publiees.append(nom)
         elif _DEVELOPPEMENT.match(nom) or _PREVERSION.match(nom):
             ecartees.append(nom)
         else:
             inattendues.append(nom)
-    publiees.sort(key=lambda n: tuple(int(x) for x in _PUBLIEE.match(n).groups()))
+    publiees.sort(key=version)
     return publiees, ecartees, inattendues
 
 
-def derniere_publiee(noms):
-    publiees, _, inattendues = classer_etiquettes(noms)
+def derniere_publiee(etiquettes):
+    """La plus grande étiquette publiée.
+
+    `etiquettes` : les noms, ou un dictionnaire nom → date de création (secondes).
+    Avec les dates, si l'étiquette publiée la plus récemment créée n'est pas la
+    plus grande, c'est une panne : le schéma de version a peut-être changé.
+    """
+    publiees, _, inattendues = classer_etiquettes(etiquettes)
     if inattendues:
         raise Panne(
             "format d'étiquette inattendu dans le paquet : "
-            + ", ".join(sorted(inattendues)[:10])
+            + ", ".join(repr(n) for n in sorted(inattendues)[:10])
             + ". Formes connues : vA.B.C (publiée), vA.B.C.9000 (développement), "
             "vA.B.C-suffixe (préversion)."
         )
     if not publiees:
         raise Panne("aucune étiquette publiée de la forme vA.B.C dans le paquet.")
-    return publiees[-1]
+    grande = publiees[-1]
+    if isinstance(etiquettes, dict):
+        recente = max(publiees, key=lambda n: (etiquettes[n], version(n)))
+        if etiquettes[recente] > etiquettes[grande]:
+            raise Panne(
+                "l'étiquette la plus récemment créée (%s, le %s) n'est pas la plus "
+                "grande (%s, créée le %s) : le schéma de version a peut-être changé."
+                % (recente, _date_fr(datetime.date.fromtimestamp(etiquettes[recente])),
+                   grande, _date_fr(datetime.date.fromtimestamp(etiquettes[grande])))
+            )
+    return grande
 
 
 # --- git ----------------------------------------------------------------------
@@ -131,14 +163,30 @@ def _git(args, dossier=None, tentatives=1, pause=15):
 
 
 def lister_etiquettes(depot, tentatives=3, pause=15):
-    sortie = _git(["ls-remote", "--tags", depot], tentatives=tentatives, pause=pause)
-    noms = set()
-    for ligne in sortie.decode("utf-8", "replace").splitlines():
-        _, _, ref = ligne.partition("\t")
+    """Rend {nom de l'étiquette : date de création en secondes}.
+
+    Les étiquettes sont rapatriées sans le contenu des fichiers (quelques Mo) ;
+    la date est celle de l'étiquette annotée, sinon celle de son commit.
+    """
+    if not _git(["ls-remote", "--tags", depot], None, tentatives, pause).strip():
+        return {}  # un dépôt joignable, sans aucune étiquette
+    with tempfile.TemporaryDirectory(prefix="nemeton-") as dossier:
+        _git(["init", "-q", dossier])
+        _git(["remote", "add", "paquet", depot], dossier)
+        _git(
+            ["fetch", "-q", "--no-tags", "--depth", "1", "--filter=blob:none", "paquet",
+             "refs/tags/*:refs/tags/*"],
+            dossier, tentatives, pause,
+        )
+        sortie = _git(
+            ["for-each-ref", "--format=%(creatordate:unix)%09%(refname)", "refs/tags"], dossier
+        )
+    etiquettes = {}
+    for ligne in sortie.decode("utf-8", "replace").split("\n"):
+        date, _, ref = ligne.partition("\t")
         if ref.startswith("refs/tags/"):
-            nom = ref[len("refs/tags/"):]
-            noms.add(nom[:-3] if nom.endswith("^{}") else nom)
-    return sorted(noms)
+            etiquettes[ref[len("refs/tags/"):]] = int(date)
+    return etiquettes
 
 
 def rapatrier(depot, etiquette, dossier, tentatives=3, pause=15):
@@ -156,14 +204,17 @@ def rapatrier(depot, etiquette, dossier, tentatives=3, pause=15):
 
 
 def empreintes(dossier, etiquette, fichiers):
-    """SHA-256 de chaque fichier à l'étiquette ; None si le fichier n'y est pas."""
+    """SHA-256 de chaque fichier à l'étiquette ; None si le fichier n'y est pas.
+
+    « Absent » est établi par la liste des fichiers de l'étiquette ; un échec de
+    git à la lecture est une panne, pas une absence.
+    """
     rendu = {}
     for chemin in fichiers:
-        try:
-            contenu = _git(["show", "%s:%s" % (etiquette, chemin)], dossier)
-        except Panne:
+        if not _git(["ls-tree", etiquette, "--", chemin], dossier).strip():
             rendu[chemin] = None
         else:
+            contenu = _git(["show", "%s:%s" % (etiquette, chemin)], dossier)
             rendu[chemin] = hashlib.sha256(contenu).hexdigest()
     return rendu
 
@@ -188,21 +239,57 @@ def lire_reference(chemin):
     return reference
 
 
+def _valider_fichiers(fichiers, ou):
+    if not isinstance(fichiers, dict) or not fichiers:
+        raise Panne("référence : la liste des fichiers manque (%s)." % ou)
+    for chemin, empreinte in fichiers.items():
+        if not (isinstance(empreinte, str) and _EMPREINTE.match(empreinte)):
+            raise Panne(
+                "référence : l'empreinte de %s n'est pas un SHA-256 (%s). Un fichier "
+                "absent ne s'inscrit pas : on met à jour la liste des fichiers." % (chemin, ou)
+            )
+
+
 def valider_reference(reference):
-    try:
-        assert isinstance(reference["depot"], str) and reference["depot"]
-        for etat in [reference] + list(reference.get("vus_sans_effet", [])):
-            assert isinstance(etat["etiquette"], str) and isinstance(etat["commit"], str)
-            assert isinstance(etat["fichiers"], dict) and etat["fichiers"]
-            # null : le fichier n'existe pas à cette étiquette (supprimé ou renommé)
-            assert all(v is None or isinstance(v, str) for v in etat["fichiers"].values())
-    except (AssertionError, KeyError, TypeError) as e:
-        raise Panne("référence incomplète ou mal formée : %r" % (e,))
+    """Lève Panne si la référence est incomplète ou incohérente."""
+    if not isinstance(reference, dict):
+        raise Panne("référence : un objet JSON est attendu.")
+    for champ in ("depot", "etiquette", "commit"):
+        if not (isinstance(reference.get(champ), str) and reference[champ]):
+            raise Panne("référence : le champ « %s » manque." % champ)
+    if not version(reference["etiquette"]):
+        raise Panne(
+            "référence : l'étiquette citée %r n'est pas une version publiée vA.B.C "
+            "(jamais de .9000 ni de préversion, ADR 0003)." % reference["etiquette"]
+        )
+    _valider_fichiers(reference.get("fichiers"), "version citée")
+    vus = reference.get("vus_sans_effet", [])
+    if not isinstance(vus, list):
+        raise Panne("référence : « vus_sans_effet » doit être une liste.")
+    precedente = reference["etiquette"]
+    for vu in vus:
+        if not isinstance(vu, dict) or not version(vu.get("etiquette")) \
+                or not isinstance(vu.get("commit"), str):
+            raise Panne("référence : une ligne « vu » n'a pas d'étiquette publiée ou de commit.")
+        ou = "ligne « vu » %s" % vu["etiquette"]
+        if version(vu["etiquette"]) <= version(precedente):
+            raise Panne(
+                "référence : la %s n'est pas plus récente que %s. Quand l'étiquette "
+                "citée change, « vus_sans_effet » se vide." % (ou, precedente)
+            )
+        _valider_fichiers(vu.get("fichiers"), ou)
+        if set(vu["fichiers"]) != set(reference["fichiers"]):
+            raise Panne(
+                "référence : les fichiers de la %s ne sont pas ceux de la version citée. "
+                "Quand la liste des fichiers surveillés change, « vus_sans_effet » se vide." % ou
+            )
+        precedente = vu["etiquette"]
 
 
 def base_de_comparaison(reference):
     """L'état auquel on compare : la dernière ligne « vu, sans effet » s'il y en
-    a une, sinon l'étiquette citée par le document."""
+    a une, sinon l'étiquette citée par le document. La liste des fichiers
+    surveillés, elle, vient toujours de la version citée."""
     vus = reference.get("vus_sans_effet") or []
     return vus[-1] if vus else reference
 
@@ -223,12 +310,40 @@ def _tronquer(texte, maximum):
     return texte[:maximum] + "\n[… tronqué : voir le lien de comparaison]"
 
 
+def neutraliser(texte):
+    """Rend inoffensif un texte venu du paquet : il ne peut plus porter une des
+    marques cachées du signalement."""
+    return texte.replace("<!--", "<!\u200b--")
+
+
+def bloc_de_code(texte, langage):
+    """Un bloc de code dont la clôture est plus longue que toute suite d'accents
+    graves du contenu : le contenu ne peut pas en sortir."""
+    texte = neutraliser(texte)
+    plus_longue = max([len(s) for s in re.findall(r"`+", texte)] + [2])
+    cloture = "`" * (plus_longue + 1)
+    return [cloture + langage, texte, cloture]
+
+
+def titres_des_nouvelles(nouvelles, maximum=12):
+    """Les titres de NEWS.md des versions traversées, en lignes inertes."""
+    titres = [l.strip() for l in nouvelles.splitlines() if re.match(r"#{1,2} \S", l)]
+    lignes = []
+    for titre in titres[:maximum]:
+        niveau, _, texte = titre.partition(" ")
+        texte = neutraliser(texte.strip().replace("`", "'"))[:160]
+        lignes.append("%s- `%s`" % ("" if niveau == "#" else "  ", texte))
+    if len(titres) > maximum:
+        lignes.append("- … (%d autres titres : voir plus bas)" % (len(titres) - maximum))
+    return lignes
+
+
 def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
     """Compare la référence au paquet. Rend (Resultat, relevé de la version lue)."""
     depot = depot or reference["depot"]
     base = base_de_comparaison(reference)
     citee = reference["etiquette"]
-    fichiers = list(base["fichiers"])
+    fichiers = list(reference["fichiers"])  # jamais ceux d'une ligne « vu »
     demandee = etiquette is not None
     if not demandee:
         etiquette = derniere_publiee(lister_etiquettes(depot, tentatives, pause))
@@ -237,7 +352,8 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
         commit = rapatrier(depot, etiquette, dossier, tentatives, pause)
         vues = empreintes(dossier, etiquette, fichiers)
         releve = {"etiquette": etiquette, "commit": commit, "fichiers": vues}
-        changes = [f for f in fichiers if vues[f] != base["fichiers"][f]]
+        # Un fichier absent n'est jamais « à jour ».
+        changes = [f for f in fichiers if vues[f] is None or vues[f] != base["fichiers"][f]]
 
         lignes = [
             "- Version citée par le document : `%s` (commit `%s`)"
@@ -257,9 +373,9 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
 
         if not changes:
             if etiquette == base["etiquette"] and not demandee:
-                titre = "À jour : nemeton %s est la dernière version publiée" % etiquette
+                titre = TITRE_A_JOUR + "nemeton %s est la dernière version publiée" % etiquette
             else:
-                titre = "À jour : nemeton %s ne change aucun fichier surveillé depuis %s" % (
+                titre = TITRE_A_JOUR + "nemeton %s ne change aucun fichier surveillé depuis %s" % (
                     etiquette, base["etiquette"])
             return Resultat(A_JOUR, titre, "\n".join(lignes)), releve
 
@@ -276,12 +392,18 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
 
         # La différence demande aussi l'ancienne étiquette ; sans elle, l'écart
         # reste établi par les empreintes.
-        comptes, nouvelles, difference, avertissement = {}, "", "", ""
+        comptes, nouvelles, difference, avertissements = {}, "", "", []
         try:
-            rapatrier(depot, base["etiquette"], dossier, tentatives, pause)
+            commit_base = rapatrier(depot, base["etiquette"], dossier, tentatives, pause)
             paire = [base["etiquette"], etiquette]
+            if commit_base != base["commit"]:
+                avertissements.append(
+                    "**Attention :** l'étiquette `%s` ne désigne plus le commit de la "
+                    "référence (`%s`) mais `%s` : elle a été déplacée."
+                    % (base["etiquette"], base["commit"][:7], commit_base[:7])
+                )
             if empreintes(dossier, base["etiquette"], fichiers) != base["fichiers"]:
-                avertissement = (
+                avertissements.append(
                     "**Attention :** les empreintes de la référence ne sont pas celles "
                     "des fichiers à l'étiquette `%s` qu'elle nomme. La référence est à "
                     "refaire." % base["etiquette"]
@@ -300,7 +422,7 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
                 "utf-8", "replace"
             )
         except Panne as e:
-            avertissement = "Différence détaillée indisponible : %s" % e
+            avertissements.append("Différence détaillée indisponible : %s" % neutraliser(str(e)))
 
     corps = lignes + ["", "| Fichier surveillé | État | Lignes |", "|---|---|---|"]
     for f in fichiers:
@@ -311,8 +433,12 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
         else:
             etat = "**changé**"
         corps.append("| `%s` | %s | %s |" % (f, etat, comptes.get(f, "") if f in changes else ""))
-    if avertissement:
+    for avertissement in avertissements:
         corps += ["", avertissement]
+    titres = titres_des_nouvelles(nouvelles)
+    if titres:
+        corps += ["", "Ce que le paquet annonce (titres de `NEWS.md` des versions traversées) :", ""]
+        corps += titres
     corps += [
         "",
         "## Que faire",
@@ -322,7 +448,10 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
         "- la section « Mesurer » doit changer : une mission la met à jour et fait "
         "passer `livre/nemeton-reference.json` à `%s` ;" % etiquette,
         "- vu, sans effet sur le document : `python3 outils/comparer_nemeton.py "
-        "--vu \"pourquoi\"` inscrit la ligne dans la référence, qui passe par une PR.",
+        "--etiquette %s --vu \"pourquoi\"` inscrit la ligne dans la référence, qui "
+        "passe par une PR ;" % etiquette,
+        "- un fichier absent (renommé) : la liste des fichiers de la référence est "
+        "à mettre à jour ; « vu » est alors refusé.",
         "",
         "Ce signalement se referme seul quand la référence est à jour. Fermé à la "
         "main sans cela, il se rouvre au contrôle suivant.",
@@ -332,19 +461,13 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
             "",
             "## Ce que le paquet annonce (`NEWS.md`, lignes ajoutées)",
             "",
-            "````markdown",
-            _tronquer(nouvelles, MAX_NOUVELLES),
-            "````",
-        ]
+        ] + bloc_de_code(_tronquer(nouvelles, MAX_NOUVELLES), "markdown")
     if difference:
         corps += [
             "",
             "## Différence des fichiers surveillés",
             "",
-            "````diff",
-            _tronquer(difference.rstrip(), MAX_DIFFERENCE),
-            "````",
-        ]
+        ] + bloc_de_code(_tronquer(difference.rstrip(), MAX_DIFFERENCE), "diff")
     return Resultat(ECART, titre, "\n".join(corps)), releve
 
 
@@ -358,27 +481,41 @@ def _aujourdhui():
 
 def controler(chemin_reference=REFERENCE, depot=None, etiquette=None,
               tentatives=3, pause=15, jour=None):
-    """Le contrôle entier : ne lève jamais Panne, la rend en Resultat de code 2."""
+    """Le contrôle entier. Ne lève rien : une panne, comme toute erreur
+    inattendue, est rendue en Resultat de code 2 (jamais en « écart »)."""
     try:
         reference = lire_reference(chemin_reference)
         return comparer(reference, depot, etiquette, tentatives, pause)
     except Panne as e:
-        corps = (
-            "Le contrôle quotidien n'a pas pu comparer `nemeton` à la référence : "
-            "on ne sait pas si le document est à jour.\n\n"
-            "- Cause : %s\n"
-            "- Constaté le %s (UTC)\n\n"
-            "Ce signalement se referme seul quand le contrôle repasse."
-            % (e, _date_fr(jour or _aujourdhui()))
-        )
-        return Resultat(PANNE, TITRE_PANNE + _date_fr(jour or _aujourdhui()), corps), None
+        cause = str(e)
+    except Exception as e:  # une erreur du script n'est ni « à jour » ni « écart »
+        traceback.print_exc(file=sys.stderr)
+        cause = "erreur inattendue du script (%s : %s)" % (type(e).__name__, e)
+    jour = _date_fr(jour or _aujourdhui())
+    corps = (
+        "Le contrôle quotidien n'a pas pu comparer `nemeton` à la référence : "
+        "on ne sait pas si le document est à jour.\n\n"
+        "- Cause : %s\n"
+        "- Constaté le %s (UTC)\n\n"
+        "Ce signalement se referme seul quand le contrôle repasse."
+        % (neutraliser(" ".join(cause.split())), jour)
+    )
+    return Resultat(PANNE, TITRE_PANNE + jour, corps), None
 
 
 # --- « vu, sans effet » ---------------------------------------------------------
 
 
 def inscrire_vu(chemin_reference, releve, note, jour=None):
-    """Ajoute à la référence la ligne « vu, sans effet sur le document »."""
+    """Ajoute à la référence la ligne « vu, sans effet sur le document » pour
+    l'étiquette relevée, et pour elle seule. Lève Panne si la ligne est refusée."""
+    absents = [f for f, e in releve["fichiers"].items() if e is None]
+    if absents:
+        raise Panne(
+            "fichier surveillé absent à %s : %s. Un renommage ou une suppression se "
+            "traite en mettant à jour la liste des fichiers dans la référence, pas par « vu »."
+            % (releve["etiquette"], ", ".join(absents))
+        )
     reference = lire_reference(chemin_reference)
     reference.setdefault("vus_sans_effet", []).append(
         {
@@ -389,6 +526,7 @@ def inscrire_vu(chemin_reference, releve, note, jour=None):
             "fichiers": releve["fichiers"],
         }
     )
+    valider_reference(reference)  # refuse une étiquette non publiée ou trop ancienne
     with open(chemin_reference, "w", encoding="utf-8") as f:
         json.dump(reference, f, ensure_ascii=False, indent=2)
         f.write("\n")
@@ -398,11 +536,23 @@ def inscrire_vu(chemin_reference, releve, note, jour=None):
 
 
 def choisir_signalement(signalements):
-    """Le signalement unique : celui qui est ouvert, sinon le plus récent."""
-    if not signalements:
+    """Le signalement unique parmi ceux que rend la recherche par étiquette GitHub.
+
+    Seuls comptent ceux qui portent la marque cachée : un signalement écrit par
+    quelqu'un d'autre n'est jamais touché. Plusieurs ouverts avec la marque :
+    on n'écrit rien (RuntimeError, code 3). Sinon l'ouvert, sinon le plus récent.
+    """
+    marques = [s for s in signalements if MARQUE_SIGNALEMENT in (s.get("body") or "")]
+    ouverts = [s for s in marques if s["state"] == "OPEN"]
+    if len(ouverts) > 1:
+        raise RuntimeError(
+            "plusieurs signalements ouverts portent la marque du contrôle (%s) : rien "
+            "n'est écrit, il faut n'en garder qu'un."
+            % ", ".join("n° %d" % s["number"] for s in ouverts)
+        )
+    if not marques:
         return None
-    ouverts = [s for s in signalements if s["state"] == "OPEN"]
-    return max(ouverts or signalements, key=lambda s: s["number"])
+    return max(ouverts or marques, key=lambda s: s["number"])
 
 
 def decider(resultat, signalement):
@@ -413,38 +563,49 @@ def decider(resultat, signalement):
     la panne s'écrit dans le même signalement sous un titre distinct, et il se
     referme seul quand le contrôle repasse ; un signalement fermé à la main se
     rouvre tant que l'écart existe.
+
+    Un signalement fermé par le contrôle porte un titre « À jour : … » ; fermé à
+    la main, il garde son titre d'écart ou de panne : c'est ainsi qu'on les
+    distingue, et qu'une panne n'efface pas l'écart connu.
     """
     ouvert = signalement is not None and signalement["state"] == "OPEN"
     ancien_titre = signalement["title"] if signalement else ""
     ancien_corps = (signalement.get("body") or "") if signalement else ""
-    titre, corps = resultat.titre, resultat.corps
+    titre, corps = resultat.titre, MARQUE_SIGNALEMENT + "\n" + resultat.corps
 
     if resultat.code == A_JOUR:
         if ouvert:
-            return [("fermer", "Le contrôle est repassé. " + titre + ".")]
+            return [("editer", titre, corps),
+                    ("fermer", "Le contrôle est repassé. " + titre + ".")]
         return []
 
-    if resultat.code == PANNE and ouvert:
+    if signalement is None:
+        return [("creer", titre, corps)]
+
+    panne_qui_dure = False
+    if resultat.code == PANNE:
         if ancien_titre.startswith(TITRE_PANNE):
+            panne_qui_dure = True
             titre = ancien_titre  # la date du début de la panne est gardée
             _, marque, avant = ancien_corps.partition(MARQUE_AVANT_PANNE)
             if marque:
                 corps += "\n\n" + MARQUE_AVANT_PANNE + avant
-            return [("editer", titre, corps)]
-        corps += (
-            "\n\n" + MARQUE_AVANT_PANNE + "\n## Dernier état connu avant la panne\n\n"
-            "**" + ancien_titre + "**\n\n" + ancien_corps
-        )
+        elif not ancien_titre.startswith(TITRE_A_JOUR):
+            corps += (
+                "\n\n" + MARQUE_AVANT_PANNE + "\n## Dernier état connu avant la panne\n\n"
+                "**" + ancien_titre + "**\n\n"
+                + ancien_corps.replace(MARQUE_SIGNALEMENT, "").strip()
+            )
 
-    if signalement is None:
-        return [("creer", titre, corps)]
     gestes = []
     if not ouvert:
         gestes.append(("rouvrir",))
     gestes.append(("editer", titre, corps))
-    if not ouvert and resultat.code == ECART:
-        gestes.append(("commenter", "Rouvert : l'écart existe toujours. " + titre + "."))
-    elif titre != ancien_titre:
+    if not ouvert and not ancien_titre.startswith(TITRE_A_JOUR):
+        gestes.append(("commenter", "Rouvert : fermé à la main alors que %s. %s."
+                       % ("l'écart existe toujours" if resultat.code == ECART
+                          else "le contrôle est en panne", titre)))
+    elif not (ouvert and (titre == ancien_titre or panne_qui_dure)):
         gestes.append(("commenter", titre + "."))
     return gestes
 
@@ -456,8 +617,9 @@ def _gh(args, entree=None):
     return fait.stdout
 
 
-def signaler(resultat, gh=_gh):
+def signaler(resultat, gh=None):
     """Tient le signalement unique sur GitHub, avec l'outil gh."""
+    gh = gh or _gh
     champs = "number,state,title,body"
     signalements = json.loads(
         gh(["issue", "list", "--label", ETIQUETTE_GITHUB, "--state", "all",
@@ -492,40 +654,64 @@ class _Analyseur(argparse.ArgumentParser):
         self.exit(IMPOSSIBLE, "%s : %s\n" % (self.prog, message))
 
 
-def main(argv=None):
+def _principal(argv):
     analyseur = _Analyseur(
         description="Compare les fichiers surveillés de nemeton à la référence.",
-        epilog="Codes de retour : 0 à jour, 1 écart, 2 panne, 3 appel ou signalement impossible.",
+        epilog="Codes de retour : 0 à jour (ou « vu » inscrit), 1 écart, 2 panne, "
+               "3 appel, « vu » ou signalement impossible.",
     )
     analyseur.add_argument("--reference", default=REFERENCE, help="fichier de référence")
     analyseur.add_argument("--depot", help="dépôt du paquet (par défaut : celui de la référence)")
     analyseur.add_argument("--etiquette", help="étiquette à comparer (par défaut : la dernière publiée)")
-    analyseur.add_argument("--vu", metavar="TEXTE", help="inscrire « vu, sans effet sur le document »")
+    analyseur.add_argument("--vu", metavar="TEXTE",
+                           help="avec --etiquette : inscrire cette étiquette « vue, sans effet sur le document »")
     analyseur.add_argument("--signaler", action="store_true", help="tenir le signalement unique sur GitHub")
     options = analyseur.parse_args(argv)
+    if options.vu is not None:
+        if not options.etiquette:
+            analyseur.error("--vu demande --etiquette : l'étiquette du signalement que vous avez lu")
+        if options.signaler:
+            analyseur.error("--vu et --signaler ne vont pas ensemble")
+        if not options.vu.strip():
+            analyseur.error("le texte de --vu est vide")
 
     resultat, releve = controler(options.reference, options.depot, options.etiquette)
     print(resultat.texte())
 
     if options.vu is not None:
-        if resultat.code != ECART:
-            print("Rien n'est inscrit : il n'y a pas d'écart à déclarer sans effet.", file=sys.stderr)
-        elif not options.vu.strip():
-            print("Rien n'est inscrit : le texte de --vu est vide.", file=sys.stderr)
+        if resultat.code == PANNE:
+            print("Rien n'est inscrit : le contrôle est en panne.")
+            return PANNE
+        if resultat.code == A_JOUR:
+            print("Rien n'est inscrit : il n'y a pas d'écart à déclarer sans effet.")
             return IMPOSSIBLE
-        else:
+        try:
             inscrire_vu(options.reference, releve, options.vu.strip())
-            print("Inscrit dans %s : %s vu, sans effet sur le document. À faire "
-                  "passer par une PR." % (options.reference, releve["etiquette"]), file=sys.stderr)
+        except Panne as e:
+            print("Rien n'est inscrit : %s" % e)
+            return IMPOSSIBLE
+        print("Inscrit dans %s : %s vu, sans effet sur le document. À faire passer par "
+              "une PR. Une version plus récente, s'il y en a une, reste comparée et "
+              "signalée." % (options.reference, releve["etiquette"]))
+        return A_JOUR
 
     if options.signaler:
         try:
             for geste in signaler(resultat):
                 print("signalement : " + geste[0], file=sys.stderr)
-        except (RuntimeError, OSError, ValueError) as e:
-            print("Signalement impossible : %s" % e, file=sys.stderr)
+        except Exception as e:
+            print("Signalement impossible : %s" % " ".join(str(e).split()), file=sys.stderr)
             return IMPOSSIBLE
     return resultat.code
+
+
+def main(argv=None):
+    """Ne laisse sortir aucune erreur sous un code qui dirait « à jour » ou « écart »."""
+    try:
+        return _principal(argv)
+    except Exception:
+        traceback.print_exc(file=sys.stderr)
+        return IMPOSSIBLE
 
 
 if __name__ == "__main__":

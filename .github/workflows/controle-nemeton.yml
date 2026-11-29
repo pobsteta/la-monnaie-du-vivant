@@ -42,9 +42,14 @@ jobs:
         run: |
           code=0
           python3 outils/comparer_nemeton.py --signaler > compte-rendu.md || code=$?
-          cat compte-rendu.md
+          # Le compte rendu cite du texte du paquet : chaque ligne est préfixée pour
+          # qu'aucune ne commence par « :: » (commande de GitHub Actions).
+          sed 's/^/| /' compte-rendu.md
           cat compte-rendu.md >> "$GITHUB_STEP_SUMMARY"
           echo "Code de retour : $code (0 à jour, 1 écart, 2 panne, 3 signalement impossible)"
           # À jour, écart et panne sont dits dans le signalement : l'exécution reste verte.
-          # Elle ne passe au rouge que si le signalement lui-même n'a pas pu être écrit.
-          if [ "$code" -ge 3 ]; then exit 1; fi
+          # Tout autre code (signalement impossible, erreur du script) la fait rougir.
+          case "$code" in
+            0|1|2) ;;
+            *) exit 1 ;;
+          esac
