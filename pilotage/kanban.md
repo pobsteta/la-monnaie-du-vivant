@@ -22,7 +22,22 @@ _Modèle de carte :_
 
 ## Validé
 
+- [001-registre-des-sources](missions/001-registre-des-sources.md) · depuis le cycle 0
+  - Homme : `acquereur`
+  - Mission : le registre des sources ; vague 1
+  - Moyens : ADR 0002 ; le livre fourni par l'orchestrateur
+- [002-cas-d-essai-du-verificateur](missions/002-cas-d-essai-du-verificateur.md) · depuis le cycle 0
+  - Homme : `testeur`
+  - Mission : les cas d'essai du vérificateur ; vague 1
+  - Moyens : ADR 0002 ; Python standard
+- [004-reference-nemeton-et-controle-quotidien](missions/004-reference-nemeton-et-controle-quotidien.md) · depuis le cycle 0
+  - Homme : `dev`
+  - Mission : la référence nemeton et le contrôle quotidien ; vague 1
+  - Moyens : ADR 0003 ; dépôt public `nemeton`
+
 ## Planifié
+
+- 003 script de vérification · 005 squelette · 006 section 3 · 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 
 ## Terminé
 
