@@ -22,7 +22,9 @@
 
 ## Ma réponse d'abord
 
-_Rempli par Pascal seul, avant de lire le travail de l'agent : ce qu'il attend de la mission, et le résultat qu'il prévoit. Une ligne suffit. L'orchestrateur ne le remplit pas._
+> « Une justesse des sources »
+>
+> — Pascal, le 29 novembre 2026, dit avant d'avoir lu le plan de l'agent, recopié mot pour mot.
 
 ## L'Homme
 
