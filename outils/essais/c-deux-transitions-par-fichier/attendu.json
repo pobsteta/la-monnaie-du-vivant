@@ -1,0 +1,11 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "provisoire": "Le plafond de deux transitions par fichier est une valeur provisoire (ADR 0002, point 6 et complément, sections A et H ; fiche de mission 002) : mesurée à la rédaction de la première section réelle (mission 006), gelée avant la première publication. Si le plafond change, les cas c-deux-transitions-par-fichier et f-trois-transitions changent avec lui.",
+  "juge": [
+    "P6c",
+    "A-trans-2"
+  ],
+  "pourquoi": "Deux transitions par fichier, c'est le plafond, pas son dépassement ; le compte se fait par fichier : quatre dans le dossier, deux par fichier."
+}

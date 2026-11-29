@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "04-1-journal.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-deplie",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : on retire les signes d'italique ; « une monnaie *libre* » est donc trouvée (exemple de l'ADR)."
+}

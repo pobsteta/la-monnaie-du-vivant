@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "source-absente",
+      "fichier": "08-avancement.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "A-tab-2",
+    "H-source-absente",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section H : un état sans citation, ici dans une cellule."
+}

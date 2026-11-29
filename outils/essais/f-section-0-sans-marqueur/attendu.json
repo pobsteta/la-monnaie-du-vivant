@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "00-avertissement.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "P6a",
+    "H-marqueur-absent"
+  ],
+  "pourquoi": "Point 6 : aucune exemption de section ; la section 0 est sourcée comme les autres."
+}

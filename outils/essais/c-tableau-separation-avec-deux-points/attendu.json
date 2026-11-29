@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-formes-3",
+    "A-tab-1"
+  ],
+  "pourquoi": "Section I : la ligne de séparation d'un tableau peut porter des deux-points."
+}

@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "C-ou",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : on cherche partout, légendes d'images comprises."
+}

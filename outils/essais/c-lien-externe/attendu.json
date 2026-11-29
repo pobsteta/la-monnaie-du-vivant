@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "F-3",
+    "G-0"
+  ],
+  "pourquoi": "Section F : un chemin qui porte un schéma (ici https:) n'est pas cherché dans le dépôt ; aucun accès au réseau. Le schéma mailto: est jugé par c-adresse-de-courriel."
+}

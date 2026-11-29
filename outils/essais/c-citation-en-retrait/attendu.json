@@ -1,0 +1,11 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "A-cit-1",
+    "A-cit-2",
+    "A-annonce"
+  ],
+  "pourquoi": "Section A, citation en retrait : chaque ligne commence par un chevron et une espace ; elle hérite du paragraphe d'annonce, sans marqueur à l'intérieur."
+}

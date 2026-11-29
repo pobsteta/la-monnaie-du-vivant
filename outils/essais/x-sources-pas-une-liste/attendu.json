@@ -1,0 +1,11 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "violations": [],
+  "juge": [
+    "G-imp-sources",
+    "I-reg-3",
+    "G-2"
+  ],
+  "pourquoi": "Section I : un sources.json qui n'est pas une liste d'objets est illisible : code 2."
+}

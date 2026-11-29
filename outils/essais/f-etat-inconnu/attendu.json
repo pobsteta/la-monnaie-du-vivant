@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "etat-inconnu",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "P1",
+    "H-etat-inconnu"
+  ],
+  "pourquoi": "Point 1 : « décidé » n'est pas un des cinq états ; c'est un statut de l'audit du 28/11/2026, que l'ADR remplace."
+}

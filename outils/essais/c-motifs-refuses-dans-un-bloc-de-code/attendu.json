@@ -1,0 +1,11 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-formes-4",
+    "A-inl-dollar",
+    "A-inl-chevron"
+  ],
+  "pourquoi": "Section I : dans un bloc de code, les motifs refusés de la section A ne sont pas cherchés et les liens ne sont pas vérifiés."
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 7
+    }
+  ],
+  "juge": [
+    "A-f-plusieurs-paragraphes",
+    "H-forme",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : les éléments de liste de plusieurs paragraphes sont des fautes ; le second paragraphe est une ligne qui commence par une espace."
+}

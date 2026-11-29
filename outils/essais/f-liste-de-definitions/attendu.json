@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "A-f-definitions",
+    "H-forme",
+    "I-sortie-5"
+  ],
+  "pourquoi": "Section A, « sont donc des fautes » : les listes de définitions (le glossaire s'écrit en tableau). Section I : la ligne nommée est la première qui rompt la forme."
+}

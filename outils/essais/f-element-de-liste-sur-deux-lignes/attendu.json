@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "A-liste-2",
+    "H-forme",
+    "I-sortie-2",
+    "I-formes-1"
+  ],
+  "pourquoi": "Section A : chaque élément tient sur une seule ligne. La ligne nommée est la ligne en retrait."
+}

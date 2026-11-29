@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 1
+    }
+  ],
+  "juge": [
+    "A-titre-2",
+    "H-forme"
+  ],
+  "pourquoi": "Sections A et H : le fichier commence par un titre, mais pas de niveau 1."
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "P2",
+    "I-marq-1",
+    "I-marq-5"
+  ],
+  "pourquoi": "Section I : un état sans italique est marqueur-absent. Dans un bloc marqueur-absent, les « @clé » ne sont pas jugés citation-hors-marqueur : une faute, un nom."
+}

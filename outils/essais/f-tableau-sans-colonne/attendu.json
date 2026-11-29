@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "tableau-sans-colonne",
+      "fichier": "08-avancement.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "P3",
+    "H-tableau",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Point 3 : la dernière colonne du tableau ne s'appelle pas « État et sources »."
+}

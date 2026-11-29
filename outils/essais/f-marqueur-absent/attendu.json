@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "P2",
+    "A-par",
+    "H-marqueur-absent",
+    "I-sortie-1"
+  ],
+  "pourquoi": "Point 2 : le second paragraphe n'a aucun marqueur."
+}

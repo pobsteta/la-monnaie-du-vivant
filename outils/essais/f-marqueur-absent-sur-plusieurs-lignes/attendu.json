@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "P2",
+    "H-marqueur-absent",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Point 2 et section I : un paragraphe de trois lignes sans marqueur ; la ligne nommée est la dernière du paragraphe."
+}

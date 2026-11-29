@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "D-1",
+    "H-terme"
+  ],
+  "pourquoi": "Section D : une exception vaut pour le fichier qu'elle nomme ; « livre blanc » est couvert dans 00-avertissement.md, pas dans 02-boussole.md."
+}

@@ -1,0 +1,19 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "transitions-trop-nombreuses",
+      "fichier": "02-boussole.md",
+      "ligne": 9
+    }
+  ],
+  "provisoire": "Le plafond de deux transitions par fichier est une valeur provisoire (ADR 0002, point 6 et complément, sections A et H ; fiche de mission 002) : mesurée à la rédaction de la première section réelle (mission 006), gelée avant la première publication. Si le plafond change, les cas c-deux-transitions-par-fichier et f-trois-transitions changent avec lui.",
+  "juge": [
+    "P6c",
+    "A-trans-2",
+    "H-transitions-trop-nombreuses",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Point 6, sections A et I : plus de deux transitions dans un fichier ; la ligne nommée est celle de la troisième."
+}

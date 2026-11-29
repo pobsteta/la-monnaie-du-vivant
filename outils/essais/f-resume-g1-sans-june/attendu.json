@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "01-resume.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-resume",
+    "C-june-1",
+    "H-terme"
+  ],
+  "pourquoi": "Sections A et C : le résumé est une section ; sa première occurrence de « Ğ1 » porte « (June) »."
+}

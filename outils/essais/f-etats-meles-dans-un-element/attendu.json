@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "etats-meles",
+      "fichier": "02-boussole.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "P4",
+    "H-etats-meles",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section H : deux marqueurs dans un même élément de liste."
+}

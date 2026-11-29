@@ -1,0 +1,11 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-termes-1",
+    "C-t6",
+    "C-t7"
+  ],
+  "pourquoi": "Section I : toute expression se compare mot entier par mot entier ; « monnaie librement consentie » n'est pas trouvée."
+}

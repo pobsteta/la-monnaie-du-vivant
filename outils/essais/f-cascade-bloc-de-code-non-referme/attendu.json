@@ -1,0 +1,22 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    },
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 7
+    }
+  ],
+  "juge": [
+    "H-cascade-2",
+    "C-ou",
+    "I-sortie-5"
+  ],
+  "pourquoi": "Section H, cascade : un bloc de code non refermé arrête le jugement des formes pour la fin du fichier ; les termes restent cherchés (blocs de code compris). La ligne nommée pour le bloc est sa ligne d'ouverture."
+}

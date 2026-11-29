@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "C-deplie",
+    "C-norm",
+    "H-terme",
+    "I-sortie-5"
+  ],
+  "pourquoi": "Section C : avant de chercher, on retire le « > » des citations en retrait. La ligne nommée est celle où le terme commence."
+}

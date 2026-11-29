@@ -1,0 +1,19 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "appel": [
+    "{cas}",
+    "--termes",
+    "{cas}/termes-qui-n-existe-pas.json",
+    "--exceptions",
+    "{essais}/aucune-exception.json"
+  ],
+  "violations": [],
+  "juge": [
+    "G-imp-termes",
+    "G-appel-3",
+    "G-2",
+    "I-sortie-3"
+  ],
+  "pourquoi": "Section G : le fichier désigné par --termes n'existe pas ; termes.json est obligatoire."
+}

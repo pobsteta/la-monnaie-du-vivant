@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "04-1-journal.md",
+      "ligne": 7
+    }
+  ],
+  "juge": [
+    "C-june-3",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : l'occurrence de la citation en retrait ne compte pas, même avec « (June) » ; la première du texte est sans « (June) »."
+}

@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "tableau-barre-verticale",
+      "fichier": "08-avancement.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "P3",
+    "H-tableau",
+    "I-marq-2",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Point 3 : la cellule « État et sources » contient une barre verticale, même échappée."
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "08-avancement.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "C-ou",
+    "H-terme",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section C : on cherche partout, tableaux compris."
+}

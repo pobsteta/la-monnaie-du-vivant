@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "source-absente",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "H-source-absente",
+    "P2"
+  ],
+  "pourquoi": "Section H : un état sans citation, sauf « transition »."
+}

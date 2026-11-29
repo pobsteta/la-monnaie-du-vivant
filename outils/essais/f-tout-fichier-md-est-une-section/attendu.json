@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "notes.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "B-1",
+    "H-marqueur-absent"
+  ],
+  "pourquoi": "Section B : tout fichier .md du dossier est une section, quel que soit son nom."
+}

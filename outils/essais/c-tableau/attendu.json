@@ -1,0 +1,11 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "P3",
+    "A-tab-1",
+    "A-tab-2"
+  ],
+  "pourquoi": "Point 3 et section A, tableau : dernière colonne « État et sources », l'état en italique puis les citations, sans tiret ; un tableau ne demande pas de paragraphe d'annonce."
+}

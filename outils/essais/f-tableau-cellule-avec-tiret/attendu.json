@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "08-avancement.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "A-tab-2",
+    "I-marq-2",
+    "I-marq-5",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section I : une cellule « État et sources » qui commence par un tiret est marqueur-absent. Dans un bloc marqueur-absent, les « @clé » ne sont pas jugés citation-hors-marqueur : une faute, un nom."
+}

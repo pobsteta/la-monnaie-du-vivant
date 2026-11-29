@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 7
+    }
+  ],
+  "juge": [
+    "C-ou",
+    "H-terme",
+    "I-sortie-2",
+    "I-formes-4"
+  ],
+  "pourquoi": "Section C : on cherche partout, blocs de code compris (le texte d'un schéma est publié)."
+}

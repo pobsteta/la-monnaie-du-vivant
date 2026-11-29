@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "I-termes-1",
+    "C-norm",
+    "H-terme"
+  ],
+  "pourquoi": "Section I : l'espace fine insécable compte pour une espace."
+}

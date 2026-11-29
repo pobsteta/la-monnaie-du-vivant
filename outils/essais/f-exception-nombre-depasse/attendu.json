@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "exception-inexacte",
+      "fichier": "exceptions.json",
+      "ligne": null
+    }
+  ],
+  "juge": [
+    "D-2",
+    "H-exception",
+    "I-termes-3",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Sections D et I : l'exception déclare une occurrence, il y en a deux ; seule exception-inexacte est dite pour cette expression dans ce fichier, et elle nomme le fichier d'exceptions, sans numéro de ligne."
+}

@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "04-1-journal.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "C-june-2",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : le titre ne compte pas comme première occurrence ; la première du texte est donc sans « (June) »."
+}

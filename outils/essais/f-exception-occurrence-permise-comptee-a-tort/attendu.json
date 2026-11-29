@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "exception-inexacte",
+      "fichier": "exceptions.json",
+      "ligne": null
+    }
+  ],
+  "juge": [
+    "I-termes-3",
+    "D-2",
+    "H-exception"
+  ],
+  "pourquoi": "Section I : l'occurrence permise ne compte pas ; l'exception déclare deux occurrences de « collège », il n'y en a qu'une : exception-inexacte."
+}

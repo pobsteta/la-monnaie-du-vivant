@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 4
+    }
+  ],
+  "juge": [
+    "A-f-colle",
+    "A-0b",
+    "H-forme",
+    "I-formes-1"
+  ],
+  "pourquoi": "Section A, « sont donc des fautes » : une liste collée au paragraphe sans ligne vide. Section I : la ligne nommée est la première qui rompt la forme."
+}

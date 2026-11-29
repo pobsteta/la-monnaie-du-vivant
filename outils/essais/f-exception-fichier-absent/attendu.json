@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "exception-inexacte",
+      "fichier": "exceptions.json",
+      "ligne": null
+    }
+  ],
+  "juge": [
+    "D-3",
+    "H-exception",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section D : l'exception nomme un fichier absent du dossier vérifié."
+}

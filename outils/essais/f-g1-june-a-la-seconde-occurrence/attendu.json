@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "04-1-journal.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-june-1",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : c'est la première occurrence qui porte « (June) »."
+}

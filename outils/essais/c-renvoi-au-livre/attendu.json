@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "E-livre-1"
+  ],
+  "pourquoi": "Section E : le script exige « ch. » suivi d'un nombre et une citation non vide entre guillemets ; la section (§) n'est pas exigée par le script."
+}

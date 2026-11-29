@@ -1,0 +1,45 @@
+[
+  {
+    "terme": "théorie relative de la monnaie",
+    "refusees": ["TRM"],
+    "casse": true,
+    "mot_entier": true
+  },
+  {
+    "terme": "Ğ1",
+    "refusees": ["G1", "Ǧ1"],
+    "casse": true,
+    "mot_entier": true
+  },
+  {
+    "terme": "chambres HUM, FOR, EXP",
+    "refusees": ["collège", "collèges", "college", "colleges"],
+    "casse": false,
+    "mot_entier": true,
+    "permises": ["collège scientifique"]
+  },
+  {
+    "terme": "GFG, gouvernance",
+    "refusees": ["jeton GFG", "jetons GFG", "token GFG", "tokens GFG", "jeton de gouvernance", "jetons de gouvernance"],
+    "casse": false,
+    "mot_entier": true
+  },
+  {
+    "terme": "jetons de progrès",
+    "refusees": ["jeton de services", "jetons de services"],
+    "casse": false,
+    "mot_entier": true
+  },
+  {
+    "terme": "(JOURNAL n'est pas une) monnaie libre",
+    "refusees": ["monnaie libre", "monnaies libres"],
+    "casse": false,
+    "mot_entier": true
+  },
+  {
+    "terme": "document de référence",
+    "refusees": ["livre blanc", "livres blancs"],
+    "casse": false,
+    "mot_entier": true
+  }
+]

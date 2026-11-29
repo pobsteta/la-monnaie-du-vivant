@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-inl-image",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : « ![ » ailleurs qu'en début de ligne."
+}

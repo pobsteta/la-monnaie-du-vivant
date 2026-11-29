@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "08-avancement.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "A-tab-1",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : les lignes d'un tableau commencent et finissent par une barre verticale. Section I : la ligne nommée est la première qui rompt la forme."
+}

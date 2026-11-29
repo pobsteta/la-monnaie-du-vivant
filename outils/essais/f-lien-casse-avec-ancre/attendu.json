@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "lien-casse",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "F-4",
+    "H-lien-casse"
+  ],
+  "pourquoi": "Section F : l'ancre n'est pas vérifiée, mais le fichier doit exister."
+}

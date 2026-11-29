@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "A-liste-1",
+    "A-f-imbriquees",
+    "H-forme",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section A : un seul niveau ; les listes imbriquées sont des fautes. La ligne nommée est la ligne en retrait."
+}

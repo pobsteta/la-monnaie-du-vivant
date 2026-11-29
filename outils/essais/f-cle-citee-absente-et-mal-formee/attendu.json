@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-absente",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "I-reg-1",
+    "H-cles"
+  ],
+  "pourquoi": "Section I : une clé citée qui n'est pas au registre est cle-absente, quelle que soit sa forme ; cle-hors-convention ne se dit que du registre."
+}

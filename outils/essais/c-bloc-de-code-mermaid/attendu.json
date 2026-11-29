@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-formes-3",
+    "A-code-1"
+  ],
+  "pourquoi": "Section I : un bloc de code s'ouvre par trois accents graves, suivis ou non d'un mot (mermaid), et se ferme par trois accents graves seuls."
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "renvoi-au-livre-incomplet",
+      "fichier": "08-avancement.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "E-livre-1",
+    "H-citations",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section E : le renvoi au livre porte « toujours » le chapitre et une courte citation, dans une cellule aussi."
+}
