@@ -39,6 +39,57 @@ Proposition : l'option F, avec ces règles.
 7. **Terminologie** : la recherche des termes interdits s'appuie sur une liste d'exceptions explicite (`outils/exceptions.json` : fichier, expression, nombre d'occurrences attendu), relue par Pascal. Elle permet d'écrire « livre blanc » dans l'avertissement et « monnaie libre » pour dire que JOURNAL n'en est pas une.
 8. **Vérification** : `outils/verifier.py`, Python 3, bibliothèque standard seule ; `.claude/test-command` contient `python3 outils/verifier.py`. Le script couvre les critères 1, 2 et 5 de la spécification : présence et forme des marqueurs, existence des clés, terminologie, liens internes. Il affiche en fin d'exécution : « forme vérifiée, fond non vérifié ». Le critère 4 (concordance avec le paquet `nemeton`) relève de l'ADR 0003 ; les critères 3, 6, 7 et 8 relèvent du relecteur. La spécification est corrigée en ce sens.
 
+## Complément n° 1 — précisions demandées par les cas d'essai
+
+- **Date :** 2026-11-29
+- **Statut :** proposé, à trancher par Pascal
+- **Origine :** le testeur de la mission 002 a relevé ce que les points 1 à 8 laissent dans le flou ([`pilotage/missions/002-cas-d-essai-du-verificateur.md`](../../pilotage/missions/002-cas-d-essai-du-verificateur.md)). Pascal attend de ces cas « l'exhaustivité des cas d'usage » : elle n'est atteignable que si la règle est complète. Ce complément ne change aucun des points 1 à 8 ; il les précise.
+
+**A. Ce qui porte un marqueur.**
+
+| Bloc | Règle proposée |
+|---|---|
+| Paragraphe | Un bloc de texte entre deux lignes vides, qui n'est ni un titre, ni un tableau, ni un bloc de code, ni une liste, ni une citation en retrait. Il porte un marqueur (point 2). |
+| Liste à puces ou numérotée | Le grain est l'élément de premier niveau, comme la ligne d'un tableau : chaque élément de premier niveau se termine par son marqueur. Les sous-éléments n'en portent pas ; ils relèvent du marqueur de leur élément. |
+| Phrase d'annonce | Un paragraphe terminé par « : » et suivi directement d'une liste, d'un tableau, d'un bloc de code ou d'une citation en retrait ne porte pas de marqueur : il n'affirme rien seul. |
+| Citation en retrait (`>`) | Elle porte un marqueur, sur sa dernière ligne, à l'intérieur du retrait. |
+| Bloc de code (formule, schéma Mermaid) | Ni marqueur, ni recherche de termes, ni liens vérifiés. L'affirmation est portée par le paragraphe qui l'annonce ou le commente. |
+| Cellule « État et sources » | L'état en italique puis les citations, sans tiret devant. |
+
+**B. La section.** Une section est un fichier de `livre/` (spécification, §3). Le plafond de deux `— *transition*` se compte par fichier. Le résumé, sans marqueur, est le fichier `01-resume.md`.
+
+**C. Les termes interdits.** La liste n'est pas dans le script : elle vit dans `outils/termes.json`, relue par Pascal comme la liste d'exceptions. Règles de comparaison proposées :
+
+| Terme correct | Formes refusées | Comparaison |
+|---|---|---|
+| VIVREENFORET | « VIVRE EN FORÊT », « VIVRE EN FORET », « VIVREENFORÊT », « Vivre en Forêt », « VivreEnForêt » | Sensible à la casse : « vivre en forêt » tout en minuscules est du français courant et reste permis |
+| théorie relative de la monnaie | « TRM » | Mot entier, sensible à la casse |
+| Ğ1 (June) | « G1 » ; et « Ğ1 » dont la première occurrence du fichier n'est pas suivie de « (June) » | Mot entier ; « (June) » exigé une fois par fichier, pas à chaque occurrence |
+| chambres HUM, FOR, EXP | « collège », « collèges », sauf dans « collège scientifique » | Insensible à la casse |
+| GFG, gouvernance | « jeton GFG », « jetons GFG », « token GFG », « GFG token » | Insensible à la casse. Toute autre façon de dire que GFG est un jeton échappe au script : elle relève du relecteur |
+| (JOURNAL n'est pas une) monnaie libre | « monnaie libre », « monnaies libres » | Insensible à la casse |
+| document de référence | « livre blanc », « livres blancs » | Insensible à la casse |
+
+Les espaces multiples, les espaces insécables et les retours à la ligne à l'intérieur d'une expression comptent pour une espace.
+
+**D. Les exceptions.** Le chemin d'une exception est relatif au dossier vérifié (`livre/`). Une exception qui nomme un fichier absent, ou dont l'expression n'est trouvée aucune fois, est une faute (`exception-inexacte`) : une exception morte se retire.
+
+**E. Le registre.** Chaque entrée porte au moins `id`, `type` et `title` (`registre-incomplet`). Une clé hors de la convention du point 5 est une faute (`cle-hors-convention`). Une clé présente deux fois est une faute (`cle-en-double`). Tout renvoi à `@livre` porte un localisateur qui commence par « ch. » (`localisateur-absent`) ; la présence de la courte citation et sa justesse relèvent du relecteur.
+
+**F. Les liens.** Un lien interne est un lien Markdown `[texte](chemin)` dont le chemin n'a pas de schéma (`https:`, `mailto:`). Le script vérifie que le fichier existe ; il ne vérifie pas l'ancre (`#…`), dont la forme dépend de l'outil de rendu (ADR 0001, à venir). Un chemin entre accents graves n'est pas un lien et n'est pas vérifié.
+
+**G. Ce que le script dit et rend.**
+
+| Situation | Code de retour | Dernière ligne |
+|---|---|---|
+| Aucune faute | 0 | « forme vérifiée, fond non vérifié » |
+| Au moins une faute | 1 | « forme non conforme : N fautes » ; jamais les mots « forme vérifiée » |
+| Vérification impossible : dossier introuvable, registre absent ou illisible, `exceptions.json` ou `termes.json` illisible | 2 | « vérification impossible : » suivi de la cause ; aucune autre règle n'est jugée |
+
+Sans argument, le script vérifie `livre/` avec `livre/sources.json`, `outils/exceptions.json` et `outils/termes.json` ; avec un dossier en argument, il y cherche ces mêmes fichiers. Le script ne s'arrête pas à la première faute.
+
+**Ce que ce complément coûte.** Les listes s'alourdissent d'un marqueur par élément. Quatre règles s'ajoutent (`registre-incomplet`, `cle-en-double`, `localisateur-absent`, et le troisième code de retour), donc des cas d'essai en plus et un script plus long. La règle « (June) une fois par fichier » est plus souple que la consigne de terminologie du dépôt, qui écrit « Ğ1 (June) » sans préciser.
+
 ## Le crible FRANCE
 
 | Lettre | Question | Réponse (une ligne) | Ce que ça coûte | Prêts à payer ? |
