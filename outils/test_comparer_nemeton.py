@@ -598,6 +598,16 @@ class EssaisDepotFabrique(unittest.TestCase):
         with mock.patch.object(cn, "controler", side_effect=TypeError("imprévu")):
             self.assertEqual(lancer("--reference", self.reference)[0], cn.IMPOSSIBLE)
 
+    def test_etiquette_avec_signaler_est_refuse_sans_rien_ecrire(self):
+        self.sortir("v1.0.1", {"R/a.R": "2\n"})
+        gh = FauxGH()
+        with mock.patch.object(cn, "_gh", gh):
+            code, sortie, erreur = lancer("--reference", self.reference,
+                                          "--etiquette", "v1.0.0", "--signaler")
+        self.assertEqual(code, cn.IMPOSSIBLE)
+        self.assertIn("--etiquette et --signaler ne vont pas ensemble", erreur)
+        self.assertEqual((sortie, gh.appels, gh.signalements), ("", [], []))
+
     def test_code_3_sur_un_mauvais_appel_et_codes_distincts(self):
         self.assertEqual(len({cn.A_JOUR, cn.ECART, cn.PANNE, cn.IMPOSSIBLE}), 4)
         self.assertEqual(lancer("--option-inconnue")[0], cn.IMPOSSIBLE)
@@ -836,6 +846,11 @@ class EssaisWorkflow(unittest.TestCase):
     def test_le_workflow_n_affiche_pas_le_compte_rendu_brut(self):
         self.assertIn("sed 's/^/| /' compte-rendu.md", self.texte)
         self.assertNotIn("\n          cat compte-rendu.md\n", self.texte)
+
+    def test_le_job_ne_tourne_que_sur_la_branche_main(self):
+        debut = self.texte.index("\n  controle:\n")
+        self.assertIn("\n    if: github.ref == 'refs/heads/main'\n",
+                      self.texte[debut:self.texte.index("\n    steps:\n")])
 
     def test_heure_decalee_a_la_demande_et_droits_minimaux(self):
         self.assertRegex(self.texte, r'cron: "(?!0 )\d+ \d+ \* \* \*"')

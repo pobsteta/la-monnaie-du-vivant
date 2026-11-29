@@ -9,7 +9,11 @@
 #   - « Écart depuis le … »              : un fichier surveillé a changé ;
 #   - « Contrôle en panne depuis le … » : le contrôle n'a pas pu se faire.
 # Fermé à la main, il est rouvert au contrôle suivant. Un commentaire (donc un
-# courriel) n'est écrit que si l'état change ou si le signalement est rouvert.
+# courriel) n'est écrit que si l'état change, si le signalement est rouvert, ou si,
+# l'état restant « écart », la version ou les fichiers changés ne sont plus ceux de
+# la veille. Jamais pour un simple changement de date.
+# Le contrôle ne tourne que sur la branche main : lancé à la main depuis une autre
+# branche, il ne fait rien (la référence qui fait foi est celle de main).
 # (ADR 0003, précisions de Pascal du 29/11/2026.)
 #
 # Rien n'est écrit dans pobsteta/nemeton : le paquet est lu par git, sans jeton.
@@ -33,6 +37,7 @@ concurrency:
 
 jobs:
   controle:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

@@ -709,6 +709,9 @@ def _principal(argv):
                            help="avec --etiquette : inscrire cette étiquette « vue, sans effet sur le document »")
     analyseur.add_argument("--signaler", action="store_true", help="tenir le signalement unique sur GitHub")
     options = analyseur.parse_args(argv)
+    if options.signaler and options.etiquette and options.vu is None:
+        # le tableau de bord dit l'état face à la DERNIÈRE version publiée
+        analyseur.error("--etiquette et --signaler ne vont pas ensemble")
     if options.vu is not None:
         if not options.etiquette:
             analyseur.error("--vu demande --etiquette : l'étiquette du signalement que vous avez lu")
