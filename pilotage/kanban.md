@@ -20,6 +20,8 @@ _Modèle de carte :_
 
 ## Bac à sable
 
+## Validé
+
 - [001-registre-des-sources](missions/001-registre-des-sources.md) · depuis le cycle 0
   - Homme : `acquereur`
   - Mission : le registre des sources ; vague 1
@@ -32,8 +34,6 @@ _Modèle de carte :_
   - Homme : `dev`
   - Mission : la référence nemeton et le contrôle quotidien ; vague 1
   - Moyens : ADR 0003 ; dépôt public `nemeton`
-
-## Validé
 
 ## Planifié
 

@@ -4,8 +4,8 @@
 > tout démarrage. Règle de staffing : un agent par mission qui passe les trois
 > questions, jamais un agent « par principe ».
 
-- **Statut :** proposée
-- **Validée par :** _…_
+- **Statut :** validée
+- **Validée par :** Pascal, le 29/11/2026 (« Oui je valide »), avec le contenu du premier cycle : sections 0, 2 et 3, annexes A et C
 
 ## Plafond humain
 
