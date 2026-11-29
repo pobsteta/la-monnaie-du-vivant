@@ -92,6 +92,9 @@ sortie standard. Python 3, bibliothèque standard seule.
 # - Le script imite Pandoc sans être Pandoc : il reconnaît des formes, il ne lit pas le rendu.
 # - Trois relectures ont chacune trouvé un passage neuf ; une quatrième en trouvera sans doute encore.
 # - Le relecteur de chaque section lit le rendu (Pandoc, markdown et gfm), pas le seul texte source.
+# - La règle des astérisques compte sans apparier : un nombre pair d'astérisques mal placés
+#   (« Un * libre et *important — *existe* [@k] ») laisse Pandoc (markdown) afficher l'état sans
+#   italique ; le marqueur et sa source restent présents.
 # - Les variantes de termes hors de la liste décidée par Pascal ne sont pas vues (« T·R·M », « T R M »,
 #   « livre–blanc » au demi-cadratin, « livre_blanc », « jeton de service » au singulier, lettres
 #   d'autres écritures).
@@ -970,6 +973,9 @@ def examiner_livre(loc):
         return "il manque le chapitre et la courte citation : « [@livre, ch. N, « … »] »", ""
     loc = loc.strip()
     m = re.match(r"ch\. ([0-9]+)(?![\w.])", loc)
+    mb = re.match(r"ch\.([\u00a0\u202f])", loc)
+    if mb:
+        return "« ch. » est suivi d'un blanc U+%04X : écrire une espace ordinaire entre « ch. » et le numéro" % ord(mb.group(1)), ""
     if not m:
         return "il manque le chapitre : « ch. » suivi d'une espace puis d'un nombre", ""
     reste = loc[m.end():]

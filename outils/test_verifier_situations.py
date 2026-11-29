@@ -925,6 +925,8 @@ TROISIEME_FAUTIFS = [
     ("série de quatre astérisques", HEAD + "Un ****texte**** ici." + MQ + "\n", FORME, "quatre astérisques"),
     ("italique non fermé dans un élément", HEAD + ANN + "- un *texte\n", FORME, "non fermé"),
     ("italique non fermé dans une cellule", HEAD + "| a | État et sources |\n|---|---|\n| un *texte | *existe* [@nemeton-essai] |\n", FORME, "non fermé"),
+    ("« ch. » suivi d'une insécable : le message dit le caractère", HEAD + "Un texte. — *existe* [@livre, ch.\u00a019, « une phrase »]\n", "renvoi-au-livre-incomplet", "U+00A0"),
+    ("« ch. » suivi d'une fine insécable", HEAD + "Un texte. — *existe* [@livre, ch.\u202f19, « une phrase »]\n", "renvoi-au-livre-incomplet", "espace ordinaire"),
     # message : barre dans un code en ligne de cellule
     ("code en ligne avec barre dans une cellule", HEAD + "| Appel | État et sources |\n|---|---|\n| `x |> f()` | *existe* [@nemeton-essai] |\n", FORME, "échappée"),
 ]
