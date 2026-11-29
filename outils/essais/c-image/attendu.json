@@ -1,0 +1,12 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "A-img-1",
+    "A-img-2",
+    "A-annonce",
+    "F-3"
+  ],
+  "pourquoi": "Section A, image : seule sur sa ligne, annoncée, et le fichier existe."
+}

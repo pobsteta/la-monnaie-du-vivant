@@ -1,0 +1,10 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "violations": [],
+  "juge": [
+    "G-imp-md",
+    "G-2"
+  ],
+  "pourquoi": "Section G : le dossier ne contient aucun fichier .md."
+}

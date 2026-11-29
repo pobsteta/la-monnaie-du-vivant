@@ -1,0 +1,18 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "appel": [
+    "{cas}",
+    "--termes",
+    "{essais}/termes.json",
+    "--exceptions",
+    "{cas}/exceptions-qui-n-existent-pas.json"
+  ],
+  "violations": [],
+  "juge": [
+    "G-imp-exceptions",
+    "I-sortie-3",
+    "G-2"
+  ],
+  "pourquoi": "Section I : --exceptions vers un fichier absent : code 2 ; seul outils/exceptions.json, lu par défaut, peut manquer."
+}

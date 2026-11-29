@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-non-code",
+    "I-formes-4"
+  ],
+  "pourquoi": "Section C : on ne cherche pas les termes dans le code en ligne entre accents graves."
+}

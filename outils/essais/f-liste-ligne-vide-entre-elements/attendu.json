@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 7
+    }
+  ],
+  "juge": [
+    "A-liste-4",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : une liste dont deux éléments sont séparés par une ligne vide est forme-non-prevue ; la ligne nommée est celle du second élément."
+}

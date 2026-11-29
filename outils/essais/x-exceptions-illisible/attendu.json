@@ -1,0 +1,10 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "violations": [],
+  "juge": [
+    "G-imp-exceptions",
+    "G-2"
+  ],
+  "pourquoi": "Section G : le fichier désigné par --exceptions n'est pas du JSON."
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "appel": [
+    "{cas}/dossier-qui-n-existe-pas",
+    "--termes",
+    "{essais}/termes.json",
+    "--exceptions",
+    "{essais}/aucune-exception.json"
+  ],
+  "violations": [],
+  "juge": [
+    "G-imp-dossier",
+    "G-2"
+  ],
+  "pourquoi": "Section G : le dossier donné n'existe pas."
+}

@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "renvoi-au-livre-incomplet",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "E-livre-1",
+    "H-citations"
+  ],
+  "pourquoi": "Section E, renvoi au livre : le renvoi au livre, second dans le marqueur, sans chapitre ni citation."
+}

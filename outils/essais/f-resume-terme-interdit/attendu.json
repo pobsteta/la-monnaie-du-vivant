@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "01-resume.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-resume",
+    "C-ou",
+    "H-terme"
+  ],
+  "pourquoi": "Sections A et C : les règles de termes s'appliquent au résumé."
+}

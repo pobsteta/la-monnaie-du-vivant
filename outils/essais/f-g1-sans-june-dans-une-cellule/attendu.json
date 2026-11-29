@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "04-1-journal.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "I-termes-2",
+    "C-june-1",
+    "H-terme",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section I : la première occurrence « dans le texte » peut être celle d'une cellule ; sans « (June) », c'est terme-interdit."
+}

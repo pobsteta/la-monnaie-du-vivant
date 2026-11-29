@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-june-1",
+    "C-norm"
+  ],
+  "pourquoi": "Section C : le retour à la ligne compte pour une espace avant toute comparaison."
+}

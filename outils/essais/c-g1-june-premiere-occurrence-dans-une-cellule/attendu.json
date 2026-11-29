@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-termes-2"
+  ],
+  "pourquoi": "Section I : l'occurrence d'une cellule compte ; elle est la première du fichier et porte « (June) », la suivante s'écrit « Ğ1 »."
+}

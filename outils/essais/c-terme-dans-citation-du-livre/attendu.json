@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-non-livre"
+  ],
+  "pourquoi": "Section C : la courte citation entre guillemets d'un renvoi à @livre reste telle que le livre l'écrit (décision de Pascal, pour le livre seul)."
+}

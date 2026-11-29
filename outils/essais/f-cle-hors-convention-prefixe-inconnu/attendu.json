@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-hors-convention",
+      "fichier": "sources.json",
+      "ligne": null
+    }
+  ],
+  "juge": [
+    "E-cles",
+    "H-cles"
+  ],
+  "pourquoi": "Sections E et I : une clé du registre porte un préfixe qui n'est pas prévu (« encyclopedie-essai »). La faute nomme sources.json ; une entrée dont la clé est hors convention n'est pas jugée pour registre-incomplet."
+}

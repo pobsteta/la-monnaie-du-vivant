@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-non-adresse"
+  ],
+  "pourquoi": "Section C : on ne cherche pas les termes dans les adresses des liens."
+}

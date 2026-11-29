@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "etat-inconnu",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "P1",
+    "H-etat-inconnu"
+  ],
+  "pourquoi": "Point 1 : « projete » n'est pas « projeté » ; les cinq états s'écrivent comme l'ADR les écrit."
+}

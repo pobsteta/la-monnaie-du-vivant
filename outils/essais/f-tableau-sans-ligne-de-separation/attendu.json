@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "08-avancement.md",
+      "ligne": 4
+    }
+  ],
+  "juge": [
+    "A-tab-1",
+    "H-forme",
+    "I-sortie-5"
+  ],
+  "pourquoi": "Section A : la deuxième ligne d'un tableau est la ligne de séparation ; sans elle, ce n'est pas un tableau, donc pas une des sept formes. La ligne nommée est la deuxième, qui devrait être la ligne de séparation."
+}

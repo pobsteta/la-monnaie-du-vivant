@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "E-cit",
+    "I-marq-1",
+    "I-marq-5"
+  ],
+  "pourquoi": "Section I : des sources séparées par une virgule sont marqueur-absent. Dans un bloc marqueur-absent, les « @clé » ne sont pas jugés citation-hors-marqueur : une faute, un nom."
+}

@@ -1,0 +1,25 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    },
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    },
+    {
+      "regle": "lien-casse",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "H-cascade-1"
+  ],
+  "pourquoi": "Section H, cascade : un bloc forme-non-prevue n'est jugé pour aucune autre règle que les termes et les liens ; l'absence de marqueur n'est donc pas dite."
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "fichier": "00-avertissement.md",
+    "expression": "livre blanc",
+    "occurrences": 1
+  },
+  {
+    "fichier": "04-1-journal.md",
+    "expression": "monnaie libre",
+    "occurrences": 1
+  }
+]

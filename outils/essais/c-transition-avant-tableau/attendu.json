@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "A-trans-1"
+  ],
+  "pourquoi": "Section A : le paragraphe d'annonce précède une liste, une citation en retrait, un bloc de code ou une image ; un paragraphe placé avant un tableau n'annonce rien au sens de l'ADR et peut donc porter « transition ». Lecture à la lettre, signalée dans le rendu."
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "citation-hors-marqueur",
+      "fichier": "01-resume.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "I-reg-2",
+    "A-resume",
+    "H-citations"
+  ],
+  "pourquoi": "Section I : un « @clé » dans le résumé est citation-hors-marqueur."
+}

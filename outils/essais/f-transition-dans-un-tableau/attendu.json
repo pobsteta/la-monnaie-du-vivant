@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "transition-mal-placee",
+      "fichier": "08-avancement.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "A-trans-1",
+    "H-transition-mal-placee",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Sections A et H : pas de « transition » dans un tableau."
+}

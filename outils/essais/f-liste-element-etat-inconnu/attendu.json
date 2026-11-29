@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "etat-inconnu",
+      "fichier": "02-boussole.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "H-etat-inconnu",
+    "P4",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Point 4 modifié : le grain s'étend à l'élément de liste ; son état est jugé comme celui d'un paragraphe."
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "livre",
+    "type": "book",
+    "title": "L'Empire des Forêts — De Colbert au Néméton",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "ISBN": "9798261956099"
+  },
+  {
+    "id": "nemeton-essai",
+    "type": "software",
+    "title": "Source d'essai (fictive) : un fichier de code",
+    "version": "v0.0.0",
+    "URL": "https://example.org/depot/blob/0123456789abcdef0123456789abcdef01234567/R/essai.R",
+    "note": "Entrée fictive pour les essais du vérificateur."
+  },
+  {
+    "id": "pascal-2026-11-29-essai",
+    "type": "personal_communication",
+    "title": "Décision d'essai (fictive : aucune décision réelle de Pascal)",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "note": "Entrée fictive pour les essais du vérificateur."
+  },
+  {
+    "id": "claude-2026-11-29-essai",
+    "type": "personal_communication",
+    "title": "Décision par délégation d'essai (fictive)",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "Entrée fictive pour les essais du vérificateur."
+  },
+  {
+    "id": "texte-essai",
+    "type": "webpage",
+    "title": "Texte extérieur d'essai (fictif)",
+    "publisher": "Éditeur d'essai",
+    "URL": "https://example.org/essai",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    }
+  }
+]

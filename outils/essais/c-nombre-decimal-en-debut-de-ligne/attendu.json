@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-formes-2",
+    "A-ligne"
+  ],
+  "pourquoi": "Section I : un élément numéroté commence par un nombre, un point et une espace ; « 1.5 hectare » n'en est pas un."
+}

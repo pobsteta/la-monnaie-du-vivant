@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-norm",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : les espaces multiples comptent pour une espace."
+}

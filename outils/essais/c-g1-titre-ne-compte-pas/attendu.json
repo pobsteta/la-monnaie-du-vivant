@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-june-2"
+  ],
+  "pourquoi": "Section C : un titre s'écrit « Ğ1 » et ne compte pas comme première occurrence."
+}

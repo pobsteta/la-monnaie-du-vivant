@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-hors-convention",
+      "fichier": "sources.json",
+      "ligne": null
+    }
+  ],
+  "juge": [
+    "E-cles",
+    "H-cles",
+    "I-reg-1"
+  ],
+  "pourquoi": "Sections E et I : une clé du registre porte une date qui n'est pas AAAA-MM-JJ (« pascal-29-11-2026-essai »). La faute nomme sources.json ; une entrée dont la clé est hors convention n'est pas jugée pour registre-incomplet."
+}

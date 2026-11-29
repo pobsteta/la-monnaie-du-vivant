@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-t1",
+    "C-t2"
+  ],
+  "pourquoi": "Section C, table : « TRM », « G1 » et « Ǧ1 » se comparent en mot entier et en casse exacte ; « trm », « g1 », « G12 » et « TRMX » ne sont donc pas refusés."
+}

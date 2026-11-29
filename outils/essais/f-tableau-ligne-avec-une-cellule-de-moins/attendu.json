@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "tableau-barre-verticale",
+      "fichier": "08-avancement.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "I-marq-2",
+    "P3",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section I : une ligne de tableau qui n'a pas le nombre de cellules de l'en-tête est tableau-barre-verticale, ici avec une cellule de moins."
+}

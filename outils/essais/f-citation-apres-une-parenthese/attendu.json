@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "citation-hors-marqueur",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "I-reg-2",
+    "H-citations"
+  ],
+  "pourquoi": "Section I : un « @ » est une citation quand il suit une parenthèse et qu'une lettre le suit ; hors d'un marqueur, c'est citation-hors-marqueur."
+}

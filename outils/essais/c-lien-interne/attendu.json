@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "F-2",
+    "F-3"
+  ],
+  "pourquoi": "Section F : un lien sans schéma vers un fichier qui existe."
+}

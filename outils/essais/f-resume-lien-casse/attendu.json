@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "lien-casse",
+      "fichier": "01-resume.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-resume",
+    "H-lien-casse"
+  ],
+  "pourquoi": "Section A : les règles de liens s'appliquent au résumé."
+}

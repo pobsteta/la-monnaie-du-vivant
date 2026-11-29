@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-reg-2",
+    "F-3"
+  ],
+  "pourquoi": "Section I : un « @ » qui suit une lettre n'est pas une citation ; une adresse de courriel n'en est pas une. Section F : le schéma mailto: n'est pas cherché dans le dépôt."
+}

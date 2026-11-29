@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-norm",
+    "H-terme",
+    "I-sortie-5",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Section C : le retour à la ligne compte pour une espace. La ligne nommée est celle où le terme commence."
+}

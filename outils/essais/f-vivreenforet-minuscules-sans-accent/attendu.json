@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "03-mesurer.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-vivre",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : la suite de mots se réduit à « vivreenforet » ; « vivre en foret » n'est aucune des deux graphies acceptées."
+}

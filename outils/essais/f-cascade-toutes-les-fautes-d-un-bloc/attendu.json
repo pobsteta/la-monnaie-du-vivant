@@ -1,0 +1,30 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    },
+    {
+      "regle": "lien-casse",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    },
+    {
+      "regle": "etat-inconnu",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    },
+    {
+      "regle": "cle-absente",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "H-cascade-3"
+  ],
+  "pourquoi": "Section H, cascade : hors les deux cas de cascade, toutes les fautes d'un bloc sont dites."
+}

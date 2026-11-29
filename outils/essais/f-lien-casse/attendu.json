@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "lien-casse",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "F-3",
+    "H-lien-casse",
+    "P8"
+  ],
+  "pourquoi": "Section F : le chemin n'a pas de schéma et le fichier n'existe pas."
+}

@@ -1,0 +1,16 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "appel": [
+    "{cas}",
+    "--exceptions",
+    "{essais}/aucune-exception.json",
+    "--termes"
+  ],
+  "violations": [],
+  "juge": [
+    "G-imp-appel",
+    "G-2"
+  ],
+  "pourquoi": "Section G : erreur d'appel, --termes sans valeur."
+}

@@ -1,0 +1,13 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "A-liste-3",
+    "A-liste-5",
+    "A-liste-6",
+    "A-par",
+    "A-annonce"
+  ],
+  "pourquoi": "Section A, liste : aucun élément ne porte de marqueur, la liste hérite du paragraphe d'annonce, qui porte le sien ; les deux écritures d'élément (tiret, nombre suivi d'un point)."
+}

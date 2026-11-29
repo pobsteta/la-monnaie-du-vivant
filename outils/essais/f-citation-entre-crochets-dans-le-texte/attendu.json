@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "citation-hors-marqueur",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "E-cit",
+    "H-citations"
+  ],
+  "pourquoi": "Section E : des crochets sans état ne font pas un marqueur."
+}

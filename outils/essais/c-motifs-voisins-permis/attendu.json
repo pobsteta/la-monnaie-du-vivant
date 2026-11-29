@@ -1,0 +1,11 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "A-inl-dollar",
+    "A-inl-chevron",
+    "A-ligne"
+  ],
+  "pourquoi": "Section A : les motifs refusés le sont à leur forme littérale ; « $ » suivi d'une espace, « < » suivi d'une espace ou d'un chiffre, une ligne qui commence par un tiret sans espace ou par un nombre sans point ne sont pas refusés."
+}

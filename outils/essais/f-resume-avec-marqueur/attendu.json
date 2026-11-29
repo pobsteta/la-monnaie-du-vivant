@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "01-resume.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "I-formes-1",
+    "A-resume",
+    "H-forme"
+  ],
+  "pourquoi": "Section I : un marqueur dans le résumé est forme-non-prevue."
+}

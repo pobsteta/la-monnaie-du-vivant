@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-t7",
+    "H-terme",
+    "C-liste"
+  ],
+  "pourquoi": "Section C, table des termes : l'expression « LIVRE BLANC » est refusée."
+}

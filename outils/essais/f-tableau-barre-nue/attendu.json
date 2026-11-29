@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "tableau-barre-verticale",
+      "fichier": "08-avancement.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "P3",
+    "I-marq-2",
+    "I-sortie-2"
+  ],
+  "pourquoi": "Point 3 et section I : une barre nue coupe la cellule ; la ligne n'a plus le nombre de cellules de l'en-tête : tableau-barre-verticale."
+}

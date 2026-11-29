@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "A-liste-6",
+    "P4"
+  ],
+  "pourquoi": "Section A, liste : tous les éléments portent un marqueur en fin d'élément ; point 4 modifié : le grain s'étend à l'élément de liste."
+}

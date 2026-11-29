@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-hors-convention",
+      "fichier": "sources.json",
+      "ligne": null
+    }
+  ],
+  "juge": [
+    "E-cles",
+    "H-cles",
+    "I-reg-1"
+  ],
+  "pourquoi": "Sections E et I : la clé « encyclopedie-essai » existe dans le registre mais n'a aucune des formes permises ; la faute nomme sources.json, même quand la clé est citée."
+}

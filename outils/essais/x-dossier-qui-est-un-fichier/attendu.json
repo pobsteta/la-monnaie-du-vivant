@@ -1,0 +1,18 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "appel": [
+    "{cas}/02-boussole.md",
+    "--termes",
+    "{essais}/termes.json",
+    "--exceptions",
+    "{essais}/aucune-exception.json"
+  ],
+  "violations": [],
+  "juge": [
+    "G-imp-dossier",
+    "G-imp-appel",
+    "G-2"
+  ],
+  "pourquoi": "Section G : l'argument désigne un fichier, non un dossier (dossier introuvable ou erreur d'appel : code 2 dans les deux lectures)."
+}

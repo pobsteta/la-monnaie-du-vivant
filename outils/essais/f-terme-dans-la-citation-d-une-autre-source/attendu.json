@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-non-livre",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : l'exemption de la courte citation est donnée pour le livre seul ; la citation d'une autre source est cherchée."
+}

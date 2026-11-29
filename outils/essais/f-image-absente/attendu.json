@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "lien-casse",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "A-img-2",
+    "F-3",
+    "H-lien-casse"
+  ],
+  "pourquoi": "Sections A, F et H : une image vers un fichier absent."
+}

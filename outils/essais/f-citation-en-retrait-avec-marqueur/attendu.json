@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "A-cit-2",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : un marqueur dans une citation en retrait est forme-non-prevue."
+}

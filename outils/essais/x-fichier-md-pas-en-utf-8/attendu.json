@@ -1,0 +1,11 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "violations": [],
+  "juge": [
+    "G-imp-utf8",
+    "B-4",
+    "G-2"
+  ],
+  "pourquoi": "Sections B et G : un fichier .md qui n'est pas en UTF-8."
+}

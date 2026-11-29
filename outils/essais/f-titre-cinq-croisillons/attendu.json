@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-titre-3",
+    "I-formes-1"
+  ],
+  "pourquoi": "Sections A et I : une ligne qui commence par plus de quatre « # » est forme-non-prevue."
+}

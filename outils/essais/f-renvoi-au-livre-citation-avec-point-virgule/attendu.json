@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "renvoi-au-livre-incomplet",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "E-livre-2",
+    "H-citations"
+  ],
+  "pourquoi": "Section E, renvoi au livre : un point-virgule dans la courte citation."
+}

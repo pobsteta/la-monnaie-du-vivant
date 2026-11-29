@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "registre-incomplet",
+      "fichier": "sources.json",
+      "ligne": null
+    }
+  ],
+  "juge": [
+    "E-champs",
+    "H-cles"
+  ],
+  "pourquoi": "Section E, champs exigés : une entrée sans « type »."
+}

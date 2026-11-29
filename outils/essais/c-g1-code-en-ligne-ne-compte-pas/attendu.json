@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-june-3",
+    "C-non-code"
+  ],
+  "pourquoi": "Section C : les occurrences des endroits où l'on ne cherche pas (ici le code en ligne) ne comptent pas comme première occurrence."
+}

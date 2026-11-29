@@ -1,0 +1,11 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "A-resume",
+    "B-3",
+    "P6b"
+  ],
+  "pourquoi": "Section A et B : le résumé est 01-resume.md ; titres et paragraphes, sans marqueur."
+}

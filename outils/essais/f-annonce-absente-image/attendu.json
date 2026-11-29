@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "annonce-absente",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-annonce",
+    "H-annonce-absente"
+  ],
+  "pourquoi": "Sections A et H : une image placée juste après un titre, sans paragraphe d'annonce."
+}
