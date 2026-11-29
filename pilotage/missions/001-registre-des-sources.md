@@ -22,7 +22,9 @@
 
 ## Ma réponse d'abord
 
-_Rempli par Pascal seul, avant de lire le travail de l'agent : ce qu'il attend de la mission, et le résultat qu'il prévoit. Une ligne suffit. L'orchestrateur ne le remplit pas._
+> « Une justesse des sources »
+>
+> — Pascal, le 29 novembre 2026, dit avant d'avoir lu le plan de l'agent, recopié mot pour mot.
 
 ## L'Homme
 
@@ -67,3 +69,15 @@ aucune.
 ## Comment saura-t-on que ça marche ?
 
 La mission 006 (section « Mesurer ») trouve dans le registre toutes les sources dont elle a besoin, sans en ajouter.
+
+## Sources à acquérir (hors registre au 29/11/2026)
+
+Relevées par l'acquéreur ; aucune n'est au registre tant qu'elle n'a pas été ouverte.
+
+- Règlement (UE) 2023/1114 du 31 mai 2023 (MiCA) : page EUR-Lex rendue vide ; nécessaire à la section 0.
+- Instruction AMF DOC-2025-01 : citée par la page de l'AMF, non ouverte.
+- Texte brut de la page de l'AMF : lue par extrait ; titre, date et « 20 jours ouvrables » à recontrôler.
+- Conversation du 25/11/2026 : source première de « tout rendre visible… », connue par le seul registre de l'audit (ligne C1).
+- Éditeur du livre *L'Empire des Forêts* : absent du texte fourni.
+- Site http://monnaie.ploc.be : lien du manuscrit de Bultot, non rouvert.
+- Hors premier cycle : texte de Stéphane Laborde et licence de la Ğ1.
