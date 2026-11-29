@@ -110,7 +110,7 @@ def charger_exceptions(chemin, obligatoire):
     donnees = lire_json(chemin, "exceptions.json")
     if not isinstance(donnees, list):
         raise Impossible("exceptions.json illisible : une liste d'objets est attendue")
-    vues = set()
+    vues = []
     sortie = []
     for e in donnees:
         if (
@@ -124,10 +124,13 @@ def charger_exceptions(chemin, obligatoire):
             or e["occurrences"] < 1
         ):
             raise Impossible("exceptions.json illisible : une entrée est incomplète ou mal typée")
-        cle = (e["fichier"], norm_espaces(e["expression"]))
-        if cle in vues:
-            raise Impossible("exceptions.json illisible : une entrée est en double")
-        vues.add(cle)
+        for fichier, expr in vues:
+            if fichier == e["fichier"] and meme_largeur(expr, e["expression"]):
+                raise Impossible(
+                    "exceptions.json illisible : deux entrées ne diffèrent que par la largeur (« %s », « %s »)"
+                    % (expr, e["expression"])
+                )
+        vues.append((e["fichier"], norm_espaces(e["expression"])))
         sortie.append(e)
     return sortie
 
@@ -233,6 +236,10 @@ def date_parts(v):
         return None
 
 
+def url_http(v):
+    return isinstance(v, str) and re.match(r"https?://\S", v) is not None
+
+
 def non_vide(v):
     return isinstance(v, str) and v.strip() != ""
 
@@ -281,8 +288,8 @@ def juger_registre(entrees, fautes):
             if not non_vide(e.get("ISBN")):
                 manque.append("ISBN")
         elif i.startswith("texte-"):
-            if not non_vide(e.get("URL")):
-                manque.append("URL")
+            if not url_http(e.get("URL")):
+                manque.append("URL (commençant par https:// ou http://)")
             if date_parts(e.get("accessed")) is None:
                 manque.append("accessed")
         elif i.startswith(("pascal-", "claude-")):
@@ -292,7 +299,9 @@ def juger_registre(entrees, fautes):
             if not non_vide(e.get("version")):
                 manque.append("version")
             u = e.get("URL")
-            if not non_vide(u) or not re.search(r"(?<![0-9a-fA-F])[0-9a-f]{40}(?![0-9a-fA-F])", u):
+            if not url_http(u):
+                manque.append("URL (commençant par https:// ou http://)")
+            elif not re.search(r"(?<![0-9a-fA-F])[0-9a-f]{40}(?![0-9a-fA-F])", u):
                 manque.append("URL portant le commit entier")
         if manque:
             fautes.ajouter(
@@ -947,16 +956,65 @@ def joindre(lignes):
     return "".join(chs), lns
 
 
+TIRETS = "\\-\u2010\u2011"
+SEPARATEUR_MOTS = r"[\s%s]+" % TIRETS
+
+
+def largeur(s):
+    """Ramène les caractères de pleine chasse (et autres formes de compatibilité) à leur forme simple.
+
+    La longueur ne change jamais : un caractère qui se développerait en plusieurs reste tel quel.
+    """
+    if s.isascii():
+        return s
+    sortie = []
+    for c in s:
+        n = unicodedata.normalize("NFKC", c)
+        sortie.append(n if len(n) == 1 else c)
+    return "".join(sortie)
+
+
+def motif_mot(mot):
+    """Un mot d'une expression, avec ses largeurs : « G1 » lit aussi « G 1 », « TRM » lit « T.R.M. », pluriel en s."""
+    sigle = len(mot) >= 2 and mot.isascii() and mot.isalpha() and mot.isupper()
+    sortie = []
+    for i, c in enumerate(mot):
+        if i:
+            avant = mot[i - 1]
+            if avant.isalpha() and c.isdigit():
+                sortie.append(r"[ %s]?" % TIRETS)
+            elif sigle:
+                sortie.append(r"\.?")
+        sortie.append(re.escape(c))
+    if sigle:
+        sortie.append(r"\.?")
+    sortie.append("s?")
+    return "".join(sortie)
+
+
+def corps_expression(expr):
+    mots = [m for m in re.split(SEPARATEUR_MOTS, largeur(norm_espaces(expr))) if m]
+    return SEPARATEUR_MOTS.join(motif_mot(m) for m in mots)
+
+
 def motif_expression(expr, casse, mot_entier):
-    mots = [re.escape(m) for m in norm_espaces(expr).split(" ")]
-    corps = r"\s+".join(mots)
+    """La comparaison est large pour toute expression : casse, trait d'union, pluriel, pleine chasse."""
+    corps = corps_expression(expr)
     if mot_entier:
-        corps = r"(?<![^\W_])" + corps + r"(?![^\W_])" if False else r"(?<!\w)" + corps + r"(?!\w)"
-    return re.compile(corps, 0 if casse else re.IGNORECASE)
+        corps = r"(?<!\w)" + corps + r"(?!\w)"
+    return re.compile(corps, re.IGNORECASE)
 
 
-def pluriel(expr):
-    return " ".join(m + "s" for m in expr.split(" "))
+def motif_exception(expr):
+    return re.compile(corps_expression(expr), re.IGNORECASE)
+
+
+def meme_largeur(a, b):
+    """Deux expressions qui ne diffèrent que par la largeur (casse, tiret, pluriel, pleine chasse)."""
+    return bool(
+        motif_exception(a).fullmatch(largeur(norm_espaces(b)))
+        or motif_exception(b).fullmatch(largeur(norm_espaces(a)))
+    )
 
 
 class Recherche:
@@ -964,29 +1022,39 @@ class Recherche:
         self.termes = []
         for e in termes:
             refus = [(x, motif_expression(x, e["casse"], e["mot_entier"])) for x in e["refusees"]]
-            perm = []
-            for p in e.get("permises", []):
-                for forme in (p, pluriel(norm_espaces(p))):
-                    perm.append(motif_expression(forme, e["casse"], e["mot_entier"]))
-            self.termes.append((e, refus, perm))
+            # Un terme d'un seul mot, écrit dans une casse sensible : seule sa graphie exacte est permise (« Ğ1 »).
+            exact = None
+            terme = norm_espaces(e["terme"])
+            if e["casse"] and " " not in terme and "," not in terme:
+                exact = largeur(terme)
+                refus.append((terme, motif_expression(terme, e["casse"], e["mot_entier"])))
+            perm = [motif_expression(p, e["casse"], e["mot_entier"]) for p in e.get("permises", [])]
+            self.termes.append((e, refus, perm, exact))
 
     def chercher(self, u, lns):
-        """[(ligne, clé de comparaison, étiquette, genre)] pour un texte déplié."""
+        """[(ligne, forme lue, étiquette, genre)] pour un texte déplié."""
         trouves = []
-        for e, refus, perm in self.termes:
-            masque = u
+        uf = largeur(u)
+        for e, refus, perm, exact in self.termes:
+            masque = uf
             for p in perm:
                 masque = p.sub(lambda m: "\x02" * len(m.group(0)), masque)
+            vus = set()
             for etiquette, motif in refus:
                 for m in motif.finditer(masque):
-                    cle = etiquette if e["casse"] else norm_espaces(etiquette).casefold()
-                    trouves.append((lns[m.start()], cle, etiquette, "terme"))
+                    if (m.start(), m.end()) in vus:
+                        continue
+                    vus.add((m.start(), m.end()))
+                    lu = norm_espaces(m.group(0))
+                    if exact is not None and lu == exact:
+                        continue
+                    trouves.append((lns[m.start()], lu, etiquette, "terme"))
         trouves.extend(self.vivreenforet(u, lns))
         return trouves
 
     @staticmethod
     def reduire(mot):
-        d = unicodedata.normalize("NFD", mot)
+        d = unicodedata.normalize("NFD", largeur(mot))
         d = "".join(c for c in d if unicodedata.category(c) != "Mn")
         return d.lower()
 
@@ -1468,7 +1536,7 @@ def verifier(dossier, termes, exceptions, chemin_exceptions, borne):
     recherche = Recherche(termes)
     ctx = {"fautes": fautes, "recherche": recherche, "dossier": dossier, "borne": borne}
 
-    occurrences = {}  # (fichier, clé) -> [ligne]
+    occurrences = {}  # fichier -> [[ligne, forme lue, étiquette, genre, couverte]]
     for nom in racine:
         segments = juger_fichier(nom, textes[nom], cles, ctx)
         premier_june_vu = False
@@ -1482,35 +1550,30 @@ def verifier(dossier, termes, exceptions, chemin_exceptions, borne):
                             nom, sg.lns[m.start()], "terme-interdit",
                             "la première occurrence de « Ğ1 » doit être suivie de « (June) »",
                         )
-            for ligne, cle, etiquette, genre in recherche.chercher(sg.texte, sg.lns):
-                occurrences.setdefault((nom, cle), []).append((ligne, etiquette, genre))
-    # Exceptions.
-    couvertes = set()
+            for ligne, lu, etiquette, genre in recherche.chercher(sg.texte, sg.lns):
+                occurrences.setdefault(nom, []).append([ligne, lu, etiquette, genre, False])
+    # Exceptions : une exception s'apparie avec la même largeur que le terme qu'elle couvre,
+    # sauf la graphie de VIVREENFORET, appariée à la lettre.
     for e in exceptions:
         fichier, expr, n = e["fichier"], norm_espaces(e["expression"]), e["occurrences"]
-        trouve = []
-        cle_utilisee = None
-        if fichier in textes:
-            for cle in (expr, expr.casefold()):
-                if (fichier, cle) in occurrences:
-                    trouve = occurrences[(fichier, cle)]
-                    cle_utilisee = cle
-                    break
         if fichier not in textes:
             fautes.ajouter(chemin_exceptions, None, "exception-inexacte",
                            "l'exception nomme le fichier « %s », absent du dossier vérifié" % fichier)
-        elif len(trouve) != n:
+            continue
+        motif = motif_exception(expr)
+        trouve = [
+            o for o in occurrences.get(fichier, [])
+            if (o[3] == "vivre" and o[1] == expr) or (o[3] != "vivre" and motif.fullmatch(o[1]))
+        ]
+        if len(trouve) != n:
             fautes.ajouter(chemin_exceptions, None, "exception-inexacte",
                            "« %s » dans %s : %d occurrence(s) déclarée(s), %d trouvée(s)" % (expr, fichier, n, len(trouve)))
-            if cle_utilisee is not None:
-                couvertes.add((fichier, cle_utilisee))
-        else:
-            couvertes.add((fichier, cle_utilisee))
-    for (fichier, cle), liste in occurrences.items():
-        if (fichier, cle) in couvertes:
-            continue
-        for ligne, etiquette, genre in liste:
-            fautes.ajouter(fichier, ligne, "terme-interdit", "l'expression « %s » est refusée" % etiquette)
+        for o in trouve:
+            o[4] = True
+    for fichier, liste in occurrences.items():
+        for ligne, lu, etiquette, genre, couverte in liste:
+            if not couverte:
+                fautes.ajouter(fichier, ligne, "terme-interdit", "l'expression « %s » est refusée" % lu)
     return fautes
 
 

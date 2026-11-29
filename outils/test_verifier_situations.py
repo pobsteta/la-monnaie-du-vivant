@@ -583,6 +583,157 @@ class Duree(unittest.TestCase):
         self.chrono(HEAD + "*_" * 9000 + MQ + "\n", 5)
 
 
+# --------------------------------------------------------------------------- variantes de termes
+# Décision de Pascal du 29/11/2026 (ADR 0002, section I) : trait d'union, casse, pluriel, pleine chasse.
+VARIANTES_REFUSEES = [
+    "livre-blanc", "livre‑blanc", "livre‐blanc", "Livre-Blanc", "LIVRES-BLANCS", "livres blancs",
+    "monnaies-libres", "jetons-GFG", "jeton-de-gouvernance", "jetons de services",
+    "trm", "Trm", "TRM", "TRMs", "les trms", "T.R.M.", "T.R.M",
+    "g1", "G1", "Ğ 1", "G 1", "ğ1", "Ǧ1", "ǧ1", "G1s", "Ｇ1", "ｇ１", "Ğ-1",
+    "COLLÈGE", "collèges", "college",
+    "VIVRE-EN-FORÊT", "vivre_en_forêt", "VIVREENFORETS" if False else "Vivre-en-forêt",
+]
+VARIANTES_PERMISES = [
+    "TRMX", "G12", "TRMS2", "la parcelle G12", "Ğ1 (June)", "théorie relative de la monnaie",
+    "collège scientifique", "collèges scientifiques", "Collège-scientifique" if False else "Collège scientifique",
+    "VIVREENFORET", "Vivre en forêt", "VIVREENFORETS",
+]
+
+
+class VariantesDeTermes(unittest.TestCase):
+    def test_les_variantes_sont_refusees(self):
+        with Arbre() as arbre:
+            for texte in VARIANTES_REFUSEES:
+                arbre.ecrire("03-c.md", HEAD + "Un texte %s ici.%s\n" % (texte, MQ))
+                code, sortie = arbre.en_processus()
+                with self.subTest(texte):
+                    self.assertEqual(code, 1, sortie)
+                    self.assertIn(TERME, regles(sortie), sortie)
+
+    def test_ces_mots_restent_permis(self):
+        with Arbre() as arbre:
+            for texte in VARIANTES_PERMISES:
+                arbre.ecrire("03-c.md", HEAD + "Un texte %s ici. Puis la Ğ1 (June).%s\n" % (texte, MQ))
+                code, sortie = arbre.en_processus()
+                with self.subTest(texte):
+                    self.assertEqual(code, 0, sortie)
+
+    def test_pas_dans_une_adresse_une_cle_ni_un_code(self):
+        with Arbre() as arbre:
+            arbre.ecrire("g1.md", HEAD + "Un texte." + MQ + "\n")
+            arbre.ecrire("03-c.md", HEAD + "Voir [la section](g1.md) et `g1` et `livre-blanc`." + MQ + "\n")
+            code, sortie = arbre.en_processus()
+            self.assertEqual(code, 0, sortie)
+            arbre.ecrire("03-c.md", HEAD + "Annonce ici." + MQ + "\n\n```\ng1 livre-blanc TRMs\n```\n")
+            code, sortie = arbre.en_processus()
+            self.assertEqual(code, 1, sortie)  # un bloc de code est cherché tel quel
+
+    def test_variante_coupee_par_une_ligne(self):
+        with Arbre() as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un texte livre\nblanc ici." + MQ + "\n")
+            code, sortie = arbre.en_processus()
+            self.assertEqual(code, 1, sortie)
+
+    def test_vivreenforet_ne_change_pas(self):
+        # Point, barre oblique et pluriel ne relient pas : la règle est celle de la section I.
+        with Arbre() as arbre:
+            for texte in ("vivre.en.forêt", "vivre/en/forêt", "vivre en forêts"):
+                arbre.ecrire("03-c.md", HEAD + "Un texte %s ici.%s\n" % (texte, MQ))
+                code, sortie = arbre.en_processus()
+                with self.subTest(texte):
+                    self.assertEqual(code, 0, sortie)
+
+
+class ExceptionsEtLargeur(unittest.TestCase):
+    def exception(self, expression, n=1, fichier="03-c.md"):
+        return json.dumps([{"fichier": fichier, "expression": expression, "occurrences": n}]).encode()
+
+    def test_une_exception_couvre_toutes_les_largeurs_de_son_terme(self):
+        texte = HEAD + "Un livre blanc, le Livre-Blanc et les livres-blancs." + MQ + "\n"
+        with Arbre(exceptions=self.exception("LIVRE BLANC", 3)) as arbre:
+            arbre.ecrire("03-c.md", texte)
+            self.assertEqual(arbre.lancer().returncode, 0, arbre.lancer().stdout)
+
+    def test_le_compte_se_fait_sur_toutes_les_largeurs(self):
+        texte = HEAD + "Un livre blanc et le Livre-Blanc." + MQ + "\n"
+        with Arbre(exceptions=self.exception("livre blanc", 1)) as arbre:
+            arbre.ecrire("03-c.md", texte)
+            r = arbre.lancer()
+            self.assertEqual(r.returncode, 1, r.stdout)
+            self.assertIn("exception-inexacte", r.stdout)
+
+    def test_exception_en_trait_d_union_couvre_l_espace(self):
+        with Arbre(exceptions=self.exception("livre-blanc")) as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un livre blanc ici." + MQ + "\n")
+            self.assertEqual(arbre.lancer().returncode, 0)
+
+    def test_deux_exceptions_qui_ne_different_que_par_la_largeur_rendent_2(self):
+        doublon = json.dumps([
+            {"fichier": "03-c.md", "expression": "livre blanc", "occurrences": 1},
+            {"fichier": "03-c.md", "expression": "Livres-Blancs", "occurrences": 1},
+        ]).encode()
+        with Arbre(exceptions=doublon) as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un livre blanc ici." + MQ + "\n")
+            r = arbre.lancer()
+            self.assertEqual(r.returncode, 2, r.stdout)
+
+    def test_meme_expression_dans_deux_fichiers_n_est_pas_un_doublon(self):
+        deux = json.dumps([
+            {"fichier": "03-c.md", "expression": "livre blanc", "occurrences": 1},
+            {"fichier": "04-d.md", "expression": "livre blanc", "occurrences": 1},
+        ]).encode()
+        with Arbre(exceptions=deux) as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un livre blanc ici." + MQ + "\n")
+            arbre.ecrire("04-d.md", HEAD + "Un livre-blanc ici." + MQ + "\n")
+            self.assertEqual(arbre.lancer().returncode, 0)
+
+    def test_exception_pour_une_graphie_de_vivreenforet_a_la_lettre(self):
+        with Arbre(exceptions=self.exception("vivre-en-forêt")) as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un texte vivre-en-forêt ici." + MQ + "\n")
+            self.assertEqual(arbre.lancer().returncode, 0)
+        with Arbre(exceptions=self.exception("Vivre-en-forêt")) as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un texte vivre-en-forêt ici." + MQ + "\n")
+            self.assertEqual(arbre.lancer().returncode, 1)
+
+
+class JuneEtRegistre(unittest.TestCase):
+    def test_premiere_occurrence_dans_une_legende_compte(self):
+        with Arbre() as arbre:
+            arbre.ecrire("03-c.md", HEAD + ANN + "![la Ğ1 en schéma](schema.svg)\n")
+            code, sortie = arbre.en_processus()
+            self.assertEqual(code, 1, sortie)
+            self.assertIn("(June)", sortie)
+            arbre.ecrire("03-c.md", HEAD + ANN + "![la Ğ1 (June) en schéma](schema.svg)\n")
+            self.assertEqual(arbre.en_processus()[0], 0)
+
+    def test_premiere_occurrence_dans_un_localisateur_ne_compte_pas(self):
+        with Arbre() as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un texte. — *existe* [@texte-essai, sur la Ğ1]\n\nPuis la Ğ1 (June).%s\n" % MQ)
+            code, sortie = arbre.en_processus()
+            self.assertEqual(code, 0, sortie)
+
+    def test_terme_cherche_dans_un_localisateur(self):
+        with Arbre() as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un texte. — *existe* [@texte-essai, sur la g1]\n")
+            code, sortie = arbre.en_processus()
+            self.assertEqual(code, 1, sortie)
+            self.assertIn(TERME, regles(sortie))
+
+    def test_url_du_registre_commence_par_http(self):
+        with Arbre() as arbre:
+            chemin = arbre.dossier / "livre" / "sources.json"
+            data = json.loads(chemin.read_text(encoding="utf-8"))
+            cible = next(e for e in data if e["id"].startswith("texte-"))
+            for url, attendu in (("https://x.org/a", 0), ("http://x.org/a", 0), ("x.org/a", 1), ("ftp://x.org", 1), ("", 1)):
+                cible["URL"] = url
+                chemin.write_text(json.dumps(data), encoding="utf-8")
+                code, sortie = arbre.en_processus()
+                with self.subTest(url):
+                    self.assertEqual(code, attendu, sortie)
+                    if attendu:
+                        self.assertIn("registre-incomplet", regles(sortie), sortie)
+
+
 class InvarianceDuVerdict(unittest.TestCase):
     def test_un_texte_juste_reste_juste_sous_d_autres_ecritures(self):
         base = (ESSAIS / "c-nominal" / "02-boussole.md").read_text(encoding="utf-8")
