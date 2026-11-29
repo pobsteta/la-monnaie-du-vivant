@@ -1051,7 +1051,7 @@
   {
     "id": "pascal-2026-11-28-tar-tsl",
     "type": "personal_communication",
-    "title": "TAR « Arbres & canopée » et TSL « Sols & eau » sont des jetons de services",
+    "title": "Intitulés des deux jetons : TAR « Arbres & canopée », TSL « Sols & eau »",
     "author": [
       {
         "family": "Obstétar",
@@ -1068,13 +1068,44 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 14 (« TAR « Arbres & canopée », TSL « Sols & eau » »). Registre des décisions, §0, Q2 ; ni le brief ni le journal ne portent ces deux intitulés.",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 14 (« TAR « Arbres & canopée », TSL « Sols & eau » »). Registre des décisions, §0, Q2 ; ni le brief ni le journal ne portent ces deux intitulés. Cette entrée ne vaut que pour les intitulés : le mot « jetons de services » de la même ligne Q2 est remplacé par la décision du 29/11/2026 (entrée « pascal-2026-11-29-jetons-de-progres »).",
     "custom": {
       "renvois": [
         {
           "fichier": "docs/audit/L3-registre-decisions.md",
           "ligne": 14,
           "mots": "TAR « Arbres & canopée », TSL « Sols & eau »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-29-jetons-de-progres",
+    "type": "personal_communication",
+    "title": "TAR et TSL sont des jetons de progrès",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          29
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 29/11/2026. Renvois : pilotage/journal.md l. 92 (« TAR et TSL sont des jetons de progrès »). La même ligne dit que « jetons de services » (Q2 du 28/11/2026) est remplacé et que « services écosystémiques » reste le nom de ce que les jetons rémunèrent. Voir l'entrée « pascal-2026-11-28-tar-tsl » pour les intitulés.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 92,
+          "mots": "TAR et TSL sont des jetons de progrès"
         }
       ]
     }
