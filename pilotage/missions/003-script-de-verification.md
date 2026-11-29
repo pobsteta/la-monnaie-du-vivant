@@ -53,7 +53,7 @@
 
 ## Dépend de / rouge attendu jusqu'à
 
-002 (fusionnée). Les 270 essais sont rouges jusqu'à cette mission : elle se termine quand ils sont tous verts.
+002 (fusionnée). Les 270 essais sont rouges jusqu'à cette mission : elle se termine quand ils sont tous verts. Rouge attendu qui demeure après elle : la commande `.claude/test-command` rend 2 (« aucun fichier .md ») tant que `livre/` n'a pas de section, c'est-à-dire jusqu'à la mission 005 ; d'ici là le contrôle des demandes de fusion lance les essais et affiche un avis (arrangement provisoire, à retirer à la mission 005).
 
 ## Tests
 
