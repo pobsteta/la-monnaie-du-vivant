@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {"regle": "marqueur-absent", "fichier": "02-boussole.md"},
+    {"regle": "etat-inconnu", "fichier": "03-mesurer.md"},
+    {"regle": "lien-casse", "fichier": "03-mesurer.md"}
+  ],
+  "pourquoi": "Le script ne s'arrête pas à la première faute : trois fautes, de trois règles, dans deux fichiers, toutes nommées dans une seule exécution."
+}

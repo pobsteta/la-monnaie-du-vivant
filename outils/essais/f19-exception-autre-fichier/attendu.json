@@ -1,0 +1,8 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {"regle": "terme-interdit", "fichier": "02-boussole.md"}
+  ],
+  "pourquoi": "ADR 0002, point 7 : une exception vaut pour le fichier qu'elle nomme ; « livre blanc » est couvert dans 00-avertissement.md, pas dans 02-boussole.md."
+}

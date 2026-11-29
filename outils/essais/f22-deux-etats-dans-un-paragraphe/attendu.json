@@ -1,0 +1,8 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {"regle": "etats-meles", "fichier": "06-architecture.md"}
+  ],
+  "pourquoi": "ADR 0002, point 4 : un paragraphe qui mêle deux états est coupé en deux ; celui-ci porte deux marqueurs."
+}

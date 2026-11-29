@@ -1,0 +1,8 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {"regle": "exception-inexacte", "fichier": "00-avertissement.md"}
+  ],
+  "pourquoi": "ADR 0002, point 7 : l'exception déclare une occurrence de « livre blanc » dans ce fichier ; il y en a deux."
+}

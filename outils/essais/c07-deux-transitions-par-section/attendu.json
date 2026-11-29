@@ -1,0 +1,7 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "provisoire": "Le plafond de deux transitions par section est une valeur provisoire (ADR 0002, point 6 ; fiche de mission 002) : elle sera mesurée à la rédaction de la première section réelle (mission 006) et gelée avant la première publication. Si le plafond change, ce cas et le cas f21 changent avec lui.",
+  "pourquoi": "Deux transitions par section, c'est le plafond, pas son dépassement ; et le compte se fait par section : quatre transitions dans le dossier, mais deux par fichier."
+}

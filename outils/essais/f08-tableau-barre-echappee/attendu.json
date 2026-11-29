@@ -1,0 +1,8 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {"regle": "tableau-barre-verticale", "fichier": "08-avancement.md"}
+  ],
+  "pourquoi": "ADR 0002, point 3 : la cellule « État et sources » de la deuxième ligne contient une barre verticale, même échappée."
+}

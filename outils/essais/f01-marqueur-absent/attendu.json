@@ -1,0 +1,8 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {"regle": "marqueur-absent", "fichier": "02-boussole.md"}
+  ],
+  "pourquoi": "ADR 0002, point 2 : le second paragraphe n'a aucun marqueur."
+}

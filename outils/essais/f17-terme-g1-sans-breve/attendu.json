@@ -1,0 +1,8 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {"regle": "terme-interdit", "fichier": "04-1-journal.md"}
+  ],
+  "pourquoi": "Spec §6, critère 2 : « Ğ1 (June) » ; « G1 » écrit sans brève est interdit."
+}

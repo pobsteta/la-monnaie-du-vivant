@@ -1,0 +1,8 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {"regle": "terme-interdit", "fichier": "03-mesurer.md"}
+  ],
+  "pourquoi": "Spec §6, critère 2 : VIVREENFORET s'écrit sans accent (et d'un seul mot, CLAUDE.md) ; « VIVRE EN FORÊT » est interdit hors exception."
+}

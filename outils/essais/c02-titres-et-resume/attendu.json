@@ -1,0 +1,6 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "pourquoi": "ADR 0002, point 6 : seuls les titres et le résumé (section 1) n'ont pas de marqueur. Le résumé est ici le fichier 01-resume.md, dont le titre est « 1. Résumé »."
+}
