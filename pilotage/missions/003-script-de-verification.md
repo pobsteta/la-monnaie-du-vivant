@@ -36,7 +36,7 @@
 
 ## Harnais
 
-- **Peut (périmètre) :** `outils/verifier.py`, `outils/termes.json`, `outils/exceptions.json` (liste vide), `.claude/test-command`, et un workflow `.github/workflows/verification.yml` qui lance les essais sur chaque PR.
+- **Peut (périmètre) :** `outils/verifier.py`, `outils/termes.json`, `outils/exceptions.json` (liste vide), `.claude/test-command`, `outils/test_verifier_situations.py` (essais des situations que la mission 002 n'a pas couvertes et catalogue des textes fautifs trouvés au-delà des 270 cas ; ajouté le 29/11/2026 à la demande de l'agent), et un workflow `.github/workflows/verification.yml` qui lance les essais sur chaque PR.
 - **Câblé (ne peut pas) :** rien n'est câblé dans cette session : le plugin `imperatrice` n'y est pas installé. L'orchestrateur tient à la main : pas d'écriture sur `main`, pas de « terminé » sans vérification verte, journal en ajout seul.
 - **Ne doit pas (écrit) :** modifier un cas d'essai ou son attendu (`outils/essais/`, `outils/test_verifier.py`) : si le script et un cas se contredisent, ou si l'ADR laisse un flou, la question remonte à l'orchestrateur avec l'exemple ; utiliser une dépendance hors bibliothèque standard ; écrire dans `livre/`.
 - **Sources autorisées :** `docs/adr/0002-…md`, `docs/spec.md` §6, `outils/essais/LISEZMOI.md` et les cas, `CLAUDE.md` (terminologie).
