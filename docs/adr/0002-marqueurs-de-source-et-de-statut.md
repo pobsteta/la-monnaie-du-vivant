@@ -159,11 +159,12 @@ Aucune ne touche au sens ; chacune fixe un nom, une frontière ou une sortie pou
 - La forme est exacte : une espace, un tiret cadratin, une espace, l'état entre deux astérisques, puis, sauf pour `transition`, une espace et un crochet de citations séparées par des points-virgules ; rien après. Tout paragraphe qui ne finit pas ainsi est `marqueur-absent` : tiret court, soulignés à la place des astérisques, état sans italique, point après le crochet, sources séparées par une virgule ou sans crochets, `— *transition*` suivi d'un crochet.
 - Une cellule « État et sources » vide, ou qui commence par un tiret, est `marqueur-absent`. Une ligne de tableau qui n'a pas le nombre de cellules de l'en-tête, ou dont la dernière cellule contient une barre échappée, est `tableau-barre-verticale`.
 - Une liste dont certains éléments seulement portent un marqueur est `liste-melee`, et rien d'autre.
+- Dans un bloc `marqueur-absent`, les `@clé` ne sont pas jugés `citation-hors-marqueur` : une faute, un nom.
 - La normalisation NFC porte sur tout le fichier, avant toute règle : un état écrit en forme décomposée est reconnu.
 
 **Les formes.**
 
-- Sont `forme-non-prevue` : une ligne qui commence par `#` sans être un titre (pas d'espace, ou plus de quatre `#`) ; deux formes sans ligne vide entre elles ; une liste dont deux éléments sont séparés par une ligne vide ; une ligne qui commence par une espace ; une puce `* ` ou `+ `, une numérotation `1) ` ; une liste qui mêle `- ` et numéros ; `>` suivi d'autre chose qu'une espace ou la fin de ligne ; un marqueur dans une citation en retrait ou dans le résumé ; un fichier `.md` dans un sous-dossier du dossier vérifié.
+- Sont `forme-non-prevue` : une ligne qui commence par `#` sans être un titre (pas d'espace, ou plus de quatre `#`) ; deux formes sans ligne vide entre elles ; une liste dont deux éléments sont séparés par une ligne vide ; une ligne qui commence par une espace ; une puce `* ` ou `+ `, une numérotation `1) ` ; une liste qui mêle `- ` et numéros ; `>` suivi d'autre chose qu'une espace ou la fin de ligne ; un marqueur dans une citation en retrait ou dans le résumé ; la ligne de définition d'un lien par référence (`[nom]: chemin`) ; un fichier `.md` dans un sous-dossier du dossier vérifié.
 - Un élément numéroté commence par un nombre, un point et une espace : « 1.5 hectare » n'en est pas un.
 - Un bloc de code s'ouvre par trois accents graves, suivis ou non d'un mot (`mermaid`), et se ferme par trois accents graves seuls. La ligne de séparation d'un tableau peut porter des deux-points. Une ligne `>` vide est permise dans une citation en retrait.
 - Dans un bloc de code et dans le code en ligne, les motifs refusés de la section A ne sont pas cherchés, et les liens ne sont pas vérifiés. Les termes sont cherchés dans les blocs de code, pas dans le code en ligne.
@@ -172,7 +173,7 @@ Aucune ne touche au sens ; chacune fixe un nom, une frontière ou une sortie pou
 
 - Toute expression se compare mot entier par mot entier : « monnaie librement consentie » n'est pas trouvée. « collèges scientifiques » est permis comme le singulier. L'espace fine insécable compte pour une espace.
 - « Ğ1 (June) » : la première occurrence « dans le texte » est la première d'un paragraphe, d'un élément de liste, d'une cellule ou d'une légende d'image. Un titre qui écrit « Ğ1 (June) » n'est pas une faute.
-- Une exception se déclare pour une expression de la liste ou pour une graphie refusée de VIVREENFORET, pas pour la règle « (June) ». Une occurrence permise (« collège scientifique ») ne compte pas dans le nombre. Quand le nombre déclaré n'est pas le nombre trouvé, seule `exception-inexacte` est dite pour cette expression dans ce fichier.
+- Une exception se déclare pour une expression de la liste ou pour une graphie refusée de VIVREENFORET, pas pour la règle « (June) » : une exception déclarée pour « Ğ1 » est `exception-inexacte`. Une occurrence permise (« collège scientifique ») ne compte pas dans le nombre. Quand le nombre déclaré n'est pas le nombre trouvé, seule `exception-inexacte` est dite pour cette expression dans ce fichier.
 
 **Le registre et les citations.**
 
@@ -183,7 +184,8 @@ Aucune ne touche au sens ; chacune fixe un nom, une frontière ou une sortie pou
 **La sortie.**
 
 - Tout s'écrit sur la sortie standard. La dernière ligne s'accorde : « 1 faute », « N fautes » ; N est le nombre de lignes de faute.
-- La ligne nommée est la première du bloc fautif ; celle de la troisième transition pour `transitions-trop-nombreuses`. Les fautes du registre et des exceptions nomment leur fichier, sans numéro de ligne ; `exception-inexacte` nomme toujours le fichier d'exceptions.
+- La ligne nommée est celle qui porte la faute : la ligne de la cellule, de l'élément de liste ou du terme ; la dernière ligne d'un paragraphe sans marqueur ; pour `forme-non-prevue`, la première ligne qui rompt la forme (le second élément d'une liste aérée, la ligne en retrait, la ligne collée à un titre, la ligne d'accents graves au milieu d'un paragraphe) ; celle de la troisième transition pour `transitions-trop-nombreuses`. Un fichier en sous-dossier est nommé sans numéro de ligne. Les fautes du registre et des exceptions nomment leur fichier, sans numéro de ligne ; `exception-inexacte` nomme toujours le fichier d'exceptions.
+- **Formats** (hypothèses du testeur confirmées) : `termes.json` est une liste d'objets `terme`, `refusees`, `casse`, `mot_entier`, `permises` ; `exceptions.json` une liste d'objets `fichier`, `expression`, `occurrences` ; les dates du registre sont en `date-parts` ; un fichier est nommé par son chemin relatif au dossier vérifié.
 - `--termes` ou `--exceptions` vers un fichier absent : code 2. Seul `outils/exceptions.json`, lu par défaut, peut manquer.
 
 ### Ce que ce complément coûte
