@@ -38,17 +38,30 @@ class Impossible(Exception):
 # --------------------------------------------------------------------------- lecture
 
 
+def _sans_doublon(paires):
+    objet = {}
+    for cle, valeur in paires:
+        if cle in objet:
+            raise ValueError("clé en double : %s" % cle)
+        objet[cle] = valeur
+    return objet
+
+
+def _constante(nom):
+    raise ValueError("constante JSON refusée : %s" % nom)
+
+
 def lire_json(chemin, nom):
     try:
         with open(chemin, "rb") as f:
             brut = f.read()
-        return json.loads(brut.decode("utf-8"))
+        return json.loads(brut.decode("utf-8"), object_pairs_hook=_sans_doublon, parse_constant=_constante)
     except FileNotFoundError:
         raise Impossible("%s absent (%s)" % (nom, chemin))
     except UnicodeDecodeError:
         raise Impossible("%s n'est pas en UTF-8 (%s)" % (nom, chemin))
     except (ValueError, RecursionError):
-        raise Impossible("%s illisible : JSON invalide (%s)" % (nom, chemin))
+        raise Impossible("%s illisible : JSON invalide ou clé en double (%s)" % (nom, chemin))
     except OSError as e:
         raise Impossible("%s illisible : %s" % (nom, e.strerror or e))
 
@@ -57,7 +70,10 @@ def charger_termes(chemin):
     donnees = lire_json(chemin, "termes.json")
     if not isinstance(donnees, list):
         raise Impossible("termes.json illisible : une liste d'objets est attendue")
+    if not donnees:
+        raise Impossible("termes.json illisible : la liste est vide")
     termes = []
+    vus = set()
     for e in donnees:
         champs = {"terme", "refusees", "casse", "mot_entier", "permises"}
         if (
@@ -73,6 +89,17 @@ def charger_termes(chemin):
             or not all(isinstance(x, str) and x.strip() for x in e.get("permises", []))
         ):
             raise Impossible("termes.json illisible : une entrée est incomplète ou mal typée")
+        if not e["terme"].strip() or not e["refusees"]:
+            raise Impossible("termes.json illisible : une entrée n'a pas de terme ou aucune expression refusée")
+        marques = [("terme", norm_espaces(e["terme"]).casefold())] + [
+            ("refusee", norm_espaces(x).casefold()) for x in e["refusees"]
+        ]
+        for m in marques:
+            if m in vus:
+                raise Impossible("termes.json illisible : « %s » est en double" % m[1])
+            vus.add(m)
+        if len({m for m in marques if m[0] == "refusee"}) != len(e["refusees"]):
+            raise Impossible("termes.json illisible : une expression refusée est en double")
         termes.append(e)
     return termes
 
@@ -121,28 +148,38 @@ def lire_section(chemin):
         raise Impossible("fichier illisible : %s (%s)" % (chemin, e.strerror or e))
     texte = unicodedata.normalize("NFC", texte)
     texte = texte.replace("\r\n", "\n").replace("\r", "\n")
-    # Les espaces insécables, fines et assimilées comptent pour une espace.
-    texte = "".join(
-        " " if (unicodedata.category(c) == "Zs" and c != " ") else c for c in texte
-    )
+    # Les espaces insécables et fines insécables comptent pour une espace ; les autres blancs
+    # sont refusés plus loin (caractere_refuse).
+    texte = texte.replace("\u00a0", " ").replace("\u202f", " ")
     return texte.split("\n")
 
 
 def lister_sections(dossier):
-    racine, sous = [], []
+    racine, sous, liens = [], [], []
     for nom in sorted(os.listdir(dossier)):
         p = os.path.join(dossier, nom)
         if os.path.isfile(p) and nom.lower().endswith(".md"):
-            racine.append(nom)
-    for rep, noms_rep, noms in os.walk(dossier):
+            if os.path.islink(p):
+                liens.append(nom)
+            else:
+                racine.append(nom)
+    vus = {os.path.realpath(dossier)}
+    for rep, noms_rep, noms in os.walk(dossier, followlinks=True):
         noms_rep.sort()
+        reels = []
+        for d in list(noms_rep):
+            r = os.path.realpath(os.path.join(rep, d))
+            if r in vus:
+                noms_rep.remove(d)
+            else:
+                vus.add(r)
         if os.path.abspath(rep) == os.path.abspath(dossier):
             continue
         for nom in sorted(noms):
             if nom.lower().endswith(".md"):
                 rel = os.path.relpath(os.path.join(rep, nom), dossier).replace(os.sep, "/")
                 sous.append(rel)
-    return racine, sous
+    return racine, sous, liens
 
 
 # --------------------------------------------------------------------------- fautes
@@ -176,9 +213,9 @@ class Fautes:
 
 # --------------------------------------------------------------------------- registre
 
-CLE_LIVRE = re.compile(r"^livre$")
-CLE_SIMPLE = re.compile(r"^(?:nemeton|texte)-[a-z0-9]+(?:-[a-z0-9]+)*$")
-CLE_DATEE = re.compile(r"^(pascal|claude)-(\d{4})-(\d{2})-(\d{2})-[a-z0-9]+(?:-[a-z0-9]+)*$")
+CLE_LIVRE = re.compile(r"livre\Z")
+CLE_SIMPLE = re.compile(r"(?:nemeton|texte)-[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+CLE_DATEE = re.compile(r"(pascal|claude)-([0-9]{4})-([0-9]{2})-([0-9]{2})-[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 
 
 def date_parts(v):
@@ -219,6 +256,9 @@ def juger_registre(entrees, fautes):
         cles.add(i)
         m = CLE_DATEE.match(i)
         valide = bool(CLE_LIVRE.match(i) or CLE_SIMPLE.match(i))
+        if i != i.strip() or any(c.isspace() for c in i):
+            valide = False
+            m = None
         datec = None
         if m:
             try:
@@ -268,8 +308,9 @@ INVISIBLE = ("Cf", "Cc", "Zl", "Zp")
 
 RE_TITRE = re.compile(r"^(#{1,4}) (\S.*)$")
 RE_FENCE_OUVRE = re.compile(r"^```[A-Za-z0-9_+-]*$")
-RE_ITEM = re.compile(r"^(?:(-)|(\d+)\.) (\S.*)$")
-RE_ITEM_AUTRE = re.compile(r"^(?:[*+] |\d+\) |[-*+]$|\d+[.)]$)")
+RE_ITEM = re.compile(r"^(?:(-)|([0-9]+)\.) (.*)$")
+RE_IMBRIQUE = re.compile(r"^(?:- |[0-9]+\. |[*+] |# |#{1,6}$|>|```|\||~~~)")
+RE_ITEM_AUTRE = re.compile(r"^(?:[*+] |[0-9]+\) |[-*+]$|[0-9]+[.)]$)")
 RE_IMAGE = re.compile(r"^!\[([^\]]*)\]\(([^()\s]*)\)$")
 RE_REGLE = re.compile(r"^[=*_\- ]+$")
 RE_REFDEF = re.compile(r"^\[[^\]]+\]:")
@@ -284,60 +325,189 @@ RE_MARQUEUR = re.compile(
 )
 RE_CELLULE = re.compile(r"^\*(?P<etat>[^*]*)\*(?: \[(?P<src>[^\[\]]*)\])?$")
 RE_TYPE_MARQUEUR = re.compile(r" — \*[^*]+\*(?: \[[^\[\]]*\])?$")
-RE_MARQUEUR_DANS_CORPS = re.compile(r" — \*[^*]+\*")
-RE_CITATION = re.compile(r"(?:^|(?<=[\s\[(;]))@[A-Za-z0-9]")
-RE_CODE_EN_LIGNE = re.compile(r"(`+)(?:.{1,2000}?)\1")
+_ETATS_VALIDES = "|".join(list(ETATS) + ["transition"])
+# Un marqueur au milieu du texte : un état valide (ou « transition »), ou n'importe quel état suivi d'un crochet.
+RE_MARQUEUR_DANS_CORPS = re.compile(r" — \*(?:%s)\*| — \*[^*]+\* \[" % _ETATS_VALIDES)
+RE_MARQUEUR_VALIDE_DANS = re.compile(r" — \*(?:%s)\*" % _ETATS_VALIDES)
+RE_MARQUEUR_FIN = re.compile(r" — \*(?P<e>[^*]+)\*(?P<c> \[[^\[\]]*\])?$")
+
+
+def marqueur_final(t):
+    """Marqueur strict en fin d'élément : avec crochet, ou sans crochet si l'état est valide."""
+    m = RE_MARQUEUR_FIN.search(t.rstrip())
+    return bool(m and (m.group("c") or m.group("e") in _ETATS_VALIDES.split("|")))
+
+
+def contient_marqueur(t):
+    """Vrai si le texte d'un bloc qui n'en porte pas contient quelque chose qui se lit comme un marqueur."""
+    return RE_TYPE_MARQUEUR.search(t.rstrip()) is not None or RE_MARQUEUR_VALIDE_DANS.search(t) is not None
+
+
+def fautes_caractere(t):
+    """Raison pour laquelle une ligne contient un caractère refusé (après NFC), ou None."""
+    for c in t:
+        cat = unicodedata.category(c)
+        if cat in ("Cc", "Cf", "Mn", "Me", "Co", "Cn", "Cs", "Zl", "Zp") or c in "\u3164\u2800\u115f\u1160\uffa0":
+            return "caractère invisible, de commande ou combinant (U+%04X)" % ord(c)
+        if c.isspace() and c != " ":
+            return "blanc qui n'est pas une espace ordinaire (U+%04X)" % ord(c)
+    for m in re.finditer(r"[^\W\d_]+", t):
+        mot = m.group(0)
+        if mot.isascii():
+            continue
+        alph = set()
+        for c in mot:
+            try:
+                nom = unicodedata.name(c)
+            except ValueError:
+                continue
+            premier = nom.split(" ")[0]
+            if premier in ("LATIN", "CYRILLIC", "GREEK"):
+                alph.add(premier)
+        if len(alph) > 1:
+            return "mot qui mêle deux alphabets (« %s »)" % mot
+    return None
+
+
+RE_CITATION = re.compile(r"(?<!\w)@[A-Za-z0-9]")
 RE_SOULIGNE = re.compile(r"(?<![\w])_{1,2}[^\s_](?:[^_]{0,2000}?[^\s_])?_{1,2}(?![\w])")
-RE_ENTITE = re.compile(r"&(?:#\d+|#[xX][0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]*);")
+RE_ENTITE = re.compile(r"&(?:#[0-9]+|#[xX][0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]*);")
 RE_LIEN = re.compile(r"(!?)\[([^\]]{0,2000})\]\(([^)]{0,2000})\)")
+RE_SEP_LACHE = re.compile(r"^[ \t:|-]*-[ \t:|-]*$")
+RE_ACCENTS = re.compile(r"`+")
+LIMITE_LIEN = 2000
+
+
+def spans_code(s):
+    """Code en ligne : suites d'accents graves de même longueur sur une même ligne.
+
+    Renvoie (intervalles, non_apparie). Un seul passage par ligne : temps linéaire.
+    """
+    spans, non = [], False
+    base = 0
+    for ligne in s.split("\n"):
+        suites = [(m.start() + base, m.end() + base) for m in RE_ACCENTS.finditer(ligne)]
+        suivant, derniere = [None] * len(suites), {}
+        for k in range(len(suites) - 1, -1, -1):
+            longueur = suites[k][1] - suites[k][0]
+            suivant[k] = derniere.get(longueur)
+            derniere[longueur] = k
+        k = 0
+        while k < len(suites):
+            j = suivant[k]
+            if j is None:
+                non = True
+                k += 1
+            else:
+                spans.append((suites[k][0], suites[j][1]))
+                k = j + 1
+        base += len(ligne) + 1
+    return spans, non
+
+
+def masquer(s, remplacement="\x00"):
+    """Remplace chaque code en ligne par des caractères neutres de même longueur."""
+    spans, non = spans_code(s)
+    if not spans:
+        return s, non
+    morceaux, pos = [], 0
+    for a, b in spans:
+        morceaux.append(s[pos:a])
+        morceaux.append(remplacement * (b - a))
+        pos = b
+    morceaux.append(s[pos:])
+    return "".join(morceaux), non
 
 
 def sans_code(ligne):
-    return RE_CODE_EN_LIGNE.sub("\x00", ligne)
+    return masquer(ligne)[0]
 
 
 def faute_en_ligne(ligne, en_tableau=False):
     """Première raison pour laquelle une ligne de texte sort des cinq formes en ligne, ou None."""
-    for c in ligne:
-        if c == "\t":
-            return "tabulation"
-        if unicodedata.category(c) in INVISIBLE:
-            return "caractère invisible ou de commande (U+%04X)" % ord(c)
-    s = sans_code(ligne)
-    if re.search(r"\$(?=\S)", s):
-        return "formule en ligne (« $ » suivi d'un caractère)"
-    if re.search(r"<(?=[A-Za-z/!])", s):
-        return "HTML, commentaire ou lien automatique (« < »)"
+    s, non = masquer(ligne)
+    if non:
+        return "accent grave non apparié : un code en ligne s'ouvre et se ferme sur la même ligne avec le même nombre d'accents graves"
+    m = re.search(r"\$(?=\S)", s)
+    if m:
+        return "formule en ligne : « $ » suivi de « %s »" % s[m.end()]
+    m = re.search(r"<(?=[A-Za-z/!])", s)
+    if m:
+        return "HTML, commentaire ou lien automatique : « < » suivi de « %s »" % s[m.end()]
     if "[^" in s or re.search(r"\^\[", s):
-        return "appel de note (« [^ »)"
+        return "appel de note (« [^ » ou « ^[ »)"
     if "![" in s:
         return "image ailleurs que seule sur sa ligne (« ![ »)"
-    cible = RE_LIEN.sub(lambda m: "[" + m.group(2) + "]", s)
-    if re.search(r"https?:", cible, re.I):
-        return "adresse http hors d'un lien"
-    for m in RE_LIEN.finditer(s):
-        t = m.group(3)
-        if re.search(r"\s", t.strip()):
-            return "lien avec titre (seul le lien sans titre est permis)"
-        if t.startswith("#"):
-            return "lien réduit à une ancre"
-        if t == "":
-            return "lien sans chemin"
     if re.search(r"\]\[", s):
-        return "lien par référence"
-    if RE_ENTITE.search(s):
-        return "entité (« &…; »)"
+        return "lien par référence (« ][ »)"
+    m = RE_ENTITE.search(s)
+    if m:
+        return "entité « %s » : écrire le caractère lui-même" % m.group(0)
     texte = s.replace("\\|", "") if en_tableau else s
     if "\\" in texte:
         return "barre oblique inverse hors du code"
     # Le marqueur écrit avec des soulignés est jugé par la règle du marqueur (marqueur-absent).
     s_sm = re.sub(r" — _[^_\n]+_(?: \[[^\[\]]*\])?\s*$", "", s)
     if RE_SOULIGNE.search(s_sm):
-        return "italique ou gras écrit avec des soulignés"
+        return "italique ou gras écrit avec des soulignés : utiliser des astérisques"
     if re.search(r"\]\{|\)\{|\{[#.:=]", s):
         return "attributs entre accolades"
     if "~~" in s or re.search(r"~[^\s~]+~", s) or re.search(r"\^[^\s^]+\^", s):
-        return "barré, exposant ou indice"
+        return "barré, exposant ou indice (« ~ » ou « ^ »)"
+    return None
+
+
+def fautes_liens(texte, lns):
+    """Contrôle des liens sur un texte de plusieurs lignes joint. Renvoie (ligne, explication) ou None.
+
+    Les liens peuvent s'écrire sur deux lignes. Le texte d'un lien ne contient pas de crochet.
+    """
+    s = masquer(texte)[0]
+    trous = []
+    for m in re.finditer(r"\]\(", s):
+        i = m.start()
+        profondeur, k, debut = 0, i - 1, None
+        limite = max(-1, i - LIMITE_LIEN - 1)
+        while k > limite:
+            c = s[k]
+            if c == "]":
+                profondeur += 1
+            elif c == "[":
+                if profondeur == 0:
+                    debut = k
+                    break
+                profondeur -= 1
+            k -= 1
+        if debut is None:
+            return lns[i], "« ]( » sans crochet ouvrant : lien mal formé"
+        if "[" in s[debut + 1 : i] or "]" in s[debut + 1 : i]:
+            return lns[debut], "crochets imbriqués dans le texte d'un lien"
+        fin = s.find(")", i + 2, i + 2 + LIMITE_LIEN)
+        if fin == -1:
+            return lns[i], "cible de lien non fermée"
+        cible = s[i + 2 : fin]
+        trous.append((i + 1, fin + 1))
+        if cible.strip() == "":
+            return lns[i], "lien sans chemin (cible vide)"
+        if cible[0] in " \t\n":
+            return lns[i], "espace en tête de la cible d'un lien"
+        if cible[0] == "?":
+            return lns[i], "cible de lien commençant par « ? »"
+        if re.search(r"\s", cible):
+            return lns[i], "lien avec titre ou espace dans la cible (seul le lien sans titre est permis)"
+        if cible[0] == "#":
+            return lns[i], "lien réduit à une ancre"
+    if trous:
+        morceaux, pos = [], 0
+        for a, b in trous:
+            morceaux.append(s[pos:a])
+            morceaux.append(" " * (b - a))
+            pos = b
+        morceaux.append(s[pos:])
+        s = "".join(morceaux)
+    m = re.search(r"https?:", s, re.I)
+    if m:
+        return lns[m.start()], "adresse http hors d'un lien"
     return None
 
 
@@ -373,9 +543,11 @@ def debut_autre_forme(texte):
         return "ligne qui commence par une barre verticale"
     if texte.startswith("```"):
         return "ligne d'accents graves au milieu d'un paragraphe"
+    if "|" in texte and RE_SEP_LACHE.match(texte):
+        return "ligne de séparation de tableau sans barre verticale en tête : un tableau commence et finit ses lignes par une barre verticale"
     if texte.startswith("~~~"):
         return "bloc ouvert par « ~~~ »"
-    if re.match(r"^(?:- |\d+\. )", texte) or RE_ITEM_AUTRE.match(texte):
+    if re.match(r"^(?:- |[0-9]+\. )", texte) or RE_ITEM_AUTRE.match(texte):
         return "élément de liste collé au paragraphe"
     if RE_REGLE.match(texte) and texte.strip():
         return "ligne faite seulement de « = », « * », « _ » ou « - »"
@@ -433,17 +605,24 @@ def decouper(lignes, resume):
             raison = "ligne qui commence par « # » sans être un titre"
         elif t.startswith("```"):
             if not RE_FENCE_OUVRE.match(t):
-                raison = "ouverture de bloc de code mal formée"
+                raison = "ouverture de bloc de code mal formée : trois accents graves, puis éventuellement un mot collé, rien d'autre"
             else:
                 j = i + 1
-                while j < n and lignes[j] != "```":
+                while j < n and not lignes[j].startswith("```"):
                     j += 1
                 if j >= n:
                     b = Bloc("code_ouvert", [(k + 1, lignes[k]) for k in range(i, n)])
                     b.forme(i + 1, "bloc de code non refermé")
                     blocs.append(b)
                     return blocs
-                blocs.append(Bloc("code", [(k + 1, lignes[k]) for k in range(i, j + 1)]))
+                b = Bloc("code", [(k + 1, lignes[k]) for k in range(i, j + 1)])
+                if lignes[j] != "```":
+                    b.forme(
+                        j + 1,
+                        "clôture de bloc de code mal formée (%d accents graves ou espaces après) : seule la ligne « ``` » exacte ferme un bloc"
+                        % len(lignes[j].rstrip(" ")),
+                    )
+                blocs.append(b)
                 i = apres_forme_seule(j + 1)
                 continue
         elif t.startswith("~~~"):
@@ -457,6 +636,8 @@ def decouper(lignes, resume):
                     b.forme(j + 1, "ligne collée à une citation en retrait")
                 elif lignes[j] != ">" and not lignes[j].startswith("> "):
                     b.forme(j + 1, "« > » suivi d'autre chose qu'une espace")
+                elif lignes[j] != ">" and RE_IMBRIQUE.match(lignes[j][2:]):
+                    b.forme(j + 1, "forme imbriquée dans une citation en retrait (« > » ou liste ou titre après « > »)")
                 j += 1
             blocs.append(b)
             i = j
@@ -496,7 +677,12 @@ def decouper(lignes, resume):
                     else:
                         if ("-" if m.group(1) else "n") != genre:
                             b.forme(j + 1, "liste qui mêle tirets et numéros")
-                        b.items.append((j + 1, m.group(3)))
+                        contenu = m.group(3)
+                        if contenu.strip() == "" or contenu[0] in " \t":
+                            b.forme(j + 1, "élément de liste vide ou séparé de sa puce par plus d'une espace")
+                        elif RE_IMBRIQUE.match(contenu):
+                            b.forme(j + 1, "forme imbriquée dans un élément de liste (liste, titre ou citation après la puce)")
+                        b.items.append((j + 1, contenu))
                     j += 1
                 blocs.append(b)
                 i = j
@@ -505,6 +691,8 @@ def decouper(lignes, resume):
                 raison = "puce ou numérotation hors de la liste fermée"
         elif RE_REGLE.match(t):
             raison = "ligne faite seulement de « = », « * », « _ » ou « - »"
+        elif "|" in t and RE_SEP_LACHE.match(t):
+            raison = "ligne de séparation de tableau sans barre verticale en tête"
         elif RE_REFDEF.match(t):
             raison = "définition de lien par référence"
         elif t.startswith("[^"):
@@ -512,7 +700,10 @@ def decouper(lignes, resume):
         elif RE_DEFINITION.match(t):
             raison = "liste de définitions"
         elif RE_FANCY.match(t):
-            raison = "liste hors de la liste fermée (lettre, chiffre romain ou exemple)"
+            raison = (
+                "début de paragraphe « %s » : une lettre ou un chiffre romain suivi d'un point ouvre une liste chez Pandoc "
+                "(initiale comme « D. Didion » comprise) ; écrire le mot en entier" % RE_FANCY.match(t).group(0).strip()
+            )
         if raison:
             i = run_forme(i, raison)
             continue
@@ -525,6 +716,13 @@ def decouper(lignes, resume):
                 r = debut_autre_forme(lignes[j])
                 if r:
                     b.forme(j + 1, r)
+            if (
+                j + 1 < n
+                and "|" in sans_code(lignes[j])
+                and "|" in lignes[j + 1]
+                and RE_SEP_LACHE.match(lignes[j + 1])
+            ):
+                b.forme(j + 2, "tableau sans barres extérieures : chaque ligne d'un tableau commence et finit par une barre verticale")
             j += 1
         blocs.append(b)
         i = j
@@ -551,47 +749,89 @@ def separer_sources(src):
     return parts
 
 
+INTERDITS_LOCALISATEUR = ";@[]*`\\~^{}$<>"
+
+
+def caractere_interdit(texte):
+    """Premier caractère refusé dans un localisateur ou une courte citation, ou None.
+
+    Les interdits de la section I (« ; », « @ », « [ », « ] ») et ce qui crée une forme ou
+    cache un terme : astérisque, accent grave, barre oblique inverse, « ~ », « ^ », accolades,
+    « $ », « < », « > », entité. Le souligné dans un mot et l'esperluette isolée sont permis.
+    """
+    for c in texte:
+        if c in INTERDITS_LOCALISATEUR:
+            return "« %s »" % c
+    m = RE_ENTITE.search(texte)
+    if m:
+        return "l'entité « %s »" % m.group(0)
+    if re.search(r"(?<![^\W_])_|_(?![^\W_])", texte):
+        return "un souligné qui n'est pas au milieu d'un mot (« _ » peut se lire comme une italique)"
+    return None
+
+
+def examiner_livre(loc):
+    """(raison, texte à chercher) : raison est None quand le renvoi au livre est complet."""
+    if loc is None:
+        return "il manque le chapitre et la courte citation : « [@livre, ch. N, « … »] »", ""
+    loc = loc.strip()
+    m = re.match(r"ch\. ([0-9]+)(?![\w.])", loc)
+    if not m:
+        return "il manque le chapitre : « ch. » suivi d'une espace puis d'un nombre", ""
+    reste = loc[m.end():]
+    debut = reste.find("«")
+    if debut < 0 or not reste.rstrip().endswith("»"):
+        return "il manque la courte citation entre « et » à la fin du renvoi", reste
+    citation = reste[debut + 1 : len(reste.rstrip()) - 1].strip()
+    milieu = reste[:debut]
+    if citation == "":
+        return "la courte citation entre « » est vide", milieu
+    if not milieu.rstrip().endswith(","):
+        return "il manque la virgule entre le chapitre et la courte citation", milieu
+    interdit = caractere_interdit(milieu)
+    if interdit:
+        return "%s est refusé entre le chapitre et la courte citation" % interdit, milieu
+    interdit = caractere_interdit(citation)
+    if interdit:
+        return "%s est refusé dans la courte citation" % interdit, milieu
+    return None, milieu
+
+
 def juger_sources(src, fichier, ligne, cles, fautes):
-    """Juge le contenu d'un crochet de marqueur. Renvoie (ok, locateurs hors livre)."""
+    """Juge le contenu d'un crochet de marqueur. Renvoie (ok, locateurs à chercher, raison)."""
     locs = []
-    ok = True
+    raison = None
     items = []
     for part in separer_sources(src):
         part = part.strip()
         m = re.fullmatch(r"@([^\s,;@\[\]]+)(?:,\s*(.*))?", part, re.S)
         if not m:
-            ok = False
+            raison = raison or "la source « %s » n'est pas de la forme « @clé » ou « @clé, localisateur »" % (part or "(vide)")
             continue
         cle, loc = m.group(1), m.group(2)
         if cle == "livre":
-            if not renvoi_livre_valide(loc):
-                fautes.ajouter(
-                    fichier, ligne, "renvoi-au-livre-incomplet",
-                    "le renvoi au livre exige « ch. » suivi d'un nombre et une courte citation entre « » sans « ; » ni « @ »",
-                )
+            r, milieu = examiner_livre(loc)
+            if r:
+                fautes.ajouter(fichier, ligne, "renvoi-au-livre-incomplet", "renvoi au livre incomplet : " + r)
+            if milieu.strip():
+                locs.append(milieu)
         else:
-            if loc is not None and (loc.strip() == "" or re.search(r"[;@\[\]_*`\\~^{}$<>&]", loc)):
-                ok = False
+            if loc is not None and loc.strip() == "":
+                raison = raison or "localisateur vide après « @%s, »" % cle
+                continue
+            interdit = caractere_interdit(loc) if loc is not None else None
+            if interdit:
+                raison = raison or "%s est refusé dans le localisateur de @%s" % (interdit, cle)
                 continue
             if loc:
                 locs.append(loc)
         items.append(cle)
-    if not ok:
-        return False, []
+    if raison:
+        return False, [], raison
     for cle in items:
         if cle not in cles:
             fautes.ajouter(fichier, ligne, "cle-absente", "la clé « %s » n'est pas au registre" % cle)
-    return True, locs
-
-
-def renvoi_livre_valide(loc):
-    if loc is None:
-        return False
-    m = re.fullmatch(r"ch\. (\d+)(?![\w.])([^«»;@\[\]_*`\\~^{}$<>&]*?),\s*«\s*(.*?)\s*»", loc.strip(), re.S)
-    if not m:
-        return False
-    q = m.group(3)
-    return q != "" and not re.search(r"[;@_*`\\~^{}$<>&]", q)
+    return True, locs, None
 
 
 def juger_marqueur(etat, src, fichier, ligne, cles, fautes, lieu):
@@ -616,12 +856,9 @@ def juger_marqueur(etat, src, fichier, ligne, cles, fautes, lieu):
     if src is None:
         fautes.ajouter(fichier, ligne, "source-absente", "l'état « %s » n'a aucune source" % etat)
         return False, locs
-    ok, locs = juger_sources(src, fichier, ligne, cles, fautes)
+    ok, locs, raison = juger_sources(src, fichier, ligne, cles, fautes)
     if not ok:
-        fautes.ajouter(
-            fichier, ligne, "marqueur-absent",
-            "les sources du marqueur ne sont pas de la forme « [@clé ; @clé, localisateur] »",
-        )
+        fautes.ajouter(fichier, ligne, "marqueur-absent", "marqueur invalide : " + raison)
         return False, []
     return False, locs
 
@@ -636,11 +873,28 @@ def deplier(s, lns):
     """
     chs, ls = list(s), list(lns)
 
+    class _M:
+        def __init__(self, a, b, t):
+            self._a, self._b, self._t = a, b, t
+
+        def start(self):
+            return self._a
+
+        def end(self):
+            return self._b
+
+        def group(self, n=0):
+            return self._t
+
     def appliquer(regex, fonction):
         nonlocal chs, ls
         txt = "".join(chs)
         nc, nl, pos = [], [], 0
-        for m in regex.finditer(txt):
+        if regex is None:
+            correspondances = [_M(a, b, txt[a:b]) for a, b in spans_code(txt)[0]]
+        else:
+            correspondances = regex.finditer(txt)
+        for m in correspondances:
             nc.extend(chs[pos : m.start()])
             nl.extend(ls[pos : m.start()])
             rep = fonction(m)
@@ -651,7 +905,7 @@ def deplier(s, lns):
         nl.extend(ls[pos:])
         chs, ls = nc, nl
 
-    appliquer(RE_CODE_EN_LIGNE, lambda m: "\x01")
+    appliquer(None, lambda m: "\x01")
     appliquer(RE_LIEN, lambda m: m.group(2))
     appliquer(re.compile(r"[*~^\\]"), lambda m: "")
     appliquer(RE_SOULIGNE, lambda m: re.sub(r"^_+|_+$", "", m.group(0)))
@@ -788,14 +1042,19 @@ def verifier_liens(s, lns, dossier_fichier, borne, fichier, fautes):
 
 
 def sans_code_texte(s):
-    return RE_CODE_EN_LIGNE.sub(lambda m: "\x00" * len(m.group(0)), s)
+    return masquer(s)[0]
 
 
-def verifier_cible(cible, ligne, dossier_fichier, borne, fichier, fautes):
-    if re.match(r"^[A-Za-z][A-Za-z0-9+.\-]*:", cible):
+def verifier_cible(cible, ligne, dossier_fichier, borne, fichier, fautes, image=False):
+    """Un lien sort du dépôt seulement par https, http ou mailto ; tout autre « x: » est un chemin."""
+    if re.match(r"^(?:https?|mailto):", cible, re.I):
+        if image:
+            fautes.ajouter(fichier, ligne, "lien-casse", "image externe « %s » : une image est un fichier du dépôt" % cible)
         return
     chemin = cible.split("#", 1)[0].split("?", 1)[0]
     if chemin == "":
+        if image:
+            fautes.ajouter(fichier, ligne, "lien-casse", "image sans fichier (chemin vide ou réduit à une ancre)")
         return
     chemin = unquote(chemin)
     complet = os.path.normpath(os.path.join(dossier_fichier, chemin))
@@ -848,14 +1107,11 @@ def juger_fichier(nom, lignes, cles, ctx):
         if len(t) > LIGNE_MAX:
             fautes.ajouter(nom, k + 1, "forme-non-prevue", "ligne de plus de %d caractères" % LIGNE_MAX)
             lignes = lignes[:k] + [""] + lignes[k + 1 :]
-    # Caractères invisibles : partout, blocs de code compris.
+    # Caractères refusés : partout, blocs de code compris.
     for k, t in enumerate(lignes):
-        for c in t:
-            if unicodedata.category(c) in ("Cf", "Zl", "Zp") or (
-                unicodedata.category(c) == "Cc" and c != "\t"
-            ):
-                fautes.ajouter(nom, k + 1, "forme-non-prevue", "caractère invisible ou de commande (U+%04X)" % ord(c))
-                break
+        raison = fautes_caractere(t)
+        if raison:
+            fautes.ajouter(nom, k + 1, "forme-non-prevue", raison)
 
     for idx, b in enumerate(blocs):
         precedent = blocs[idx - 1] if idx else None
@@ -871,6 +1127,8 @@ def juger_fichier(nom, lignes, cles, ctx):
                 texte = t[2:] if b.genre == "citation" and t.startswith("> ") else t
                 if b.genre == "forme" and b.formes and num < b.formes[0][0]:
                     pass
+                if b.genre == "forme" and t.startswith("```"):
+                    continue
                 raison = faute_en_ligne(texte, en_tableau=b.genre == "tableau")
                 if raison:
                     b.forme(num, raison)
@@ -879,8 +1137,27 @@ def juger_fichier(nom, lignes, cles, ctx):
             raison = faute_en_ligne(b.extra["legende"])
             if raison:
                 b.forme(b.debut, raison)
-        if b.genre == "p" and resume and RE_TYPE_MARQUEUR.search(" ".join(t.rstrip() for _, t in b.lignes)):
+            r = fautes_liens(b.extra["legende"], [b.debut] * len(b.extra["legende"]))
+            if r:
+                b.forme(b.debut, r[1])
+        # Liens : jugés sur le texte joint (un lien peut se couper à la ligne dans un paragraphe,
+        # une citation ou un bloc de forme non prévue), ligne à ligne ailleurs.
+        if b.genre in ("p", "citation", "forme"):
+            lg = [(n, t[2:] if b.genre == "citation" and t.startswith("> ") else t) for n, t in b.lignes]
+            sj, lj = joindre(lg)
+            r = fautes_liens(sj, lj)
+            if r:
+                b.forme(r[0], r[1])
+        elif b.genre in ("titre", "liste", "tableau"):
+            for num, t in b.lignes:
+                r = fautes_liens(t, [num] * len(t))
+                if r:
+                    b.forme(r[0], r[1])
+                    break
+        if b.genre == "p" and resume and contient_marqueur(" ".join(t.rstrip() for _, t in b.lignes)):
             b.forme(b.fin, "le résumé n'a aucun marqueur")
+        if b.genre == "titre" and contient_marqueur(b.lignes[0][1]):
+            b.forme(b.debut, "un titre ne porte aucun marqueur")
         if b.genre in ("p", "liste") and not resume:
             textes = [" ".join(t.rstrip() for _, t in b.lignes)] if b.genre == "p" else [t for _, t in b.items]
             for t in textes:
@@ -888,8 +1165,13 @@ def juger_fichier(nom, lignes, cles, ctx):
                     b.forme(b.fin, "paragraphe réduit à son marqueur")
         if b.genre == "citation":
             dernier = " ".join(t[2:].rstrip() for _, t in b.lignes if t.startswith("> "))
-            if RE_TYPE_MARQUEUR.search(dernier):
+            if contient_marqueur(dernier):
                 b.forme(b.fin, "une citation en retrait ne porte aucun marqueur")
+        if b.genre not in ("code", "code_ouvert", "image"):
+            for num, t in b.lignes:
+                if t.endswith("  "):
+                    b.forme(num, "deux espaces en fin de ligne (saut de ligne forcé)")
+                    break
         if b.genre == "liste" and resume:
             pass
 
@@ -944,8 +1226,13 @@ def juger_bloc(nom, b, precedent, suivant, resume, cles, ctx, transitions):
             else:
                 etat, src = m.group("etat"), m.group("src")
                 corps = m.group("corps")
-                if RE_MARQUEUR_DANS_CORPS.search(corps):
-                    fautes.ajouter(nom, b.fin, "etats-meles", "deux marqueurs dans le même paragraphe")
+                mm = RE_MARQUEUR_DANS_CORPS.search(corps)
+                if mm:
+                    l1 = ligne_de(b, mm.start())
+                    fautes.ajouter(
+                        nom, b.fin, "etats-meles",
+                        "deux marqueurs dans le même paragraphe (le premier à la ligne %d, le second à la ligne %d)" % (l1, b.fin),
+                    )
                 tr, locs = juger_marqueur(etat, src, nom, b.fin, cles, fautes, "p")
                 locs_sortie = locs
                 annonce = suivant is not None and suivant.genre in ("liste", "citation", "code", "image")
@@ -958,7 +1245,7 @@ def juger_bloc(nom, b, precedent, suivant, resume, cles, ctx, transitions):
                     cite_hors_marqueur(nom, b, jointure, len(corps), fautes)
     elif g == "liste":
         textes = [(n, t) for n, t in b.items]
-        marques = [RE_TYPE_MARQUEUR.search(t) is not None for _, t in textes]
+        marques = [marqueur_final(t) or RE_MARQUEUR_VALIDE_DANS.search(t) is not None for _, t in textes]
         if any(marques) and not all(marques):
             n = next(num for (num, _), mq in zip(textes, marques) if not mq)
             fautes.ajouter(nom, n, "liste-melee", "des éléments portent un marqueur et d'autres non")
@@ -966,10 +1253,10 @@ def juger_bloc(nom, b, precedent, suivant, resume, cles, ctx, transitions):
             for num, t in textes:
                 m = RE_MARQUEUR.match(t.rstrip())
                 if not m:
-                    fautes.ajouter(nom, num, "marqueur-absent", "l'élément ne se termine pas par son marqueur")
+                    fautes.ajouter(nom, num, "marqueur-absent", "l'élément ne se termine pas par son marqueur (un marqueur se trouve au milieu du texte)")
                     continue
                 if RE_MARQUEUR_DANS_CORPS.search(m.group("corps")):
-                    fautes.ajouter(nom, num, "etats-meles", "deux marqueurs dans le même élément")
+                    fautes.ajouter(nom, num, "etats-meles", "deux marqueurs dans le même élément (à la ligne %d)" % num)
                 _, locs = juger_marqueur(m.group("etat"), m.group("src"), nom, num, cles, fautes, "item")
                 locs_sortie.extend(locs)
                 if not RE_MARQUEUR_DANS_CORPS.search(m.group("corps")) and RE_CITATION.search(sans_code(m.group("corps"))):
@@ -988,6 +1275,16 @@ def juger_bloc(nom, b, precedent, suivant, resume, cles, ctx, transitions):
     elif g == "tableau":
         locs_sortie = juger_tableau(nom, b, cles, ctx)
     return locs_sortie
+
+
+def ligne_de(b, pos):
+    """Numéro de la ligne du bloc où tombe la position pos du texte joint par des espaces."""
+    cumul = 0
+    for num, t in b.lignes:
+        cumul += len(t.rstrip()) + 1
+        if pos < cumul:
+            return num
+    return b.fin
 
 
 def cite_hors_marqueur(nom, b, jointure, longueur_corps, fautes):
@@ -1018,6 +1315,8 @@ def juger_tableau(nom, b, cles, ctx):
         if not t.rstrip().endswith("|") or len(t.strip()) < 2:
             fautes.ajouter(nom, num, "forme-non-prevue", "ligne de tableau qui ne finit pas par une barre verticale")
             return locs_sortie
+    if len(lignes) < 3:
+        fautes.ajouter(nom, lignes[0][0], "forme-non-prevue", "tableau réduit à son en-tête et à sa ligne de séparation : aucune ligne de données")
     entete = cellules(lignes[0][1])
     sep = cellules(lignes[1][1])
     if len(sep) != len(entete):
@@ -1028,6 +1327,9 @@ def juger_tableau(nom, b, cles, ctx):
             nom, lignes[0][0], "tableau-sans-colonne",
             "la dernière colonne du tableau doit s'appeler « %s »" % CHAMP_ETAT,
         )
+    for c in entete[:-1]:
+        if RE_MARQUEUR_VALIDE_DANS.search(c) or marqueur_final(c):
+            fautes.ajouter(nom, lignes[0][0], "forme-non-prevue", "marqueur dans une cellule de l'en-tête")
     for c in entete:
         if RE_CITATION.search(sans_code(c)):
             fautes.ajouter(nom, lignes[0][0], "citation-hors-marqueur", "une citation hors d'un marqueur")
@@ -1037,6 +1339,8 @@ def juger_tableau(nom, b, cles, ctx):
             fautes.ajouter(nom, num, "tableau-barre-verticale", "la ligne n'a pas le nombre de cellules de l'en-tête (barre verticale dans une cellule ?)")
             continue
         for c in cs[:-1]:
+            if RE_MARQUEUR_VALIDE_DANS.search(c) or marqueur_final(c):
+                fautes.ajouter(nom, num, "forme-non-prevue", "marqueur dans une cellule qui n'est pas la dernière")
             if RE_CITATION.search(sans_code(c)):
                 fautes.ajouter(nom, num, "citation-hors-marqueur", "une citation hors d'un marqueur")
         if "\\|" in cs[-1]:
@@ -1133,7 +1437,7 @@ def liens_du_bloc(nom, b, dossier_fichier, ctx, fautes):
     else:
         lignes = b.lignes
     if g == "image":
-        verifier_cible(b.extra["chemin"], b.debut, dossier_fichier, borne, nom, fautes)
+        verifier_cible(b.extra["chemin"], b.debut, dossier_fichier, borne, nom, fautes, image=True)
         return
     if g == "citation":
         lignes = [(n, t[2:] if t.startswith("> ") else t) for n, t in lignes]
@@ -1146,7 +1450,7 @@ def liens_du_bloc(nom, b, dossier_fichier, ctx, fautes):
 
 def verifier(dossier, termes, exceptions, chemin_exceptions, borne):
     fautes = Fautes()
-    racine, sous = lister_sections(dossier)
+    racine, sous, liens = lister_sections(dossier)
     if not racine:
         raise Impossible("aucun fichier .md dans %s" % dossier)
     entrees = lire_json(os.path.join(dossier, "sources.json"), "sources.json")
@@ -1158,6 +1462,8 @@ def verifier(dossier, termes, exceptions, chemin_exceptions, borne):
     for nom in sous:
         lire_section(os.path.join(dossier, nom))  # une erreur d'encodage rend 2
         fautes.ajouter(nom, None, "forme-non-prevue", "un fichier .md dans un sous-dossier : une section se place directement dans le dossier")
+    for nom in liens:
+        fautes.ajouter(nom, None, "forme-non-prevue", "un fichier .md atteint par un lien symbolique : une section est un vrai fichier")
     cles = juger_registre(entrees, fautes)
     recherche = Recherche(termes)
     ctx = {"fautes": fautes, "recherche": recherche, "dossier": dossier, "borne": borne}
