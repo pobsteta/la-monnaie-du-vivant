@@ -73,6 +73,29 @@ sortie standard. Python 3, bibliothèque standard seule.
 # 20. Un .md en sous-dossier ou atteint par un lien symbolique est forme-non-prevue ; une ligne de plus de
 #     20 000 caractères est refusée ; termes.json vide, en double ou aux champs vides, et deux fois la même
 #     clé JSON, rendent le code 2 ; une clé de registre avec un blanc est hors convention.
+# Blancs et formes reconnues sur le texte brut (troisième relecture)
+# 21. Les formes se reconnaissent sur le texte brut (après NFC), comme le fait Pandoc : l'insécable et la
+#     fine insécable ne valent une espace que pour la comparaison des termes. Une ligne qui commence par
+#     « # », « - », « + », « * », « > », « | » ou « N. » suivi d'un blanc autre que l'espace ordinaire est refusée.
+# 22. Une ligne faite seulement de blancs (espaces comprises) n'est pas une ligne vide : refusée. Un blanc
+#     (espace, insécable, tabulation) en fin de ligne est refusé, hors d'un bloc de code.
+# 23. Un marqueur (vrai : état valide, transition ou « [@ ») dans une légende d'image est refusé.
+# 24. Un titre ne se termine ni par des accolades (« {-} », « {lang=fr} », « {#id} ») ni par des dièses fermants.
+# 25. Écarts entre lecteurs de Pandoc : un numéro de plus de 9 chiffres suivi d'un point ; « www. » nu (gfm en
+#     fait un lien) ; un paragraphe qui commence par « Table: » ou « : » ; « @. » ou « @a) » en début de ligne.
+#     L'adresse de courriel nue reste permise (cas c-adresse-de-courriel).
+# 26. Italique ou gras non fermé : nombre impair d'astérisques simples ou doubles hors code en ligne, par
+#     bloc (par élément, par cellule), ou série de quatre astérisques ou plus.
+#
+# Limites connues
+# ---------------
+# - Le script imite Pandoc sans être Pandoc : il reconnaît des formes, il ne lit pas le rendu.
+# - Trois relectures ont chacune trouvé un passage neuf ; une quatrième en trouvera sans doute encore.
+# - Le relecteur de chaque section lit le rendu (Pandoc, markdown et gfm), pas le seul texte source.
+# - Les variantes de termes hors de la liste décidée par Pascal ne sont pas vues (« T·R·M », « T R M »,
+#   « livre–blanc » au demi-cadratin, « livre_blanc », « jeton de service » au singulier, lettres
+#   d'autres écritures).
+# - Les numéros romains de forme inhabituelle en majuscules (« IVI. ») sont refusés par prudence.
 
 import datetime
 import html
@@ -214,9 +237,8 @@ def lire_section(chemin):
         raise Impossible("fichier illisible : %s (%s)" % (chemin, e.strerror or e))
     texte = unicodedata.normalize("NFC", texte)
     texte = texte.replace("\r\n", "\n").replace("\r", "\n")
-    # Les espaces insécables et fines insécables comptent pour une espace ; les autres blancs
-    # sont refusés plus loin (caractere_refuse).
-    texte = texte.replace("\u00a0", " ").replace("\u202f", " ")
+    # Les formes se reconnaissent sur le texte brut (après NFC), comme le fait Pandoc : l'insécable et la fine
+    # insécable ne valent une espace que pour la comparaison des termes (deplier, brut).
     return texte.split("\n")
 
 
@@ -392,6 +414,7 @@ _ROMAIN = r"(?=[ivxlcdm])m*(?:cm)?d?(?:cd)?c*(?:xc)?l?(?:xl)?x*(?:ix)?v?(?:iv)?i
 _ROMAIN_MAJ = _ROMAIN.upper()
 RE_FANCY = re.compile(
     r"^(?:\(@[A-Za-z0-9_-]*\)(?:[ \t]|$)"
+    r"|@[A-Za-z0-9_-]*[.)](?:[ \t]|$)"
     r"|(?:\([0-9#]+\)|[0-9#]+[.)])(?:[ \t]|$)"
     r"|(?:\([a-z]\)|[a-z][.)])(?:[ \t]|$)"
     r"|(?:\([A-Z]\)|[A-Z]\))(?:[ \t]|$)"
@@ -400,9 +423,10 @@ RE_FANCY = re.compile(
     r"|(?:\(" + _ROMAIN_MAJ + r"\)|" + _ROMAIN_MAJ + r"\))(?:[ \t]|$)"
     r"|(?=[IVXLCDM]{2})" + _ROMAIN_MAJ + r"\.(?:[ \t]|$))"
 )
+RE_MARQUE_BLANC = re.compile(r"^(#{1,6}|[-+*>|]|[0-9]+\.)[^\S ]")
 RE_LIGNE_SIGNES = re.compile(r"^[ \t:|+=-]+$")
 RE_DEFINITION = re.compile(r"^(?::{1,} |:::|~ )")
-RE_SEPARATEUR = re.compile(r"^\|(?:\s*:?-+:?\s*\|)+\s*$")
+RE_SEPARATEUR = re.compile(r"^\|(?: *:?-+:? *\|)+ *$")  # espaces ordinaires seulement : Pandoc lit sinon un bloc de lignes
 
 RE_MARQUEUR = re.compile(
     r"^(?P<corps>.*?)(?P<mk> — \*(?P<etat>[^*]*)\*(?: \[(?P<src>[^\[\]]*)\])?)$", re.S
@@ -439,7 +463,7 @@ def fautes_caractere(t, code=False):
             continue
         if cat in ("Cc", "Cf", "Mn", "Me", "Co", "Cn", "Cs", "Zl", "Zp") or c in "\u3164\u2800\u115f\u1160\uffa0":
             return "caractère invisible, de commande ou combinant (U+%04X)" % ord(c)
-        if c.isspace() and c != " ":
+        if c.isspace() and c not in " \u00a0\u202f":
             return "blanc qui n'est pas une espace ordinaire (U+%04X)" % ord(c)
     if code:
         return None
@@ -619,6 +643,33 @@ def fautes_liens(texte, lns):
     m = re.search(r"[\[\]]", t)
     if m:
         return lns[m.start()], "crochet hors d'un lien, d'une image ou d'un marqueur"
+    # « www. » nu : gfm en fait un lien automatique (l'adresse de courriel nue reste permise).
+    sans_liens = "".join(t)
+    m = re.search(r"(?<![\w.@/-])www\.[A-Za-z0-9]", sans_liens, re.I)
+    if m:
+        return lns[m.start()], "adresse commençant par « www. » hors d'un lien : gfm en fait un lien automatique"
+    return None
+
+
+def fautes_emphase(texte, lns):
+    """Italique ou gras non fermé : nombre impair d'astérisques simples ou doubles, hors code en ligne."""
+    s = masquer(texte)[0]
+    simples = doubles = 0
+    dernier = None
+    for m in re.finditer(r"\*+", s):
+        n = len(m.group(0))
+        dernier = m.start()
+        if n == 1:
+            simples += 1
+        elif n == 2:
+            doubles += 1
+        elif n == 3:
+            simples += 1
+            doubles += 1
+        else:
+            return lns[m.start()], "série de quatre astérisques ou plus"
+    if simples % 2 or doubles % 2:
+        return lns[dernier], "italique ou gras non fermé (nombre impair d'astérisques « * » ou « ** » hors du code)"
     return None
 
 
@@ -646,6 +697,13 @@ def debut_autre_forme(texte):
     """Raison pour laquelle une ligne ne peut pas continuer un paragraphe, ou None."""
     if texte[:1] in (" ", "\t"):
         return "ligne qui commence par une espace"
+    m = RE_MARQUE_BLANC.match(texte)
+    if m:
+        return "« %s » suivi d'un blanc qui n'est pas l'espace ordinaire (U+%04X)" % (m.group(1), ord(texte[m.end(1)]))
+    if re.match(r"^[0-9]{10,}[.)]", texte):
+        return "numéro de plus de 9 chiffres suivi d'un point ou d'une parenthèse (les lecteurs de Pandoc ne s'accordent pas)"
+    if re.match(r"^(?:[Tt]able)?:", texte):
+        return "ligne qui commence par « : » ou « Table: » (légende de tableau)"
     if texte[:1] == "#":
         return "ligne qui commence par « # »"
     if texte[:1] == ">":
@@ -732,7 +790,11 @@ def decouper(lignes, resume):
                 blocs[-1].extra["niveau"] = len(m.group(1))
                 i = apres_forme_seule(i + 1)
                 continue
-            raison = "ligne qui commence par « # » sans être un titre"
+            mb = RE_MARQUE_BLANC.match(t)
+            raison = (
+                "« %s » suivi d'un blanc qui n'est pas l'espace ordinaire (U+%04X) : ce n'est pas un titre" % (mb.group(1), ord(t[mb.end(1)]))
+                if mb else "ligne qui commence par « # » sans être un titre"
+            )
         elif t.startswith("```"):
             if not RE_FENCE_OUVRE.match(t):
                 raison = "ouverture de bloc de code mal formée : trois accents graves, puis éventuellement un mot collé, rien d'autre"
@@ -807,6 +869,8 @@ def decouper(lignes, resume):
                         if ("-" if m.group(1) else "n") != genre:
                             b.forme(j + 1, "liste qui mêle tirets et numéros")
                         contenu = m.group(3)
+                        if m.group(2) and len(m.group(2)) > 9:
+                            b.forme(j + 1, "numéro d'élément de plus de 9 chiffres (les lecteurs de Pandoc ne s'accordent pas)")
                         if contenu.strip() == "" or contenu[0] in " \t":
                             b.forme(j + 1, "élément de liste vide ou séparé de sa puce par plus d'une espace")
                         elif raison_contenu(contenu):
@@ -1318,6 +1382,13 @@ def juger_fichier(nom, lignes, cles, ctx):
         raison = fautes_caractere(t, code=(k + 1) in en_code)
         if raison:
             fautes.ajouter(nom, k + 1, "forme-non-prevue", raison)
+        if (k + 1) not in en_code and t:
+            if t.strip() == "":
+                fautes.ajouter(nom, k + 1, "forme-non-prevue", "ligne faite seulement de blancs : une ligne vide est vide")
+            elif t.endswith("  "):
+                fautes.ajouter(nom, k + 1, "forme-non-prevue", "deux espaces en fin de ligne (saut de ligne forcé)")
+            elif t[-1].isspace():
+                fautes.ajouter(nom, k + 1, "forme-non-prevue", "blanc (espace, insécable ou tabulation) en fin de ligne")
 
     for idx, b in enumerate(blocs):
         precedent = blocs[idx - 1] if idx else None
@@ -1336,11 +1407,20 @@ def juger_fichier(nom, lignes, cles, ctx):
                 if b.genre == "forme" and t.startswith("```"):
                     continue
                 if b.genre == "tableau":
+                    mb = RE_MARQUE_BLANC.match(t)
+                    if mb:
+                        b.forme(num, "« | » suivi d'un blanc qui n'est pas l'espace ordinaire (U+%04X) : Pandoc y lit un bloc de lignes" % ord(t[mb.end(1)]))
+                        break
                     if RE_SEPARATEUR.match(t.strip()):
                         continue
                     raison = None
                     for cel in cellules(t):
                         raison = faute_en_ligne(cel, en_tableau=True)
+                        if raison and raison.startswith("accent grave non apparié"):
+                            raison = (
+                                "accent grave non apparié dans la cellule : un code en ligne qui contient une barre "
+                                "verticale s'écrit avec la barre échappée (« \\| »)"
+                            )
                         if raison:
                             break
                 else:
@@ -1352,7 +1432,9 @@ def juger_fichier(nom, lignes, cles, ctx):
             raison = faute_en_ligne(b.extra["legende"])
             if raison:
                 b.forme(b.debut, raison)
-            r = fautes_liens(b.extra["legende"], [b.debut] * len(b.extra["legende"]))
+            r = fautes_liens(b.extra["legende"], [b.debut] * len(b.extra["legende"])) or fautes_emphase(
+                b.extra["legende"], [b.debut] * len(b.extra["legende"])
+            )
             if r:
                 b.forme(b.debut, r[1])
         # Liens : jugés sur le texte joint (un lien peut se couper à la ligne dans un paragraphe,
@@ -1360,12 +1442,19 @@ def juger_fichier(nom, lignes, cles, ctx):
         if b.genre in ("p", "citation", "forme"):
             lg = [(n, t[2:] if b.genre == "citation" and t.startswith("> ") else t) for n, t in b.lignes]
             sj, lj = joindre(lg)
-            r = fautes_liens(sj, lj)
+            r = fautes_liens(sj, lj) or fautes_emphase(sj, lj)
             if r:
                 b.forme(r[0], r[1])
         elif b.genre in ("titre", "liste", "tableau"):
             for num, t in b.lignes:
                 r = fautes_liens(t, [num] * len(t))
+                if not r and b.genre == "tableau":
+                    for cel in cellules(t) if t.startswith("|") else []:
+                        r = fautes_emphase(cel, [num] * len(cel))
+                        if r:
+                            break
+                elif not r:
+                    r = fautes_emphase(t, [num] * len(t))
                 if r:
                     b.forme(r[0], r[1])
                     break
@@ -1387,6 +1476,15 @@ def juger_fichier(nom, lignes, cles, ctx):
                 if t.endswith("  "):
                     b.forme(num, "deux espaces en fin de ligne (saut de ligne forcé)")
                     break
+        # Légende d'image : seul un vrai marqueur est une faute ; titre : accolades ou dièses fermants.
+        if b.genre == "image" and contient_marqueur(b.extra["legende"]):
+            b.forme(b.debut, "un marqueur dans une légende d'image")
+        if b.genre == "titre":
+            texte_titre = b.lignes[0][1]
+            if re.search(r"\{[^{}]*\}\s*$", texte_titre):
+                b.forme(b.debut, "accolades en fin de titre (attributs de titre)")
+            elif re.search(r" #+\s*$", texte_titre):
+                b.forme(b.debut, "dièses fermants en fin de titre")
         if b.genre == "liste" and resume:
             pass
 

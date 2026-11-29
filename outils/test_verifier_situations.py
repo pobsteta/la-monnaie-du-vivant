@@ -440,7 +440,7 @@ RELECTURE_FAUTIFS = [
     # 12. messages qui disent la cause
     ("lettre minuscule suivie d'un point : le message dit le début", HEAD + "d. Didion a publié." + MQ + "\n", FORME, "« d. »"),
     ("numéro romain suivi d'un point", HEAD + "IV. bis ne s'emploie pas." + MQ + "\n", FORME, "« IV. »"),
-    ("localisateur refusé : le message dit le caractère", HEAD + "Un texte. — *existe* [@texte-essai, a*b]\n", "marqueur-absent", "« * »"),
+    ("localisateur refusé : le message dit le caractère", HEAD + "Un texte. — *existe* [@texte-essai, a{b}]\n", "marqueur-absent", "« { »"),
     ("localisateur avec point-virgule", HEAD + "Un texte. — *existe* [@texte-essai, a;b]\n", "marqueur-absent", "« b »"),
     ("renvoi au livre sans chapitre : le message dit ce qui manque", HEAD + "Un texte. — *existe* [@livre, « une phrase »]\n", "renvoi-au-livre-incomplet", "chapitre"),
     ("renvoi au livre sans citation", HEAD + "Un texte. — *existe* [@livre, ch. 19]\n", "renvoi-au-livre-incomplet", "courte citation"),
@@ -877,6 +877,98 @@ class SecondeRelecture(unittest.TestCase):
                     attendu = liste(t + "\n", "markdown") or liste(t + "\n", "gfm")
                     with self.subTest(t):
                         self.assertEqual(bool(verifier.RE_FANCY.match(t)), attendu)
+
+
+# --------------------------------------------------------------------------- troisième relecture
+NB = " "
+FINE = " "
+TROISIEME_FAUTIFS = [
+    # 1 : les formes se reconnaissent sur le texte brut
+    ("titre suivi d'une insécable", HEAD + "##" + NB + "Un titre\n\nTexte." + MQ + "\n", FORME, "U+00A0"),
+    ("titre suivi d'une fine insécable", HEAD + "##" + FINE + "Un titre\n\nTexte." + MQ + "\n", FORME, "U+202F"),
+    ("puce suivie d'une insécable", HEAD + ANN + "-" + NB + "un élément\n", FORME, "U+00A0"),
+    ("numéro suivi d'une insécable", HEAD + ANN + "1." + NB + "un élément\n", FORME, "U+00A0"),
+    ("citation suivie d'une insécable", HEAD + ANN + ">" + NB + "un texte\n", FORME, ""),
+    ("plus suivi d'une fine insécable", HEAD + "+" + FINE + "un texte" + MQ + "\n", FORME, "U+202F"),
+    ("étoile suivie d'une tabulation", HEAD + "*\tun texte" + MQ + "\n", FORME, "U+0009"),
+    ("barre de tableau suivie d'une insécable (bloc de lignes pour Pandoc)",
+     HEAD + "|" + NB + "a | État et sources |\n|---|---|\n| x | *existe* [@nemeton-essai] |\n", FORME, "U+00A0"),
+    ("insécable dans la ligne de séparation d'un tableau",
+     HEAD + "| a | État et sources |\n|---|" + NB + "---|\n| x | *existe* [@nemeton-essai] |\n", FORME, "séparation"),
+    # 2 : lignes de blancs et blancs en fin de ligne
+    ("ligne d'insécable entre deux paragraphes", HEAD + "Un texte." + MQ + "\n" + NB + "\nUn autre." + MQ + "\n", FORME, "ligne faite seulement de blancs"),
+    ("ligne d'espaces entre deux paragraphes", HEAD + "Un texte." + MQ + "\n   \nUn autre." + MQ + "\n", FORME, "ligne faite seulement de blancs"),
+    ("ligne d'espaces après un titre", "# 2. S\n \nUn texte." + MQ + "\n", FORME, "ligne faite seulement de blancs"),
+    ("une espace en fin de ligne", HEAD + "Un texte. " + "\n" + "suite" + MQ + "\n", FORME, "en fin de ligne"),
+    ("une insécable en fin de ligne", HEAD + "Un texte." + NB + "\nsuite" + MQ + "\n", FORME, "en fin de ligne"),
+    ("une espace en fin de ligne d'un élément", HEAD + ANN + "- un élément" + MQ + " \n", FORME, "en fin de ligne"),
+    # 3 : marqueur dans une légende
+    ("marqueur dans une légende", HEAD + ANN + "![Le jeton — *projeté*](schema.svg)\n", FORME, "légende"),
+    ("marqueur avec source dans une légende", HEAD + ANN + "![Le jeton — *projeté* [@nemeton-essai]](schema.svg)\n", FORME, ""),
+    # 4 : titres
+    ("accolade tiret en fin de titre", "# 2. S\n\n## Partie {-}\n\nTexte." + MQ + "\n", FORME, "accolades"),
+    ("accolades de langue en fin de titre", "# 2. S\n\n## Partie {lang=fr}\n\nTexte." + MQ + "\n", FORME, "accolades"),
+    ("identifiant en fin de titre", "# 2. S\n\n## Partie {#id}\n\nTexte." + MQ + "\n", FORME, "accolades"),
+    ("dièses fermants", "# 2. S\n\n## Partie ##\n\nTexte." + MQ + "\n", FORME, "dièses fermants"),
+    # 5 : écarts entre lecteurs
+    ("numéro de dix chiffres", HEAD + ANN + "1234567890. un élément\n", FORME, "9 chiffres"),
+    ("numéro de dix chiffres en tête de paragraphe", HEAD + "1234567890. un texte" + MQ + "\n", FORME, "9 chiffres"),
+    ("adresse « www. » nue", HEAD + "Voir www.example.org ici." + MQ + "\n", FORME, "www."),
+    ("légende de tableau « Table: »", HEAD + "Table: une légende" + MQ + "\n", FORME, "Table:"),
+    ("paragraphe qui commence par deux-points", HEAD + ": une légende" + MQ + "\n", FORME, ""),
+    ("« @. » en début de ligne", HEAD + "@. un texte" + MQ + "\n", FORME, ""),
+    ("« @a) » en début de ligne", HEAD + "@a) un texte" + MQ + "\n", FORME, ""),
+    # 6 : emphase non fermée
+    ("italique non fermé qui avale le marqueur", HEAD + "Texte *important — *existe* [@nemeton-essai]\n", FORME, "non fermé"),
+    ("gras non fermé", HEAD + "Un **texte" + MQ + "\n", FORME, "non fermé"),
+    ("astérisque simple isolé", HEAD + "Le volume vaut 2 * 3 m³." + MQ + "\n", FORME, "non fermé"),
+    ("série de quatre astérisques", HEAD + "Un ****texte**** ici." + MQ + "\n", FORME, "quatre astérisques"),
+    ("italique non fermé dans un élément", HEAD + ANN + "- un *texte\n", FORME, "non fermé"),
+    ("italique non fermé dans une cellule", HEAD + "| a | État et sources |\n|---|---|\n| un *texte | *existe* [@nemeton-essai] |\n", FORME, "non fermé"),
+    # message : barre dans un code en ligne de cellule
+    ("code en ligne avec barre dans une cellule", HEAD + "| Appel | État et sources |\n|---|---|\n| `x |> f()` | *existe* [@nemeton-essai] |\n", FORME, "échappée"),
+]
+
+TROISIEME_JUSTES = [
+    ("insécable et fine insécable dans la prose", HEAD + "Soit 12" + NB + "%, 5" + FINE + "kg et « un mot »." + MQ + "\n"),
+    ("insécable dans un bloc de code", HEAD + ANN + "```\na" + NB + "b\n```\n"),
+    ("barre échappée dans un code en ligne de cellule", HEAD + "| Appel | État et sources |\n|---|---|\n| `a \\| b` | *existe* [@nemeton-essai] |\n"),
+    ("adresse de courriel nue", HEAD + "Écrire à contact@example.org ici." + MQ + "\n"),
+    ("adresse de courriel dans un lien mailto", HEAD + "Écrire à [nous](mailto:contact@example.org)." + MQ + "\n"),
+    ("« www. » dans du code en ligne", HEAD + "Le domaine `www.example.org` existe." + MQ + "\n"),
+    ("italique et gras fermés", HEAD + "Un *texte* et un **mot** et ***tout***." + MQ + "\n"),
+    ("astérisque dans du code en ligne", HEAD + "Le motif `a * b` existe." + MQ + "\n"),
+    ("titre sans accolades ni dièses fermants", "# 2. S\n\n## Partie C#\n\nTexte." + MQ + "\n"),
+    ("légende sans marqueur", HEAD + ANN + "![Le schéma du jeton — *vu de face*](schema.svg)\n"),
+]
+
+
+class TroisiemeRelecture(unittest.TestCase):
+    def test_chaque_texte_est_refuse_avec_sa_cause(self):
+        with Arbre() as arbre:
+            for nom, texte, regle, cause in TROISIEME_FAUTIFS:
+                arbre.ecrire("03-c.md", texte)
+                code, sortie = arbre.en_processus()
+                with self.subTest(nom):
+                    self.assertEqual(code, 1, sortie)
+                    self.assertIn(regle, regles(sortie), sortie)
+                    if cause:
+                        self.assertIn(cause, sortie, sortie)
+
+    def test_chaque_texte_juste_est_permis(self):
+        with Arbre() as arbre:
+            for nom, texte in TROISIEME_JUSTES:
+                arbre.ecrire("03-c.md", texte)
+                code, sortie = arbre.en_processus()
+                with self.subTest(nom):
+                    self.assertEqual(code, 0, sortie)
+
+    def test_les_termes_se_comparent_avec_insecable_comme_espace(self):
+        with Arbre() as arbre:
+            arbre.ecrire("03-c.md", HEAD + "Un livre" + NB + "blanc ici et le livre" + FINE + "blanc." + MQ + "\n")
+            code, sortie = arbre.en_processus()
+            self.assertEqual(code, 1, sortie)
+            self.assertIn(TERME, regles(sortie), sortie)
 
 
 class InvarianceDuVerdict(unittest.TestCase):
