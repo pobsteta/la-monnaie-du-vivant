@@ -2,12 +2,15 @@
 #
 # Chaque jour, compare les fichiers surveillés de pobsteta/nemeton, à sa dernière
 # étiquette publiée, aux empreintes de livre/nemeton-reference.json, et tient UN
-# signalement, retrouvé par l'étiquette GitHub « controle-nemeton » :
-#   - écart            : ouvert, mis à jour, ou rouvert s'il a été fermé à la main ;
-#   - panne du contrôle : écrit dans le même signalement, sous le titre
-#                         « contrôle en panne depuis le … » ;
-#   - à jour           : le signalement ouvert se referme seul.
-# (Décisions de Pascal du 29/11/2026, pilotage/journal.md.)
+# signalement, retrouvé par l'étiquette GitHub « controle-nemeton » et par une marque
+# cachée dans son corps. Ce signalement reste ouvert en permanence : c'est le tableau
+# de bord du contrôle. Son titre dit l'état et la date :
+#   - « À jour au … »                    : la date change à chaque contrôle réussi ;
+#   - « Écart depuis le … »              : un fichier surveillé a changé ;
+#   - « Contrôle en panne depuis le … » : le contrôle n'a pas pu se faire.
+# Fermé à la main, il est rouvert au contrôle suivant. Un commentaire (donc un
+# courriel) n'est écrit que si l'état change ou si le signalement est rouvert.
+# (ADR 0003, précisions de Pascal du 29/11/2026.)
 #
 # Rien n'est écrit dans pobsteta/nemeton : le paquet est lu par git, sans jeton.
 # Aucun secret : seul le jeton fourni par GitHub Actions à ce dépôt sert, pour les

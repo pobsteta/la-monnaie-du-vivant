@@ -198,15 +198,14 @@ class FauxGH:
                 "labels": [args[args.index("--label") + 1]], "comments": []})
             return ""
         s = [x for x in self.signalements if str(x["number"]) == args[2]][0]
+        if geste == ["issue", "close"]:
+            raise AssertionError("le contrôle ne ferme jamais le signalement")
         if geste == ["issue", "reopen"]:
             s["state"] = "OPEN"
         elif geste == ["issue", "edit"]:
             s["title"], s["body"] = args[args.index("--title") + 1], entree
         elif geste == ["issue", "comment"]:
             s["comments"].append(args[args.index("--body") + 1])
-        elif geste == ["issue", "close"]:
-            s["state"] = "CLOSED"
-            s["comments"].append(args[args.index("--comment") + 1])
         return ""
 
     def humain(self, titre="Question de Pascal", corps="texte humain", etat="OPEN"):
@@ -217,135 +216,157 @@ class FauxGH:
 
 
 class EssaisSignalement(unittest.TestCase):
-    """Les deux décisions de Pascal du 29/11/2026, sans toucher à GitHub."""
+    """Le signalement unique, tableau de bord permanent (ADR 0003, précisions de
+    Pascal du 29/11/2026), sans toucher à GitHub. Chaque contrôle de `suite` a
+    lieu un jour après le précédent, à partir du 30/11/2026 à 05 h 23 UTC."""
 
     a_jour = cn.Resultat(cn.A_JOUR, "À jour : nemeton v2 est la dernière version publiée", "c0")
     ecart = cn.Resultat(cn.ECART, "nemeton v2 : 1 fichier surveillé sur 5 a changé depuis v1", "ECART-CONNU")
+    ecart_v3 = cn.Resultat(cn.ECART, "nemeton v3 : 2 fichiers surveillés sur 5 ont changé depuis v1", "ECART-V3")
+    panne = cn.Resultat(cn.PANNE, "Contrôle en panne depuis le 29/11/2026", "PANNE-DITE")
+    DEBUT = datetime.datetime(2026, 11, 30, 5, 23, tzinfo=datetime.timezone.utc)
 
-    @staticmethod
-    def panne(jour="30/11/2026"):
-        return cn.Resultat(cn.PANNE, cn.TITRE_PANNE + jour, "panne du " + jour)
-
-    def gestes(self, resultat, signalement):
-        return [g[0] for g in cn.decider(resultat, signalement)]
-
-    def suite(self, *resultats, gh=None):
+    def suite(self, *pas, gh=None):
         gh = gh or FauxGH()
-        for resultat in resultats:
+        gh.jour = getattr(gh, "jour", 0)
+        for resultat in pas:
             if callable(resultat):
                 resultat(gh)
             else:
-                cn.signaler(resultat, gh)
+                cn.signaler(resultat, gh, self.DEBUT + datetime.timedelta(days=gh.jour))
+                gh.jour += 1
         return gh
 
     @staticmethod
     def fermer_a_la_main(gh):
         gh.signalements[-1]["state"] = "CLOSED"
 
-    def test_a_jour_sans_signalement_ne_fait_rien(self):
-        self.assertEqual(cn.decider(self.a_jour, None), [])
-        self.assertEqual(cn.decider(self.a_jour, _signalement("CLOSED", self.ecart.titre)), [])
+    def test_lire_titre(self):
+        self.assertEqual(cn.lire_titre("À jour au 30/11/2026 : nemeton v2"), (cn.A_JOUR, "30/11/2026"))
+        self.assertEqual(cn.lire_titre("Écart depuis le 01/12/2026 : x"), (cn.ECART, "01/12/2026"))
+        self.assertEqual(cn.lire_titre("Contrôle en panne depuis le 02/12/2026"), (cn.PANNE, "02/12/2026"))
+        self.assertEqual(cn.lire_titre("Question de Pascal"), (None, None))
 
-    def test_ecart_sans_signalement_en_ouvre_un_qui_porte_la_marque(self):
-        ((geste, titre, corps),) = cn.decider(self.ecart, None)
-        self.assertEqual((geste, titre), ("creer", self.ecart.titre))
-        self.assertTrue(corps.startswith(cn.MARQUE_SIGNALEMENT))
-
-    def test_ecart_deja_signale_met_a_jour_sans_bruit(self):
-        self.assertEqual(self.gestes(self.ecart, _signalement("OPEN", self.ecart.titre)), ["editer"])
-
-    def test_nouvelle_version_met_a_jour_et_previent(self):
-        ouvert = _signalement("OPEN", "nemeton v1.5 : autre titre")
-        self.assertEqual(self.gestes(self.ecart, ouvert), ["editer", "commenter"])
-
-    def test_ferme_a_la_main_se_rouvre_tant_que_l_ecart_existe(self):
-        gh = self.suite(self.ecart, self.fermer_a_la_main, self.ecart)
-        (s,) = gh.signalements
+    def test_le_premier_controle_ouvre_le_tableau_de_bord_meme_a_jour(self):
+        (s,) = self.suite(self.a_jour).signalements
         self.assertEqual(s["state"], "OPEN")
-        self.assertIn("l'écart existe toujours", s["comments"][-1])
+        self.assertEqual(s["title"], "À jour au 30/11/2026 : nemeton v2 est la dernière version publiée")
+        lignes = s["body"].splitlines()
+        self.assertEqual(lignes[0], cn.MARQUE_SIGNALEMENT)
+        self.assertEqual(lignes[1], "Dernier contrôle : le 30/11/2026 à 05:23 UTC. Si cette date a "
+                                    "plus de deux jours, le contrôle ne tourne plus.")
 
-    def test_a_jour_ferme_le_signalement_et_y_ecrit_l_etat_a_jour(self):
-        for avant in (self.ecart, self.panne()):
-            (s,) = self.suite(avant, self.a_jour).signalements
-            self.assertEqual(s["state"], "CLOSED")
-            self.assertTrue(s["title"].startswith("À jour : "))
-            self.assertIn("Le contrôle est repassé", s["comments"][-1])
+    def test_les_trois_titres(self):
+        self.assertEqual(self.suite(self.ecart).signalements[0]["title"],
+                         "Écart depuis le 30/11/2026 : nemeton v2 : 1 fichier surveillé sur 5 a changé depuis v1")
+        self.assertEqual(self.suite(self.panne).signalements[0]["title"],
+                         "Contrôle en panne depuis le 30/11/2026")
 
-    def test_un_nouvel_ecart_reprend_le_meme_signalement(self):
-        gh = self.suite(self.ecart, self.a_jour, self.ecart)
+    def test_a_jour_la_date_change_chaque_jour_sans_commentaire(self):
+        gh = self.suite(self.a_jour, self.a_jour, self.a_jour)
         (s,) = gh.signalements
-        self.assertEqual((s["state"], s["title"]), ("OPEN", self.ecart.titre))
-        self.assertNotIn("fermé à la main", s["comments"][-1])
+        self.assertEqual(s["title"], "À jour au 02/12/2026 : nemeton v2 est la dernière version publiée")
+        self.assertIn("Dernier contrôle : le 02/12/2026", s["body"])
+        self.assertEqual(s["comments"], [])
+        self.assertNotIn("issue comment", gh.appels)
 
-    def test_panne_sans_signalement_ouvre_sous_le_titre_de_panne(self):
-        (s,) = self.suite(self.panne()).signalements
-        self.assertEqual(s["title"], "contrôle en panne depuis le 30/11/2026")
+    def test_le_controle_ne_ferme_jamais_le_signalement(self):
+        gh = self.suite(self.ecart, self.a_jour, self.panne, self.a_jour, self.a_jour)
+        self.assertEqual(gh.signalements[0]["state"], "OPEN")
+        self.assertNotIn("issue close", gh.appels)
+        self.assertNotIn("fermer", [g[0] for r in (self.a_jour, self.ecart, self.panne)
+                                    for e in ("OPEN", "CLOSED")
+                                    for g in cn.decider(r, _signalement(e, "Écart depuis le 30/11/2026 : x"))])
 
-    def test_panne_sur_un_ecart_ouvert_change_le_titre_et_garde_l_ecart(self):
-        (s,) = self.suite(self.ecart, self.panne()).signalements
-        self.assertEqual(s["title"], "contrôle en panne depuis le 30/11/2026")
-        self.assertIn("ECART-CONNU", s["body"])
-        self.assertIn(self.ecart.titre, s["body"])
-        self.assertEqual(s["body"].count(cn.MARQUE_SIGNALEMENT), 1)
+    def test_un_commentaire_seulement_quand_l_etat_change(self):
+        gh = FauxGH()
+        attendu = 0
+        for resultat, change in ((self.a_jour, False), (self.a_jour, False), (self.ecart, True),
+                                 (self.ecart, False), (self.ecart_v3, False), (self.panne, True),
+                                 (self.panne, False), (self.ecart, True), (self.a_jour, True),
+                                 (self.a_jour, False), (self.panne, True), (self.a_jour, True)):
+            self.suite(resultat, gh=gh)
+            attendu += change
+            self.assertEqual(len(gh.signalements[0]["comments"]), attendu, resultat.titre)
+        self.assertEqual(len(gh.signalements), 1)
 
-    def test_panne_qui_dure_garde_sa_date_de_debut_et_ne_fait_pas_de_bruit(self):
-        gh = self.suite(self.ecart, self.panne("30/11/2026"))
-        commentaires = len(gh.signalements[0]["comments"])
-        self.suite(self.panne("01/12/2026"), self.panne("02/12/2026"), gh=gh)
-        (s,) = gh.signalements
-        self.assertEqual(s["title"], "contrôle en panne depuis le 30/11/2026")
-        self.assertIn("panne du 02/12/2026", s["body"])
-        self.assertNotIn("panne du 01/12/2026", s["body"])
-        self.assertEqual(s["body"].count("ECART-CONNU"), 1)
-        self.assertEqual(len(s["comments"]), commentaires)
-
-    def test_i2_panne_sur_un_ecart_ferme_a_la_main_garde_l_ecart_connu(self):
-        (s,) = self.suite(self.ecart, self.fermer_a_la_main, self.panne()).signalements
-        self.assertEqual(s["state"], "OPEN")
-        self.assertEqual(s["title"], "contrôle en panne depuis le 30/11/2026")
-        self.assertIn("Dernier état connu avant la panne", s["body"])
-        self.assertIn("ECART-CONNU", s["body"])
-
-    def test_i2_panne_fermee_a_la_main_garde_sa_date_de_debut_et_l_ecart_connu(self):
-        (s,) = self.suite(self.ecart, self.panne("30/11/2026"), self.fermer_a_la_main,
-                          self.panne("01/12/2026")).signalements
-        self.assertEqual(s["state"], "OPEN")
-        self.assertEqual(s["title"], "contrôle en panne depuis le 30/11/2026")
-        self.assertIn("panne du 01/12/2026", s["body"])
-        self.assertEqual(s["body"].count("ECART-CONNU"), 1)
-        self.assertIn("le contrôle est en panne", s["comments"][-1])
-
-    def test_i2_panne_apres_un_a_jour_prend_une_nouvelle_date_sans_vieil_ecart(self):
-        (s,) = self.suite(self.ecart, self.a_jour, self.panne("05/12/2026")).signalements
-        self.assertEqual((s["state"], s["title"]), ("OPEN", "contrôle en panne depuis le 05/12/2026"))
+    def test_ecart_depuis_le_garde_sa_date_tant_que_l_ecart_dure(self):
+        (s,) = self.suite(self.ecart, self.ecart, self.ecart_v3).signalements
+        self.assertEqual(s["title"], "Écart depuis le 30/11/2026 : nemeton v3 : 2 fichiers surveillés "
+                                     "sur 5 ont changé depuis v1")
+        self.assertIn("ECART-V3", s["body"])
         self.assertNotIn("ECART-CONNU", s["body"])
+        self.assertIn("Dernier contrôle : le 02/12/2026", s["body"])
 
-    def test_apres_la_panne_l_ecart_reprend_son_titre(self):
-        (s,) = self.suite(self.ecart, self.panne(), self.ecart).signalements
-        self.assertEqual(s["title"], self.ecart.titre)
-        self.assertNotIn("panne du", s["body"])
+    def test_panne_depuis_le_garde_sa_date_et_le_dernier_etat_connu(self):
+        (s,) = self.suite(self.ecart, self.panne, self.panne, self.panne).signalements
+        self.assertEqual(s["title"], "Contrôle en panne depuis le 01/12/2026")
+        self.assertIn("Dernier contrôle : le 03/12/2026", s["body"].splitlines()[1])
+        self.assertIn("## Dernier état connu avant la panne", s["body"])
+        self.assertIn("**Écart depuis le 30/11/2026 : nemeton v2", s["body"])
+        self.assertEqual(s["body"].count("ECART-CONNU"), 1)
+        self.assertEqual(s["body"].count("PANNE-DITE"), 1)
+        self.assertEqual(s["body"].count(cn.MARQUE_SIGNALEMENT), 1)
+        self.assertEqual(s["body"].count(cn.MARQUE_AVANT_PANNE), 1)
+
+    def test_panne_apres_a_jour_garde_aussi_le_dernier_etat_connu(self):
+        (s,) = self.suite(self.a_jour, self.panne).signalements
+        self.assertEqual(s["title"], "Contrôle en panne depuis le 01/12/2026")
+        self.assertIn("**À jour au 30/11/2026 : nemeton v2", s["body"])
+
+    def test_apres_la_panne_l_ecart_reprend_avec_sa_date_d_origine(self):
+        (s,) = self.suite(self.ecart, self.panne, self.panne, self.ecart).signalements
+        self.assertEqual(s["title"], "Écart depuis le 30/11/2026 : nemeton v2 : 1 fichier surveillé "
+                                     "sur 5 a changé depuis v1")
+        self.assertNotIn("PANNE-DITE", s["body"])
+        self.assertNotIn(cn.MARQUE_AVANT_PANNE, s["body"])
+
+    def test_un_ecart_ne_apres_la_panne_prend_la_date_du_jour(self):
+        (s,) = self.suite(self.a_jour, self.panne, self.ecart).signalements
+        self.assertTrue(s["title"].startswith("Écart depuis le 02/12/2026 : "))
+
+    def test_ferme_a_la_main_il_est_rouvert_dans_chaque_etat(self):
+        for resultat in (self.a_jour, self.ecart, self.panne):
+            gh = self.suite(resultat, self.fermer_a_la_main, resultat)
+            (s,) = gh.signalements
+            self.assertEqual(s["state"], "OPEN", resultat.titre)
+            self.assertEqual(len(s["comments"]), 1)
+            self.assertIn("Rouvert", s["comments"][0])
+            self.assertIn("reste ouvert", s["comments"][0])
+            self.assertEqual(gh.appels.count("issue create"), 1)
+
+    def test_ferme_a_la_main_pendant_un_ecart_ou_une_panne_rien_n_est_perdu(self):
+        (s,) = self.suite(self.ecart, self.panne, self.fermer_a_la_main, self.panne).signalements
+        self.assertEqual((s["state"], s["title"]), ("OPEN", "Contrôle en panne depuis le 01/12/2026"))
+        self.assertEqual(s["body"].count("ECART-CONNU"), 1)
+        (s,) = self.suite(self.ecart, self.fermer_a_la_main, self.panne).signalements
+        self.assertEqual((s["state"], s["title"]), ("OPEN", "Contrôle en panne depuis le 01/12/2026"))
+        self.assertIn("ECART-CONNU", s["body"])
+        (s,) = self.suite(self.ecart, self.fermer_a_la_main, self.ecart).signalements
+        self.assertTrue(s["title"].startswith("Écart depuis le 30/11/2026 : "))
 
     def test_i1_un_signalement_sans_la_marque_n_est_jamais_touche(self):
         gh = FauxGH()
         humain = gh.humain()
-        self.suite(self.ecart, self.panne(), self.ecart, self.a_jour, gh=gh)
+        self.suite(self.ecart, self.panne, self.ecart, self.a_jour, gh=gh)
         self.assertEqual((humain["state"], humain["title"], humain["body"], humain["comments"]),
                          ("OPEN", "Question de Pascal", "texte humain", []))
         self.assertEqual(len(gh.signalements), 2)
-        self.assertEqual(gh.signalements[1]["state"], "CLOSED")
+        self.assertTrue(gh.signalements[1]["title"].startswith("À jour au 03/12/2026"))
 
     def test_i1_le_signalement_humain_plus_recent_n_est_pas_pris_pour_le_notre(self):
         gh = self.suite(self.ecart)
         humain = gh.humain()
         self.suite(self.ecart, self.a_jour, gh=gh)
         self.assertEqual((humain["state"], humain["body"], humain["comments"]), ("OPEN", "texte humain", []))
-        self.assertEqual(gh.signalements[0]["state"], "CLOSED")
+        self.assertTrue(gh.signalements[0]["title"].startswith("À jour au "))
+        self.assertEqual(len(gh.signalements), 2)
 
     def test_i1_plusieurs_ouverts_avec_la_marque_rien_n_est_ecrit(self):
         gh = FauxGH()
         gh.humain("un", cn.MARQUE_SIGNALEMENT + "\nun")
         gh.humain("deux", cn.MARQUE_SIGNALEMENT + "\ndeux")
-        for resultat in (self.ecart, self.panne(), self.a_jour):
+        for resultat in (self.ecart, self.panne, self.a_jour):
             del gh.appels[:]
             with self.assertRaises(RuntimeError):
                 cn.signaler(resultat, gh)
@@ -360,12 +381,20 @@ class EssaisSignalement(unittest.TestCase):
         self.assertEqual(cn.choisir_signalement(liste)["number"], 9)
         self.assertIsNone(cn.choisir_signalement([_signalement("OPEN", "h", marque=False)]))
 
+    def test_un_titre_change_a_la_main_est_repris_et_dit(self):
+        gh = self.suite(self.ecart)
+        gh.signalements[0]["title"] = "titre récrit à la main"
+        (s,) = self.suite(self.ecart, gh=gh).signalements
+        self.assertTrue(s["title"].startswith("Écart depuis le 01/12/2026 : "))
+        self.assertEqual(len(s["comments"]), 1)
+
     def test_jamais_deux_signalements_sur_un_cycle_entier(self):
-        gh = self.suite(self.ecart, self.ecart, self.panne(), self.panne("01/12/2026"), self.ecart,
-                        self.a_jour, self.a_jour, self.ecart, self.fermer_a_la_main, self.panne(),
-                        self.a_jour, self.panne())
+        gh = self.suite(self.a_jour, self.ecart, self.ecart, self.panne, self.panne, self.ecart,
+                        self.a_jour, self.a_jour, self.ecart, self.fermer_a_la_main, self.panne,
+                        self.a_jour, self.fermer_a_la_main, self.a_jour, self.panne)
         self.assertEqual(len(gh.signalements), 1)
         self.assertEqual(gh.appels.count("issue create"), 1)
+        self.assertEqual(gh.signalements[0]["state"], "OPEN")
 
 
 # --- dépôts fabriqués, sans réseau ------------------------------------------------
@@ -466,14 +495,14 @@ class EssaisDepotFabrique(unittest.TestCase):
     def test_panne_simulee_depot_injoignable(self):
         resultat, releve = self.controler(depot=os.path.join(self.tmp, "nulle-part"))
         self.assertEqual(resultat.code, cn.PANNE)
-        self.assertEqual(resultat.titre, "contrôle en panne depuis le 30/11/2026")
+        self.assertEqual(resultat.titre, "Contrôle en panne depuis le 30/11/2026")
         self.assertIn("Cause :", resultat.corps)
         self.assertIsNone(releve)
 
     def test_panne_simulee_par_la_ligne_de_commande(self):
         code, sortie, _ = lancer("--reference", self.reference, "--etiquette", "v9.9.9")
         self.assertEqual(code, 2)
-        self.assertIn("contrôle en panne depuis le ", sortie)
+        self.assertIn("Contrôle en panne depuis le ", sortie)
 
     def test_panne_simulee_format_d_etiquette_inattendu(self):
         _git(self.depot, "tag", "essai-format")
@@ -514,7 +543,7 @@ class EssaisDepotFabrique(unittest.TestCase):
         with mock.patch.object(cn, "comparer", side_effect=ZeroDivisionError("imprévu")):
             code, sortie, _ = lancer("--reference", self.reference)
         self.assertEqual(code, cn.PANNE)
-        self.assertIn("contrôle en panne depuis le ", sortie)
+        self.assertIn("Contrôle en panne depuis le ", sortie)
         self.assertIn("erreur inattendue du script (ZeroDivisionError : imprévu)", sortie)
 
     def test_b1_une_erreur_inattendue_est_signalee_comme_panne(self):
@@ -524,7 +553,7 @@ class EssaisDepotFabrique(unittest.TestCase):
             code, _, _ = lancer("--reference", self.reference, "--signaler")
         self.assertEqual(code, cn.PANNE)
         (s,) = gh.signalements
-        self.assertTrue(s["title"].startswith("contrôle en panne depuis le "))
+        self.assertTrue(s["title"].startswith("Contrôle en panne depuis le "))
         self.assertIn("erreur inattendue", s["body"])
 
     def test_b1_code_3_quand_le_signalement_ne_peut_pas_s_ecrire(self):
@@ -555,21 +584,51 @@ class EssaisDepotFabrique(unittest.TestCase):
         self.assertEqual(lancer("--reference", self.reference, "--etiquette", "v1.0.0",
                                 "--vu", "  ")[0], cn.IMPOSSIBLE)
 
-    def test_bout_en_bout_avec_signalement(self):
+    def test_cycle_complet_a_jour_ecart_panne_ecart_vu_a_jour(self):
+        """Bout en bout par la ligne de commande : dépôt fabriqué et faux gh."""
         gh = FauxGH()
-        with mock.patch.object(cn, "_gh", gh):
-            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 0)
-            self.assertEqual(gh.signalements, [])
-            self.sortir("v1.0.1", {"R/a.R": "2\n"})
-            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 1)
-            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 1)
+        debut = EssaisSignalement.DEBUT
+        jours = iter(range(100))
+
+        def controle(*arguments):
+            maintenant = debut + datetime.timedelta(days=next(jours))
+            vrai = cn.decider
+            with mock.patch.object(cn, "_gh", gh), mock.patch.object(
+                    cn, "decider", lambda r, s, m=None: vrai(r, s, maintenant)):
+                return lancer("--reference", self.reference, "--signaler", *arguments)[0]
+
+        def etat():
             (s,) = gh.signalements
             self.assertEqual((s["state"], s["labels"]), ("OPEN", [cn.ETIQUETTE_GITHUB]))
-            self.assertIn("--etiquette v1.0.1 --vu", s["body"])
-            self.assertEqual(lancer("--reference", self.reference, "--etiquette", "v1.0.1",
-                                    "--vu", "commentaire seul")[0], 0)
-            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 0)
-            self.assertEqual(gh.signalements[0]["state"], "CLOSED")
+            return s["title"], len(s["comments"])
+
+        self.assertEqual(controle(), 0)  # à jour : le tableau de bord s'ouvre
+        self.assertEqual(etat(), ("À jour au 30/11/2026 : nemeton v1.0.0 est la dernière version publiée", 0))
+        self.assertEqual(controle(), 0)  # à jour le lendemain : la date seule change
+        self.assertEqual(etat(), ("À jour au 01/12/2026 : nemeton v1.0.0 est la dernière version publiée", 0))
+        self.sortir("v1.0.1", {"R/a.R": "2\n"})
+        self.assertEqual(controle(), 1)  # écart
+        titre_ecart = ("Écart depuis le 02/12/2026 : nemeton v1.0.1 : 1 fichier surveillé sur 2 "
+                       "a changé depuis v1.0.0")
+        self.assertEqual(etat(), (titre_ecart, 1))
+        self.assertEqual(controle(), 1)  # écart qui dure : rien de neuf
+        self.assertEqual(etat(), (titre_ecart, 1))
+        self.assertEqual(controle("--depot", os.path.join(self.tmp, "nulle-part")), 2)  # panne
+        self.assertEqual(etat(), ("Contrôle en panne depuis le 04/12/2026", 2))
+        self.assertIn(titre_ecart, gh.signalements[0]["body"])
+        self.assertEqual(controle("--depot", os.path.join(self.tmp, "nulle-part")), 2)  # panne qui dure
+        self.assertEqual(etat(), ("Contrôle en panne depuis le 04/12/2026", 2))
+        self.assertEqual(controle(), 1)  # le contrôle repasse : l'écart reprend, avec sa date
+        self.assertEqual(etat(), (titre_ecart, 3))
+        self.assertIn("--etiquette v1.0.1 --vu", gh.signalements[0]["body"])
+        self.assertEqual(lancer("--reference", self.reference, "--etiquette", "v1.0.1",
+                                "--vu", "commentaire seul")[0], 0)  # vu, sans effet
+        self.assertEqual(controle(), 0)  # à jour : le signalement reste ouvert
+        self.assertEqual(etat(), ("À jour au 07/12/2026 : nemeton v1.0.1 est la dernière "
+                                  "version publiée", 4))
+        self.assertIn("Dernier contrôle : le 07/12/2026 à 05:23 UTC", gh.signalements[0]["body"])
+        self.assertNotIn("issue close", gh.appels)
+        self.assertEqual(gh.appels.count("issue create"), 1)
 
     # B2 : « vu » n'inscrit que l'étiquette lue
 
@@ -708,14 +767,15 @@ class EssaisDepotFabrique(unittest.TestCase):
             fin = lignes.index(cloture, ouvertures[0] + 1)
             self.assertFalse([l for l in lignes[ouvertures[0] + 1:fin] if l.startswith(cloture)])
         # la panne du lendemain retrouve l'écart entier sous sa marque, et une seule marque
-        panne = cn.Resultat(cn.PANNE, cn.TITRE_PANNE + "30/11/2026", "p1")
         gh = FauxGH()
         cn.signaler(resultat, gh)
-        cn.signaler(panne, gh)
+        cn.signaler(cn.Resultat(cn.PANNE, cn.TITRE_PANNE + "30/11/2026", "p1"), gh)
         cn.signaler(cn.Resultat(cn.PANNE, cn.TITRE_PANNE + "01/12/2026", "p2"), gh)
         corps_panne = gh.signalements[0]["body"]
         self.assertEqual(corps_panne.count(cn.MARQUE_AVANT_PANNE), 1)
-        self.assertTrue(corps_panne.startswith(cn.MARQUE_SIGNALEMENT + "\np2"))
+        self.assertEqual(corps_panne.count(cn.MARQUE_SIGNALEMENT), 1)
+        self.assertIn("\np2\n", corps_panne)
+        self.assertNotIn("\np1\n", corps_panne)
         self.assertIn("## Différence des fichiers surveillés", corps_panne)
 
 

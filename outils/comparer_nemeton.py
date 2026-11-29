@@ -52,8 +52,14 @@ REFERENCE = os.path.join(
     "nemeton-reference.json",
 )
 ETIQUETTE_GITHUB = "controle-nemeton"
-TITRE_PANNE = "contrôle en panne depuis le "
-TITRE_A_JOUR = "À jour : "
+TITRE_A_JOUR = "À jour : "  # titre du compte rendu ; celui du signalement est daté
+# Titres du signalement unique : l'état, puis une date JJ/MM/AAAA.
+ETATS = {
+    A_JOUR: "À jour au ",
+    ECART: "Écart depuis le ",
+    PANNE: "Contrôle en panne depuis le ",
+}
+TITRE_PANNE = ETATS[PANNE]
 # Marque cachée du signalement unique : seul un signalement qui la porte est
 # modifié ou fermé par ce script.
 MARQUE_SIGNALEMENT = "<!-- controle-nemeton : signalement unique, tenu par outils/comparer_nemeton.py -->"
@@ -453,8 +459,9 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
         "- un fichier absent (renommé) : la liste des fichiers de la référence est "
         "à mettre à jour ; « vu » est alors refusé.",
         "",
-        "Ce signalement se referme seul quand la référence est à jour. Fermé à la "
-        "main sans cela, il se rouvre au contrôle suivant.",
+        "Ce signalement reste ouvert : c'est le tableau de bord du contrôle. Il "
+        "repasse « à jour » quand la référence est mise à jour ; fermé à la main, il "
+        "est rouvert au contrôle suivant.",
     ]
     if nouvelles:
         corps += [
@@ -472,6 +479,7 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
 
 
 def _date_fr(jour):
+    """JJ/MM/AAAA, d'une date ou d'une date et heure."""
     return jour.strftime("%d/%m/%Y")
 
 
@@ -497,7 +505,7 @@ def controler(chemin_reference=REFERENCE, depot=None, etiquette=None,
         "on ne sait pas si le document est à jour.\n\n"
         "- Cause : %s\n"
         "- Constaté le %s (UTC)\n\n"
-        "Ce signalement se referme seul quand le contrôle repasse."
+        "Le titre reprendra l'état du contrôle dès qu'il repassera."
         % (neutraliser(" ".join(cause.split())), jour)
     )
     return Resultat(PANNE, TITRE_PANNE + jour, corps), None
@@ -555,57 +563,79 @@ def choisir_signalement(signalements):
     return max(ouverts or marques, key=lambda s: s["number"])
 
 
-def decider(resultat, signalement):
+def lire_titre(titre):
+    """Rend (état, date JJ/MM/AAAA) d'un titre du signalement ; (None, None) sinon."""
+    for etat, debut in ETATS.items():
+        trouve = re.match(re.escape(debut) + r"(\d{2}/\d{2}/\d{4})", titre or "")
+        if trouve:
+            return etat, trouve.group(1)
+    return None, None
+
+
+def decider(resultat, signalement, maintenant=None):
     """Rend la liste des gestes à faire sur le signalement unique.
 
     Gestes : ("creer", titre, corps), ("rouvrir",), ("editer", titre, corps),
-    ("commenter", texte), ("fermer", texte). Décisions de Pascal du 29/11/2026 :
-    la panne s'écrit dans le même signalement sous un titre distinct, et il se
-    referme seul quand le contrôle repasse ; un signalement fermé à la main se
-    rouvre tant que l'écart existe.
+    ("commenter", texte). Le signalement n'est jamais fermé : il reste ouvert en
+    permanence et sert de tableau de bord (ADR 0003, précisions de Pascal du
+    29/11/2026). Fermé à la main, il est rouvert, quel que soit l'état.
 
-    Un signalement fermé par le contrôle porte un titre « À jour : … » ; fermé à
-    la main, il garde son titre d'écart ou de panne : c'est ainsi qu'on les
-    distingue, et qu'une panne n'efface pas l'écart connu.
+    Titre : « À jour au J : … » (J change chaque jour), « Écart depuis le J : … »
+    et « Contrôle en panne depuis le J » (J gardé tant que l'état dure).
+    Un commentaire, donc un courriel, seulement quand l'état change ou quand le
+    signalement est rouvert ; jamais pour un simple changement de date.
     """
+    maintenant = maintenant or datetime.datetime.now(datetime.timezone.utc)
+    jour = _date_fr(maintenant)
     ouvert = signalement is not None and signalement["state"] == "OPEN"
     ancien_titre = signalement["title"] if signalement else ""
     ancien_corps = (signalement.get("body") or "") if signalement else ""
-    titre, corps = resultat.titre, MARQUE_SIGNALEMENT + "\n" + resultat.corps
+    ancien_etat, ancienne_date = lire_titre(ancien_titre)
+    _, marque, avant = ancien_corps.partition(MARQUE_AVANT_PANNE)
+    etat = resultat.code
 
-    if resultat.code == A_JOUR:
-        if ouvert:
-            return [("editer", titre, corps),
-                    ("fermer", "Le contrôle est repassé. " + titre + ".")]
-        return []
+    corps = (
+        MARQUE_SIGNALEMENT + "\n"
+        "Dernier contrôle : le %s à %s UTC. Si cette date a plus de deux jours, "
+        "le contrôle ne tourne plus.\n\n" % (jour, maintenant.strftime("%H:%M"))
+        + resultat.corps
+    )
 
-    if signalement is None:
-        return [("creer", titre, corps)]
+    depuis = jour
+    if etat == ancien_etat and etat != A_JOUR:
+        depuis = ancienne_date  # l'état dure : sa date de début est gardée
+    elif etat == ECART and ancien_etat == PANNE and marque:
+        # l'écart d'avant la panne reprend : il garde sa date
+        avant_etat, avant_date = lire_titre(avant.split("**", 2)[1] if avant.count("**") >= 2 else "")
+        if avant_etat == ECART:
+            depuis = avant_date
 
-    panne_qui_dure = False
-    if resultat.code == PANNE:
-        if ancien_titre.startswith(TITRE_PANNE):
-            panne_qui_dure = True
-            titre = ancien_titre  # la date du début de la panne est gardée
-            _, marque, avant = ancien_corps.partition(MARQUE_AVANT_PANNE)
+    if etat == A_JOUR:
+        titre = ETATS[A_JOUR] + jour + " : " + resultat.titre[len(TITRE_A_JOUR):]
+    elif etat == ECART:
+        titre = ETATS[ECART] + depuis + " : " + resultat.titre
+    else:
+        titre = ETATS[PANNE] + depuis
+        if ancien_etat == PANNE:
             if marque:
                 corps += "\n\n" + MARQUE_AVANT_PANNE + avant
-        elif not ancien_titre.startswith(TITRE_A_JOUR):
+        elif signalement is not None:
             corps += (
                 "\n\n" + MARQUE_AVANT_PANNE + "\n## Dernier état connu avant la panne\n\n"
                 "**" + ancien_titre + "**\n\n"
                 + ancien_corps.replace(MARQUE_SIGNALEMENT, "").strip()
             )
 
+    if signalement is None:
+        return [("creer", titre, corps)]
     gestes = []
     if not ouvert:
         gestes.append(("rouvrir",))
     gestes.append(("editer", titre, corps))
-    if not ouvert and not ancien_titre.startswith(TITRE_A_JOUR):
-        gestes.append(("commenter", "Rouvert : fermé à la main alors que %s. %s."
-                       % ("l'écart existe toujours" if resultat.code == ECART
-                          else "le contrôle est en panne", titre)))
-    elif not (ouvert and (titre == ancien_titre or panne_qui_dure)):
+    if not ouvert:
+        gestes.append(("commenter", "Rouvert : ce signalement est le tableau de bord du "
+                       "contrôle, il reste ouvert. " + titre + "."))
+    elif etat != ancien_etat:
         gestes.append(("commenter", titre + "."))
     return gestes
 
@@ -617,7 +647,7 @@ def _gh(args, entree=None):
     return fait.stdout
 
 
-def signaler(resultat, gh=None):
+def signaler(resultat, gh=None, maintenant=None):
     """Tient le signalement unique sur GitHub, avec l'outil gh."""
     gh = gh or _gh
     champs = "number,state,title,body"
@@ -627,7 +657,7 @@ def signaler(resultat, gh=None):
     )
     signalement = choisir_signalement(signalements)
     numero = str(signalement["number"]) if signalement else None
-    gestes = decider(resultat, signalement)
+    gestes = decider(resultat, signalement, maintenant)
     for geste in gestes:
         if geste[0] == "creer":
             gh(["label", "create", ETIQUETTE_GITHUB, "--force", "--description",
@@ -640,8 +670,6 @@ def signaler(resultat, gh=None):
             gh(["issue", "edit", numero, "--title", geste[1], "--body-file", "-"], geste[2])
         elif geste[0] == "commenter":
             gh(["issue", "comment", numero, "--body", geste[1]])
-        elif geste[0] == "fermer":
-            gh(["issue", "close", numero, "--comment", geste[1]])
     return gestes
 
 
