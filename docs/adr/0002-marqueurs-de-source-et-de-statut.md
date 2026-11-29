@@ -192,7 +192,7 @@ Aucune ne touche au sens ; chacune fixe un nom, une frontière ou une sortie pou
 
 - Un terme refusé l'est aussi avec un trait d'union à la place d'une espace (insécable compris), en minuscules ou en capitales, au pluriel, et écrit en caractères de pleine chasse : « livre-blanc », « la trm », « les TRMs », « la g1 », « la ğ1 », « jetons-GFG ».
 - Une phrase juste qui en serait victime passe par la liste d'exceptions ; une exception s'apparie avec la même largeur que le terme qu'elle couvre.
-- Réglé par l'orchestrateur, technique : « Ğ 1 » et « T.R.M. » sont refusés de même ; une première occurrence de « Ğ1 » dans une légende d'image compte, pas celle d'un localisateur ; le champ `URL` du registre commence par `https://` ou `http://`.
+- Réglé par l'orchestrateur, technique : le pluriel est le « s » final de chaque mot (« TRMX » et « G12 » sont d'autres mots, permis) ; la casse mêlée (« Trm ») est refusée ; le champ `casse` de `termes.json` est gardé mais n'a plus d'effet ; la règle VIVREENFORET ne change pas (c'est un nom, pas un terme refusé) ; une barre échappée dans une cellule reste `tableau-barre-verticale` et un marqueur écrit avec des soulignés reste `marqueur-absent`, avant `forme-non-prevue` ; « Ğ 1 » et « T.R.M. » sont refusés de même ; une première occurrence de « Ğ1 » dans une légende d'image compte, pas celle d'un localisateur ; le champ `URL` du registre commence par `https://` ou `http://`.
 
 **Ce que la liste fermée refuse encore** (précisé le 29/11/2026 d'après le plan de la mission 003, essais faits avec Pandoc ; application de la décision « toute autre forme est une faute », sans décision nouvelle).
 
