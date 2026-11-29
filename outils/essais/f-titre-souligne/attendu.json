@@ -5,7 +5,7 @@
     {
       "regle": "forme-non-prevue",
       "fichier": "02-boussole.md",
-      "ligne": 3
+      "ligne": 4
     }
   ],
   "juge": [
@@ -13,5 +13,5 @@
     "H-forme",
     "I-sortie-2"
   ],
-  "pourquoi": "Section A, « sont donc des fautes » : les titres soulignés."
+  "pourquoi": "Section A, « sont donc des fautes » : les titres soulignés. Section I : la ligne nommée est la première qui rompt la forme."
 }

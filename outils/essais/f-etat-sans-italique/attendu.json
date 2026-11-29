@@ -8,12 +8,10 @@
       "ligne": 3
     }
   ],
-  "tolerees": [
-    "citation-hors-marqueur"
-  ],
   "juge": [
     "P2",
-    "I-marq-1"
+    "I-marq-1",
+    "I-marq-5"
   ],
-  "pourquoi": "Section I : un état sans italique est marqueur-absent. FLOU RESTANT : la section I dit marqueur-absent, mais ne dit pas si les « @clé » d'un marqueur mal formé sont en outre des citations hors marqueur ; citation-hors-marqueur est tolérée."
+  "pourquoi": "Section I : un état sans italique est marqueur-absent. Dans un bloc marqueur-absent, les « @clé » ne sont pas jugés citation-hors-marqueur : une faute, un nom."
 }

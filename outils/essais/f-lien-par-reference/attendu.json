@@ -6,11 +6,17 @@
       "regle": "forme-non-prevue",
       "fichier": "02-boussole.md",
       "ligne": 3
+    },
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 5
     }
   ],
   "juge": [
     "F-2",
-    "H-forme"
+    "H-forme",
+    "I-formes-1"
   ],
-  "pourquoi": "Sections F et H : les liens par référence sont une faute. La ligne de définition (« [suite]: … ») n'est pas écrite dans ce cas : FLOU RESTANT, listé dans le rendu."
+  "pourquoi": "Sections F, H et I : les liens par référence sont une faute, et la ligne de définition « [nom]: chemin » est forme-non-prevue elle aussi."
 }

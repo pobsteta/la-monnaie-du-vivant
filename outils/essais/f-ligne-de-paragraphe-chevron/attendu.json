@@ -5,7 +5,7 @@
     {
       "regle": "forme-non-prevue",
       "fichier": "02-boussole.md",
-      "ligne": 3
+      "ligne": 4
     }
   ],
   "juge": [
@@ -14,5 +14,5 @@
     "I-formes-1",
     "I-sortie-2"
   ],
-  "pourquoi": "Section A : une ligne de paragraphe autre que la première ne commence pas par un chevron."
+  "pourquoi": "Section A : une ligne de paragraphe autre que la première ne commence pas par un chevron. Section I : la ligne nommée est la première qui rompt la forme."
 }

@@ -5,7 +5,7 @@
     {
       "regle": "forme-non-prevue",
       "fichier": "08-avancement.md",
-      "ligne": 3
+      "ligne": 4
     }
   ],
   "juge": [
@@ -13,5 +13,5 @@
     "A-0b",
     "H-forme"
   ],
-  "pourquoi": "Section A, « sont donc des fautes » : un tableau collé au paragraphe sans ligne vide."
+  "pourquoi": "Section A, « sont donc des fautes » : un tableau collé au paragraphe sans ligne vide. Section I : la ligne nommée est la première qui rompt la forme."
 }

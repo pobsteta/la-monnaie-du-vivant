@@ -4,8 +4,7 @@
   "violations": [
     {
       "regle": "terme-interdit",
-      "fichier": "02-boussole.md",
-      "ligne": 3
+      "fichier": "02-boussole.md"
     }
   ],
   "juge": [
@@ -13,5 +12,5 @@
     "H-terme",
     "I-sortie-2"
   ],
-  "pourquoi": "Section C : le retour à la ligne compte pour une espace. La ligne dite n'est pas jugée."
+  "pourquoi": "Section C : le retour à la ligne compte pour une espace. La ligne n'est pas jugée (FLOU RESTANT : un terme à cheval sur deux lignes est-il porté par la première ou par la seconde ?)."
 }

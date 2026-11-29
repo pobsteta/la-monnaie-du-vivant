@@ -4,13 +4,12 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "08-avancement.md",
-      "ligne": 3
+      "fichier": "08-avancement.md"
     }
   ],
   "juge": [
     "A-tab-1",
     "H-forme"
   ],
-  "pourquoi": "Section A : la deuxième ligne d'un tableau est la ligne de séparation ; sans elle, ce n'est pas un tableau, donc pas une des sept formes."
+  "pourquoi": "Section A : la deuxième ligne d'un tableau est la ligne de séparation ; sans elle, ce n'est pas un tableau, donc pas une des sept formes. La ligne n'est pas jugée (FLOU RESTANT : la première ligne, ou la deuxième, qui devrait être la ligne de séparation ?)."
 }

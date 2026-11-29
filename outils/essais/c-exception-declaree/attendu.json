@@ -6,7 +6,8 @@
     "P7",
     "D-1",
     "C-exc",
-    "G-appel-3"
+    "G-appel-3",
+    "I-sortie-4"
   ],
   "pourquoi": "Point 7 et section D : les deux exemples de l'ADR, chacun déclaré avec son fichier, son expression et son nombre exact d'occurrences ; le fichier d'exceptions est désigné par l'option --exceptions."
 }

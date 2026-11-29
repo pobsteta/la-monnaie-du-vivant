@@ -5,12 +5,12 @@
     {
       "regle": "forme-non-prevue",
       "fichier": "02-boussole.md",
-      "ligne": 5
+      "ligne": 6
     }
   ],
   "juge": [
     "A-f-definitions",
     "H-forme"
   ],
-  "pourquoi": "Section A, « sont donc des fautes » : les listes de définitions (le glossaire s'écrit en tableau)."
+  "pourquoi": "Section A, « sont donc des fautes » : les listes de définitions (le glossaire s'écrit en tableau). Section I : la ligne nommée est la première qui rompt la forme."
 }

@@ -3,18 +3,20 @@
   "code": 1,
   "violations": [
     {
+      "regle": "exception-inexacte",
+      "fichier": "exceptions.json",
+      "ligne": null
+    },
+    {
       "regle": "terme-interdit",
       "fichier": "04-1-journal.md",
       "ligne": 3
     }
-  ],
-  "tolerees": [
-    "exception-inexacte"
   ],
   "juge": [
     "I-termes-3",
     "C-june-1",
     "H-terme"
   ],
-  "pourquoi": "Section I : une exception ne se déclare pas pour la règle « (June) » ; la faute de terme reste dite. FLOU RESTANT : la section I ne dit pas si l'exception elle-même, déclarée pour ce qui n'est pas une expression de la liste, est en outre exception-inexacte ; exception-inexacte est tolérée."
+  "pourquoi": "Section I : une exception ne se déclare pas pour la règle « (June) » ; déclarée pour « Ğ1 », elle est exception-inexacte, et la faute de terme reste dite."
 }

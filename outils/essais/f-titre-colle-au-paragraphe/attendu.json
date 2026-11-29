@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 4
     }
   ],
   "juge": [
     "A-0b",
-    "I-formes-1"
+    "I-formes-1",
+    "I-sortie-2"
   ],
-  "pourquoi": "Sections A et I : deux formes sans ligne vide entre elles sont forme-non-prevue. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
+  "pourquoi": "Sections A et I : deux formes sans ligne vide entre elles sont forme-non-prevue. La ligne nommée est la ligne collée au titre."
 }

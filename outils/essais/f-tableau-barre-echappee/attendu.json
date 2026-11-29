@@ -4,13 +4,15 @@
   "violations": [
     {
       "regle": "tableau-barre-verticale",
-      "fichier": "08-avancement.md"
+      "fichier": "08-avancement.md",
+      "ligne": 6
     }
   ],
   "juge": [
     "P3",
     "H-tableau",
-    "I-marq-2"
+    "I-marq-2",
+    "I-sortie-2"
   ],
-  "pourquoi": "Point 3 : la cellule « État et sources » contient une barre verticale, même échappée. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
+  "pourquoi": "Point 3 : la cellule « État et sources » contient une barre verticale, même échappée."
 }

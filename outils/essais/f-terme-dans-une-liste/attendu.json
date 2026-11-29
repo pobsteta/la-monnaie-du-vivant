@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "terme-interdit",
-      "fichier": "02-boussole.md"
+      "fichier": "02-boussole.md",
+      "ligne": 6
     }
   ],
   "juge": [
     "C-ou",
-    "H-terme"
+    "H-terme",
+    "I-sortie-2"
   ],
-  "pourquoi": "Section C : on cherche partout, listes comprises. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
+  "pourquoi": "Section C : on cherche partout, listes comprises."
 }

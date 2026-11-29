@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "cle-absente",
-      "fichier": "08-avancement.md"
+      "fichier": "08-avancement.md",
+      "ligne": 6
     }
   ],
   "juge": [
     "H-cles",
-    "P5"
+    "P5",
+    "I-sortie-2"
   ],
-  "pourquoi": "La clé citée dans la deuxième ligne n'a pas d'entrée dans sources.json. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
+  "pourquoi": "La clé citée dans la deuxième ligne n'a pas d'entrée dans sources.json."
 }

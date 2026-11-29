@@ -104,26 +104,30 @@ def appel_du_cas(dossier, attendu):
 
 
 def fautes_rendues(sortie):
-    """Les triplets (règle, nom de fichier, ligne ou None) lus dans la sortie."""
+    """Les triplets (règle, chemin du fichier, ligne ou None) lus dans la sortie."""
     trouvees = []
     for ligne in sortie.splitlines():
         m = LIGNE_DE_FAUTE.match(ligne.strip())
         if m:
             numero = int(m.group("ligne")) if m.group("ligne") else None
-            trouvees.append((m.group("regle"), Path(m.group("fichier")).name, numero))
+            trouvees.append((m.group("regle"), m.group("fichier").replace("\\", "/"), numero))
     return trouvees
 
 
 def convient(rendue, attendue):
     """Une faute rendue répond-elle à une faute attendue ?
 
-    Dans l'attendu, « fichier » et « ligne » ne sont jugés que s'ils sont écrits ;
-    « ligne » écrite à null exige une faute rendue sans numéro de ligne.
+    Un fichier est nommé par son chemin relatif au dossier vérifié (section I) ;
+    le fichier d'exceptions, qui n'est pas dans ce dossier, est reconnu à son nom.
+    « ligne » absente de l'attendu n'est pas jugée ; écrite à null, elle exige
+    une faute rendue sans numéro de ligne.
     """
     regle, fichier, ligne = rendue
+    if attendue["fichier"] == "exceptions.json":
+        fichier = Path(fichier).name
     return (
         regle == attendue["regle"]
-        and attendue.get("fichier") in (None, fichier)
+        and attendue["fichier"] == fichier
         and ("ligne" not in attendue or attendue["ligne"] == ligne)
     )
 
@@ -200,16 +204,14 @@ class CasDuVerificateur(unittest.TestCase):
         )
 
         # 3. Les fautes : règle, fichier, ligne.
-        tolerees = set(attendu.get("tolerees", []))
-        jugees = [r for r in rendues if r[0] not in tolerees]
-        for rendue in jugees:
+        for rendue in rendues:
             self.assertTrue(
                 any(convient(rendue, a) for a in attendu["violations"]),
                 "faute inattendue : {}".format(rendue) + contexte,
             )
         for a in attendu["violations"]:
             self.assertTrue(
-                any(convient(rendue, a) for rendue in jugees),
+                any(convient(rendue, a) for rendue in rendues),
                 "faute attendue et non dite : {}".format(a) + contexte,
             )
 
@@ -261,22 +263,18 @@ class CoherenceDesCas(unittest.TestCase):
                 self.assertEqual(attendu["code"], CODES[verdict])
                 self.assertTrue(attendu["pourquoi"].strip())
                 self.assertTrue(attendu["juge"])
-                self.assertLessEqual(set(attendu.get("tolerees", [])), REGLES)
+                self.assertNotIn("tolerees", attendu, "plus aucune tolérance")
                 if verdict != "fautif":
                     self.assertEqual(attendu["violations"], [])
                 else:
                     self.assertNotIn("regles_jugees", attendu, "plus de cas jugé sur le code seul")
                     self.assertTrue(attendu["violations"])
-                if attendu.get("tolerees"):
-                    self.assertIn("FLOU", attendu["pourquoi"])
                 for v in attendu["violations"]:
                     self.assertIn(v["regle"], REGLES)
-                    if "fichier" in v:
-                        trouves = list(dossier.rglob(v["fichier"]))
-                        self.assertEqual(len(trouves), 1, v["fichier"])
-                        if v.get("ligne") is not None:
-                            with open(trouves[0], encoding="utf-8") as f:
-                                self.assertLessEqual(v["ligne"], len(f.read().split("\n")))
+                    self.assertTrue((dossier / v["fichier"]).is_file(), v["fichier"])
+                    if v.get("ligne") is not None:
+                        with open(dossier / v["fichier"], encoding="utf-8") as f:
+                            self.assertLessEqual(v["ligne"], len(f.read().split("\n")))
                 if verdict != "impossible":
                     self.assertTrue(list(dossier.glob("*.md")), "aucun fichier Markdown")
                     with open(dossier / "sources.json", encoding="utf-8") as f:

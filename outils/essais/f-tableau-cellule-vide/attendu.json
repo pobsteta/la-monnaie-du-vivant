@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "marqueur-absent",
-      "fichier": "08-avancement.md"
+      "fichier": "08-avancement.md",
+      "ligne": 6
     }
   ],
   "juge": [
     "A-tab-2",
-    "I-marq-2"
+    "I-marq-2",
+    "I-sortie-2"
   ],
-  "pourquoi": "Section I : une cellule « État et sources » vide est marqueur-absent. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
+  "pourquoi": "Section I : une cellule « État et sources » vide est marqueur-absent."
 }

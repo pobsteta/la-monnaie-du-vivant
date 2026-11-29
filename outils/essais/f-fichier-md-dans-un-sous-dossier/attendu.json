@@ -4,13 +4,16 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "annexe-a.md"
+      "fichier": "annexes/annexe-a.md",
+      "ligne": null
     }
   ],
   "juge": [
     "I-formes-1",
     "B-2",
-    "H-forme"
+    "H-forme",
+    "I-sortie-2",
+    "I-sortie-4"
   ],
-  "pourquoi": "Sections B et I : un fichier .md dans un sous-dossier du dossier vérifié est forme-non-prevue. La ligne n'est pas jugée (FLOU RESTANT sans tolérance de règle : la faute porte sur le fichier entier)."
+  "pourquoi": "Sections B et I : un fichier .md dans un sous-dossier du dossier vérifié est forme-non-prevue ; il est nommé par son chemin relatif au dossier vérifié, sans numéro de ligne."
 }

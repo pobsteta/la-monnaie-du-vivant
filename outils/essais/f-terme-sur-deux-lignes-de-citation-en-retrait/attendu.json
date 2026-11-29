@@ -4,8 +4,7 @@
   "violations": [
     {
       "regle": "terme-interdit",
-      "fichier": "02-boussole.md",
-      "ligne": 5
+      "fichier": "02-boussole.md"
     }
   ],
   "juge": [
@@ -13,5 +12,5 @@
     "C-norm",
     "H-terme"
   ],
-  "pourquoi": "Section C : avant de chercher, on retire le « > » des citations en retrait."
+  "pourquoi": "Section C : avant de chercher, on retire le « > » des citations en retrait. La ligne n'est pas jugée (FLOU RESTANT : un terme à cheval sur deux lignes est-il porté par la première ou par la seconde ?)."
 }

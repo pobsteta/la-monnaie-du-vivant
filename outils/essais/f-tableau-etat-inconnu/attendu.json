@@ -4,12 +4,14 @@
   "violations": [
     {
       "regle": "etat-inconnu",
-      "fichier": "08-avancement.md"
+      "fichier": "08-avancement.md",
+      "ligne": 5
     }
   ],
   "juge": [
     "A-tab-2",
-    "H-etat-inconnu"
+    "H-etat-inconnu",
+    "I-sortie-2"
   ],
-  "pourquoi": "Point 4 : le grain est aussi la ligne de tableau ; l'état de la cellule est jugé. La ligne n'est pas jugée (FLOU RESTANT : ce qu'est « le bloc fautif » ici)."
+  "pourquoi": "Point 4 : le grain est aussi la ligne de tableau ; l'état de la cellule est jugé."
 }

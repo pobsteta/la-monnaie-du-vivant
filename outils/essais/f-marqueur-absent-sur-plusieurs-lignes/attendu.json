@@ -5,7 +5,7 @@
     {
       "regle": "marqueur-absent",
       "fichier": "02-boussole.md",
-      "ligne": 3
+      "ligne": 5
     }
   ],
   "juge": [
@@ -13,5 +13,5 @@
     "H-marqueur-absent",
     "I-sortie-2"
   ],
-  "pourquoi": "Point 2 : un paragraphe de trois lignes sans marqueur. La ligne dite n'est pas jugée (première ou dernière : l'ADR ne le fixe pas)."
+  "pourquoi": "Point 2 et section I : un paragraphe de trois lignes sans marqueur ; la ligne nommée est la dernière du paragraphe."
 }

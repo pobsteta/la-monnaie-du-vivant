@@ -4,8 +4,7 @@
   "violations": [
     {
       "regle": "forme-non-prevue",
-      "fichier": "02-boussole.md",
-      "ligne": 5
+      "fichier": "02-boussole.md"
     }
   ],
   "juge": [
@@ -13,5 +12,5 @@
     "H-forme",
     "H-cascade-2"
   ],
-  "pourquoi": "Section H : un bloc de code non refermé ; il arrête le jugement des formes pour la fin du fichier : le paragraphe sans marqueur n'est pas dit."
+  "pourquoi": "Section H : un bloc de code non refermé ; il arrête le jugement des formes pour la fin du fichier : le paragraphe sans marqueur n'est pas dit. La ligne n'est pas jugée (FLOU RESTANT : ligne d'ouverture ou fin du fichier ?)."
 }

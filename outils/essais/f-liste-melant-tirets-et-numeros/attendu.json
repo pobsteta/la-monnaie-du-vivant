@@ -5,12 +5,12 @@
     {
       "regle": "forme-non-prevue",
       "fichier": "02-boussole.md",
-      "ligne": 5
+      "ligne": 6
     }
   ],
   "juge": [
     "I-formes-1",
     "H-forme"
   ],
-  "pourquoi": "Section I : une liste qui mêle tirets et numéros est forme-non-prevue."
+  "pourquoi": "Section I : une liste qui mêle tirets et numéros est forme-non-prevue. Section I : la ligne nommée est la première qui rompt la forme."
 }
