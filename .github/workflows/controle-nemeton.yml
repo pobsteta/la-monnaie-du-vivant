@@ -1,0 +1,50 @@
+# Contrôle quotidien de concordance avec le paquet nemeton (ADR 0003, mission 004).
+#
+# Chaque jour, compare les fichiers surveillés de pobsteta/nemeton, à sa dernière
+# étiquette publiée, aux empreintes de livre/nemeton-reference.json, et tient UN
+# signalement, retrouvé par l'étiquette GitHub « controle-nemeton » :
+#   - écart            : ouvert, mis à jour, ou rouvert s'il a été fermé à la main ;
+#   - panne du contrôle : écrit dans le même signalement, sous le titre
+#                         « contrôle en panne depuis le … » ;
+#   - à jour           : le signalement ouvert se referme seul.
+# (Décisions de Pascal du 29/11/2026, pilotage/journal.md.)
+#
+# Rien n'est écrit dans pobsteta/nemeton : le paquet est lu par git, sans jeton.
+# Aucun secret : seul le jeton fourni par GitHub Actions à ce dépôt sert, pour les
+# signalements de ce dépôt.
+
+name: Contrôle nemeton
+
+on:
+  schedule:
+    - cron: "23 5 * * *" # chaque jour à 05 h 23 UTC (heure décalée exprès)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: controle-nemeton
+  cancel-in-progress: false
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comparer nemeton à la référence et tenir le signalement
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          code=0
+          python3 outils/comparer_nemeton.py --signaler > compte-rendu.md || code=$?
+          cat compte-rendu.md
+          cat compte-rendu.md >> "$GITHUB_STEP_SUMMARY"
+          echo "Code de retour : $code (0 à jour, 1 écart, 2 panne, 3 signalement impossible)"
+          # À jour, écart et panne sont dits dans le signalement : l'exécution reste verte.
+          # Elle ne passe au rouge que si le signalement lui-même n'a pas pu être écrit.
+          if [ "$code" -ge 3 ]; then exit 1; fi
