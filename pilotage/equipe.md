@@ -40,3 +40,23 @@
 
 | Mission | Agent | Modèle | Temps de la main | Les 3 questions | Cycle |
 |---|---|---|---|---|---|
+| 001 — registre des sources | `acquereur` | sonnet | donner | oui, oui, oui sous condition (le livre, fourni par l'orchestrateur) | 1, vague 1 |
+| 002 — cas d'essai du vérificateur | `testeur` | sonnet | donner | trois oui | 1, vague 1 |
+| 004 — référence nemeton et contrôle quotidien | `dev` | sonnet | donner | oui, oui, oui sous condition (premier lancement par l'orchestrateur) | 1, vague 1 |
+| 003 — script de vérification et commande | `dev` | sonnet | donner | fiche à écrire ; dépend de 002 | 1, vague 2 |
+| 005 — squelette du document (un fichier par section et annexe) | `archiviste` | sonnet | donner | fiche à écrire ; dépend de 003 | 1, vague 2 |
+| 006 — section 3 « Mesurer » | `dev` (rédacteur) | opus | donner | fiche à écrire ; dépend de 001, 003, 004, 005 | 1, vague 3 |
+| 007 — section 0 « Avertissement et mode de lecture » | `dev` (rédacteur) | sonnet | donner | fiche à écrire ; dépend de 001, 005 | 1, vague 3 |
+| 008 — section 2 « La boussole » | `dev` (rédacteur) | sonnet | donner | fiche à écrire ; dépend de 001, 005 ; a besoin du livre | 1, vague 3 |
+| 009 — annexes A (glossaire) et C (incohérences des dépôts) | `archiviste` | sonnet | donner | fiche à écrire ; dépend de 006 | 1, vague 4 |
+| 010 — corriger la matrice et le rapport de l'audit d'après le livre | `analyste` | sonnet | donner | fiche à écrire ; a besoin du livre | planifié, hors cycle 1 |
+
+### Ce que la proposition ne couvre pas
+
+- **Le contenu du premier cycle est proposé, non tranché** : sections 0, 2 et 3, annexes A et C (spec §9). Les sections 4 à 8 viennent ensuite.
+- **Sept fiches restent à écrire** (003, 005 à 010) : chacune le sera avant que sa vague démarre, et soumise à Pascal avec elle.
+- **Le vivier n'a pas de rédacteur** : les sections sont confiées à `dev`, puisque dans ce dépôt « coder » se lit « rédiger » (`CLAUDE.md`).
+- **Les agents du plugin ne sont pas installés dans la session de l'orchestrateur** : il lance des agents généraux avec le texte de rôle du plugin. Le harnais n'est donc pas câblé.
+- **Le livre est hors dépôt** : les missions 001, 008 et 010 dépendent du texte que Pascal a joint le 28/11/2026, présent dans la session de l'orchestrateur seulement.
+- **Les ADR 0001 (outil du PDF) et 0004 (licence) restent à instruire**, avant la première diffusion.
+- **« Ma réponse d'abord »** est à remplir par Pascal sur chaque fiche, ou à écarter par lui d'un mot.
