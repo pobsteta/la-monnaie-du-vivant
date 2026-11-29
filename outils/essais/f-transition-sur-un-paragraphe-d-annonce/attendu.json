@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "transition-mal-placee",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-trans-1",
+    "H-transition-mal-placee"
+  ],
+  "pourquoi": "Sections A et H : « transition » ne se pose que sur un paragraphe qui n'annonce rien."
+}

@@ -1,8 +1,0 @@
-{
-  "verdict": "fautif",
-  "code": 1,
-  "violations": [
-    {"regle": "terme-interdit", "fichier": "05-gouverner.md"}
-  ],
-  "pourquoi": "Spec §6, critère 2 : GFG n'est jamais appelée jeton ; GFG est la gouvernance (CLAUDE.md)."
-}

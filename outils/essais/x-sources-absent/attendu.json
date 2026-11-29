@@ -1,0 +1,11 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "violations": [],
+  "juge": [
+    "G-imp-sources",
+    "G-appel-2",
+    "G-2"
+  ],
+  "pourquoi": "Section G : sources.json est absent du dossier vérifié."
+}

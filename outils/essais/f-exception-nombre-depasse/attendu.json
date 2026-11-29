@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "exception-inexacte"
+    }
+  ],
+  "tolerees": [
+    "terme-interdit"
+  ],
+  "juge": [
+    "D-2",
+    "H-exception"
+  ],
+  "pourquoi": "Section D : l'exception déclare une occurrence, il y en a deux. FLOU : l'ADR ne dit pas si les occurrences sont en outre dites terme-interdit ; exception-inexacte est exigée, terme-interdit est tolérée."
+}

@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "A-tab-2"
+  ],
+  "pourquoi": "Point 4 : la ligne de tableau porte son état et ses sources. Faute certaine. FLOU : la section H ne nomme marqueur-absent que pour le paragraphe et l'élément de liste ; le nom n'est pas jugé."
+}

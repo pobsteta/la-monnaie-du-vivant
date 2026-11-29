@@ -1,0 +1,16 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "P1",
+    "P2",
+    "P4",
+    "A-par",
+    "E-cles",
+    "E-cit",
+    "G-0",
+    "B-1"
+  ],
+  "pourquoi": "Cas nominal : les cinq états, un paragraphe sur plusieurs lignes, deux sources séparées par un point-virgule, une transition, un tableau, un lien interne, deux sections."
+}

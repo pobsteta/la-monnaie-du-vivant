@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "P3"
+  ],
+  "pourquoi": "Point 3 et contexte de l'ADR (« la barre verticale cassait les tableaux ») : une barre nue coupe la cellule en deux. Faute certaine. FLOU : tableau-barre-verticale, ou source-absente et forme de cellule ? L'ADR ne dit pas comment une barre nue se reconnaît ; le nom n'est pas jugé."
+}

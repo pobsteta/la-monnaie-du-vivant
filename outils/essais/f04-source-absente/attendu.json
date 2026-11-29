@@ -1,8 +1,0 @@
-{
-  "verdict": "fautif",
-  "code": 1,
-  "violations": [
-    {"regle": "source-absente", "fichier": "02-boussole.md"}
-  ],
-  "pourquoi": "Spec §6, critère 1 : chaque affirmation porte une source ET un état ; ADR 0002, point 2 : l'état est suivi des citations. Seul « transition » se passe de source."
-}

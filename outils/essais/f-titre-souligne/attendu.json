@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-f-titres-soulignes",
+    "H-forme"
+  ],
+  "pourquoi": "Section A, « sont donc des fautes » : les titres soulignés."
+}

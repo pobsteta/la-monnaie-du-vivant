@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "F-4",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : un lien réduit à une ancre."
+}

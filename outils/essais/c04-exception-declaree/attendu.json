@@ -1,6 +1,0 @@
-{
-  "verdict": "conforme",
-  "code": 0,
-  "violations": [],
-  "pourquoi": "ADR 0002, point 7 : « livre blanc » dans l'avertissement et « monnaie libre » pour dire que JOURNAL n'en est pas une sont les deux exemples de l'ADR ; chacun est déclaré dans exceptions.json avec son fichier et son nombre d'occurrences (1), et ce nombre est exact."
-}

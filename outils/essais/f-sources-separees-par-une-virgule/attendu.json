@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "E-cit"
+  ],
+  "pourquoi": "Section E : « les sources séparées par des points-virgules ». Faute certaine. FLOU : la section H ne nomme pas cette faute ; le nom n'est pas jugé."
+}

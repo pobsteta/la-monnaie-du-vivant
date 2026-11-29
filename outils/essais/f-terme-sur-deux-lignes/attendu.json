@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "C-norm",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : le retour à la ligne compte pour une espace. La ligne dite n'est pas jugée."
+}

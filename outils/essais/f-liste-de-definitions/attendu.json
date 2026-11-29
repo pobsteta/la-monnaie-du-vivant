@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-f-definitions",
+    "H-forme"
+  ],
+  "pourquoi": "Section A, « sont donc des fautes » : les listes de définitions (le glossaire s'écrit en tableau)."
+}

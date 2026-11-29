@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-hors-convention",
+      "fichier": "sources.json"
+    }
+  ],
+  "juge": [
+    "E-cles",
+    "H-cles"
+  ],
+  "pourquoi": "Section E : une clé du registre porte un soulignement au lieu d'un trait d'union (« texte_essai »). Elle n'est citée nulle part : la règle porte sur le registre."
+}

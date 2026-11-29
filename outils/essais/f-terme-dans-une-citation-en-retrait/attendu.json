@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "C-ou",
+    "C-deplie",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : la citation en retrait est dépliée et cherchée ; seule la courte citation d'un renvoi à @livre est exemptée."
+}

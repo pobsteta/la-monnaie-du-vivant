@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-nevoit"
+  ],
+  "pourquoi": "Section C, « ce que le script ne voit pas » (décision de Pascal) : la phrase présente GFG comme un jeton sous une forme non listée ; le script la laisse passer, c'est le relecteur qui la refuse. Le cas garde le script de chercher plus que sa liste."
+}

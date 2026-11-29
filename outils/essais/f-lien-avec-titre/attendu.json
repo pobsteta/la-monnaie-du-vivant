@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-inl-1",
+    "F-2",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : un lien avec titre (seul le lien sans titre est permis)."
+}

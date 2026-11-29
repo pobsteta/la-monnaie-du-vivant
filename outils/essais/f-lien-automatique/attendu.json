@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-inl-chevron",
+    "A-inl-http",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : le lien automatique entre chevrons."
+}

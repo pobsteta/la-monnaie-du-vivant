@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "A-liste-4"
+  ],
+  "pourquoi": "Section A : aucune ligne vide entre deux éléments. Faute certaine. FLOU : forme-non-prevue (liste aérée) ou annonce-absente (seconde liste sans paragraphe d'annonce) ? Le nom n'est pas jugé."
+}

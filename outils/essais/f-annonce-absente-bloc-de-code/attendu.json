@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "annonce-absente",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-annonce",
+    "H-annonce-absente"
+  ],
+  "pourquoi": "Sections A et H : un bloc de code placée juste après un titre, sans paragraphe d'annonce."
+}

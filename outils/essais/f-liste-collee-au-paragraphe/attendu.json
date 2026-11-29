@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-f-colle",
+    "A-0b",
+    "H-forme"
+  ],
+  "pourquoi": "Section A, « sont donc des fautes » : une liste collée au paragraphe sans ligne vide."
+}

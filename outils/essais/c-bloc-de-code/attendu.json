@@ -1,0 +1,11 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "A-code-1",
+    "A-code-2",
+    "A-annonce"
+  ],
+  "pourquoi": "Section A, bloc de code clos : entre deux lignes de trois accents graves ; il hérite du paragraphe d'annonce ; ce qu'il contient est du code, pas des formes."
+}

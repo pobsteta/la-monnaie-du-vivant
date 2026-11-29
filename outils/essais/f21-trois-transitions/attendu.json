@@ -1,9 +1,0 @@
-{
-  "verdict": "fautif",
-  "code": 1,
-  "violations": [
-    {"regle": "transitions-trop-nombreuses", "fichier": "02-boussole.md"}
-  ],
-  "provisoire": "Le plafond de deux transitions par section est une valeur provisoire (ADR 0002, point 6 ; fiche de mission 002) : elle sera mesurée à la rédaction de la première section réelle (mission 006) et gelée avant la première publication. Si le plafond change, ce cas et le cas c07 changent avec lui.",
-  "pourquoi": "ADR 0002, point 6 : le script compte les paragraphes de transition et en refuse plus de deux par section ; ici trois, dans le même fichier et sous le même titre."
-}

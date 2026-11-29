@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "P2"
+  ],
+  "pourquoi": "Point 2 : « l'état en italique ». Faute certaine. FLOU : marqueur-absent, ou autre règle ? Le nom n'est pas jugé."
+}

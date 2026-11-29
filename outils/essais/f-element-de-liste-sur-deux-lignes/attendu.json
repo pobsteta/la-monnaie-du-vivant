@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-liste-2",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : chaque élément tient sur une seule ligne."
+}

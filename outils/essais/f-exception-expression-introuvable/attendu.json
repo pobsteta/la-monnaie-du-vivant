@@ -1,0 +1,14 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "exception-inexacte"
+    }
+  ],
+  "juge": [
+    "D-4",
+    "H-exception"
+  ],
+  "pourquoi": "Section D : l'expression n'est trouvée aucune fois ; une exception morte se retire."
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "appel": [
+    "{cas}",
+    "--termes",
+    "{cas}/termes.json",
+    "--exceptions",
+    "{essais}/aucune-exception.json"
+  ],
+  "violations": [],
+  "juge": [
+    "G-imp-termes",
+    "G-2"
+  ],
+  "pourquoi": "Section G : le fichier désigné par --termes n'est pas du JSON."
+}

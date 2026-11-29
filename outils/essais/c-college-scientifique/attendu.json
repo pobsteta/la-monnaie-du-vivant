@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-t3"
+  ],
+  "pourquoi": "Section C, table : « collège scientifique » est permis ; la comparaison se fait sans la casse et le retour à la ligne compte pour une espace."
+}

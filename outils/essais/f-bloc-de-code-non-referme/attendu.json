@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-code-1",
+    "H-forme",
+    "H-cascade-2"
+  ],
+  "pourquoi": "Section H : un bloc de code non refermé ; il arrête le jugement des formes pour la fin du fichier : le paragraphe sans marqueur n'est pas dit."
+}

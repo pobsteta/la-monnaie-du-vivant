@@ -1,0 +1,18 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "appel": [
+    "{cas}",
+    "{cas}",
+    "--termes",
+    "{essais}/termes.json",
+    "--exceptions",
+    "{essais}/aucune-exception.json"
+  ],
+  "violations": [],
+  "juge": [
+    "G-imp-appel",
+    "G-2"
+  ],
+  "pourquoi": "Section G : erreur d'appel, deux dossiers au lieu d'un."
+}

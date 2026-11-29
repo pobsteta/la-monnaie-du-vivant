@@ -1,8 +1,0 @@
-{
-  "verdict": "fautif",
-  "code": 1,
-  "violations": [
-    {"regle": "lien-casse", "fichier": "02-boussole.md"}
-  ],
-  "pourquoi": "Spec §6, critère 5 : le lien interne pointe vers 03-section-absente.md, qui n'est pas dans le dossier."
-}

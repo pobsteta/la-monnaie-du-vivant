@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "F-3"
+  ],
+  "pourquoi": "Section F : le chemin est lu depuis le fichier qui le porte ; « ../LISEZMOI.md » désigne outils/essais/LISEZMOI.md, qui existe dans le dépôt."
+}

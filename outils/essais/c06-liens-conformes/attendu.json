@@ -1,6 +1,0 @@
-{
-  "verdict": "conforme",
-  "code": 0,
-  "violations": [],
-  "pourquoi": "Spec §6, critère 5 : les deux liens internes pointent vers des fichiers qui existent dans le dossier ; le lien externe (https) n'est pas un lien interne et ne demande aucun accès au réseau."
-}

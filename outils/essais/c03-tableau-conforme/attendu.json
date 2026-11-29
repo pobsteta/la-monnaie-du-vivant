@@ -1,6 +1,0 @@
-{
-  "verdict": "conforme",
-  "code": 0,
-  "violations": [],
-  "pourquoi": "ADR 0002, point 3 : la dernière colonne s'appelle « État et sources », chaque ligne y porte un état valide et des clés du registre, aucune cellule ne contient de barre verticale."
-}

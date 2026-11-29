@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "P2",
+    "H-marqueur-absent"
+  ],
+  "pourquoi": "Point 2 : le marqueur est « en fin de paragraphe » ; ici une phrase le suit."
+}

@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-absente",
+      "fichier": "08-avancement.md",
+      "ligne": 6
+    }
+  ],
+  "juge": [
+    "H-cles",
+    "P5"
+  ],
+  "pourquoi": "La clé citée dans la deuxième ligne n'a pas d'entrée dans sources.json."
+}

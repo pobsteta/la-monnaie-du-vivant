@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "tolerees": [
+    "marqueur-absent"
+  ],
+  "juge": [
+    "A-f-plusieurs-paragraphes",
+    "H-forme"
+  ],
+  "pourquoi": "Section A, « sont donc des fautes » : les éléments de liste de plusieurs paragraphes. FLOU : le paragraphe en retrait de deux espaces peut aussi être lu comme un paragraphe sans marqueur ; marqueur-absent est tolérée."
+}

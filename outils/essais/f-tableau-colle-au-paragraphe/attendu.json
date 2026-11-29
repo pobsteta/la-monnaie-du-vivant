@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "08-avancement.md"
+    }
+  ],
+  "juge": [
+    "A-f-colle",
+    "A-0b",
+    "H-forme"
+  ],
+  "pourquoi": "Section A, « sont donc des fautes » : un tableau collé au paragraphe sans ligne vide."
+}

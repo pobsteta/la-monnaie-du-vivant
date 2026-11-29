@@ -1,0 +1,14 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-hors-convention"
+    }
+  ],
+  "juge": [
+    "E-cles",
+    "H-cles"
+  ],
+  "pourquoi": "Section E : la clé « encyclopedie-essai » existe dans le registre mais n'a aucune des formes permises. Le fichier nommé n'est pas jugé (FLOU : la faute se dit-elle sur le registre ou sur le paragraphe qui cite ?)."
+}

@@ -1,8 +1,0 @@
-{
-  "verdict": "fautif",
-  "code": 1,
-  "violations": [
-    {"regle": "cle-hors-convention", "fichier": "sources.json"}
-  ],
-  "pourquoi": "ADR 0002, point 5 : une clé commence par « nemeton- », vaut « livre », ou suit « pascal-AAAA-MM-JJ-sujet », « claude-AAAA-MM-JJ-sujet » ou « texte-… ». La clé « encyclopedie-essai » existe dans le registre mais ne suit aucune de ces formes. HYPOTHÈSE À CONFIRMER : le point 8 de l'ADR ne cite pas cette convention parmi ce que le script couvre."
-}

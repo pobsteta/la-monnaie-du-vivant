@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "exception-inexacte"
+    }
+  ],
+  "tolerees": [
+    "terme-interdit"
+  ],
+  "juge": [
+    "D-2",
+    "H-exception"
+  ],
+  "pourquoi": "Section D : l'exception déclare deux occurrences, il y en a une. Même FLOU : terme-interdit est tolérée."
+}

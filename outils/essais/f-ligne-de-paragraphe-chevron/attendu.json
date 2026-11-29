@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-ligne",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : une ligne de paragraphe autre que la première ne commence pas par un chevron."
+}

@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-t2",
+    "H-terme",
+    "C-liste"
+  ],
+  "pourquoi": "Section C, table des termes : l'expression « Ǧ1 » est refusée."
+}

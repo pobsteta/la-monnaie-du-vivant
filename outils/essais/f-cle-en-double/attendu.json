@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-en-double",
+      "fichier": "sources.json"
+    }
+  ],
+  "juge": [
+    "E-double",
+    "H-cles"
+  ],
+  "pourquoi": "Section E : la clé « nemeton-essai » est présente deux fois dans le registre."
+}

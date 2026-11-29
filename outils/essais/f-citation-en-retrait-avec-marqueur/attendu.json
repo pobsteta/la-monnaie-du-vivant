@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "A-cit-2"
+  ],
+  "pourquoi": "Section A : aucun marqueur à l'intérieur d'une citation en retrait. Faute certaine. FLOU : la section H ne nomme pas cette faute ; le nom n'est pas jugé."
+}

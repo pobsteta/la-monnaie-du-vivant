@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-par",
+    "H-marqueur-absent"
+  ],
+  "pourquoi": "Section A : un paragraphe se termine par son marqueur, y compris quand il annonce une autre forme."
+}

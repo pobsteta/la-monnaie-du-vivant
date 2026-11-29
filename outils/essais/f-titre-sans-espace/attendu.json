@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "A-titre-3"
+  ],
+  "pourquoi": "Section A : « # » sans espace n'est pas un titre. La ligne est donc autre chose, sans marqueur : faute certaine. FLOU : l'ADR ne dit pas si c'est un paragraphe sans marqueur (marqueur-absent) ou une forme non prévue ; le nom de la règle n'est pas jugé."
+}

@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "marqueur-absent",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "P2",
+    "H-marqueur-absent"
+  ],
+  "pourquoi": "Point 2 : un paragraphe de trois lignes sans marqueur. La ligne dite n'est pas jugée (première ou dernière : l'ADR ne le fixe pas)."
+}

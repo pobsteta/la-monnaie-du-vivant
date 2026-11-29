@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-f-metadonnees",
+    "A-titre-2",
+    "H-forme"
+  ],
+  "pourquoi": "Section A, « sont donc des fautes » : les en-têtes de métadonnées ; le fichier ne commence pas non plus par un titre de niveau 1 (même règle)."
+}

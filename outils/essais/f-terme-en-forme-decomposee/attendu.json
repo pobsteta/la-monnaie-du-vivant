@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "05-gouverner.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-norm",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : le fichier est écrit en forme Unicode décomposée (e suivi d'un accent combinant) ; normalisé en NFC, « collèges » est trouvé."
+}

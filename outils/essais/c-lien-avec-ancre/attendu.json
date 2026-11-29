@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "F-4"
+  ],
+  "pourquoi": "Section F : l'ancre n'est pas vérifiée ; le fichier, lui, existe."
+}

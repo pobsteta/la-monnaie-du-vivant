@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "04-2-jetons.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "C-june-1",
+    "B-1",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : la règle vaut dans chaque section ; « (June) » écrit dans un fichier ne vaut pas pour un autre."
+}

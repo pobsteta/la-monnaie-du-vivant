@@ -1,0 +1,11 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "violations": [],
+  "juge": [
+    "G-imp-sources",
+    "G-imp-utf8",
+    "G-2"
+  ],
+  "pourquoi": "Section G : sources.json est écrit en Latin-1, non en UTF-8."
+}

@@ -1,0 +1,12 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "E-cles",
+    "E-champs",
+    "P5",
+    "G-appel-2"
+  ],
+  "pourquoi": "Section E : les cinq formes de clé, avec lettres, chiffres et traits d'union ; chaque entrée porte ses champs exigés."
+}

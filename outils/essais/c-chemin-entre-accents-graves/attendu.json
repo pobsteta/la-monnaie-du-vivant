@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "F-5",
+    "F-1"
+  ],
+  "pourquoi": "Section F : un chemin entre accents graves est un nom ; le script ne le vérifie pas, le relecteur le contrôle."
+}

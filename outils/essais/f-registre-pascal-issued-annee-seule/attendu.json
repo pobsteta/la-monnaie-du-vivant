@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "registre-incomplet",
+      "fichier": "sources.json"
+    }
+  ],
+  "juge": [
+    "E-champs-date",
+    "H-cles"
+  ],
+  "pourquoi": "Section E, champs exigés : une entrée « pascal-… » dont « issued » ne porte que l'année."
+}

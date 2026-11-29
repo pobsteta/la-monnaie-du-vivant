@@ -1,0 +1,15 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-t1",
+    "C-t2",
+    "C-t3",
+    "C-t4",
+    "C-t5",
+    "C-vivre",
+    "C-june-1"
+  ],
+  "pourquoi": "Section C : les termes corrects de la table passent sans exception."
+}

@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "A-tab-2"
+  ],
+  "pourquoi": "Section A : dans la cellule, l'état puis les citations, « sans tiret ». Faute certaine. FLOU : la section H ne nomme pas cette faute ; le nom n'est pas jugé."
+}

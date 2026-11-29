@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "C-deplie",
+    "C-norm",
+    "H-terme"
+  ],
+  "pourquoi": "Section C : avant de chercher, on retire le « > » des citations en retrait."
+}

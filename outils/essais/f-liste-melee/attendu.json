@@ -1,0 +1,18 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "liste-melee",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "tolerees": [
+    "marqueur-absent"
+  ],
+  "juge": [
+    "A-liste-7",
+    "H-liste-melee"
+  ],
+  "pourquoi": "Sections A et H : certains éléments portent un marqueur et d'autres non. FLOU : la section H nomme aussi marqueur-absent pour « un élément d'une liste marquée, sans marqueur » ; les deux règles décrivent la même liste. liste-melee est exigée, marqueur-absent est tolérée."
+}

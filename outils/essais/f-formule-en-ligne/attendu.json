@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "A-inl-dollar",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : « $ » suivi d'un caractère autre qu'une espace (formule en ligne)."
+}

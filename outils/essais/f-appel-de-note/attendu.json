@@ -1,0 +1,22 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    },
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md",
+      "ligne": 5
+    }
+  ],
+  "juge": [
+    "A-inl-note",
+    "A-f-notes",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : « [^ » (appel de note et note de bas de page)."
+}

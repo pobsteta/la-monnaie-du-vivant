@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "01-resume.md"
+    }
+  ],
+  "juge": [
+    "A-resume",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : le résumé n'emploie que le titre et le paragraphe."
+}

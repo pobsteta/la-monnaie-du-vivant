@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-absente",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "H-cles",
+    "P5",
+    "P8"
+  ],
+  "pourquoi": "Points 5 et 8 : la clé « nemeton-inconnue » a la bonne forme mais n'a pas d'entrée dans sources.json."
+}

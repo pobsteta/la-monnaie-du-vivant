@@ -1,6 +1,0 @@
-{
-  "verdict": "conforme",
-  "code": 0,
-  "violations": [],
-  "pourquoi": "Cas nominal : les cinq états valides, un paragraphe sur plusieurs lignes, un localisateur, deux sources dans un même marqueur, une transition, un tableau conforme, un lien interne qui existe."
-}

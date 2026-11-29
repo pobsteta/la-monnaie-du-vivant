@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-exc",
+    "D-1"
+  ],
+  "pourquoi": "Section C : une phrase juste qui contient une expression refusée passe par la liste d'exceptions ; section D : le nombre déclaré (2, puis 1) est le nombre trouvé."
+}

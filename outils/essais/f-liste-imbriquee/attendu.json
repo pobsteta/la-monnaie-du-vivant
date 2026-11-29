@@ -1,0 +1,16 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "forme-non-prevue",
+      "fichier": "02-boussole.md"
+    }
+  ],
+  "juge": [
+    "A-liste-1",
+    "A-f-imbriquees",
+    "H-forme"
+  ],
+  "pourquoi": "Section A : un seul niveau ; les listes imbriquées sont des fautes."
+}

@@ -1,0 +1,10 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "regles_jugees": false,
+  "violations": [],
+  "juge": [
+    "E-cit"
+  ],
+  "pourquoi": "Section E : une citation s'écrit « entre crochets ». Faute certaine. FLOU : source-absente, citation-hors-marqueur ou marqueur-absent ? Le nom n'est pas jugé."
+}

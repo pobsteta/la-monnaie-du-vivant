@@ -1,0 +1,9 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "C-norm"
+  ],
+  "pourquoi": "Section C : le fichier est écrit en forme Unicode décomposée (G suivi d'une brève combinante) ; normalisé en NFC, il porte bien « Ğ1 (June) » et non « G1 ». Le marqueur (« existe », clé sans accent) ne dépend pas de la normalisation."
+}

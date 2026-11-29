@@ -1,8 +1,0 @@
-{
-  "verdict": "fautif",
-  "code": 1,
-  "violations": [
-    {"regle": "cle-absente", "fichier": "02-boussole.md"}
-  ],
-  "pourquoi": "ADR 0002, points 5 et 8 : la clé « nemeton-inconnue » suit la convention de nommage mais n'a pas d'entrée dans sources.json."
-}

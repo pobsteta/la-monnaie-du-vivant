@@ -1,8 +1,0 @@
-{
-  "verdict": "fautif",
-  "code": 1,
-  "violations": [
-    {"regle": "marqueur-absent", "fichier": "02-boussole.md"}
-  ],
-  "pourquoi": "ADR 0002, point 2 : le marqueur est « en fin de paragraphe » ; ici une phrase le suit, la fin du paragraphe n'en porte donc pas."
-}

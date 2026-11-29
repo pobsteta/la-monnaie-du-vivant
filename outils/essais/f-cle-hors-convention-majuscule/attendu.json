@@ -1,0 +1,15 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "cle-hors-convention",
+      "fichier": "sources.json"
+    }
+  ],
+  "juge": [
+    "E-cles",
+    "H-cles"
+  ],
+  "pourquoi": "Section E : une clé du registre porte une majuscule (« Texte-essai »). Elle n'est citée nulle part : la règle porte sur le registre."
+}

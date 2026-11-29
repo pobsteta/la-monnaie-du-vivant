@@ -1,8 +1,0 @@
-{
-  "verdict": "fautif",
-  "code": 1,
-  "violations": [
-    {"regle": "cle-absente", "fichier": "08-avancement.md"}
-  ],
-  "pourquoi": "ADR 0002, points 4 et 5 : le grain est aussi la ligne de tableau ; la clé citée dans la deuxième ligne n'a pas d'entrée dans sources.json."
-}
