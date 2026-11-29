@@ -282,13 +282,35 @@ class EssaisSignalement(unittest.TestCase):
         gh = FauxGH()
         attendu = 0
         for resultat, change in ((self.a_jour, False), (self.a_jour, False), (self.ecart, True),
-                                 (self.ecart, False), (self.ecart_v3, False), (self.panne, True),
+                                 (self.ecart, False), (self.ecart_v3, True), (self.ecart_v3, False), (self.panne, True),
                                  (self.panne, False), (self.ecart, True), (self.a_jour, True),
                                  (self.a_jour, False), (self.panne, True), (self.a_jour, True)):
             self.suite(resultat, gh=gh)
             attendu += change
             self.assertEqual(len(gh.signalements[0]["comments"]), attendu, resultat.titre)
         self.assertEqual(len(gh.signalements), 1)
+
+    def test_meme_etat_ecart_un_commentaire_si_la_version_ou_les_fichiers_changent(self):
+        def ecart(version, *fichiers):
+            return cn.Resultat(cn.ECART, "nemeton %s : %d sur 5" % (version, len(fichiers)), "c",
+                               version + " ; " + ", ".join(fichiers))
+
+        gh = self.suite(ecart("v2", "R/a.R"))
+        s = gh.signalements[0]
+        self.assertEqual(s["body"].splitlines()[1], "<!-- ecart-signale : v2 ; R/a.R -->")
+        for resultat, attendu in (
+                (ecart("v2", "R/a.R"), 0),            # même écart que la veille : silence
+                (ecart("v3", "R/a.R"), 1),            # autre version, mêmes fichiers
+                (ecart("v3", "R/a.R"), 1),
+                (ecart("v3", "R/a.R", "R/b.R"), 2),   # même version (étiquette déplacée), autres fichiers
+                (ecart("v3", "R/b.R", "R/c.R"), 3),   # même nombre, autres fichiers
+                (ecart("v3", "R/b.R", "R/c.R"), 3)):
+            self.suite(resultat, gh=gh)
+            self.assertEqual(len(s["comments"]), attendu, resultat.ecart)
+        self.assertIn("n'est plus le même que la veille", s["comments"][-1])
+        self.assertIn("v3 ; R/b.R, R/c.R", s["comments"][-1])
+        self.assertTrue(s["title"].startswith("Écart depuis le 30/11/2026 : "))  # la date dure
+        self.assertEqual(s["body"].count("<!-- ecart-signale"), 1)
 
     def test_ecart_depuis_le_garde_sa_date_tant_que_l_ecart_dure(self):
         (s,) = self.suite(self.ecart, self.ecart, self.ecart_v3).signalements
@@ -613,6 +635,7 @@ class EssaisDepotFabrique(unittest.TestCase):
         self.assertEqual(etat(), (titre_ecart, 1))
         self.assertEqual(controle(), 1)  # écart qui dure : rien de neuf
         self.assertEqual(etat(), (titre_ecart, 1))
+        self.assertIn("<!-- ecart-signale : v1.0.1 ; R/a.R -->", gh.signalements[0]["body"])
         self.assertEqual(controle("--depot", os.path.join(self.tmp, "nulle-part")), 2)  # panne
         self.assertEqual(etat(), ("Contrôle en panne depuis le 04/12/2026", 2))
         self.assertIn(titre_ecart, gh.signalements[0]["body"])
@@ -629,6 +652,24 @@ class EssaisDepotFabrique(unittest.TestCase):
         self.assertIn("Dernier contrôle : le 07/12/2026 à 05:23 UTC", gh.signalements[0]["body"])
         self.assertNotIn("issue close", gh.appels)
         self.assertEqual(gh.appels.count("issue create"), 1)
+
+    def test_une_nouvelle_version_pendant_un_ecart_ouvert_previent(self):
+        gh = FauxGH()
+        with mock.patch.object(cn, "_gh", gh):
+            self.sortir("v1.0.1", {"R/a.R": "2\n"})
+            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 1)
+            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 1)
+            (s,) = gh.signalements
+            self.assertEqual(len(s["comments"]), 0)
+            self.sortir("v1.0.2", {"R/autre.R": "x\n"})  # autre version, mêmes fichiers changés
+            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 1)
+            self.assertEqual(len(s["comments"]), 1)
+            self.assertIn("v1.0.2 ; R/a.R", s["comments"][0])
+            self.sortir("v1.0.3", {"R/b.R": "2\n"})  # autre version, un fichier de plus
+            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 1)
+            self.assertEqual(lancer("--reference", self.reference, "--signaler")[0], 1)
+            self.assertEqual(len(s["comments"]), 2)
+            self.assertIn("v1.0.3 ; R/a.R, R/b.R", s["comments"][1])
 
     # B2 : « vu » n'inscrit que l'étiquette lue
 

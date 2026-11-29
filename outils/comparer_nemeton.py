@@ -64,6 +64,9 @@ TITRE_PANNE = ETATS[PANNE]
 # modifié ou fermé par ce script.
 MARQUE_SIGNALEMENT = "<!-- controle-nemeton : signalement unique, tenu par outils/comparer_nemeton.py -->"
 MARQUE_AVANT_PANNE = "<!-- etat-avant-panne -->"
+# Ligne cachée du signalement : la version comparée et les fichiers changés de
+# l'écart signalé, pour savoir le lendemain si l'écart est encore le même.
+MARQUE_ECART = "<!-- ecart-signale : %s -->"
 NOUVELLES = "NEWS.md"
 MAX_NOUVELLES = 8000
 MAX_DIFFERENCE = 30000
@@ -80,10 +83,12 @@ class Panne(Exception):
 
 
 class Resultat:
-    def __init__(self, code, titre, corps):
+    def __init__(self, code, titre, corps, ecart=None):
         self.code = code
         self.titre = titre
         self.corps = corps
+        # pour un écart : la version comparée et les fichiers changés, en une ligne
+        self.ecart = ecart if ecart is not None else titre
 
     def texte(self):
         return "# " + self.titre + "\n\n" + self.corps.rstrip() + "\n"
@@ -475,7 +480,7 @@ def comparer(reference, depot=None, etiquette=None, tentatives=3, pause=15):
             "## Différence des fichiers surveillés",
             "",
         ] + bloc_de_code(_tronquer(difference.rstrip(), MAX_DIFFERENCE), "diff")
-    return Resultat(ECART, titre, "\n".join(corps)), releve
+    return Resultat(ECART, titre, "\n".join(corps), etiquette + " ; " + ", ".join(changes)), releve
 
 
 def _date_fr(jour):
@@ -582,8 +587,11 @@ def decider(resultat, signalement, maintenant=None):
 
     Titre : « À jour au J : … » (J change chaque jour), « Écart depuis le J : … »
     et « Contrôle en panne depuis le J » (J gardé tant que l'état dure).
-    Un commentaire, donc un courriel, seulement quand l'état change ou quand le
-    signalement est rouvert ; jamais pour un simple changement de date.
+    Un commentaire, donc un courriel, quand l'état change, quand le signalement
+    est rouvert, et quand, l'état restant « écart », la version comparée ou la
+    liste des fichiers changés n'est plus celle de la veille (Pascal ne dit
+    « vu » que pour la version qu'il a lue : il doit savoir qu'une autre est
+    sortie). Jamais pour un simple changement de date.
     """
     maintenant = maintenant or datetime.datetime.now(datetime.timezone.utc)
     jour = _date_fr(maintenant)
@@ -594,9 +602,12 @@ def decider(resultat, signalement, maintenant=None):
     _, marque, avant = ancien_corps.partition(MARQUE_AVANT_PANNE)
     etat = resultat.code
 
+    ecart_signale = re.search(re.escape(MARQUE_ECART) .replace("%s", "(.*?)"), ancien_corps)
+    meme_ecart = ecart_signale is not None and ecart_signale.group(1) == resultat.ecart
     corps = (
         MARQUE_SIGNALEMENT + "\n"
-        "Dernier contrôle : le %s à %s UTC. Si cette date a plus de deux jours, "
+        + (MARQUE_ECART % resultat.ecart + "\n" if etat == ECART else "")
+        + "Dernier contrôle : le %s à %s UTC. Si cette date a plus de deux jours, "
         "le contrôle ne tourne plus.\n\n" % (jour, maintenant.strftime("%H:%M"))
         + resultat.corps
     )
@@ -637,6 +648,9 @@ def decider(resultat, signalement, maintenant=None):
                        "contrôle, il reste ouvert. " + titre + "."))
     elif etat != ancien_etat:
         gestes.append(("commenter", titre + "."))
+    elif etat == ECART and not meme_ecart:
+        gestes.append(("commenter", "L'écart n'est plus le même que la veille (autre version "
+                       "ou autres fichiers) : " + resultat.ecart + ". " + titre + "."))
     return gestes
 
 
