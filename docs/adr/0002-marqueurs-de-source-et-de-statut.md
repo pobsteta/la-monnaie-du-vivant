@@ -42,7 +42,7 @@ Proposition : l'option F, avec ces règles.
 ## Complément n° 1 — la liste fermée des formes et le contrat du script
 
 - **Date :** 2026-11-29
-- **Statut :** proposé (version 3, après deux critiques du contradicteur et sept décisions de Pascal du même jour ; la version 3 n'a pas été recritiquée) ; à accepter par Pascal
+- **Statut :** accepté par Pascal le 2026-11-29 (version 3, après deux critiques du contradicteur et sept décisions de Pascal du même jour ; la version 3 n'a pas été recritiquée)
 - **Origine :** le testeur de la mission 002 a relevé ce que les points 1 à 8 laissent dans le flou ; Pascal attend de ses cas « l'exhaustivité des cas d'usage ». Une première version de ce complément prétendait ne rien changer aux points 1 à 8 : le contradicteur a montré qu'elle en modifiait trois et qu'elle laissait une douzaine de formes sans règle (`pilotage/journal.md`, 29/11/2026).
 - **Ce que ce complément fait aux points acceptés :** il **précise** les points 2, 3, 5 et 7 ; il **modifie** le point 4 (le grain s'étend à l'élément de liste), le point 6 (cinq formes héritent leur marqueur au lieu d'en porter un) et le point 8 (ce que le script couvre des critères 2 et 5 de la spécification, corrigée en ce sens).
 - **Ce qu'il protège :** qu'aucune affirmation du document ne s'écrive sans état ni source. Une règle qui simplifie le script en laissant passer une affirmation n'y a pas sa place.
