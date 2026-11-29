@@ -1,0 +1,16 @@
+{
+  "mode_d_emploi": "Référence du contrôle quotidien de concordance avec le paquet nemeton (ADR 0003). « etiquette » est la version citée par le document : une étiquette publiée, jamais une .9000. « fichiers » est la liste des fichiers surveillés, la seule qui fasse foi, avec leur empreinte SHA-256 à cette étiquette ; rien du code n'est recopié. « vus_sans_effet » reçoit une ligne par version examinée et jugée sans effet sur le document (commande : python3 outils/comparer_nemeton.py --etiquette vX --vu \"pourquoi\", où vX est l'étiquette du signalement lu) : le contrôle compare alors à la dernière de ces lignes, et la version citée ne change pas. Quand l'étiquette citée ou la liste des fichiers change, « vus_sans_effet » se vide : une ligne plus ancienne que l'étiquette citée, ou portant d'autres fichiers, met le contrôle en panne. Un fichier renommé ou supprimé dans le paquet ne se déclare pas « vu » : on met à jour la liste des fichiers. Le signalement unique du contrôle (étiquette GitHub controle-nemeton) reste ouvert en permanence : c'est un tableau de bord, dont le titre dit l'état et la date du dernier contrôle. On ne traite pas un écart en fermant le signalement, mais en mettant à jour ce fichier ; fermé à la main, le signalement est rouvert au contrôle suivant.",
+  "depot": "https://github.com/pobsteta/nemeton",
+  "etiquette": "v2026.11.49",
+  "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+  "date_controle": "2026-11-29",
+  "empreinte": "sha256",
+  "fichiers": {
+    "R/indicator-config.R": "c72b44a9c7a0b62bb9ec29773f66a2b6c135c4179a29a9924afbd3ab9d54f9a5",
+    "R/indicators-core.R": "d44dc9a902b6809f2917278c9411b73ae15361646424ab94379604f6b7c7c48c",
+    "R/ndp.R": "52def2f1c28024666489147e55f27627a156ab1343f3a26206d642e2c681e743",
+    "R/normalization.R": "58f69869f1da04258c21f414df8cc42b05d35e195a48d866a94a439813f23983",
+    "R/family-system.R": "1595ca6d8bb989462b2cac0eff5f41ba57fb553e42c79cccc46d871a071b2406"
+  },
+  "vus_sans_effet": []
+}

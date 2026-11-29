@@ -49,6 +49,14 @@ Proposition : l'option E, avec ces règles.
 6. **Suite d'un signalement** : Pascal décide. Si la section doit changer, une mission la met à jour, le relecteur vérifie le tableau des familles et le décompte contre le fichier du paquet à la nouvelle étiquette (critère d'acceptation 4), et le fichier de référence passe à cette étiquette.
 7. **Rien n'est modifié dans `nemeton`.**
 
+## Précisions du 29/11/2026 (décisions de Pascal, mission 004)
+
+Elles précisent les points 5 et 6 sans les changer ; la troisième répond au coût nommé à la ligne « Anticiper » (une automatisation qui tombe en panne en silence).
+
+- **Une panne du contrôle** s'écrit dans le signalement unique, sous un titre distinct (« contrôle en panne depuis le … »).
+- **« Vu, sans effet »** : un signalement ne se traite pas en le fermant. Pour dire qu'une version ne touche pas le document, on l'inscrit dans `livre/nemeton-reference.json`, avec la raison ; tant que ce n'est pas fait, l'écart reste signalé.
+- **Le signalement unique reste ouvert en permanence** et sert de tableau de bord : son titre porte l'état et la date du dernier contrôle (« à jour au … », « écart depuis le … », « contrôle en panne depuis le … »). Une date ancienne dit que le contrôle ne tourne plus. Cette décision remplace celle du matin même, selon laquelle le signalement se refermait seul. Fermé à la main, il est rouvert au contrôle suivant.
+
 ## Le crible FRANCE
 
 | Lettre | Question | Réponse (une ligne) | Ce que ça coûte | Prêts à payer ? |
