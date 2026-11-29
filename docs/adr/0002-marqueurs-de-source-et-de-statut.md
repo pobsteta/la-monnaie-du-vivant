@@ -42,7 +42,7 @@ Proposition : l'option F, avec ces règles.
 ## Complément n° 1 — la liste fermée des formes et le contrat du script
 
 - **Date :** 2026-11-29
-- **Statut :** proposé (version 2, après la critique du contradicteur et sept décisions de Pascal du même jour) ; à accepter par Pascal
+- **Statut :** proposé (version 3, après deux critiques du contradicteur et sept décisions de Pascal du même jour ; la version 3 n'a pas été recritiquée) ; à accepter par Pascal
 - **Origine :** le testeur de la mission 002 a relevé ce que les points 1 à 8 laissent dans le flou ; Pascal attend de ses cas « l'exhaustivité des cas d'usage ». Une première version de ce complément prétendait ne rien changer aux points 1 à 8 : le contradicteur a montré qu'elle en modifiait trois et qu'elle laissait une douzaine de formes sans règle (`pilotage/journal.md`, 29/11/2026).
 - **Ce que ce complément fait aux points acceptés :** il **précise** les points 2, 3, 5 et 7 ; il **modifie** le point 4 (le grain s'étend à l'élément de liste), le point 6 (cinq formes héritent leur marqueur au lieu d'en porter un) et le point 8 (ce que le script couvre des critères 2 et 5 de la spécification, corrigée en ce sens).
 - **Ce qu'il protège :** qu'aucune affirmation du document ne s'écrive sans état ni source. Une règle qui simplifie le script en laissant passer une affirmation n'y a pas sa place.
@@ -53,16 +53,19 @@ Le document ne s'écrit qu'avec ces sept formes. **Toute autre forme est une fau
 
 | Forme | Comment elle s'écrit | Règle de marqueur |
 |---|---|---|
-| Titre | Une ligne qui commence par `#` (un à quatre) ; le fichier commence par un titre de niveau 1 | Aucun marqueur |
+| Titre | Une ligne faite d'un à quatre `#`, d'une espace, puis du texte ; le fichier commence par un titre de niveau 1. `#` sans espace, ou cinq `#`, n'est pas un titre | Aucun marqueur |
 | Paragraphe | Des lignes de texte entre deux lignes vides | Se termine par son marqueur (point 2), y compris quand il annonce une autre forme |
-| Liste | Un seul niveau ; chaque élément tient en un paragraphe et commence par `- ` ou par `1. `, `2. `… | La liste suit un paragraphe d'annonce. Ses éléments portent **tous** un marqueur en fin d'élément, ou **aucun** : la liste hérite alors de l'état et des sources du paragraphe d'annonce. Le mélange est une faute |
-| Tableau | Lignes qui commencent et finissent par une barre verticale | Dernière colonne « État et sources » : l'état en italique puis les citations, sans tiret (point 3) |
+| Liste | Un seul niveau ; chaque élément tient sur **une seule ligne** et commence par `- ` ou par un nombre suivi de `. ` ; aucune ligne vide entre deux éléments | La liste suit un paragraphe d'annonce. Ses éléments portent **tous** un marqueur en fin d'élément, ou **aucun** : la liste hérite alors de l'état et des sources du paragraphe d'annonce. Le mélange est une faute |
+| Tableau | Lignes qui commencent et finissent par une barre verticale ; la deuxième est la ligne de séparation (`|---|`) | Dernière colonne « État et sources » : l'état en italique puis les citations, sans tiret (point 3) |
 | Citation en retrait | Chaque ligne commence par `> ` | Hérite du paragraphe d'annonce ; aucun marqueur à l'intérieur |
 | Bloc de code clos | Entre deux lignes de trois accents graves ; sert aux formules et aux schémas Mermaid | Hérite du paragraphe d'annonce |
 | Image | Seule sur sa ligne : `![légende](chemin)` | Hérite du paragraphe d'annonce ; le fichier doit exister |
 
+- **Dans une ligne**, cinq formes seulement : l'italique, le gras, le code en ligne entre accents graves, le lien `[texte](chemin)` sans titre, et la citation dans le marqueur. Sont des fautes (`forme-non-prevue`), reconnues à leur forme littérale : `$` suivi d'un caractère autre qu'une espace (formule en ligne), `<` suivi d'une lettre, de `/` ou de `!` (HTML, commentaire, lien automatique), `[^` (appel de note), `![` ailleurs qu'en début de ligne, une adresse `http` hors d'un lien.
+- **Une ligne de paragraphe autre que la première** ne commence ni par `#`, ni par `>`, ni par `|`, ni par `- `, ni par un nombre suivi d'un point, ni par trois accents graves : sinon les lecteurs de Markdown ne s'accordent pas sur ce qu'elle est (`forme-non-prevue`).
 - **Le paragraphe d'annonce** est le paragraphe qui précède immédiatement, à une ligne vide près, une liste, une citation en retrait, un bloc de code ou une image. S'il manque, c'est une faute (`annonce-absente`).
 - **`— *transition*`** ne se pose que sur un paragraphe qui n'annonce rien ; ni dans une liste, ni dans un tableau. Le plafond de deux se compte par fichier.
+- **Le résumé** (`01-resume.md`) n'emploie que le titre et le paragraphe, sans marqueur ; les règles de termes et de liens s'y appliquent.
 - **Sont donc des fautes**, entre autres : les notes de bas de page, les listes de définitions (le glossaire s'écrit en tableau), les formules en notation mathématique (`$$`), le HTML et les commentaires cachés, les listes imbriquées, les éléments de liste de plusieurs paragraphes, les titres soulignés, le code par retrait, les lignes horizontales, les en-têtes de métadonnées, une liste ou un tableau collé au paragraphe sans ligne vide.
 
 ### B. La section
@@ -73,7 +76,9 @@ Une section est un fichier `.md` placé directement dans `livre/` (spécificatio
 
 Le texte est normalisé (forme Unicode NFC ; espaces multiples, espaces insécables et retours à la ligne comptés pour une espace) avant toute comparaison.
 
-**Où l'on cherche :** partout, titres, résumé, légendes d'images et blocs de code compris (le texte d'un schéma est publié). **Où l'on ne cherche pas :** les clés de citation, les adresses des liens, le code en ligne entre accents graves, et la courte citation entre guillemets « » à l'intérieur d'un crochet de source, qui reste telle que la source l'écrit (décision de Pascal ; le glossaire note une fois que le livre dit « collège » là où le document dit « chambre »).
+**Où l'on cherche :** partout, titres, résumé, légendes d'images et blocs de code compris (le texte d'un schéma est publié). **Où l'on ne cherche pas :** les clés de citation, les adresses des liens, le code en ligne entre accents graves, et la courte citation entre guillemets « » d'un renvoi à `@livre`, qui reste telle que le livre l'écrit (décision de Pascal, donnée pour le livre seul ; le glossaire note une fois que le livre dit « collège » là où le document dit « chambre »).
+
+**Avant de chercher**, le texte est déplié : on retire le `> ` des citations en retrait et les signes d'italique et de gras, et on ne garde d'un lien que son texte. « une monnaie *libre* » est donc trouvée.
 
 **La liste** vit dans `outils/termes.json`, relue par Pascal comme `outils/exceptions.json`. Chaque entrée dit : le terme correct, les expressions refusées, si la casse compte, si l'expression est un mot entier.
 
@@ -90,7 +95,7 @@ Le texte est normalisé (forme Unicode NFC ; espaces multiples, espaces insécab
 Deux règles ne sont pas des listes d'expressions et sont écrites dans le script :
 
 - **VIVREENFORET.** On réduit chaque suite de mots (sans accents, espaces ni traits d'union, en minuscules). Si elle donne « vivreenforet », deux graphies seulement sont acceptées : `VIVREENFORET`, et « vivre en forêt » en français courant (minuscules, ou seule majuscule initiale). Toute autre est refusée.
-- **Ğ1 (June)** (décision de Pascal). Dans chaque section, la première occurrence de « Ğ1 » dans le texte est suivie de « (June) » ; les suivantes s'écrivent « Ğ1 ». Un titre s'écrit « Ğ1 » et ne compte pas comme première occurrence.
+- **Ğ1 (June)** (décision de Pascal). Dans chaque section, la première occurrence de « Ğ1 » dans le texte est suivie de « (June) » ; les suivantes s'écrivent « Ğ1 ». Un titre s'écrit « Ğ1 » et ne compte pas comme première occurrence ; ne comptent pas non plus les occurrences des citations en retrait (texte d'autrui) ni celles des endroits où l'on ne cherche pas. Répéter « (June) » plus loin n'est pas une faute.
 
 **Ce que le script ne voit pas** (décision de Pascal) : qu'une phrase présente GFG comme un jeton sous une autre forme que les expressions listées. Le relecteur le garantit, et sa consigne le dit. Une phrase juste qui contient une expression refusée (« GFG n'est pas un jeton de gouvernance », « la Ğ1 est une monnaie libre », « ce collège » pour le collège scientifique) passe par la liste d'exceptions.
 
@@ -103,7 +108,7 @@ Une exception nomme un fichier (chemin relatif au dossier vérifié), une expres
 - **Clés.** Une clé a exactement l'une de ces formes, en minuscules sans accent : `livre` ; `nemeton-` ou `texte-` suivi de lettres, chiffres et traits d'union ; `pascal-AAAA-MM-JJ-` ou `claude-AAAA-MM-JJ-` suivi de même (`cle-hors-convention`). Une clé présente deux fois est une faute (`cle-en-double`).
 - **Champs exigés** (`registre-incomplet`), d'après le point 5 : pour toute entrée `id`, `type`, `title` ; pour `livre`, `ISBN` ; pour `texte-…`, `URL` et `accessed` ; pour `pascal-…` et `claude-…`, `issued` égal à la date de la clé ; pour `nemeton-…`, `version` et une `URL` qui porte le commit entier. Le registre fusionné le 29/11/2026 tient ces règles (contrôlé par l'orchestrateur).
 - **Une citation ne s'écrit que dans un marqueur**, entre crochets, les sources séparées par des points-virgules. Un `@clé` ailleurs est une faute (`citation-hors-marqueur`).
-- **Le renvoi au livre** porte toujours le chapitre et une courte citation : `[@livre, ch. 19 §3.2, « … »]`. Le script exige `ch. ` suivi d'un nombre et une citation non vide entre « » (`renvoi-au-livre-incomplet`). C'est une convention du projet, lue telle quelle par Pandoc ; la justesse de la citation relève du relecteur.
+- **Le renvoi au livre** porte toujours le chapitre et une courte citation : `[@livre, ch. 19 §3.2, « … »]`. Le script exige `ch. ` suivi d'un nombre et une citation non vide entre « » (`renvoi-au-livre-incomplet`). La courte citation ne contient ni `;` ni `@`, qui cassent la citation pour Pandoc (essayé par le contradicteur, Pandoc 3.1.3) : le rédacteur coupe la citation (`renvoi-au-livre-incomplet`). C'est une convention du projet ; la justesse de la citation relève du relecteur.
 
 ### F. Les liens et les fichiers nommés (décision de Pascal)
 
@@ -123,9 +128,31 @@ Une exception nomme un fichier (chemin relatif au dossier vérifié), une expres
 - **Appel.** `python3 outils/verifier.py [dossier]`, par défaut `livre/`. Le registre est `sources.json` dans le dossier vérifié. `termes.json` et `exceptions.json` se lisent toujours dans `outils/` ; les options `--termes` et `--exceptions` désignent d'autres fichiers, pour les cas d'essai. `exceptions.json` absent vaut « aucune exception ».
 - Une ligne par faute, `fichier:ligne: règle: explication` ; le script ne s'arrête pas à la première.
 
+### H. Les noms des fautes
+
+| Règle | Ce qu'elle refuse |
+|---|---|
+| `forme-non-prevue` | Tout bloc ou toute forme en ligne hors des listes de la section A ; un fichier qui ne commence pas par un titre de niveau 1 ; un bloc de code non refermé ; un lien par référence ; un lien réduit à une ancre |
+| `marqueur-absent` | Un paragraphe, ou un élément d'une liste marquée, sans marqueur ; dans le résumé, la règle ne s'applique pas |
+| `liste-melee` | Une liste dont certains éléments portent un marqueur et d'autres non |
+| `annonce-absente` | Une liste, une citation en retrait, un bloc de code ou une image sans paragraphe d'annonce |
+| `etat-inconnu` | Un état hors des cinq états et de `transition` |
+| `transition-mal-placee` | `— *transition*` sur un paragraphe d'annonce, dans une liste ou dans un tableau |
+| `transitions-trop-nombreuses` | Plus de deux transitions dans un fichier (plafond provisoire) |
+| `source-absente` | Un état sans citation, sauf `transition` |
+| `etats-meles` | Deux marqueurs dans un même paragraphe ou un même élément |
+| `tableau-sans-colonne`, `tableau-barre-verticale` | Voir le point 3 |
+| `cle-absente`, `cle-hors-convention`, `cle-en-double`, `registre-incomplet` | Voir la section E |
+| `citation-hors-marqueur`, `renvoi-au-livre-incomplet` | Voir la section E |
+| `terme-interdit` | Une expression refusée, une graphie refusée de VIVREENFORET, « Ğ1 » sans « (June) » à la première occurrence d'une section |
+| `exception-inexacte` | Voir la section D |
+| `lien-casse` | Un lien ou une image vers un fichier absent |
+
+**Cascade.** Un bloc `forme-non-prevue` n'est jugé pour aucune autre règle que les termes et les liens. Un bloc de code non refermé arrête le jugement des formes pour la fin du fichier. Hors ces deux cas, toutes les fautes d'un bloc sont dites.
+
 ### Ce que ce complément coûte
 
-- **Au rédacteur :** sept formes seulement. Pas de note de bas de page, pas de liste imbriquée, pas de belle typographie pour les formules (l'ADR 0001 pourra y revenir). Un paragraphe d'annonce, avec son marqueur, devant chaque liste, citation, schéma ou image.
+- **Au rédacteur :** sept formes seulement, et des éléments de liste d'une ligne. Pas de note de bas de page, pas de liste imbriquée, pas de belle typographie pour les formules (l'ADR 0001 pourra y revenir). Un paragraphe d'annonce, avec son marqueur, devant chaque liste, citation, schéma ou image.
 - **Au lecteur :** une liste sans marqueurs vaut par celui de son paragraphe d'annonce ; l'avertissement (section 0) le dit.
 - **Au relecteur :** trois contrôles que le script ne fait pas, à écrire dans sa consigne : GFG présentée comme un jeton sous une forme non listée ; un chemin nommé sans lien ni citation dans son paragraphe ; la justesse de chaque courte citation.
 - **À l'équipe :** les trente cas de la mission 002 sont à compléter (un cas par forme, un par faute nommée, les trois codes de retour) et leur contrat d'appel à aligner sur la section G ; le script de la mission 003 est plus long.
