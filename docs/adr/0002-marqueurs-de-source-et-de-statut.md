@@ -188,6 +188,21 @@ Aucune ne touche au sens ; chacune fixe un nom, une frontière ou une sortie pou
 - **Formats** (hypothèses du testeur confirmées) : `termes.json` est une liste d'objets `terme`, `refusees`, `casse`, `mot_entier`, `permises` ; `exceptions.json` une liste d'objets `fichier`, `expression`, `occurrences` ; les dates du registre sont en `date-parts` ; un fichier est nommé par son chemin relatif au dossier vérifié.
 - `--termes` ou `--exceptions` vers un fichier absent : code 2. Seul `outils/exceptions.json`, lu par défaut, peut manquer.
 
+**Les variantes de termes** (décision de Pascal du 29/11/2026, après la relecture de la mission 003 ; elle remplace, pour « TRM » et « G1 », la « casse exacte » du tableau de la section C).
+
+- Un terme refusé l'est aussi avec un trait d'union à la place d'une espace (insécable compris), en minuscules ou en capitales, au pluriel, et écrit en caractères de pleine chasse : « livre-blanc », « la trm », « les TRMs », « la g1 », « la ğ1 », « jetons-GFG ».
+- Une phrase juste qui en serait victime passe par la liste d'exceptions ; une exception s'apparie avec la même largeur que le terme qu'elle couvre.
+- Réglé par l'orchestrateur, technique : le pluriel est le « s » final de chaque mot (« TRMX » et « G12 » sont d'autres mots, permis) ; la casse mêlée (« Trm ») est refusée ; le champ `casse` de `termes.json` est gardé mais n'a plus d'effet ; la règle VIVREENFORET ne change pas (c'est un nom, pas un terme refusé) ; une barre échappée dans une cellule reste `tableau-barre-verticale` et un marqueur écrit avec des soulignés reste `marqueur-absent`, avant `forme-non-prevue` ; « Ğ 1 » et « T.R.M. » sont refusés de même ; une première occurrence de « Ğ1 » dans une légende d'image compte, pas celle d'un localisateur ; le champ `URL` du registre commence par `https://` ou `http://`.
+
+**Ce que la liste fermée refuse encore** (précisé le 29/11/2026 d'après le plan de la mission 003, essais faits avec Pandoc ; application de la décision « toute autre forme est une faute », sans décision nouvelle).
+
+- Sont `forme-non-prevue`, parce qu'elles font lire au lecteur autre chose que ce que le script voit : une entité (`&nbsp;`, `&egrave;`, `&#…;`) ; une barre oblique inverse hors du code ; l'italique ou le gras écrits avec des soulignés ; un texte entre crochets suivi d'accolades ; un bloc ouvert par `~~~` ; une ligne faite seulement de `=`, `*`, `_` ou `-` ; une tabulation en début de ligne ; un caractère invisible (espace sans chasse, trait d'union conditionnel, marque d'ordre des octets) ; un paragraphe réduit à son marqueur.
+- Dans le doute, le script refuse, sous la règle la plus proche de la section H, et chaque choix de ce genre est listé dans la demande de fusion du script.
+- Dans un crochet de marqueur, chaque source est `@clé` seule, ou `@clé` suivie d'une virgule et d'un texte non vide sans `;`, `@`, `[` ni `]`.
+- VIVREENFORET : deux mots se relient par une espace, un trait d'union ou un souligné. Une exception pour une graphie refusée s'apparie à la lettre, accents et casse compris.
+- Quand l'en-tête d'un tableau est fautif (`tableau-sans-colonne`), ses cellules ne sont pas jugées. Une ligne de séparation qui n'a pas le nombre de cellules de l'en-tête est `tableau-barre-verticale`.
+- Le pluriel d'une expression permise est permis (un `s` à chaque mot). Un `termes.json` ou un `exceptions.json` dont une entrée est incomplète, mal typée ou en double est illisible : code 2.
+
 ### Ce que ce complément coûte
 
 - **Au rédacteur :** sept formes seulement, et des éléments de liste d'une ligne. Pas de note de bas de page, pas de liste imbriquée, pas de belle typographie pour les formules (l'ADR 0001 pourra y revenir). Un paragraphe d'annonce, avec son marqueur, devant chaque liste, citation, schéma ou image.

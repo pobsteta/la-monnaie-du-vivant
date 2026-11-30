@@ -1,0 +1,10 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-var-2",
+    "D-1"
+  ],
+  "pourquoi": "Section I : une exception s'apparie avec la même largeur que le terme qu'elle couvre ; déclarée pour « livre blanc », elle couvre « LIVRE BLANC »."
+}

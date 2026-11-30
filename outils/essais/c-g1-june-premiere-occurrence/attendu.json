@@ -3,7 +3,8 @@
   "code": 0,
   "violations": [],
   "juge": [
-    "C-june-1"
+    "C-june-1",
+    "I-var-3"
   ],
   "pourquoi": "Section C : la première occurrence de « Ğ1 » dans le texte est suivie de « (June) » ; les suivantes s'écrivent « Ğ1 »."
 }

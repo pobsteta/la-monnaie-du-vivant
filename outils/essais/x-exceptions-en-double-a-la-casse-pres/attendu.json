@@ -1,0 +1,12 @@
+{
+  "verdict": "impossible",
+  "code": 2,
+  "violations": [],
+  "juge": [
+    "I-var-2",
+    "I-doublon",
+    "G-imp-exceptions",
+    "G-2"
+  ],
+  "pourquoi": "Section I : une exception s'apparie avec la même largeur que le terme ; deux exceptions qui ne diffèrent que par la casse, pour le même fichier, sont donc une entrée en double, et un exceptions.json dont une entrée est en double est illisible : code 2."
+}

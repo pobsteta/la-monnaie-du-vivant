@@ -1,0 +1,12 @@
+{
+  "verdict": "conforme",
+  "code": 0,
+  "violations": [],
+  "juge": [
+    "I-var-1",
+    "I-termes-1",
+    "C-t1",
+    "C-t2"
+  ],
+  "pourquoi": "Sections C et I : toute expression se compare mot entier par mot entier ; « G12 » et « TRMX » sont d'autres mots entiers que « G1 » et « TRM » (le pluriel est le « s » final, pas le « x »). Ce cas remplace c-casse-exacte-et-mot-entier, que la décision de Pascal du 29/11/2026 contredit."
+}

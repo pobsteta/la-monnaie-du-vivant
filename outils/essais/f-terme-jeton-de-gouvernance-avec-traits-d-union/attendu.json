@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "I-var-1",
+    "C-t4",
+    "H-terme"
+  ],
+  "pourquoi": "Section I, « Les variantes de termes » (décision de Pascal du 29/11/2026) : un terme refusé l'est aussi avec des traits d'union à la place des espaces ; « jeton-de-gouvernance » est refusé."
+}

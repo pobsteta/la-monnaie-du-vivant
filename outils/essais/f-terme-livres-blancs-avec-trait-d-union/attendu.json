@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "I-var-1",
+    "C-t7",
+    "H-terme"
+  ],
+  "pourquoi": "Section I, « Les variantes de termes » (décision de Pascal du 29/11/2026) : un terme refusé l'est aussi au pluriel et avec un trait d'union ; « livres-blancs » est refusé."
+}

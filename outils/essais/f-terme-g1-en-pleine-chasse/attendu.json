@@ -1,0 +1,17 @@
+{
+  "verdict": "fautif",
+  "code": 1,
+  "violations": [
+    {
+      "regle": "terme-interdit",
+      "fichier": "02-boussole.md",
+      "ligne": 3
+    }
+  ],
+  "juge": [
+    "I-var-1",
+    "C-t2",
+    "H-terme"
+  ],
+  "pourquoi": "Section I, « Les variantes de termes » (décision de Pascal du 29/11/2026) : un terme refusé l'est aussi avec un G de pleine chasse ; « Ｇ1 » est refusé."
+}

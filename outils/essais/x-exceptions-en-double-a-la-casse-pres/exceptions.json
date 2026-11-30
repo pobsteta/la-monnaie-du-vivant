@@ -1,0 +1,12 @@
+[
+  {
+    "fichier": "00-avertissement.md",
+    "expression": "livre blanc",
+    "occurrences": 1
+  },
+  {
+    "fichier": "00-avertissement.md",
+    "expression": "LIVRE BLANC",
+    "occurrences": 1
+  }
+]
