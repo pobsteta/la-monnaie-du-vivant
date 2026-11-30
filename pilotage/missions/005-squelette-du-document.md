@@ -22,7 +22,11 @@
 
 ## Ma réponse d'abord
 
-> _à dire par Pascal avant de lire le plan de l'agent, recopié mot pour mot._
+> « Que le rédacteur sache où écrire sans rien demander »
+>
+> — Pascal, le 30 novembre 2026, avant le plan de l'agent. Pascal a demandé des formulations (« Propose ») ; l'orchestrateur en a donné trois, de sens différents ; Pascal a retenu la deuxième (« La 2ème solution »).
+>
+> Ce que cela fait regarder d'abord : les noms et l'ordre des fichiers, vus par quelqu'un qui n'a pas suivi les échanges. Prix dit à Pascal : un peu de liberté sur les noms par rapport au plan, pour qu'ils parlent d'eux-mêmes.
 
 ## L'Homme
 
