@@ -24,11 +24,11 @@ _Modèle de carte :_
 
 ## Planifié
 
-- [005-squelette-du-document](missions/005-squelette-du-document.md) · depuis le cycle 2
-  - Homme : `archiviste`
-  - Mission : le squelette du document ; vague 2 ; squelette écrit et relu, en attente de Pascal
-  - Moyens : spécification §3 ; le script de vérification
-- 006 section 3 · 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
+- [006-section-3-mesurer](missions/006-section-3-mesurer.md) · depuis le cycle 2
+  - Homme : `dev` (rédacteur)
+  - Mission : la section 3 « Mesurer » ; vague 3 ; fiche écrite, réponse d'abord de Pascal attendue
+  - Moyens : le paquet `nemeton` à la version citée, le registre, le script
+- 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 
 ## Terminé
 
@@ -49,6 +49,11 @@ _Modèle de carte :_
   - Homme : `dev`
   - Mission : le script de vérification et sa commande ; vague 2 ; vague 2
   - Moyens : ADR 0002 et son complément ; les 270 cas de la mission 002
+
+- [005-squelette-du-document](missions/005-squelette-du-document.md) · depuis le cycle 2
+  - Homme : `archiviste`
+  - Mission : le squelette du document ; vague 2 ; vague 2
+  - Moyens : spécification §3 ; le script de vérification
 
 ## Abandonné
 
