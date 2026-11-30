@@ -6,7 +6,7 @@
 > colonne ; on change ce numéro chaque fois qu'elle change de colonne.
 > **Une carte qui ne bouge pas est souvent la mauvaise nouvelle à dire tout de suite.**
 
-**Dernier cycle :** 1 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
+**Dernier cycle :** 2 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
 rien lancé. Une carte est immobile quand dernier cycle − N ≥ 2.)_
 
 _Modèle de carte :_
@@ -24,11 +24,11 @@ _Modèle de carte :_
 
 ## Planifié
 
-- [003-script-de-verification](missions/003-script-de-verification.md) · depuis le cycle 1
-  - Homme : `dev`
-  - Mission : le script de vérification et sa commande ; vague 2 ; plan demandé au dev
-  - Moyens : ADR 0002 et son complément ; les 270 cas de la mission 002
-- 005 squelette · 006 section 3 · 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
+- [005-squelette-du-document](missions/005-squelette-du-document.md) · depuis le cycle 2
+  - Homme : `archiviste`
+  - Mission : le squelette du document ; vague 2 ; squelette écrit et relu, en attente de Pascal
+  - Moyens : spécification §3 ; le script de vérification
+- 006 section 3 · 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 
 ## Terminé
 
@@ -44,6 +44,11 @@ _Modèle de carte :_
   - Homme : `dev`
   - Mission : la référence nemeton et le contrôle quotidien ; vague 1
   - Moyens : ADR 0003 ; dépôt public `nemeton`
+
+- [003-script-de-verification](missions/003-script-de-verification.md) · depuis le cycle 2
+  - Homme : `dev`
+  - Mission : le script de vérification et sa commande ; vague 2 ; vague 2
+  - Moyens : ADR 0002 et son complément ; les 270 cas de la mission 002
 
 ## Abandonné
 
@@ -68,3 +73,5 @@ l'inscrit avec ce qu'elle nous apprend._
 
 - cycle 1 · le registre des sources (36 entrées), les 270 cas d'essai du vérificateur et le contrôle quotidien de concordance avec `nemeton` · pour ceux qui construisent Néméton et pour Pascal · premier cycle : rien avant lui. Aucune ligne du document n'est encore écrite.
 - cycle 1 · mauvaise nouvelle : le contrôle quotidien n'a pas pu être lancé à la main par l'orchestrateur (403) ; son premier essai réel sera l'exécution planifiée du 30/11/2026 · pour Pascal · un travail peut être relu deux fois et rester non essayé sur le terrain.
+- cycle 2 · le script de vérification de la forme, jugé par 289 cas et quatre relectures, et le premier contrôle réel de concordance avec `nemeton` (signalement n° 11, compris par Pascal en dix secondes) · pour les rédacteurs des sections et pour Pascal · le cycle 1 livrait des cas sans script et un contrôle jamais lancé.
+- cycle 2 · mauvaise nouvelle : trois relectures de suite ont chacune trouvé un paragraphe publié sans marqueur ; le script imite Pandoc sans l'être · pour le relecteur de chaque section · « forme vérifiée » ne dispense pas de lire le rendu ; la question se reposera à l'ADR 0001.

@@ -7,10 +7,6 @@
 #
 # La commande du livre dit « forme vérifiée, fond non vérifié » : la forme seulement.
 # Elle ne dit jamais que le fond est vérifié ; le fond reste au relecteur.
-#
-# PROVISOIRE, à retirer à la mission 005 : tant que livre/ ne contient aucun fichier .md,
-# la commande du livre n'est pas lancée (elle rendrait 2, « aucun fichier .md ») et un
-# avis le dit dans l'exécution. Les deux premières étapes tournent toujours.
 
 name: Vérification
 
@@ -40,11 +36,4 @@ jobs:
         run: python3 -m unittest outils/test_comparer_nemeton.py
 
       - name: Commande du livre
-        run: |
-          # PROVISOIRE, à retirer à la mission 005 (voir l'en-tête).
-          if ls livre/*.md > /dev/null 2>&1; then
-            sh -c "$(cat .claude/test-command)"
-          else
-            echo "livre/ n'a pas encore de section : commande du livre non lancée"
-            echo "::notice::livre/ n'a pas encore de section : commande du livre non lancée"
-          fi
+        run: sh -c "$(cat .claude/test-command)"

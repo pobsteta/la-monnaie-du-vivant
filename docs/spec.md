@@ -16,7 +16,7 @@ Un document de référence, « La monnaie du vivant — Document de référence 
 
 ## 3. Plan du document
 
-Une section par fichier, dans `livre/`. Qui fait foi : le code `nemeton` pour la section 3, ce document pour les sections 4 et 5 (brief, critique 1).
+Une section par fichier, dans `livre/`. Noms des fichiers (décision de Pascal du 30/11/2026) : le numéro de la section en tête (`00-` à `08-`, `04-1-` et `04-2-` pour les deux parties de la section 4), `annexe-<lettre>-` pour les annexes, en minuscules sans accent ; le titre de niveau 1 est celui du tableau ci-dessous, mot pour mot, sans numéro. Les deux fichiers `.json` de `livre/` ne sont pas des sections. Qui fait foi : le code `nemeton` pour la section 3, ce document pour les sections 4 et 5 (brief, critique 1).
 
 | N° | Section | Contenu | Sources principales | Statut dominant |
 |---|---|---|---|---|
