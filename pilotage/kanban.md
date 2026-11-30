@@ -26,7 +26,7 @@ _Modèle de carte :_
 
 - [005-squelette-du-document](missions/005-squelette-du-document.md) · depuis le cycle 2
   - Homme : `archiviste`
-  - Mission : le squelette du document ; vague 2 ; plan demandé à l'archiviste
+  - Mission : le squelette du document ; vague 2 ; squelette écrit et relu, en attente de Pascal
   - Moyens : spécification §3 ; le script de vérification
 - 006 section 3 · 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 

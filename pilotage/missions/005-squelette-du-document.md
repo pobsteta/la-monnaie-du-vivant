@@ -6,7 +6,7 @@
 
 **En une phrase (quoi, et pourquoi) :** Créer dans `livre/` un fichier par section et par annexe du plan de la spécification, chacun réduit à son titre et à ce que la règle exige pour passer la vérification, pour que les rédacteurs des sections sachent où écrire et que la commande de vérification ait enfin un document à vérifier.
 
-**Redite par l'agent :** _à compléter par l'agent avant d'agir — s'il n'y arrive pas, il s'arrête._
+**Redite par l'agent** (archiviste, 30/11/2026) : créer dans `livre/` un fichier `.md` par section et par annexe du plan de la spécification §3, chacun réduit à son titre, pour que les rédacteurs des missions 006 à 008 trouvent leur fichier sans rien demander ; les 16 fichiers passent `python3 outils/verifier.py`, et le contrôle des PR lance la commande du livre sans condition.
 
 ## Les trois questions (règle de staffing)
 
