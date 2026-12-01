@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/03-mesurer-la-methode-nemeton.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à compléter par l'agent avant d'agir — s'il n'y arrive pas, il s'arrête._
+**Redite par l'agent** (rédacteur, 01/12/2026) : écrire la section 3, qui décrit comment Néméton mesure la forêt d'après le paquet `nemeton` à l'étiquette citée — les douze familles, avec leur vocation et ce qu'elles mesurent, les principes de normalisation, le niveau de précision et la confiance, les sources de données et VIVREENFORET — pour qu'elle tienne dans le temps et qu'un constructeur qui ouvre le paquet n'y trouve aucune phrase que le code contredit.
 
 ## Les trois questions (règle de staffing)
 
