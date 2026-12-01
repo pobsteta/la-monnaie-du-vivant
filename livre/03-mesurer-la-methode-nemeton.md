@@ -21,7 +21,7 @@ Le tableau donne deux lignes par famille. La vocation dit ce que la famille a po
 | C | Carbone & Vitalité | Vocation : le carbone que la forêt retient et la vigueur qui lui permet de continuer à le retenir. | *spécifié* [@pascal-2026-12-01-vocations-des-familles] |
 | C | Carbone & Vitalité | Mesure : le carbone de la biomasse aérienne et la vitalité de la végétation. | *existe* [@nemeton-indicator-config, INDICATOR_FAMILIES l. 2 à 40] |
 | B | Biodiversité | Vocation : la capacité de la forêt à accueillir le vivant dans toute sa diversité. | *spécifié* [@pascal-2026-12-01-vocations-des-familles] |
-| B | Biodiversité | Mesure : le statut de protection, la structure du peuplement, sa connexion aux milieux voisins et sa diversité vue d'en haut. | *existe* [@nemeton-indicator-config, INDICATOR_FAMILIES l. 41 à 87] |
+| B | Biodiversité | Mesure : le statut de protection, la structure du peuplement, sa connexion aux milieux voisins, la variété du couvert et son étagement. | *existe* [@nemeton-indicator-config, INDICATOR_FAMILIES l. 41 à 87] |
 | W | Eau | Vocation : ce que la forêt fait à l'eau, et ce que l'eau fait à la forêt. | *spécifié* [@pascal-2026-12-01-vocations-des-familles] |
 | W | Eau | Mesure : l'eau dans et autour de la parcelle, et la sécheresse de l'air sous le couvert. | *existe* [@nemeton-indicator-config, INDICATOR_FAMILIES l. 89 à 129] |
 | A | Air & Microclimat | Vocation : comment la forêt tempère le climat local et protège l'air qui l'entoure. | *spécifié* [@pascal-2026-12-01-vocations-des-familles] |
@@ -51,7 +51,7 @@ Une tonne de carbone, un mètre cube et une distance ne se comparent pas. Le paq
 
 Chaque indicateur a sa propre règle : une borne, une échelle adaptée à sa grandeur, ou une inversion quand la valeur brute monte avec le danger, comme le risque de feu. Quand la valeur brute de l'indicateur est fournie, le score de famille suit cette règle, et non un étalement entre les parcelles du lot calculé. — *existe* [@nemeton-normalization, normalize_indicator() l. 641 à 876 ; @nemeton-family-system, create_family_index() l. 229 à 236]
 
-Un indicateur sans règle est seulement borné entre 0 et 100. Le paquet avertit dans deux cas : un indicateur des familles qu'il n'a pas déclaré déjà exprimé de 0 à 100, ou une colonne sans règle dont des valeurs sortent de cette échelle. — *existe* [@nemeton-normalization, normalize_indicator() l. 879 à 890 ; @nemeton-family-system, create_family_index() l. 289 à 300]
+Un indicateur sans règle est seulement borné entre 0 et 100. Dans le calcul des familles, le paquet avertit quand il borne ainsi une valeur faute de règle, au lieu de fausser le score en silence. — *existe* [@nemeton-family-system, create_family_index() l. 289 à 300 ; @nemeton-normalization, normalize_indicator() l. 879 à 890]
 
 Le score d'une famille est, par défaut, la moyenne des scores de ses indicateurs disponibles : un indicateur sans valeur est écarté. Le paquet admet d'autres pondérations et d'autres méthodes d'agrégation. — *existe* [@nemeton-family-system, create_family_index() l. 117, 133 à 139, 164 à 166 et 350 à 359]
 
@@ -61,11 +61,11 @@ Le livre en donne la raison et la limite : un score de 0 à 100 rend les profils
 
 Le niveau de précision dit la qualité des données qui alimentent la mesure. Il ne change pas le nombre de familles : les douze sont toujours calculées, plus ou moins finement selon le niveau. — *existe* [@nemeton-ndp, l. 4 et 5]
 
-Le paquet définit cinq niveaux, numérotés de 0 à 4. Le niveau s'établit pour l'ensemble du jeu de données, non parcelle par parcelle. Chaque niveau suppose le précédent et exige sa propre donnée : le LiDAR aérien, un relevé laser fait d'avion, au niveau 1 ; des images ou un LiDAR de drone au niveau 2 ; un inventaire de terrain au niveau 3 ; un scanner terrestre ou un modèle en trois dimensions au niveau 4. Des placettes relevées sur le terrain peuvent aussi porter le jeu de données à un niveau intermédiaire. — *existe* [@nemeton-ndp, NDP_LEVELS l. 27 à 68, detect_ndp() l. 196 à 198, 218 à 223, 266 à 276 et 288 à 312]
+Le paquet définit cinq niveaux, numérotés de 0 à 4. Le niveau s'établit pour l'ensemble du jeu de données, non parcelle par parcelle. Chaque niveau suppose le précédent et exige une donnée de plus, que donne le tableau des sources de données. — *existe* [@nemeton-ndp, NDP_LEVELS l. 27 à 68, detect_ndp() l. 196 à 198, 218 à 224 et 266 à 276]
 
 Une donnée prédite par apprentissage automatique, une hauteur ou une essence par exemple, ne relève pas le niveau. Le paquet la signale à part. — *existe* [@nemeton-ndp, detect_ndp() l. 201, 202, 229 et 230]
 
-Chaque niveau porte un poids, pris dans la suite de Fibonacci. La confiance d'un niveau est la somme des poids jusqu'à lui, rapportée à la somme de tous les poids. Elle croît donc avec le niveau et atteint son plein au dernier. Le paquet donne ces valeurs par `ndp_table()`. — *existe* [@nemeton-ndp, l. 7, NDP_LEVELS l. 27 à 68, get_ndp_confidence() l. 140 et 141, ndp_table() l. 178]
+Chaque niveau porte un poids, pris dans la suite de Fibonacci, où chaque nombre est la somme des deux précédents. La confiance d'un niveau est la somme des poids jusqu'à lui, rapportée à la somme de tous les poids. Elle croît donc avec le niveau et atteint son plein au dernier. Le paquet donne ces valeurs par `ndp_table()`. — *existe* [@nemeton-ndp, l. 7, NDP_LEVELS l. 27 à 68, get_ndp_confidence() l. 140 et 141, ndp_table() l. 178]
 
 L'indice général est la moyenne des scores des familles disponibles. Quand toutes viennent du même niveau de précision, c'est une moyenne simple, et le niveau n'en donne que la confiance. Quand elles viennent de niveaux différents, chaque famille pèse selon le poids de son niveau. — *existe* [@nemeton-ndp, compute_general_index() l. 638 à 646, compute_general_index_mixed() l. 749]
 
@@ -75,8 +75,8 @@ Chaque niveau se reconnaît aux données qu'il réunit. — *existe* [@nemeton-n
 
 | Niveau | Nom | Données du niveau | État et sources |
 |---|---|---|---|
-| 0 | Découverte | Données publiques : images satellitaires, climat, BD TOPO, relief à 25 m, représentation issue d'un modèle de fondation | *existe* [@nemeton-ndp, NDP_LEVELS l. 28 à 35] |
-| 1 | Observation | LiDAR aérien, relief fin et orthophotographies | *existe* [@nemeton-ndp, NDP_LEVELS l. 36 à 43] |
+| 0 | Découverte | Données publiques, toujours disponibles : images satellitaires, climat, base topographique BD TOPO, relief à 25 m. En option, une représentation calculée par apprentissage automatique | *existe* [@nemeton-ndp, NDP_LEVELS l. 28 à 35, detect_ndp() l. 220 et 329] |
+| 1 | Observation | LiDAR aérien, c'est-à-dire relevé laser fait d'avion, relief fin et photographies aériennes redressées | *existe* [@nemeton-ndp, NDP_LEVELS l. 36 à 43] |
 | 2 | Exploration | Prises de vue ou LiDAR par drone | *existe* [@nemeton-ndp, NDP_LEVELS l. 44 à 51] |
 | 3 | Diagnostic | Inventaire de terrain | *existe* [@nemeton-ndp, NDP_LEVELS l. 52 à 59] |
 | 4 | Jumeau | Scanner terrestre ou modèle en trois dimensions | *existe* [@nemeton-ndp, NDP_LEVELS l. 60 à 67] |
@@ -95,4 +95,4 @@ Le livre fait de ce nom un acrostiche de douze lettres. Il le donne non pas pour
 
 ## À la version citée
 
-Au 1er décembre 2026, la version citée est l'étiquette `v2026.11.49` du paquet `nemeton` (commit `7e272f1`). Elle compte 45 indicateurs, dont 14 conditionnels. À cette version, le paquet n'établit pas seul les niveaux de précision les plus élevés. À partir des couches qu'il télécharge, il reconnaît au plus le niveau 1. À partir des fichiers déjà enregistrés dans un projet, il reconnaît au plus le niveau 2. Les niveaux 3 et 4 ne sont atteints que si les relevés de terrain ou le scanner lui sont déclarés avec les données. À chaque nouvelle version citée, les douze lignes « Mesure » du tableau des familles se relisent contre le code. — *existe* [@pascal-2026-12-01-chiffres-de-version ; @pascal-2026-11-29-version-nemeton ; @nemeton-indicators-core, list_indicators() l. 372 à 384 ; @nemeton-ndp, detect_ndp() l. 266 à 312, l. 507, 526, 553, 598 et 629]
+Au 1er décembre 2026, la version citée est l'étiquette `v2026.11.49` du paquet `nemeton` (état `7e272f1` de son dépôt). Elle compte 45 indicateurs, dont 14 conditionnels. À cette version, le paquet n'établit pas seul les niveaux de précision les plus élevés. À partir des couches qu'il télécharge, il reconnaît au plus le niveau 1. À partir des fichiers déjà enregistrés dans un projet, il reconnaît au plus le niveau 2. Les niveaux 3 et 4 ne sont atteints que si les relevés de terrain ou le scanner lui sont déclarés avec les données. À chaque nouvelle version citée, les douze lignes « Mesure » du tableau des familles se relisent contre le code. — *existe* [@pascal-2026-12-01-chiffres-de-version ; @pascal-2026-11-29-version-nemeton ; @nemeton-indicators-core, list_indicators() l. 372 à 384 ; @nemeton-ndp, detect_ndp() l. 266 à 312, detect_ndp_from_layers() l. 507 et 526, set_ndp_attributes() l. 553, detect_ndp_from_cache() l. 598 et 629]
