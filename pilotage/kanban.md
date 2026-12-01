@@ -26,7 +26,7 @@ _Modèle de carte :_
 
 - [007-section-0-avertissement](missions/007-section-0-avertissement.md) · depuis le cycle 2
   - Homme : `dev` (rédacteur)
-  - Mission : la section 0 « Avertissement et mode de lecture » ; vague 3 ; plan demandé au rédacteur
+  - Mission : la section 0 « Avertissement et mode de lecture » ; vague 3 ; section écrite et relue deux fois, en attente de Pascal
   - Moyens : brief, critique 3 ; ADR 0002 ; page de l'AMF ; le règlement MiCA reste à acquérir
 - 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 
