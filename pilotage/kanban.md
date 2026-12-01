@@ -24,11 +24,11 @@ _Modèle de carte :_
 
 ## Planifié
 
-- [006-section-3-mesurer](missions/006-section-3-mesurer.md) · depuis le cycle 2
+- [007-section-0-avertissement](missions/007-section-0-avertissement.md) · depuis le cycle 2
   - Homme : `dev` (rédacteur)
-  - Mission : la section 3 « Mesurer » ; vague 3 ; section écrite et relue deux fois, en attente de Pascal
-  - Moyens : le paquet `nemeton` à la version citée, le registre, le script
-- 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
+  - Mission : la section 0 « Avertissement et mode de lecture » ; vague 3 ; fiche écrite, réponse d'abord de Pascal attendue
+  - Moyens : brief, critique 3 ; ADR 0002 ; page de l'AMF ; le règlement MiCA reste à acquérir
+- 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 
 ## Terminé
 
@@ -54,6 +54,11 @@ _Modèle de carte :_
   - Homme : `archiviste`
   - Mission : le squelette du document ; vague 2 ; vague 2
   - Moyens : spécification §3 ; le script de vérification
+
+- [006-section-3-mesurer](missions/006-section-3-mesurer.md) · depuis le cycle 2
+  - Homme : `dev` (rédacteur)
+  - Mission : la section 3 « Mesurer » ; vague 3
+  - Moyens : le paquet `nemeton` à la version citée, le registre, le script
 
 ## Abandonné
 
