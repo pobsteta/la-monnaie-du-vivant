@@ -26,7 +26,7 @@ _Modèle de carte :_
 
 - [006-section-3-mesurer](missions/006-section-3-mesurer.md) · depuis le cycle 2
   - Homme : `dev` (rédacteur)
-  - Mission : la section 3 « Mesurer » ; vague 3 ; plan demandé au rédacteur
+  - Mission : la section 3 « Mesurer » ; vague 3 ; section écrite et relue deux fois, en attente de Pascal
   - Moyens : le paquet `nemeton` à la version citée, le registre, le script
 - 007 section 0 · 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 
