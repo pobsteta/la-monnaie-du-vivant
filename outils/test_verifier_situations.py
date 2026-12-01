@@ -62,6 +62,8 @@ class Arbre:
         shutil.copy(OUTILS / "termes.json", self.dossier / "outils" / "termes.json")
         if exceptions is not None:
             (self.dossier / "outils" / "exceptions.json").write_bytes(exceptions)
+        # Une liste vide d'essai, hors de livre/ : les appels en processus ne lisent jamais le fichier du dépôt réel.
+        (self.dossier / "aucune-exception.json").write_text("[]", encoding="utf-8")
         if livre:
             (self.dossier / "livre").mkdir()
             (self.dossier / "livre" / "01-resume.md").write_text(RESUME, encoding="utf-8")
@@ -87,8 +89,9 @@ class Arbre:
 
         tampon = io.StringIO()
         with contextlib.redirect_stdout(tampon):
+            propre = self.dossier / "outils" / "exceptions.json"
             code = verifier.main([str(self.dossier / "livre"), "--termes", str(OUTILS / "termes.json"),
-                                  "--exceptions", str(OUTILS / "exceptions.json")])
+                                  "--exceptions", str(propre if propre.exists() else self.dossier / "aucune-exception.json")])
         return code, tampon.getvalue()
 
     def __enter__(self):
@@ -123,7 +126,10 @@ class PanneDuScript(unittest.TestCase):
                 verifier.juger_fichier = explose
                 try:
                     with Arbre() as arbre, contextlib.redirect_stdout(io.StringIO()) as sortie:
-                        code = verifier.main([str(arbre.dossier / "livre"), "--termes", str(OUTILS / "termes.json")])
+                        code = verifier.main([
+                            str(arbre.dossier / "livre"), "--termes", str(OUTILS / "termes.json"),
+                            "--exceptions", str(arbre.dossier / "aucune-exception.json"),
+                        ])
                 finally:
                     verifier.juger_fichier = original
                 self.verifier_panne(code, sortie.getvalue())
@@ -221,8 +227,21 @@ class FichiersDeConfiguration(unittest.TestCase):
             json.loads((ESSAIS / "termes.json").read_text(encoding="utf-8")),
         )
 
-    def test_exceptions_json_est_une_liste_vide(self):
-        self.assertEqual(json.loads((OUTILS / "exceptions.json").read_text(encoding="utf-8")), [])
+    def test_exceptions_json_du_depot_est_exact_pour_le_livre(self):
+        """Garde : une exception fausse ou morte du dépôt se voit ici, pas dans les autres essais."""
+        donnees = json.loads((OUTILS / "exceptions.json").read_text(encoding="utf-8"))
+        self.assertIsInstance(donnees, list)
+        r = lancer(SCRIPT, [], RACINE)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(derniere(r.stdout), "forme vérifiée, fond non vérifié")
+
+    def test_exception_visant_un_fichier_absent_est_une_faute(self):
+        """Comportement de l'ADR : l'exception nomme un fichier absent du dossier vérifié."""
+        exc = json.dumps([{"fichier": "00-absent.md", "expression": "livre blanc", "occurrences": 1}]).encode()
+        with Arbre(exceptions=exc) as arbre:
+            r = arbre.lancer()
+            self.assertEqual((r.returncode, regles(r.stdout)), (1, {"exception-inexacte"}))
+            self.assertIn("absent du dossier vérifié", r.stdout)
 
     def test_commande_du_livre(self):
         self.assertEqual((RACINE / ".claude" / "test-command").read_text(encoding="utf-8").strip(), "python3 outils/verifier.py")
