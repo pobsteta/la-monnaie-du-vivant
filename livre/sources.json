@@ -1527,7 +1527,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 211 (« la phrase d'avertissement du 28/11/2026 reste entière, à l'état « existe » ») ; pilotage/journal.md l. 211 (« reste à instruire par un juriste »). La phrase d'avertissement elle-même relève de l'entrée « pascal-2026-11-28-titre-et-avertissement ».",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 211 (« la phrase d'avertissement du 28/11/2026 reste entière, à l'état « existe » ») ; pilotage/journal.md l. 211 (« reste à instruire par un juriste »). La phrase d'avertissement elle-même relève de l'entrée « pascal-2026-11-28-titre-et-avertissement ». Pour le verbe de cette phrase, cette décision est remplacée le même jour par l'entrée « pascal-2026-12-01-avertissement-ne-se-presente-pas-comme » (journal l. 221).",
     "custom": {
       "renvois": [
         {
@@ -1539,6 +1539,78 @@
           "fichier": "pilotage/journal.md",
           "ligne": 211,
           "mots": "reste à instruire par un juriste"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-avertissement-ne-se-presente-pas-comme",
+    "type": "personal_communication",
+    "title": "L'avertissement s'écrit « Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA ; il ne propose aucun jeton et ne précède aucune offre. »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 221 (« l'avertissement s'écrit « Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA ») ; pilotage/journal.md l. 221 (« Remplace, pour le verbe, la décision de la l. 211 »). La phrase du 28/11/2026 (« n'est pas », entrée « pascal-2026-11-28-titre-et-avertissement ») est modifiée d'un verbe ; cette décision remplace, pour le verbe, celle de l'entrée « pascal-2026-12-01-etat-de-l-avertissement » (journal l. 211).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 221,
+          "mots": "l'avertissement s'écrit « Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 221,
+          "mots": "Remplace, pour le verbe, la décision de la l. 211"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-aucune-emission-decidee",
+    "type": "personal_communication",
+    "title": "Au 01/12/2026, aucune émission de JOURNAL, de TAR ou de TSL n'est décidée",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 222 (« aucune émission de JOURNAL, de TAR ou de TSL n'est décidée ») ; pilotage/journal.md l. 222 (« Le paragraphe sur les jetons s'écrit donc en trois phrases »). Réponse « Oui » de Pascal à la question posée ce jour-là ; la ligne donne le paragraphe en trois phrases et dit que la troisième est à tenir à jour si une émission est décidée. Constat daté, vrai au 01/12/2026.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 222,
+          "mots": "aucune émission de JOURNAL, de TAR ou de TSL n'est décidée"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 222,
+          "mots": "Le paragraphe sur les jetons s'écrit donc en trois phrases"
         }
       ]
     }
