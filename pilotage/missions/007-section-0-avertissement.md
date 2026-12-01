@@ -24,7 +24,11 @@
 
 ## Ma réponse d'abord
 
-> _à dire par Pascal avant de lire le plan de l'agent, recopié mot pour mot._
+> « Qu'on sache lire le document dès la première page »
+>
+> — Pascal, le 1er décembre 2026, avant le plan de l'agent. Pascal a demandé une formulation (« donne moi une formulation ») ; l'orchestrateur en a donné trois, de sens différents ; Pascal a retenu la deuxième (« la 2eme proposition »).
+>
+> Ce que cela fait regarder d'abord : le mode de lecture — un lecteur sans contexte comprend-il, après cette page, ce que veulent dire les états et comment retrouver une source ? Prix dit à Pascal : une page plus longue et plus pédagogique, où l'avertissement juridique tient en quelques lignes.
 
 ## L'Homme
 
