@@ -24,7 +24,11 @@
 
 ## Ma réponse d'abord
 
-> _à dire par Pascal avant de lire le plan de l'agent, recopié mot pour mot._
+> « Qu'elle tienne dans le temps »
+>
+> — Pascal, le 1er décembre 2026, avant le plan de l'agent. Pascal a demandé des formulations (« Fais moi une proposition ») ; l'orchestrateur en a donné trois, de sens différents ; Pascal a retenu la troisième (« La 3eme proposition »).
+>
+> Ce que cela fait regarder d'abord : ce qui survivrait à dix versions du paquet — les douze familles, leur sens, les principes de précision et de normalisation — et rien qui dépende d'un indicateur du moment. Prix dit à Pascal : une section plus abstraite, où celui qui construit Néméton trouve le cadre mais pas le détail d'aujourd'hui.
 
 ## L'Homme
 
