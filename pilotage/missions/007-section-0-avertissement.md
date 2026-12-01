@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/00-avertissement.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à compléter par l'agent avant d'agir — s'il n'y arrive pas, il s'arrête._
+**Redite par l'agent** (rédacteur, 01/12/2026) : écrire la section 0 pour qu'un lecteur qui n'ouvre que la première page sache ce que le document n'est pas, ce que veulent dire les cinq états, et comment lire un marqueur et retrouver une source ; la section ne conclut rien en droit.
 
 ## Les trois questions (règle de staffing)
 
