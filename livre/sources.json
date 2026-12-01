@@ -1472,6 +1472,186 @@
     }
   },
   {
+    "id": "pascal-2026-12-01-definition-des-etats",
+    "type": "personal_communication",
+    "title": "Les cinq définitions des états valent pour tout le document ; une absence de preuve n'est jamais une preuve d'abandon",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 210 (« « Oui » aux cinq définitions des états, qui valent pour tout le document ») ; pilotage/journal.md l. 210 (« une absence de preuve n'est jamais une preuve d'abandon »). Les cinq définitions (existe, spécifié, projeté, ouvert, abandonné) sont écrites mot pour mot dans cette ligne du journal ; elles ne sont pas recopiées ici.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 210,
+          "mots": "« Oui » aux cinq définitions des états, qui valent pour tout le document"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 210,
+          "mots": "une absence de preuve n'est jamais une preuve d'abandon"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-etat-de-l-avertissement",
+    "type": "personal_communication",
+    "title": "La phrase d'avertissement est à l'état « existe », son verbe étant celui de la décision du même jour (journal l. 221) ; elle est suivie d'un paragraphe à l'état « ouvert » sur la qualification juridique à instruire par un juriste",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 211 (« à l'état « existe » ») ; pilotage/journal.md l. 211 (« reste à instruire par un juriste »). La phrase d'avertissement elle-même relève de l'entrée « pascal-2026-11-28-titre-et-avertissement ». La ligne 211 disait que la phrase du 28/11/2026 « reste entière » : cela ne vaut plus. Pour le verbe de cette phrase, cette décision est remplacée le même jour par l'entrée « pascal-2026-12-01-avertissement-ne-se-presente-pas-comme » (journal l. 221).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 211,
+          "mots": "à l'état « existe »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 211,
+          "mots": "reste à instruire par un juriste"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-avertissement-ne-se-presente-pas-comme",
+    "type": "personal_communication",
+    "title": "L'avertissement s'écrit « Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA ; il ne propose aucun jeton et ne précède aucune offre. »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 221 (« l'avertissement s'écrit « Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA ») ; pilotage/journal.md l. 221 (« Remplace, pour le verbe, la décision de la l. 211 »). La phrase du 28/11/2026 (« n'est pas », entrée « pascal-2026-11-28-titre-et-avertissement ») est modifiée d'un verbe ; cette décision remplace, pour le verbe, celle de l'entrée « pascal-2026-12-01-etat-de-l-avertissement » (journal l. 211).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 221,
+          "mots": "l'avertissement s'écrit « Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 221,
+          "mots": "Remplace, pour le verbe, la décision de la l. 211"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-aucune-emission-decidee",
+    "type": "personal_communication",
+    "title": "Au 01/12/2026, aucune émission de JOURNAL, de TAR ou de TSL n'est décidée",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 222 (« aucune émission de JOURNAL, de TAR ou de TSL n'est décidée ») ; pilotage/journal.md l. 222 (« Le paragraphe sur les jetons s'écrit donc en trois phrases »). Réponse « Oui » de Pascal à la question posée ce jour-là ; la ligne donne le paragraphe en trois phrases et dit que la troisième est à tenir à jour si une émission est décidée. Constat daté, vrai au 01/12/2026.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 222,
+          "mots": "aucune émission de JOURNAL, de TAR ou de TSL n'est décidée"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 222,
+          "mots": "Le paragraphe sur les jetons s'écrit donc en trois phrases"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-qui-ecrit-et-qui-decide",
+    "type": "personal_communication",
+    "title": "La première page présente Pascal Obstétar, porteur du projet et auteur de la méthode, et dit que le texte est rédigé et relu par des agents d'intelligence artificielle, chaque décision de sens étant prise par Pascal",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 224 (« Pascal Obstétar, porteur du projet et auteur de la méthode ») ; pilotage/journal.md l. 224 (« le texte est rédigé et relu par des agents d'intelligence artificielle, chacun dans un rôle défini, chaque décision de sens étant prise par Pascal »). Réponse « Oui » de Pascal ; la présentation se fait à sa première mention.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 224,
+          "mots": "Pascal Obstétar, porteur du projet et auteur de la méthode"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 224,
+          "mots": "le texte est rédigé et relu par des agents d'intelligence artificielle, chacun dans un rôle défini, chaque décision de sens étant prise par Pascal"
+        }
+      ]
+    }
+  },
+  {
     "id": "texte-amf-crypto-actifs",
     "type": "webpage",
     "title": "Offres au public et admission à la négociation de crypto-actifs : modalités de notification à l'AMF à compter de l'entrée en application du Règlement MiCA",
