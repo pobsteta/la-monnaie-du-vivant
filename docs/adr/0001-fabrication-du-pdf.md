@@ -1,7 +1,7 @@
 # ADR 0001 — Fabrication du PDF
 
 - **Date :** 2026-12-01
-- **Statut :** proposée (version 3, après trois lectures du contradicteur et seize décisions de Pascal), à trancher par Pascal
+- **Statut :** acceptée par Pascal le 2026-12-01 (version 3, après trois lectures du contradicteur et seize décisions de Pascal)
 - **Proposée par :** Claude (orchestrateur)
 - **Tranchée par :** Pascal
 
