@@ -11,7 +11,7 @@ Le PDF est fabriqué par Quarto à partir des fichiers de `livre/`, sans qu'aucu
 
 ## Contexte
 
-Le brief prévoit « un PDF, produit à partir de ces fichiers, pour la lecture et la diffusion », et renvoie l'outil à une décision au crible FRANCE ([`brief.md`](../brief.md)). La spécification la numérote 0001 ([`spec.md`](../spec.md) §8). Pascal a demandé le 01/12/2026 qu'elle soit instruite maintenant, en parallèle de la rédaction (`pilotage/journal.md` l. 226 et 230).
+Le brief prévoit « un PDF, produit à partir de ces fichiers, pour la lecture et la diffusion », et renvoie l'outil à une décision au crible FRANCE ([`brief.md`](../brief.md)). La spécification la numérote 0001 ([`spec.md`](../spec.md) §8). À la question de Pascal sur le début de la fabrication du PDF (`pilotage/journal.md` l. 226), l'orchestrateur a proposé de l'instruire maintenant, en parallèle de la rédaction ; Pascal l'a décidé le 01/12/2026 (l. 230).
 
 Trois versions :
 
@@ -34,7 +34,7 @@ Constats, chacun avec sa provenance :
 | 14 fichiers de `livre/` sur 16 sont réduits à leur titre | `livre/` |
 | Les deux sections écrites portent dix liens : deux vers une autre section, un vers l'adresse du dépôt, sept vers des fichiers du dépôt qui ne sont pas des sections | `livre/00-avertissement.md` l. 17, 21, 27, 73, 77, 79 ; `livre/03-mesurer-la-methode-nemeton.md` l. 11 |
 | Quatre titres du registre citent un terme refusé (« livre blanc » deux fois, « monnaie libre », « collège ») ; une clé porte « trm » | `livre/sources.json` ; `outils/termes.json` |
-| Sur GitHub, la pièce jointe d'une exécution se télécharge avec un compte connecté ayant accès en lecture, et se conserve 90 jours par défaut | Documentation de GitHub, lue par le contradicteur ; la page ne nomme pas le cas des dépôts publics |
+| Sur GitHub, la pièce jointe d'une exécution se télécharge avec un compte connecté ayant accès en lecture, et se conserve 90 jours par défaut : c'est le motif de la décision de la l. 254 | Documentation de GitHub, lue par le contradicteur ; la page ne nomme pas le cas des dépôts publics |
 | Non vérifié : Quarto et ses polices sur les machines de GitHub, et leur épinglage ; la version de Quarto dont Pascal se sert ; le rendu d'une image ou d'un schéma ; les tableaux autres que celui de la section 3 ; les lignes trop pleines ; l'accessibilité | — |
 
 ## Options considérées
@@ -56,23 +56,25 @@ Pour chacune des autres questions, les options écartées et leur prix ont été
 
 Chaque point porte la ligne du journal où Pascal l'a tranché. Ce qui n'en porte pas est une proposition de l'orchestrateur, que Pascal tranche en acceptant ou non cette décision.
 
-1. **Un seul PDF, aux clés visibles et composées** (l. 243). Chaque marqueur s'imprime là où l'ADR 0002 le place : en fin de paragraphe, d'élément de liste ou de ligne de tableau. Les clés des marqueurs sont en petit corps, ne sont pas coupées, sont cliquables, et mènent à une table des sources en fin de volume, tirée du registre. Une édition allégée pour les financeurs pourra être décidée plus tard, à part.
+1. **Un seul PDF, aux clés visibles et composées** (l. 243). Les clés sont en petit corps, ne sont pas coupées, sont cliquables, et mènent à une table des sources en fin de volume, tirée du registre. Une édition allégée pour les financeurs pourra être décidée plus tard, à part. Rappel, hors de la parole de Pascal : chaque marqueur s'imprime là où l'ADR 0002 le place, en fin de paragraphe, d'élément de liste ou de ligne de tableau ; « non coupées » vaut pour les clés des marqueurs, non pour une clé montrée en exemple dans un bloc de code.
 2. **L'outil est Quarto** (l. 244), sans essai comparatif.
 3. **Où le PDF est fabriqué** (l. 245, précisée par l. 254). GitHub fabrique le PDF sur chaque demande de fusion et passe le contrôle de concordance, mais ne conserve pas le fichier. Le PDF que le relecteur et Pascal lisent est fabriqué par l'orchestrateur, au même état du dépôt et avec les mêmes versions d'outils, et remis à Pascal dans la conversation.
 4. **La mention de chaque page** (l. 245). Chaque page porte « Version de travail, non diffusée » et l'état du dépôt dont elle est tirée, tant que Pascal n'a pas décidé une diffusion, quel que soit le nombre de sections écrites.
 5. **La diffusion** (l. 245). Une diffusion est toute remise du PDF, ou de son lien, à quelqu'un hors de l'équipe. C'est une décision de Pascal, prise à part, après trois choses : une lecture entière par lui, le choix de la licence (décision à instruire), et la question posée à un juriste.
 6. **La page de titre** (l. 256 et 257). Elle porte trois lignes et rien d'autre : « La monnaie du vivant », « Document de référence de la méthode Néméton », « Pascal Obstétar ». La fabrication les prend là où ils sont déjà écrits ; un contrôle bloque si la page de titre et la section 0 ne disent pas la même chose. La mention de chaque page y figure.
-7. **L'ordre et les sections non écrites** (l. 246, précisée par l. 257). Page de titre, section 0, page « État du document », puis les sections. Le PDF ne compose que les sections écrites. La page « État du document » donne les seize titres dans l'ordre, chacun suivi de « écrite » ou « à venir ». Un renvoi vers une section à venir mène à cette page. Elle est tirée des fichiers par la fabrication, sans rédaction.
-8. **Aucune phrase récrite** (l. 247). Le texte du PDF est exactement celui du dépôt. Les liens entre sections deviennent des renvois internes au PDF, sans changement de mots. La section 0 est corrigée par une demande de fusion validée par Pascal, pour dire que le registre est le fichier `sources.json` du dépôt et que la version imprimée le reproduit dans sa table des sources.
+7. **L'ordre et les sections non écrites** (l. 246, précisée par l. 257). Page de titre, section 0, page « État du document », puis les sections. Le PDF ne compose que les sections écrites. Une seule page « État du document » donne les seize titres dans l'ordre, chacun suivi de « écrite » ou « à venir ». Un renvoi vers une section à venir mène à cette page.
+8. **Aucune phrase récrite** (l. 247). Le texte du PDF est exactement celui du dépôt. Les liens entre sections deviennent des renvois internes au PDF, sans changement de mots. La section 0 est corrigée par une demande de fusion validée par Pascal, pour dire que le registre est le fichier `sources.json` du dépôt et que la version imprimée le reproduit dans sa table des sources. Dit à Pascal avec sa réponse : toute phrase qui ne vaut que pour l'une des deux formes doit être écrite pour valoir dans les deux.
 9. **Les liens vers les fichiers du dépôt** (l. 259). Un lien vers un fichier qui n'est pas une section garde ses mots et mène, dans le PDF, à l'adresse publique du même fichier sur GitHub, à l'état exact du dépôt dont le PDF est tiré.
-10. **La table des sources** (l. 248, corrigée et étendue par l. 255). Tirée de `livre/sources.json` à chaque fabrication, pour toutes les sources du registre. Pour chacune : la clé, le titre, l'auteur, la date, et l'adresse ou l'ISBN s'il y en a. Les notes de travail ne s'impriment pas. Pour une décision, la table ajoute le ou les renvois exacts qui la prouvent : fichier du dépôt et ligne, tirés du champ des renvois du registre. Dans la table, un terme refusé n'est admis que dans le titre de la décision qui l'écarte : les quatre titres concernés s'impriment tels quels, parce qu'ils citent le terme entre guillemets sans l'employer.
-11. **Le contrôle de concordance** (l. 249). Sur chaque demande de fusion, avant la validation de Pascal. Il relève dans le dépôt les marqueurs de chaque section, avec leur état et leurs clés ; il relit le PDF fabriqué et y cherche les mêmes, dans le même ordre ; il vérifie que chaque clé du PDF mène à une ligne de la table. Un écart bloque la fusion. Il ne juge pas la mise en page, que le relecteur regarde dans le PDF ; mais une clé coupée ou tronquée s'y relit fausse, et bloque donc la fusion.
+10. **La table des sources** (l. 248, corrigée et étendue par l. 255). Tirée du registre. Pour chaque source : la clé, le titre, l'auteur, la date, et l'adresse ou l'ISBN s'il y en a. Les notes de travail ne s'impriment pas. Pour une décision, la table ajoute le renvoi exact qui la prouve : fichier du dépôt et ligne, tirés du champ des renvois du registre. Dans la table, un terme refusé n'est admis que dans le titre de la décision qui l'écarte : les quatre titres concernés s'impriment tels quels, parce qu'ils citent le terme entre guillemets sans l'employer.
+11. **Le contrôle de concordance** (l. 249). Au grain du marqueur, sur chaque demande de fusion, avant la validation de Pascal. Il relève dans le dépôt les marqueurs de chaque section, avec leur état et leurs clés ; il relit le PDF fabriqué et y cherche les mêmes, dans le même ordre ; il vérifie que chaque clé du PDF mène à une ligne de la table. Un écart bloque la fusion. Il ne juge pas la mise en page, que le relecteur regarde dans le PDF ; mais une clé coupée ou tronquée s'y relit fausse, et bloque donc la fusion.
 12. **Les clés** (l. 250, 255 et 258). Avant la première diffusion, elles peuvent être renommées, et Pascal les relit avec les titres de la table ; la clé `texte-bultot-trm` est renommée `texte-bultot-theorie-relative-de-la-monnaie`. À partir de la première diffusion, une clé ne change plus et n'est jamais réutilisée ; une décision remplacée reçoit une nouvelle clé, l'ancienne reste au registre, marquée « remplacée par » ; le script de vérification compare les clés à celles de la dernière version diffusée et refuse toute disparition. Exception écrite : une clé `nemeton-…` désigne un fichier du paquet, non un état de ce fichier ; elle ne change pas d'une version citée à l'autre, et la table imprime pour elle la version citée et l'adresse exacte du fichier à cette version.
 
 **Propositions de l'orchestrateur**, sans ligne de Pascal :
 
 - Le premier travail de la mission de fabrication est de reprendre l'essai de Quarto dans le dépôt et de dire aussitôt à Pascal ce qui coince. Si une convention de Quarto contredit une décision acceptée, la question remonte à Pascal.
 - Le PDF n'est jamais déposé dans le dépôt.
+- La page « État du document » est tirée des fichiers par la fabrication, sans rédaction.
+- La table des sources est refaite à chaque fabrication et imprime toutes les sources du registre, citées ou non ; pour une décision qui a plusieurs renvois (19 sur 30), elle les imprime tous.
 - Le contrôle de concordance vérifie aussi que chaque lien du PDF a une cible (points 8 et 9).
 - La liste des clés diffusées, que le point 12 compare, vit dans le dépôt.
 - La boucle reçoit un passage de plus : le relecteur lit le PDF, et non seulement les fichiers, avant que la section soit soumise à Pascal.
@@ -86,7 +88,10 @@ Chaque point porte la ligne du journal où Pascal l'a tranché. Ce qui n'en port
 - **Aucune machine ne vérifie que le texte du PDF est celui du dépôt hors marqueurs.** La promesse du point 8 n'est contrôlée que pour les marqueurs, la page de titre et les liens.
 - **Les renvois imprimés dans la table ne sont contrôlés par aucun script.** Justes aujourd'hui, ils visent des numéros de ligne qui peuvent bouger, notamment dans `docs/brief.md`.
 - **Les titres et les clés du registre deviennent du texte publié** que le script ne lit pas : la règle du point 10 sur les termes refusés est tenue par relecture, jusqu'à ce qu'un complément à l'ADR 0002 étende le contrôle au registre. Pascal les relit avant toute diffusion.
-- **Les mots fixes ajoutés par la fabrication** sont écrits ici seulement : « Version de travail, non diffusée », « État du document », « écrite » et « à venir ». S'y ajoute le titre de la table des sources, à trancher par Pascal.
+- **Les mots fixes ajoutés par la fabrication** sont écrits ici seulement : « Version de travail, non diffusée », « État du document », « écrite » et « à venir ». S'y ajoutent le titre de la table des sources, ses intitulés (dont le libellé du renvoi) et, si elle s'imprime, la marque « remplacée par » : à trancher par Pascal avant la première diffusion.
+- **La page « État du document » n'est pas contrôlée par le script de vérification**, et la numérotation des pages change à chaque section ajoutée (dit à Pascal, l. 246).
+- **Le dépôt est public** : le texte y est lisible par tous, et chacun peut en fabriquer un PDF. Cette décision règle ce que l'équipe remet, non ce qu'un tiers peut refaire.
+- **Quel PDF est diffusé, fabriqué par qui, depuis quel état de `main`** : cette décision ne le dit pas. C'est à trancher par Pascal avec la première décision de diffusion ; les liens du point 9 d'un PDF diffusé devront viser un état de `main`, non celui d'une branche.
 - **L'« état du dépôt »** imprimé sur chaque page doit être celui de la branche lue, non l'état provisoire que GitHub fabrique pour une demande de fusion. Aucun PDF de `main` n'existe après une fusion.
 - **Les liens du point 9** ne valent que tant que le dépôt reste public et sur GitHub ; sur papier, le lecteur lit le mot sans adresse (dit à Pascal, l. 259).
 - **Pour le code, la clé seule ne suffit pas** à identifier une source : il faut lire la version dans la table (dit à Pascal, l. 258).
@@ -101,13 +106,13 @@ Chaque point porte la ligne du journal où Pascal l'a tranché. Ce qui n'en port
 | **F**rugale | La solution la plus simple qui tienne ? | Un outil que Pascal pratique déjà, un seul PDF, aucune récriture | Un contrôle de concordance, une table des sources et des filtres de liens à écrire | Oui (l. 243, 244, 249) |
 | **R**esponsable | Qui fait quoi ? | GitHub fabrique et compare ; le relecteur regarde le rendu ; l'orchestrateur remet le PDF ; Pascal valide avec le PDF sous les yeux et décide seul de toute diffusion | Pas de PDF à jour à envoyer d'un clic ; une remise qui dépend de l'orchestrateur | Oui (l. 245, 254) |
 | **A**nticiper | Et si l'imprévu arrive ? | Un marqueur perdu ou une clé coupée bloque la fusion ; une clé diffusée ne disparaît plus | Une fusion peut être bloquée par un défaut de l'outil et non du texte ; une clé maladroite reste | Oui (l. 249, 250) |
-| **N**ovateur | Toutes les idées écoutées ? | Six outils considérés ; deux critiques du contradicteur ont changé la décision | Quarto retenu sans essai comparatif | Oui (l. 244) |
+| **N**ovateur | Toutes les idées écoutées ? | Cinq outils et l'absence de PDF considérés ; deux critiques du contradicteur ont changé la décision | Quarto retenu sans essai comparatif | Oui (l. 244) |
 | **C**oût | Que coûte la décision à l'ensemble ? | Deux missions (fabrication, concordance), une correction de la section 0, le renommage d'une clé, un complément à venir à l'ADR 0002 | Du travail d'outillage avant que la rédaction soit finie | À trancher par Pascal en acceptant cette décision |
 | **É**cologique | Que réutilise-t-on, qui pourra réutiliser ? | Quarto, déjà en usage chez Pascal ; le registre, qui devient la table des sources | — | — |
 
 ## Valeurs sacrifiées
 
-- **La disponibilité** : pas de PDF public toujours à jour, ni même conservé sur GitHub, au profit d'un document que rien ne fait sortir sans Pascal.
+- **La disponibilité** : pas de PDF public toujours à jour, ni même conservé sur GitHub, au profit d'un PDF que l'équipe ne remet à personne sans Pascal.
 - **L'identité stricte** entre le PDF contrôlé et le PDF lu, au profit de la même garantie.
 - **La liberté de renommer** les clés après diffusion, au profit de versions comparables.
 - **La brièveté de la table des sources**, au profit de la preuve visible de chaque décision.
@@ -115,17 +120,17 @@ Chaque point porte la ligne du journal où Pascal l'a tranché. Ce qui n'en port
 ## Ce que cette décision change ailleurs
 
 - **Section 0** : sa phrase sur le registre est corrigée (point 8), par une demande de fusion validée par Pascal.
-- **Section 3** : aucun mot ne change ; ses quatre liens vers des fichiers du dépôt changent de cible dans le PDF (point 9).
+- **Sections 0 et 3** : leurs sept liens vers des fichiers du dépôt (trois dans la section 0, quatre dans la section 3) changent de cible dans le PDF, sans changement de mots (point 9).
 - **Registre** : une clé renommée (point 12). Elle n'est employée dans aucune section au 01/12/2026.
 - **ADR 0002** : un complément est à instruire le moment venu, pour les clés figées, la marque « remplacée par », et le contrôle des termes dans les titres du registre.
-- **Spécification** : son §1 et son critère 2 disent que « livre blanc » n'apparaît pas dans le texte publié ; ils sont à accorder avec le point 10 (le terme paraît dans deux titres de la table). Un critère dira que la fabrication et la concordance réussissent sur chaque demande de fusion. À soumettre à Pascal.
+- **Spécification** : son §1 et son critère 2 disent que « livre blanc » n'apparaît pas dans le texte publié ; le critère 2 refuse aussi « monnaie libre » et « collège » pour les chambres ; ils sont à accorder avec le point 10 (ces termes paraissent dans quatre titres de la table). Un critère dira que la fabrication et la concordance réussissent sur chaque demande de fusion. À soumettre à Pascal.
 - **Missions** : fabrication du PDF ; contrôle de concordance.
 
 ## Sources
 
 - `docs/brief.md` (productions) ; `docs/spec.md` §1, §3, §6 et §8.
 - `docs/adr/0002-marqueurs-de-source-et-de-statut.md` ; `docs/adr/0003-version-de-nemeton-et-reverification.md` ; en-tête de `outils/verifier.py` (« Limites connues »).
-- `pilotage/journal.md`, 01/12/2026 : l. 226 et 230 (demande de Pascal) ; l. 241 et 252 (critiques du contradicteur) ; l. 242 et 253 (écarts de l'orchestrateur) ; l. 243 à 250 et 254 à 259 (décisions de Pascal).
+- `pilotage/journal.md`, 01/12/2026 : l. 226 (question de Pascal) et 230 (sa décision) ; l. 241 et 252 (critiques du contradicteur) ; l. 242 et 253 (écarts de l'orchestrateur) ; l. 243 à 250 et 254 à 259 (décisions de Pascal).
 - Essais du 01/12/2026, hors dépôt : orchestrateur (Pandoc 3.1.3, XeLaTeX de TeX Live 2023) ; contradicteur (Quarto 1.11.9).
 
 ## Question de contrôle
