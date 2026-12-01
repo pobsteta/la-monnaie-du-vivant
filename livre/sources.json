@@ -1343,6 +1343,135 @@
     }
   },
   {
+    "id": "pascal-2026-11-28-seules-les-familles-comptent",
+    "type": "personal_communication",
+    "title": "« À terme seule les familles comptent car les indicateurs les constituants vont évoluer avec le temps »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 107 (« À terme seule les familles comptent car les indicateurs les constituants vont évoluer avec le temps ») ; pilotage/journal.md l. 56 (« À terme seule les familles comptent car les indicateurs les constituants vont évoluer avec le temps »). Parole de Pascal, recopiée mot pour mot au journal le 28/11/2026 et reprise au brief, critique 5. Cette entrée ne vaut que pour la parole citée, pas pour la règle qui en a été tirée.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 107,
+          "mots": "À terme seule les familles comptent car les indicateurs les constituants vont évoluer avec le temps"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 56,
+          "mots": "À terme seule les familles comptent car les indicateurs les constituants vont évoluer avec le temps"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-chiffres-de-version",
+    "type": "personal_communication",
+    "title": "Les chiffres liés à la version vivent dans un seul paragraphe daté en fin de section 3",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 185 (« vivent dans un seul paragraphe daté en fin de section 3 »). La même ligne dit que le corps ne contient que des principes et qu'il n'y a pas de décompte par famille.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 185,
+          "mots": "vivent dans un seul paragraphe daté en fin de section 3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-vivreenforet-specifie",
+    "type": "personal_communication",
+    "title": "L'état de « VIVREENFORET est le nom du système » est « spécifié » ; le nom n'est pas dans le code",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 188 (« oui mais pas dans le code »). La réponse de Pascal tient en ces mots ; la ligne porte la lecture qu'en fait l'orchestrateur (état « spécifié », nom absent du code) et précise que rien n'en est déduit sur un renommage dans le paquet.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 188,
+          "mots": "oui mais pas dans le code"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-01-vocations-des-familles",
+    "type": "personal_communication",
+    "title": "Les douze vocations des familles sont validées",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 01/12/2026. Renvois : pilotage/journal.md l. 191 (« « Je valide » les douze vocations des familles »). Les douze vocations sont écrites mot pour mot dans cette ligne du journal ; elles ne sont pas recopiées ici.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 191,
+          "mots": "« Je valide » les douze vocations des familles"
+        }
+      ]
+    }
+  },
+  {
     "id": "texte-amf-crypto-actifs",
     "type": "webpage",
     "title": "Offres au public et admission à la négociation de crypto-actifs : modalités de notification à l'AMF à compter de l'entrée en application du Règlement MiCA",
