@@ -8,11 +8,13 @@ Cette page dit ce que ce document n'est pas, puis comment le lire. — *transiti
 
 Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA ; il ne propose aucun jeton et ne précède aucune offre. — *existe* [@pascal-2026-12-01-avertissement-ne-se-presente-pas-comme ; @pascal-2026-12-01-etat-de-l-avertissement]
 
-Ce document décrira des projets de monnaie et de jetons. Il « n'émet et ne vend aucun jeton, et ne constitue ni une offre, ni une promesse de rendement, ni un avis juridique ». Aucune émission n'est décidée au 1er décembre 2026. — *existe* [@pascal-2026-11-28-hors-perimetre ; @pascal-2026-12-01-aucune-emission-decidee]
+Ce document décrira des projets de monnaie et de jetons. — *spécifié* [@pascal-2026-12-01-aucune-emission-decidee]
 
-Savoir si le règlement MiCA s'applique à ce document, ou aux projets qu'il décrira (JOURNAL, TAR et TSL), reste à instruire par un juriste avant toute émission. Ce document n'en conclut rien. — *ouvert* [@pascal-2026-11-28-titre-et-avertissement ; @pascal-2026-12-01-etat-de-l-avertissement]
+Ce document « n'émet et ne vend aucun jeton, et ne constitue ni une offre, ni une promesse de rendement, ni un avis juridique ». Aucune émission n'est décidée au 1er décembre 2026. — *existe* [@pascal-2026-11-28-hors-perimetre ; @pascal-2026-12-01-aucune-emission-decidee]
 
-La section 7 nommera les textes à examiner : voir la [section 7](07-cadre-reglementaire.md). — *spécifié* [@pascal-2026-11-28-titre-et-avertissement]
+La qualification juridique de ce document et des projets qu'il décrira (JOURNAL, TAR et TSL) reste à instruire par un juriste avant toute émission. Ce document n'en conclut rien. — *ouvert* [@pascal-2026-11-28-titre-et-avertissement ; @pascal-2026-12-01-etat-de-l-avertissement]
+
+La [section 7](07-cadre-reglementaire.md) nommera les textes à examiner ; elle n'est pas encore écrite. — *spécifié* [@pascal-2026-11-28-titre-et-avertissement]
 
 ## Lire un paragraphe
 
@@ -34,7 +36,7 @@ Le marqueur a trois pièces, après le texte : le tiret long (—), l'état, pui
 Voici comment lire les sources. — *existe* [@pascal-2026-11-29-marqueurs]
 
 - Plusieurs sources sont séparées par un point-virgule. Chacune commence par `@`, suivi de sa clé.
-- La clé est un nom court qui désigne une source du registre. Après elle, une virgule introduit le renvoi précis.
+- La clé est un nom court qui désigne une source dans le registre, la liste de toutes les sources. Après elle, une virgule peut introduire le renvoi précis.
 - Pour le code de nemeton, le renvoi donne un nom de fonction ou de table et des lignes du fichier, à la version citée : `NDP_LEVELS l. 27 à 68` dans l'exemple.
 - Pour le livre, le renvoi donne le chapitre et une courte citation : `[@livre, ch. 18 §3.1, « la normalisation ne peut pas être définitive »]`.
 
@@ -68,7 +70,7 @@ Une clé commence par un mot qui dit de quelle sorte de source il s'agit. Il y e
 
 Une décision est toujours celle de Pascal. Claude n'apparaît que s'il a décidé par délégation. — *existe* [@pascal-2026-11-29-autorite-des-decisions]
 
-Le registre, liste de toutes les sources, est le fichier [sources.json](sources.json). Il décrit chaque source : titre, auteur, date, adresse. Dans le fichier comme sur la page du dépôt, les clés s'affichent telles quelles : on les y cherche. — *existe* [@pascal-2026-11-29-marqueurs ; @pascal-2026-11-28-citations-du-livre]
+Le registre est le fichier [sources.json](sources.json). Il décrit chaque source : titre, auteur, date et, selon le cas, adresse ou ISBN. Dans le fichier comme sur la page du dépôt, les clés s'affichent telles quelles : on les y cherche. — *existe* [@pascal-2026-11-29-marqueurs ; @pascal-2026-11-28-citations-du-livre]
 
 ## Ce que le contrôle vérifie
 
