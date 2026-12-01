@@ -1,7 +1,7 @@
 # ADR 0001 — Fabrication du PDF
 
 - **Date :** 2026-12-01
-- **Statut :** proposée (version 3, après deux critiques du contradicteur et quatorze décisions de Pascal), à trancher par Pascal
+- **Statut :** proposée (version 3, après trois lectures du contradicteur et seize décisions de Pascal), à trancher par Pascal
 - **Proposée par :** Claude (orchestrateur)
 - **Tranchée par :** Pascal
 
@@ -17,7 +17,7 @@ Trois versions :
 
 - **Version 1** : Pandoc et XeLaTeX, marqueurs imprimés tels qu'écrits, une page par section même vide, PDF gardé comme pièce jointe à chaque fusion. Critiquée en six points par le contradicteur (journal l. 241). Écart dit à Pascal (l. 242) : elle servait l'accord du script et de Pandoc plus que le lecteur du PDF.
 - **Version 2** : écrite d'après huit décisions de Pascal (l. 243 à 250). Critiquée par le contradicteur (l. 252) : tient avec corrections ; mots ajoutés ou perdus, constats faux, cinq questions de sens sans réponse. Deux écarts dits à Pascal (l. 253).
-- **Version 3**, celle-ci : corrigée, et complétée par six décisions de Pascal (l. 254 à 259).
+- **Version 3**, celle-ci : corrigée, et complétée par six décisions de Pascal (l. 254 à 259) ; relue pour sa fidélité par le contradicteur (l. 261), puis corrigée encore, avec deux décisions de Pascal (l. 263 et 264).
 
 Constats, chacun avec sa provenance :
 
@@ -65,7 +65,7 @@ Chaque point porte la ligne du journal où Pascal l'a tranché. Ce qui n'en port
 7. **L'ordre et les sections non écrites** (l. 246, précisée par l. 257). Page de titre, section 0, page « État du document », puis les sections. Le PDF ne compose que les sections écrites. Une seule page « État du document » donne les seize titres dans l'ordre, chacun suivi de « écrite » ou « à venir ». Un renvoi vers une section à venir mène à cette page.
 8. **Aucune phrase récrite** (l. 247). Le texte du PDF est exactement celui du dépôt. Les liens entre sections deviennent des renvois internes au PDF, sans changement de mots. La section 0 est corrigée par une demande de fusion validée par Pascal, pour dire que le registre est le fichier `sources.json` du dépôt et que la version imprimée le reproduit dans sa table des sources. Dit à Pascal avec sa réponse : toute phrase qui ne vaut que pour l'une des deux formes doit être écrite pour valoir dans les deux.
 9. **Les liens vers les fichiers du dépôt** (l. 259). Un lien vers un fichier qui n'est pas une section garde ses mots et mène, dans le PDF, à l'adresse publique du même fichier sur GitHub, à l'état exact du dépôt dont le PDF est tiré.
-10. **La table des sources** (l. 248, corrigée et étendue par l. 255). Tirée du registre. Pour chaque source : la clé, le titre, l'auteur, la date, et l'adresse ou l'ISBN s'il y en a. Les notes de travail ne s'impriment pas. Pour une décision, la table ajoute le renvoi exact qui la prouve : fichier du dépôt et ligne, tirés du champ des renvois du registre. Dans la table, un terme refusé n'est admis que dans le titre de la décision qui l'écarte : les quatre titres concernés s'impriment tels quels, parce qu'ils citent le terme entre guillemets sans l'employer.
+10. **La table des sources** (l. 248, corrigée et étendue par l. 255 et 264). Tirée du registre. Pour chaque source : la clé, le titre, l'auteur, la date, et l'adresse ou l'ISBN s'il y en a. Les notes de travail ne s'impriment pas. Pour une décision, la table ajoute le renvoi exact qui la prouve : fichier du dépôt et ligne, tirés du champ des renvois du registre. Dans la table, un terme refusé n'est admis que dans le titre de la décision qui l'écarte : les trois titres concernés (« livre blanc », « monnaie libre », « collège ») s'impriment tels quels, parce qu'ils citent le terme entre guillemets sans l'employer. Le titre de l'entrée `pascal-2026-12-01-avertissement-ne-se-presente-pas-comme`, qui reproduisait la phrase entière de l'avertissement, est raccourci en « Formulation de la première phrase de l'avertissement ».
 11. **Le contrôle de concordance** (l. 249, corrigée par l. 263). Au grain du marqueur, sur chaque demande de fusion, avant la validation de Pascal. Il relève dans le dépôt les marqueurs de chaque section, avec leur état et leurs clés ; il relit le PDF fabriqué et y cherche les mêmes, dans le même ordre ; il vérifie que chaque clé du PDF mène à une ligne de la table. Un écart bloque la fusion. Une clé coupée ou tronquée bloque la fusion, comme un marqueur perdu. Le reste de la mise en page (tableau qui déborde sans abîmer une clé, ligne trop pleine, page mal coupée) reste l'affaire du relecteur, qui regarde le PDF.
 12. **Les clés** (l. 250, 255 et 258). Avant la première diffusion, elles peuvent être renommées, et Pascal les relit avec les titres de la table ; la clé `texte-bultot-trm` est renommée `texte-bultot-theorie-relative-de-la-monnaie`. À partir de la première diffusion, une clé ne change plus et n'est jamais réutilisée ; une décision remplacée reçoit une nouvelle clé, l'ancienne reste au registre, marquée « remplacée par » ; le script de vérification compare les clés à celles de la dernière version diffusée et refuse toute disparition. Exception écrite : une clé `nemeton-…` désigne un fichier du paquet, non un état de ce fichier ; elle ne change pas d'une version citée à l'autre, et la table imprime pour elle la version citée et l'adresse exacte du fichier à cette version.
 
@@ -121,16 +121,16 @@ Chaque point porte la ligne du journal où Pascal l'a tranché. Ce qui n'en port
 
 - **Section 0** : sa phrase sur le registre est corrigée (point 8), par une demande de fusion validée par Pascal.
 - **Sections 0 et 3** : leurs sept liens vers des fichiers du dépôt (trois dans la section 0, quatre dans la section 3) changent de cible dans le PDF, sans changement de mots (point 9).
-- **Registre** : une clé renommée (point 12). Elle n'est employée dans aucune section au 01/12/2026.
+- **Registre** : un titre raccourci (point 10) et une clé renommée (point 12). Elle n'est employée dans aucune section au 01/12/2026.
 - **ADR 0002** : un complément est à instruire le moment venu, pour les clés figées, la marque « remplacée par », et le contrôle des termes dans les titres du registre.
-- **Spécification** : son §1 et son critère 2 disent que « livre blanc » n'apparaît pas dans le texte publié ; le critère 2 refuse aussi « monnaie libre » et « collège » pour les chambres ; ils sont à accorder avec le point 10 (ces termes paraissent dans quatre titres de la table). Un critère dira que la fabrication et la concordance réussissent sur chaque demande de fusion. À soumettre à Pascal.
+- **Spécification** : son §1 et son critère 2 disent que « livre blanc » n'apparaît pas dans le texte publié ; le critère 2 refuse aussi « monnaie libre » et « collège » pour les chambres ; ils sont à accorder avec le point 10 (ces termes paraissent dans trois titres de la table). Un critère dira que la fabrication et la concordance réussissent sur chaque demande de fusion. À soumettre à Pascal.
 - **Missions** : fabrication du PDF ; contrôle de concordance.
 
 ## Sources
 
 - `docs/brief.md` (productions) ; `docs/spec.md` §1, §3, §6 et §8.
 - `docs/adr/0002-marqueurs-de-source-et-de-statut.md` ; `docs/adr/0003-version-de-nemeton-et-reverification.md` ; en-tête de `outils/verifier.py` (« Limites connues »).
-- `pilotage/journal.md`, 01/12/2026 : l. 226 (question de Pascal) et 230 (sa décision) ; l. 241 et 252 (critiques du contradicteur) ; l. 242 et 253 (écarts de l'orchestrateur) ; l. 243 à 250, 254 à 259 et 263 (décisions de Pascal).
+- `pilotage/journal.md`, 01/12/2026 : l. 226 (question de Pascal) et 230 (sa décision) ; l. 241 et 252 (critiques du contradicteur) ; l. 242 et 253 (écarts de l'orchestrateur) ; l. 243 à 250, 254 à 259, 263 et 264 (décisions de Pascal).
 - Essais du 01/12/2026, hors dépôt : orchestrateur (Pandoc 3.1.3, XeLaTeX de TeX Live 2023) ; contradicteur (Quarto 1.11.9).
 
 ## Question de contrôle
