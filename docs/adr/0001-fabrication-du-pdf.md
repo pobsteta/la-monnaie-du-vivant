@@ -86,7 +86,7 @@ Chaque point porte la ligne du journal où Pascal l'a tranché. Ce qui n'en port
 - **Aucune machine ne vérifie que le texte du PDF est celui du dépôt hors marqueurs.** La promesse du point 8 n'est contrôlée que pour les marqueurs, la page de titre et les liens.
 - **Les renvois imprimés dans la table ne sont contrôlés par aucun script.** Justes aujourd'hui, ils visent des numéros de ligne qui peuvent bouger, notamment dans `docs/brief.md`.
 - **Les titres et les clés du registre deviennent du texte publié** que le script ne lit pas : la règle du point 10 sur les termes refusés est tenue par relecture, jusqu'à ce qu'un complément à l'ADR 0002 étende le contrôle au registre. Pascal les relit avant toute diffusion.
-- **Les mots fixes ajoutés par la fabrication** sont trois, et écrits ici seulement : « Version de travail, non diffusée », « État du document », « écrite » et « à venir ». S'y ajoute le titre de la table des sources, à trancher par Pascal.
+- **Les mots fixes ajoutés par la fabrication** sont écrits ici seulement : « Version de travail, non diffusée », « État du document », « écrite » et « à venir ». S'y ajoute le titre de la table des sources, à trancher par Pascal.
 - **L'« état du dépôt »** imprimé sur chaque page doit être celui de la branche lue, non l'état provisoire que GitHub fabrique pour une demande de fusion. Aucun PDF de `main` n'existe après une fusion.
 - **Les liens du point 9** ne valent que tant que le dépôt reste public et sur GitHub ; sur papier, le lecteur lit le mot sans adresse (dit à Pascal, l. 259).
 - **Pour le code, la clé seule ne suffit pas** à identifier une source : il faut lire la version dans la table (dit à Pascal, l. 258).
