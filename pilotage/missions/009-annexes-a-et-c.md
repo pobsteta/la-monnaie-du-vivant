@@ -24,7 +24,11 @@
 
 ## Ma réponse d'abord
 
-> À remplir par Pascal, ou à écarter par lui d'un mot.
+> « Qu'on parle tous la même langue. »
+>
+> — Pascal, le 2 décembre 2026, avant le plan de l'agent. L'orchestrateur a donné trois formulations de sens différents ; Pascal a retenu la première (« 1 »).
+>
+> Ce que cela fait regarder d'abord : le glossaire — tous les termes du document, chacun avec sa définition et sa source, y compris ceux que les sections sur la monnaie et la gouvernance emploieront ; l'annexe C reste courte. Prix dit à Pascal : plusieurs termes n'ont pas de définition décidée ; le glossaire les marque « à trancher par Pascal », et des questions lui reviendront.
 
 ## L'Homme
 
