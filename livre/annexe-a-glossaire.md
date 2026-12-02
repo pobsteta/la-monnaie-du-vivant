@@ -4,14 +4,16 @@ Ce glossaire donne, pour chaque terme du document, sa définition, l'origine de 
 
 L'origine de la définition est dite en cinq formules, parfois jointes : « décidée » quand une décision de Pascal la donne, « constatée dans le code » quand le paquet `nemeton` à la version citée la donne, « citée du livre » ou « citée de Bultot » quand elle vient de ces deux textes, qui restent hors du dépôt, et « à trancher par Pascal » quand aucune source ne la donne. Les cinq états sont définis dans la [section 0](00-avertissement.md) ; ils ne sont pas recopiés ici. — *existe* [@pascal-2026-12-01-definition-des-etats ; @pascal-2026-11-28-livre-hors-depot]
 
+L'état d'une ligne est celui du terme défini. — *spécifié* [@pascal-2026-12-02-etat-d-une-ligne-du-glossaire]
+
 ## Mesurer
 
 Les douze familles, leur vocation et leur mesure sont dans la [section 3](03-mesurer-vivreenforet.md), tableau « Les douze familles » ; les cinq niveaux de précision sont dans le tableau « Les sources de données » de la même section. Le glossaire n'en recopie pas les lignes. — *existe* [@pascal-2026-11-28-ce-qui-fait-foi]
 
 | Terme | Définition | Origine de la définition | État et sources |
 |---|---|---|---|
-| Néméton | Le livre dit : « une façon cohérente de tenir ensemble ce que l'histoire a séparé ». La décision dit de « La monnaie du vivant » qu'elle décrit « la méthode Néméton : comment on mesure la forêt en douze dimensions (VIVREENFORET), comment on la rémunère (JOURNAL, TAR et TSL) et comment on la gouverne (GFG) ». | décidée | *spécifié* [@livre, ch. 16, « une façon cohérente de tenir ensemble ce que l'histoire a séparé » ; @pascal-2026-11-28-en-une-phrase] |
-| `nemeton` (le paquet) | Le paquet R qui met en œuvre la méthode Néméton. Son application Shiny est dans un autre paquet, `nemetonshiny`. | constatée dans le code | *existe* [@nemeton-description, l. 10, 17 et 18] |
+| Néméton | La méthode entière. La décision « en une phrase » la décrit ainsi : « comment on mesure la forêt en douze dimensions (VIVREENFORET), comment on la rémunère (JOURNAL, TAR et TSL) et comment on la gouverne (GFG) ». Le livre dit : « une façon cohérente de tenir ensemble ce que l'histoire a séparé ». | décidée | *spécifié* [@pascal-2026-12-02-nemeton-methode-entiere ; @pascal-2026-11-28-en-une-phrase ; @livre, ch. 16, « une façon cohérente de tenir ensemble ce que l'histoire a séparé »] |
+| `nemeton` (le paquet) | Le paquet R qui met en œuvre la mesure de la méthode Néméton. Son application Shiny est dans un autre paquet, `nemetonshiny`. | constatée dans le code ; décidée | *existe* [@nemeton-description, l. 10 à 14, 17 et 18 ; @pascal-2026-12-02-nemeton-methode-entiere] |
 | dimension | Le livre écrit que les douze dimensions de Néméton « sont une tentative pour organiser cette complexité sans la mutiler », et pour « fabriquer une grammaire de signes qui ne ramène pas la forêt à un seul chiffre ». | citée du livre | *existe* [@livre, ch. 17, « sont une tentative pour organiser cette complexité sans la mutiler »] |
 | unité d'analyse | Ce que le paquet mesure : une parcelle forestière par exemple. | constatée dans le code | *existe* [@nemeton-indicators-core, nemeton_compute() l. 1 à 7 et 50] |
 | indicateur | Une grandeur calculée pour une unité à partir de couches de données géographiques, puis ramenée sur une échelle de 0 à 100 avant son agrégation. | constatée dans le code | *existe* [@nemeton-indicators-core, nemeton_compute() l. 1 à 7 et 50 ; @nemeton-family-system, create_family_index() l. 269 et 270] |
@@ -49,7 +51,7 @@ La monnaie du vivant et les jetons sont des projets : le glossaire les dit au fu
 
 | Terme | Définition | Origine de la définition | État et sources |
 |---|---|---|---|
-| monnaie du vivant | Le brief : JOURNAL est la monnaie du vivant. La décision du 02/12/2026, dans les mots de Pascal : « La monnaie du vivant c'est le JOURNAL, TAR et TSL selon le contexte ». | décidée | *spécifié* [@pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-12-02-monnaie-du-vivant-selon-le-contexte] |
+| monnaie du vivant | Deux sens, selon le contexte : JOURNAL seule, que le brief nomme ainsi ; ou l'ensemble formé par JOURNAL, TAR et TSL. | décidée | *spécifié* [@pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-12-02-monnaie-du-vivant-selon-le-contexte] |
 | JOURNAL | Le projet de monnaie du vivant. JOURNAL s'inspirera de la théorie relative de la monnaie et en reprendra le mécanisme, le Dividende Universel à taux fixe. Ses membres ne seront pas seulement des humains, mais aussi les hectares de forêt. | décidée | *spécifié* [@pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-11-28-hectare-membre] |
 | théorie relative de la monnaie | La théorie de Stéphane Laborde, que le manuscrit de Bultot présente. Elle propose « de créer régulièrement de la nouvelle monnaie qui sera à tout moment partagée équitablement parmi l'ensemble des individus ». | citée de Bultot | *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.3, « de créer régulièrement de la nouvelle monnaie qui sera à tout moment partagée équitablement parmi l'ensemble des individus »] |
 | Dividende Universel | Dans la théorie relative de la monnaie, la part de nouvelle monnaie que chaque individu reçoit, la même pour tous. Le manuscrit de Bultot dit qu'elle « est alors appelée dividende universel ». | citée de Bultot | *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.3, « est alors appelée dividende universel »] |
@@ -101,6 +103,7 @@ Le glossaire dit GFG au futur ou par des noms, comme les autres projets. — *ex
 | Terme | Définition | Origine de la définition | État et sources |
 |---|---|---|---|
 | GroundForest | Un système distinct de la plateforme Néméton, qu'elle alimentera. | décidée | *projeté* [@pascal-2026-11-28-groundforest] |
+| plateforme Néméton | Pascal atteste que la plateforme Néméton existe. Aucune source ne dit ce qu'elle est : à trancher par Pascal. | décidée ; nature à trancher par Pascal | *existe* [@pascal-2026-12-02-plateforme-nemeton-existe] |
 | plateforme Néméton | La plateforme Néméton alimentera GroundForest. | décidée | *projeté* [@pascal-2026-11-28-groundforest] |
 | blockchain | Un projet : la décision la réserve à JOURNAL, TAR, TSL, à l'accès à GFG et aux votes. | décidée | *spécifié* [@pascal-2026-11-28-blockchain] |
 | choix de la chaîne | Le choix de la chaîne est ouvert ; il sera instruit par une décision d'architecture. | décidée | *ouvert* [@pascal-2026-11-28-blockchain] |
