@@ -2970,7 +2970,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 02/12/2026, réponse à la question de l'orchestrateur. Ses mots : pilotage/journal.md l. 299 (« La monnaie du vivant c'est le JOURNAL, TAR et TSL selon le contexte »). La lecture en deux sens (JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part) a été proposée par l'orchestrateur et dite à Pascal : pilotage/journal.md l. 299 (« Lecture de l'orchestrateur, dite à Pascal : l'expression a deux sens selon le contexte, JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part »). Pascal l'a ensuite confirmée : à la question « Votre phrase sur « la monnaie du vivant » se lit-elle en deux sens (lecture A : tantôt JOURNAL seule, tantôt l'ensemble JOURNAL, TAR et TSL), ou nomme-t-elle toujours l'ensemble (lecture B) ? », il a répondu « Lecture A » (pilotage/journal.md l. 308). Les phrases de la l. 308 après sa réponse sont de l'orchestrateur. Elle règle la contradiction entre le registre L3 (Q6) et le brief l. 76. Elle complète la décision pascal-2026-11-28-monnaie-du-vivant sans la remplacer.",
+    "note": "Décision de Pascal du 02/12/2026, réponse à la question de l'orchestrateur. Ses mots : pilotage/journal.md l. 299 (« La monnaie du vivant c'est le JOURNAL, TAR et TSL selon le contexte »). La lecture en deux sens (JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part) a été proposée par l'orchestrateur et dite à Pascal : pilotage/journal.md l. 299 (« Lecture de l'orchestrateur, dite à Pascal : l'expression a deux sens selon le contexte, JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part »). Pascal l'a ensuite confirmée : à la question « Votre phrase sur « la monnaie du vivant » se lit-elle en deux sens (lecture A : tantôt JOURNAL seule, tantôt l'ensemble JOURNAL, TAR et TSL), ou nomme-t-elle toujours l'ensemble (lecture B) ? », il a répondu « Lecture A » (pilotage/journal.md l. 308). Les phrases de la l. 308 après sa réponse sont de l'orchestrateur. Selon l'orchestrateur (l. 299), elle règle la contradiction entre le registre L3 (Q6) et le brief l. 76. Elle complète la décision pascal-2026-11-28-monnaie-du-vivant sans la remplacer.",
     "custom": {
       "renvois": [
         {
@@ -3011,7 +3011,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 02/12/2026. Question posée : « Que désigne « Néméton » : la méthode entière, la mesure seule, ou les deux selon le contexte ? ». Réponse de Pascal : « La méthode entière ». Ce que la ligne écrit après la réponse (« qui mesure, rémunère et gouverne ; sa partie de mesure s'appelle VIVREENFORET », puis les conséquences pour la section 3) est la formulation de l'orchestrateur, présentée à Pascal comme la proposition qu'il a retenue ; le titre de cette entrée n'écrit que les mots de sa réponse. Renvoi : pilotage/journal.md l. 309. Elle règle l'écart entre le brief l. 26 et la section 3 ; elle précise la décision « en une phrase » sans la remplacer.",
+    "note": "Décision de Pascal du 02/12/2026. Question posée : « Que désigne « Néméton » : la méthode entière, la mesure seule, ou les deux selon le contexte ? ». Réponse de Pascal : « La méthode entière ». Ce que la ligne écrit après la réponse (« qui mesure, rémunère et gouverne ; sa partie de mesure s'appelle VIVREENFORET », puis les conséquences pour la section 3) est la formulation de l'orchestrateur, présentée à Pascal comme la proposition qu'il a retenue ; le titre de cette entrée n'écrit que les mots de sa réponse. Renvoi : pilotage/journal.md l. 309. Selon l'orchestrateur (l. 309), cette réponse règle l'écart entre le brief l. 26 (méthode entière) et, d'autre part, la section 3 et le registre L3, Q3 (la mesure). Le titre de la section 3, « Mesurer : VIVREENFORET », a été choisi par Pascal à part : pilotage/journal.md l. 319 (« à la question « Quel titre retenez-vous : A, B ou C ? » : « A » »).",
     "custom": {
       "renvois": [
         {
@@ -3088,7 +3088,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 02/12/2026. Question posée : « Retenez-vous que l'état d'une ligne du glossaire est celui du terme défini ? ». Réponse de Pascal : « oui ». Ce que la ligne écrit après la réponse (« non celui de chacune de ses sources », l'exemple du terme décidé et pas encore réalisé, la précision à écrire dans l'ADR 0002, point 4) est la formulation de l'orchestrateur, présentée à Pascal avant sa réponse. Renvoi : pilotage/journal.md l. 312.",
+    "note": "Décision de Pascal du 02/12/2026. Question posée : « Retenez-vous que l'état d'une ligne du glossaire est celui du terme défini ? ». Réponse de Pascal : « oui ». Ce que la ligne écrit après la réponse (« non celui de chacune de ses sources », l'exemple du terme décidé et pas encore réalisé, la précision à écrire dans l'ADR 0002, point 4) est la formulation de l'orchestrateur, inscrite après la réponse. Dit à Pascal avant sa réponse : sur ces lignes, le lecteur ne voit pas que la citation du livre est un fait déjà constatable. Renvoi : pilotage/journal.md l. 312.",
     "custom": {
       "renvois": [
         {
