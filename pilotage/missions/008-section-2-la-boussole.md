@@ -24,7 +24,11 @@
 
 ## Ma réponse d'abord
 
-> À remplir par Pascal, ou à écarter par lui d'un mot. L'orchestrateur a donné trois formulations de sens différents le 02/12/2026 ; Pascal a répondu « ok on continue la rédaction alors », sans en retenir une. La question lui est reposée.
+> « Qu'on y lise les règles que tout le reste doit tenir. »
+>
+> — Pascal, le 2 décembre 2026, avant le plan de l'agent. L'orchestrateur a donné trois formulations de sens différents ; Pascal a retenu la deuxième (« 2 »).
+>
+> Ce que cela fait regarder d'abord : chaque principe est-il une règle nette, que les sections sur JOURNAL, TAR, TSL et GFG pourront respecter et citer ? Prix dit à Pascal : une section courte et sèche, qui laisse le « pourquoi » au livre.
 
 ## L'Homme
 
