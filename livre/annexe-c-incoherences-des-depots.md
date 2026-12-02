@@ -2,7 +2,7 @@
 
 Cette annexe relève des endroits où le paquet `nemeton` ne dit pas la même chose de lui-même, puis, dans une dernière partie, des recoupements entre indicateurs. Elle porte sur la version citée, l'étiquette `v2026.11.49`, lue dans un clone à cette étiquette. Pour chaque écart, elle donne les deux endroits, avec le fichier et la ligne. — *existe* [@pascal-2026-11-29-version-nemeton ; @pascal-2026-11-28-autorite-code-document]
 
-Elle constate, elle ne juge pas. Quand une décision de Pascal dit lequel des deux endroits fait foi, la colonne « Ce que dit une décision de Pascal » le rappelle ; sinon elle écrit qu'aucune décision ne tranche. Les chiffres et les niveaux de précision que l'écart touche sont ceux de la [section 3](03-mesurer-la-methode-nemeton.md), dans son paragraphe daté. — *existe* [@pascal-2026-12-01-chiffres-de-version ; @pascal-2026-11-28-autorite-code-document]
+Elle constate, elle ne juge pas. Quand une décision de Pascal dit lequel des deux endroits fait foi, la colonne « Ce que dit une décision de Pascal » le rappelle ; sinon elle écrit qu'aucune décision ne tranche. Les chiffres et les niveaux de précision que l'écart touche sont ceux de la [section 3](03-mesurer-vivreenforet.md), dans son paragraphe daté. — *existe* [@pascal-2026-12-01-chiffres-de-version ; @pascal-2026-11-28-autorite-code-document]
 
 | Objet | Un endroit | L'autre endroit | Ce que dit une décision de Pascal | État et sources |
 |---|---|---|---|---|

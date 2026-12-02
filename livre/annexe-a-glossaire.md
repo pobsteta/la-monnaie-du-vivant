@@ -6,7 +6,7 @@ L'origine de la définition est dite en cinq formules, parfois jointes : « déc
 
 ## Mesurer
 
-Les douze familles, leur vocation et leur mesure sont dans la [section 3](03-mesurer-la-methode-nemeton.md), tableau « Les douze familles » ; les cinq niveaux de précision sont dans le tableau « Les sources de données » de la même section. Le glossaire n'en recopie pas les lignes. — *existe* [@pascal-2026-11-28-ce-qui-fait-foi]
+Les douze familles, leur vocation et leur mesure sont dans la [section 3](03-mesurer-vivreenforet.md), tableau « Les douze familles » ; les cinq niveaux de précision sont dans le tableau « Les sources de données » de la même section. Le glossaire n'en recopie pas les lignes. — *existe* [@pascal-2026-11-28-ce-qui-fait-foi]
 
 | Terme | Définition | Origine de la définition | État et sources |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Les douze familles, leur vocation et leur mesure sont dans la [section 3](03-mes
 | indicateur conditionnel | Un indicateur qui exige une source que les couches de base ne fournissent pas ; sans elle, il rend une valeur absente et le dit. | constatée dans le code | *existe* [@nemeton-indicators-core, list_indicators() l. 376 à 384] |
 | famille | Un groupe d'indicateurs, avec une lettre et un nom. Les douze familles qui font foi sont celles du paquet. | décidée | *existe* [@nemeton-indicator-config, INDICATOR_FAMILIES l. 1 ; @pascal-2026-11-28-ce-qui-fait-foi] |
 | vocation (d'une famille) | Ce que la famille a pour objet. Les douze vocations sont validées. | décidée | *spécifié* [@pascal-2026-12-01-vocations-des-familles] |
-| chacune des douze familles est rattachée à TAR, à TSL ou aux deux | La règle du brief, « d'après son sens ». Le brief l'appelle « la vocation, par famille », et la décision rapportée le même jour « vocation stable » ; la [section 3](03-mesurer-la-methode-nemeton.md) appelle « vocation » ce que la famille a pour objet. Les deux emplois du mot se heurtent : le nom de cette règle est à trancher par Pascal. | décidée ; nom à trancher par Pascal | *spécifié* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-12-01-vocations-des-familles] |
+| chacune des douze familles est rattachée à TAR, à TSL ou aux deux | La règle du brief, « d'après son sens ». Le brief l'appelle « la vocation, par famille », et la décision rapportée le même jour « vocation stable » ; la [section 3](03-mesurer-vivreenforet.md) appelle « vocation » ce que la famille a pour objet. Les deux emplois du mot se heurtent : le nom de cette règle est à trancher par Pascal. | décidée ; nom à trancher par Pascal | *spécifié* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-12-01-vocations-des-familles] |
 | ouverture à l'émission | Règle : une famille ne donnera lieu à des jetons que si ses indicateurs du moment mesurent un service que le gestionnaire peut améliorer. Ce constat sera daté, refait à chaque version du paquet et voté par GFG. | décidée | *spécifié* [@pascal-2026-11-28-vocation-et-ouverture] |
 | score de famille | La moyenne, par défaut, des scores de ses indicateurs disponibles. | constatée dans le code | *existe* [@nemeton-family-system, create_family_index() l. 117, 133 à 139 et 165] |
 | indice général | La moyenne des scores des familles disponibles, quand toutes viennent du même niveau de précision ; quand elles viennent de niveaux différents, chaque famille pèse selon le poids de son niveau. | constatée dans le code | *existe* [@nemeton-ndp, compute_general_index() l. 638 à 646, compute_general_index_mixed() l. 749] |

@@ -1,10 +1,10 @@
-# Mesurer : la méthode Néméton
+# Mesurer : VIVREENFORET
 
-Néméton mesure une unité d'analyse, une parcelle forestière par exemple. Il le fait au moyen d'indicateurs : chacun est une grandeur calculée pour l'unité à partir de couches de données géographiques. Chaque indicateur est ramené sur une échelle de 0 à 100. Les indicateurs d'une même famille donnent un score de famille, et les scores des familles un indice général. Le niveau de précision dit la qualité des données employées, et donc la confiance due au résultat. — *existe* [@nemeton-indicators-core, nemeton_compute() l. 1 à 7 et 50 ; @nemeton-family-system, create_family_index() l. 269 et 270 ; @nemeton-ndp, l. 4 et 5, compute_general_index() l. 640 et 641]
+Le paquet `nemeton` mesure une unité d'analyse, une parcelle forestière par exemple. Il le fait au moyen d'indicateurs : chacun est une grandeur calculée pour l'unité à partir de couches de données géographiques. Chaque indicateur est ramené sur une échelle de 0 à 100. Les indicateurs d'une même famille donnent un score de famille, et les scores des familles un indice général. Le niveau de précision dit la qualité des données employées, et donc la confiance due au résultat. — *existe* [@nemeton-indicators-core, nemeton_compute() l. 1 à 7 et 50 ; @nemeton-family-system, create_family_index() l. 269 et 270 ; @nemeton-ndp, l. 4 et 5, compute_general_index() l. 640 et 641]
 
 ## Ce qui fait foi
 
-Pour la mesure, le code du paquet `nemeton` fait foi. Cette section décrit la méthode d'après une version publiée du paquet, qu'elle cite. Elle ne recopie pas ce que le code sait dire lui-même : elle y renvoie. — *existe* [@pascal-2026-11-28-autorite-code-document ; @pascal-2026-11-29-version-nemeton]
+Pour la mesure, le code du paquet `nemeton` fait foi. Cette section décrit la mesure d'après une version publiée du paquet, qu'elle cite. Elle ne recopie pas ce que le code sait dire lui-même : elle y renvoie. — *existe* [@pascal-2026-11-28-autorite-code-document ; @pascal-2026-11-29-version-nemeton]
 
 Les familles durent, les indicateurs changent. Pascal l'a dit ainsi : « À terme seule les familles comptent car les indicateurs les constituants vont évoluer avec le temps ». Le corps de la section porte donc les familles, leur vocation, les principes de la mesure et, pour chaque famille, ce que le paquet mesure à la version citée. Les chiffres liés à la version sont réunis dans un seul paragraphe daté, à la fin. — *existe* [@pascal-2026-11-28-seules-les-familles-comptent ; @pascal-2026-12-01-chiffres-de-version]
 
