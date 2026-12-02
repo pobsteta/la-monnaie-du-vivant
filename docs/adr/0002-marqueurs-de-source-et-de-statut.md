@@ -212,10 +212,10 @@ Aucune ne touche au sens ; chacune fixe un nom, une frontière ou une sortie pou
 
 ## Précisions du 2026-12-02 (annexes A et C)
 
-Deux décisions de Pascal, prises après la relecture du glossaire, précisent cette décision sans la défaire.
+Deux décisions de Pascal, prises après la relecture du glossaire, précisent cette décision sans la défaire. Pour chacune, la réponse de Pascal est donnée d'abord ; le reste est dit comme venant de l'orchestrateur.
 
-- **La note sur un mot du livre est levée** (journal l. 310). La section C annonçait que le glossaire noterait une fois que le livre dit « collège » là où le document dit « chambre ». Cette note n'est pas écrite : dans les chapitres 16 à 21 du livre, « collège » ne désigne que le collège scientifique, et le livre écrit « trois « chambres » » (ch. 20). L'emploi de ce mot pour une chambre vient de l'ancien texte, non du livre. L'exemption de la courte citation du livre reste telle quelle.
-- **L'état d'une ligne du glossaire** (journal l. 312). Au point 4 (« Grain »), pour le glossaire seulement : l'état d'une ligne est celui du terme défini. Un terme décidé et pas encore réalisé est « spécifié », même quand une citation du livre vient à l'appui ; la ligne n'est pas coupée en deux. Partout ailleurs, le point 4 s'applique tel quel.
+- **La note sur un mot du livre est levée.** À la question « Levez-vous la demande de cette note ? », Pascal a répondu « Oui » (journal l. 310). La section C du complément n° 1 annonçait que le glossaire noterait une fois que le livre dit « collège » là où le document dit « chambre » ; cette note n'est pas écrite. Motif, constaté par l'orchestrateur et deux relecteurs dans la reconnaissance de caractères du livre : aux chapitres 16 à 21, « collège » ne désigne que le collège scientifique, et le livre écrit « trois « chambres » » (ch. 20).
+- **L'état d'une ligne du glossaire.** À la question « Retenez-vous que l'état d'une ligne du glossaire est celui du terme défini ? », Pascal a répondu « oui » (journal l. 312). Lecture de l'orchestrateur, pour le point 4 (« Grain ») : dans le glossaire seulement, un terme décidé et pas encore réalisé est « spécifié », même quand une citation du livre vient à l'appui, et la ligne n'est pas coupée en deux ; partout ailleurs, le point 4 s'applique tel quel.
 
 ## Le crible FRANCE
 
