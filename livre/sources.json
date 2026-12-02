@@ -596,6 +596,623 @@
     }
   },
   {
+    "id": "nemeton-pkgdown",
+    "type": "software",
+    "title": "nemeton — _pkgdown.yml (site du paquet ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/_pkgdown.yml",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin _pkgdown.yml. Lu dans un clone à cette étiquette le 02/12/2026. l. 14 : dit « 41 indicateurs (31 de base + 10 conditionnels), 12 familles » ; l. 49 : famille W nommée « Eau & Regulation ».",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "_pkgdown.yml",
+      "reperes": [
+        {
+          "ligne": 14,
+          "mots": "41 indicateurs (31 de base + 10 conditionnels), 12 familles"
+        },
+        {
+          "ligne": 49,
+          "mots": "Famille W - Eau & Regulation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-changelog",
+    "type": "software",
+    "title": "nemeton — CHANGELOG.md (journal des changements ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/CHANGELOG.md",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin CHANGELOG.md. Lu dans un clone à cette étiquette le 02/12/2026. l. 11 : section « [Unreleased] » ; l. 13 : première version datée : 2026.11.45.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "CHANGELOG.md",
+      "reperes": [
+        {
+          "ligne": 11,
+          "mots": "## [Unreleased]"
+        },
+        {
+          "ligne": 13,
+          "mots": "## [2026.11.45] - 2026-11-24"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-citation",
+    "type": "software",
+    "title": "nemeton — inst/CITATION (fiche de citation R ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/inst/CITATION",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin inst/CITATION. Lu dans un clone à cette étiquette le 02/12/2026. l. 6 : numéro de version cité : 0.14.0.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "inst/CITATION",
+      "reperes": [
+        {
+          "ligne": 6,
+          "mots": "R package version 0.14.0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-package-r",
+    "type": "software",
+    "title": "nemeton — R/nemeton-package.R (documentation du paquet ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/nemeton-package.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/nemeton-package.R. Lu dans un clone à cette étiquette le 02/12/2026. l. 12 : 12 familles de services écosystémiques.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/nemeton-package.R",
+      "reperes": [
+        {
+          "ligne": 12,
+          "mots": "visualize multi-family biophysical indicators across 12 ecosystem service"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-package-rd",
+    "type": "software",
+    "title": "nemeton — man/nemeton-package.Rd (aide du paquet ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/man/nemeton-package.Rd",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin man/nemeton-package.Rd. Lu dans un clone à cette étiquette le 02/12/2026. l. 11 : 41 indicateurs, 12 familles.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "man/nemeton-package.Rd",
+      "reperes": [
+        {
+          "ligne": 11,
+          "mots": "Calculate 41 biophysical indicators grouped in 12 ecosystem service families"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-compute-rd",
+    "type": "software",
+    "title": "nemeton — man/nemeton_compute.Rd (aide de nemeton_compute ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/man/nemeton_compute.Rd",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin man/nemeton_compute.Rd. Lu dans un clone à cette étiquette le 02/12/2026. l. 23 : 44 indicateurs pour « all » ; l. 25 : 31 indicateurs de base.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "man/nemeton_compute.Rd",
+      "reperes": [
+        {
+          "ligne": 23,
+          "mots": "44 indicators of"
+        },
+        {
+          "ligne": 25,
+          "mots": "31 base indicators"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-indicators-naturalness",
+    "type": "software",
+    "title": "nemeton — R/indicators-naturalness.R (indicateurs de naturalité ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/indicators-naturalness.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicators-naturalness.R. Lu dans un clone à cette étiquette le 02/12/2026. l. 153 : famille nommée « Naturalite ».",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/indicators-naturalness.R",
+      "reperes": [
+        {
+          "ligne": 153,
+          "mots": "la famille Naturalite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-indicators-social",
+    "type": "software",
+    "title": "nemeton — R/indicators-social.R (indicateurs sociaux ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/indicators-social.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicators-social.R. Lu dans un clone à cette étiquette le 02/12/2026. l. 1 : famille S : « Social & Recreational Services » ; l. 383 : famille S nommée « Social & Usages ».",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/indicators-social.R",
+      "reperes": [
+        {
+          "ligne": 1,
+          "mots": "Social & Recreational Services Indicators (Family S)"
+        },
+        {
+          "ligne": 383,
+          "mots": "la famille Social & Usages"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-indicateur-p4-rendement-net",
+    "type": "software",
+    "title": "nemeton — R/indicateur_p4_rendement_net.R (indicateur P4, rendement net du risque ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/indicateur_p4_rendement_net.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicateur_p4_rendement_net.R. Lu dans un clone à cette étiquette le 02/12/2026. l. 1 : indicateur P4, rendement net du risque ; l. 72 : P4 rattaché à la famille P.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/indicateur_p4_rendement_net.R",
+      "reperes": [
+        {
+          "ligne": 1,
+          "mots": "# P4 -- rendement net du risque (spec 072, M1 et M3)"
+        },
+        {
+          "ligne": 72,
+          "mots": "indicator of family P (like B4, R5, T3)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-vignette-indicator-families",
+    "type": "software",
+    "title": "nemeton — vignettes/indicator-families_fr.Rmd (vignette des familles ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/vignettes/indicator-families_fr.Rmd",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin vignettes/indicator-families_fr.Rmd. Lu dans un clone à cette étiquette le 02/12/2026. l. 25 : 12 familles ; l. 48 : famille S nommée « Social & Usages ».",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "vignettes/indicator-families_fr.Rmd",
+      "reperes": [
+        {
+          "ligne": 25,
+          "mots": "**12 familles d'indicateurs**"
+        },
+        {
+          "ligne": 48,
+          "mots": "| **S** | Social & Usages |"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-vignette-fiche-c2-ndvi",
+    "type": "software",
+    "title": "nemeton — vignettes/fiche-c2-ndvi_fr.Rmd (fiche de l'indicateur C2 ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/vignettes/fiche-c2-ndvi_fr.Rmd",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin vignettes/fiche-c2-ndvi_fr.Rmd. Lu dans un clone à cette étiquette le 02/12/2026. l. 28 : famille C nommée « Carbone & Vitalité » ; l. 107 : « les 41 indicateurs ».",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "vignettes/fiche-c2-ndvi_fr.Rmd",
+      "reperes": [
+        {
+          "ligne": 28,
+          "mots": "**C — Carbone & Vitalité**"
+        },
+        {
+          "ligne": 107,
+          "mots": "calcule les 41 indicateurs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-vignette-getting-started",
+    "type": "software",
+    "title": "nemeton — vignettes/getting-started_fr.Rmd (vignette de prise en main ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/vignettes/getting-started_fr.Rmd",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin vignettes/getting-started_fr.Rmd. Lu dans un clone à cette étiquette le 02/12/2026. l. 355 : 12 familles.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "vignettes/getting-started_fr.Rmd",
+      "reperes": [
+        {
+          "ligne": 355,
+          "mots": "Système 12 familles"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-referentiel-familles",
+    "type": "software",
+    "title": "nemeton — specs/001-mvp-v0.2.0/referentiel-familles.md (référentiel des familles (spécification) ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/specs/001-mvp-v0.2.0/referentiel-familles.md",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin specs/001-mvp-v0.2.0/referentiel-familles.md. Lu dans un clone à cette étiquette le 02/12/2026. l. 1 : 12 familles ; l. 171 : 12 familles, 32 indicateurs.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "specs/001-mvp-v0.2.0/referentiel-familles.md",
+      "reperes": [
+        {
+          "ligne": 1,
+          "mots": "# Référentiel des 12 Familles d'Indicateurs"
+        },
+        {
+          "ligne": 171,
+          "mots": "**12 familles - 32 indicateurs**"
+        }
+      ]
+    }
+  },
+  {
     "id": "livre",
     "type": "book",
     "title": "L'Empire des Forêts — De Colbert au Néméton",
@@ -1379,6 +1996,621 @@
     }
   },
   {
+    "id": "pascal-2026-11-28-en-une-phrase",
+    "type": "personal_communication",
+    "title": "« En une phrase » : « La monnaie du vivant » décrit, en un seul document de référence, la méthode Néméton : sa mesure (VIVREENFORET), sa rémunération (JOURNAL, TAR et TSL) et sa gouvernance (GFG), avec pour chaque affirmation sa source et son statut, afin que nemeton et nemetonplateforme puissent s'y conformer",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 26 (« décrit, en un seul document de référence, la méthode Néméton : comment on mesure la forêt en douze dimensions (VIVREENFORET), comment on la rémunère (JOURNAL, TAR et TSL) et comment on la gouverne (GFG), en donnant pour chaque affirmation sa source et son statut, afin que `nemeton` et `nemetonplateforme` puissent s'y conformer ») ; pilotage/journal.md l. 34 (« rubrique « En une phrase » : proposition de Claude validée par Pascal (« je valide ») »). Brief, « Ce que fait La monnaie du vivant », l. 26 ; le brief dit la phrase validée par Pascal le 28/11/2026 et le journal rapporte sa réponse (« je valide »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 26,
+          "mots": "décrit, en un seul document de référence, la méthode Néméton : comment on mesure la forêt en douze dimensions (VIVREENFORET), comment on la rémunère (JOURNAL, TAR et TSL) et comment on la gouverne (GFG), en donnant pour chaque affirmation sa source et son statut, afin que `nemeton` et `nemetonplateforme` puissent s'y conformer"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 34,
+          "mots": "rubrique « En une phrase » : proposition de Claude validée par Pascal (« je valide »)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-hectare-membre",
+    "type": "personal_communication",
+    "title": "L'hectare de forêt est un membre : il entre quand la forêt y est constatée et inscrite, sort quand elle ne peut plus y pousser ; à la sortie, le dividende cesse et le solde du compte reste affecté au massif",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 73 (« L'hectare de forêt est un membre ») ; docs/brief.md l. 73 (« Il entre quand la forêt y est constatée et inscrite. Il sort quand la forêt ne peut plus y pousser ») ; docs/brief.md l. 74 (« le dividende cesse. Le solde du compte reste affecté au massif dont l'hectare dépendait. ») ; pilotage/journal.md l. 49 (« « l'hectare de forêt est un membre » (entrée, sortie, solde affecté au massif, taux unique et fixe confié à une étude comparant deux durées) »). Brief, critique 2, l. 73 et 74 ; le brief dit « retenue par Pascal le 28/11/2026 », le journal rapporte sa réponse (« Oui je retiens ta proposition »). La même ligne 49 du journal porte aussi le taux unique et fixe (entrée « pascal-2026-11-28-taux-unique-et-fixe »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 73,
+          "mots": "L'hectare de forêt est un membre"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 73,
+          "mots": "Il entre quand la forêt y est constatée et inscrite. Il sort quand la forêt ne peut plus y pousser"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 74,
+          "mots": "le dividende cesse. Le solde du compte reste affecté au massif dont l'hectare dépendait."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 49,
+          "mots": "« l'hectare de forêt est un membre » (entrée, sortie, solde affecté au massif, taux unique et fixe confié à une étude comparant deux durées)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-taux-unique-et-fixe",
+    "type": "personal_communication",
+    "title": "Le taux de création est unique et fixe, hors de portée de la gouvernance ; une étude le fixera avant lancement, et le document ne retient aucun chiffre",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 75 (« Le taux reste unique et fixe. ») ; docs/brief.md l. 75 (« ne retient aucun chiffre ») ; docs/brief.md l. 131 (« le taux étant hors de portée de la gouvernance ») ; pilotage/journal.md l. 49 (« taux unique et fixe confié à une étude comparant deux durées ») ; docs/audit/L3-registre-decisions.md l. 32 (« Fixe, hors de portée de la gouvernance ; valeur arrêtée par une étude avant lancement »). Registre des décisions, §0 bis, Q11 (« Proposition de l'assistant, retenue ») ; brief, critique 2, l. 75, et critique 6, l. 131. Aucune des sources ne fixe de valeur : les bornes d'illustration du brief (l. 75) ne sont pas une décision.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 75,
+          "mots": "Le taux reste unique et fixe."
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 75,
+          "mots": "ne retient aucun chiffre"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 131,
+          "mots": "le taux étant hors de portée de la gouvernance"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 49,
+          "mots": "taux unique et fixe confié à une étude comparant deux durées"
+        },
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 32,
+          "mots": "Fixe, hors de portée de la gouvernance ; valeur arrêtée par une étude avant lancement"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-comptes-de-foret",
+    "type": "personal_communication",
+    "title": "Comptes de forêt : pas de plafond de parts par titulaire, un hectare inscrit une seule fois, dépense verrouillée au massif et publiée ; le responsable légal de la forêt engage la dépense, pour des usages admis votés par GFG, et une chambre peut la contester",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 77 (« aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif ») ; docs/brief.md l. 78 (« celui qui a la charge légale de la forêt engage la dépense, c'est-à-dire son propriétaire ou le gestionnaire qu'il a désigné. Il ne peut dépenser que pour des usages admis, dont la liste est votée par GFG ») ; pilotage/journal.md l. 51 (« pas de plafond de parts par titulaire ; un hectare inscrit une seule fois ; dépense du compte verrouillée au massif et publiée ») ; pilotage/journal.md l. 52 (« le responsable légal de la forêt (propriétaire ou gestionnaire désigné) engage la dépense du compte ; usages admis votés par GFG ; dépenses publiées et contestables par une chambre »). Brief, critique 2, l. 77 et 78 (« validée par Pascal le 28/11/2026 », « retenue par Pascal le 28/11/2026 »). Le brief laisse ouvert qui parle au nom des vivants non humains quand le propriétaire et l'intérêt de la forêt divergent : cela n'est pas décidé.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 77,
+          "mots": "aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 78,
+          "mots": "celui qui a la charge légale de la forêt engage la dépense, c'est-à-dire son propriétaire ou le gestionnaire qu'il a désigné. Il ne peut dépenser que pour des usages admis, dont la liste est votée par GFG"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 51,
+          "mots": "pas de plafond de parts par titulaire ; un hectare inscrit une seule fois ; dépense du compte verrouillée au massif et publiée"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 52,
+          "mots": "le responsable légal de la forêt (propriétaire ou gestionnaire désigné) engage la dépense du compte ; usages admis votés par GFG ; dépenses publiées et contestables par une chambre"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-profil-de-reference",
+    "type": "personal_communication",
+    "title": "Le profil de référence est repris du livre (un profil initial par forêt, puis la mesure des écarts) ; la façon de l'établir et de le faire vérifier est une question ouverte",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 101 (« le document reprend la règle du livre (un profil initial par forêt, puis la mesure des écarts ; ch. 19 §3.1) et inscrit en question ouverte la façon de l'établir et de le faire vérifier. ») ; pilotage/journal.md l. 55 (« profil de référence repris du livre, son établissement en question ouverte »). Brief, critique 4, l. 101 (l. 99 : « retenue par Pascal le 28/11/2026 ») ; le journal rapporte la réponse de Pascal (« Oui »). La règle du livre est au ch. 19 §3.1 (entrée « livre »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 101,
+          "mots": "le document reprend la règle du livre (un profil initial par forêt, puis la mesure des écarts ; ch. 19 §3.1) et inscrit en question ouverte la façon de l'établir et de le faire vérifier."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 55,
+          "mots": "profil de référence repris du livre, son établissement en question ouverte"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-seuil-de-precision",
+    "type": "personal_communication",
+    "title": "TAR et TSL ne peuvent être émis qu'au-dessus d'un niveau de précision (NDP) minimal, à fixer par GFG ; au niveau 0, aucune émission n'est possible ; le dividende en JOURNAL n'est pas concerné",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 103 (« TAR et TSL ne peuvent être émis qu'au-dessus d'un niveau de précision (NDP) minimal, à fixer par GFG ; au niveau 0 (données publiques seules), aucune émission n'est possible. Le dividende en JOURNAL ne dépend pas des scores et n'est pas concerné ») ; docs/brief.md l. 99 (« retenue par Pascal le 28/11/2026 ») ; pilotage/journal.md l. 55 (« seuil de précision (NDP) minimal pour émettre TAR et TSL, aucune émission au niveau 0 »). Brief, critique 4, l. 103 ; le brief dit ce seuil absent du livre et du code, et le journal rapporte la réponse de Pascal (« Oui »). Le brief dit aussi (l. 103) qu'avec l'application d'alors aucun jeton TAR ou TSL ne pourrait être émis ; cette entrée ne vaut pas pour cette conséquence.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 103,
+          "mots": "TAR et TSL ne peuvent être émis qu'au-dessus d'un niveau de précision (NDP) minimal, à fixer par GFG ; au niveau 0 (données publiques seules), aucune émission n'est possible. Le dividende en JOURNAL ne dépend pas des scores et n'est pas concerné"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 99,
+          "mots": "retenue par Pascal le 28/11/2026"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 55,
+          "mots": "seuil de précision (NDP) minimal pour émettre TAR et TSL, aucune émission au niveau 0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-vocation-et-ouverture",
+    "type": "personal_communication",
+    "title": "Règle à deux niveaux pour les douze familles dans TAR et TSL : chaque famille est rattachée à TAR, à TSL ou aux deux (partie stable) ; l'ouverture à l'émission est constatée à chaque version du paquet nemeton et votée par GFG ; l'état à la version d'aujourd'hui est donné en annexe",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 109 (« chacune des douze familles est rattachée à TAR, à TSL ou aux deux ») ; docs/brief.md l. 113 (« Ce constat est daté, refait à chaque version du paquet `nemeton`, et voté par GFG. ») ; docs/brief.md l. 114 (« donné en annexe et non dans le corps du texte ») ; pilotage/journal.md l. 57 (« règle à deux niveaux retenue par Pascal (« Oui ») — vocation stable des douze familles (TAR, TSL ou partagée) ; ouverture à l'émission constatée par version du paquet et votée par GFG »). Brief, critique 5, l. 109 à 114 ; la parole de Pascal dont la règle est tirée est l'entrée « pascal-2026-11-28-seules-les-familles-comptent ». Les rattachements famille par famille (l. 110 à 112) et l'état d'aujourd'hui (l. 114) ne sont pas dans le titre : le journal ne rapporte que la règle. Ne pas confondre avec « pascal-2026-12-01-vocations-des-familles », qui valide les douze définitions de vocation (journal l. 191) et non ce rattachement.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 109,
+          "mots": "chacune des douze familles est rattachée à TAR, à TSL ou aux deux"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 113,
+          "mots": "Ce constat est daté, refait à chaque version du paquet `nemeton`, et voté par GFG."
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 114,
+          "mots": "donné en annexe et non dans le corps du texte"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 57,
+          "mots": "règle à deux niveaux retenue par Pascal (« Oui ») — vocation stable des douze familles (TAR, TSL ou partagée) ; ouverture à l'émission constatée par version du paquet et votée par GFG"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-parametres-ouverts-et-amorcage",
+    "type": "personal_communication",
+    "title": "Six paramètres restent ouverts (taux de création de JOURNAL, nombre de parts par hectare, taux de la réserve, pondérations de TAR et TSL, niveau de précision minimal pour émettre, usages admis pour les comptes de forêt) : le document dit qui décide et quand, sans fixer de valeur ; tant que les trois chambres ne sont pas constituées, Pascal arrête les valeurs de départ des expérimentations, marquées « provisoires » et confirmées ou révisées par GFG",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 120 (« Pour chacun, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur. ») ; docs/brief.md l. 131 (« Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, arrête les valeurs de départ pour les expérimentations. ») ; docs/brief.md l. 131 (« Elles sont marquées « provisoires » et GFG les confirme ou les révise dès qu'elle existe. ») ; docs/brief.md l. 124 (« Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe ») ; docs/brief.md l. 125 (« Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement ») ; docs/brief.md l. 126 (« Taux de la réserve | GFG | À chaque révision ») ; docs/brief.md l. 127 (« Pondérations de TAR et TSL | GFG | À chaque révision ») ; docs/brief.md l. 128 (« Niveau de précision minimal pour émettre | GFG | Avant la première émission ») ; docs/brief.md l. 129 (« Usages admis pour les comptes de forêt | GFG | Avant le premier dividende ») ; pilotage/journal.md l. 58 (« tableau des paramètres ouverts (qui décide, quand, plage), amorçage par Pascal avec valeurs provisoires confirmées ou révisées par GFG »). Brief, critique 6, l. 120 à 131 (« retenue par Pascal le 28/11/2026 ») ; le journal rapporte la réponse de Pascal (« Oui »). Les plages de la dernière colonne du tableau (l. 124 à 129) ne sont pas reprises ici : ce sont des exemples ou des bornes d'illustration, non des décisions.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 120,
+          "mots": "Pour chacun, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur."
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 131,
+          "mots": "Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, arrête les valeurs de départ pour les expérimentations."
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 131,
+          "mots": "Elles sont marquées « provisoires » et GFG les confirme ou les révise dès qu'elle existe."
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 124,
+          "mots": "Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 125,
+          "mots": "Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 126,
+          "mots": "Taux de la réserve | GFG | À chaque révision"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 127,
+          "mots": "Pondérations de TAR et TSL | GFG | À chaque révision"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 128,
+          "mots": "Niveau de précision minimal pour émettre | GFG | Avant la première émission"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 129,
+          "mots": "Usages admis pour les comptes de forêt | GFG | Avant le premier dividende"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 58,
+          "mots": "tableau des paramètres ouverts (qui décide, quand, plage), amorçage par Pascal avec valeurs provisoires confirmées ou révisées par GFG"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-dividende-des-vivants",
+    "type": "personal_communication",
+    "title": "JOURNAL est créée par le Dividende Universel de tous les êtres vivants de la forêt, l'homme compris ; le dividende des non-humains est versé au compte de leur forêt, dépensable pour elle seule, sous contrôle de la gouvernance",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 28 (« Par le Dividende Universel de **tous les êtres vivants** de la forêt, l'homme compris ») ; docs/audit/L3-registre-decisions.md l. 29 (« Versé au compte de leur forêt, dépensable pour elle seule, sous contrôle de la gouvernance »). Registre des décisions, §0 bis, Q7 et Q8 (« Parole de Pascal »). Le « brief §3.6 » que Q7 remplace est le brief de mission de novembre 2026, non docs/brief.md. Le brief (l. 73 et 76) compte ensuite l'hectare de forêt comme membre : voir « pascal-2026-11-28-hectare-membre » et « pascal-2026-11-28-parts-et-socle ».",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 28,
+          "mots": "Par le Dividende Universel de **tous les êtres vivants** de la forêt, l'homme compris"
+        },
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 29,
+          "mots": "Versé au compte de leur forêt, dépensable pour elle seule, sous contrôle de la gouvernance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-parts-et-socle",
+    "type": "personal_communication",
+    "title": "Nombre de parts fixe par hectare inscrit, identique pour toutes les forêts et sans lien avec les scores, un humain valant une part (nombre de parts à fixer) ; socle et complément : dividende sans condition pour toute forêt inscrite, TAR et TSL en plus selon les progrès mesurés",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 30 (« Nombre de parts fixe par hectare inscrit, identique pour toutes les forêts, sans lien avec les scores ; un humain vaut une part. Nombre de parts à fixer. ») ; docs/audit/L3-registre-decisions.md l. 31 (« Socle et complément : dividende sans condition pour toute forêt inscrite ; TAR et TSL en plus, selon les progrès mesurés »). Registre des décisions, §0 bis, Q9 (« Proposition de l'assistant, retenue ») et Q10. Le nombre de parts est un paramètre ouvert (entrée « pascal-2026-11-28-parametres-ouverts-et-amorcage »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 30,
+          "mots": "Nombre de parts fixe par hectare inscrit, identique pour toutes les forêts, sans lien avec les scores ; un humain vaut une part. Nombre de parts à fixer."
+        },
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 31,
+          "mots": "Socle et complément : dividende sans condition pour toute forêt inscrite ; TAR et TSL en plus, selon les progrès mesurés"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-journal-et-g1",
+    "type": "personal_communication",
+    "title": "JOURNAL et la Ğ1 (June) sont indépendantes, sans passerelle prévue ; la Ğ1 est citée comme précédent",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 33 (« Indépendantes, aucune passerelle prévue ; la Ğ1 est citée comme précédent »). Registre des décisions, §0 bis, Q12 (« Proposition de l'assistant, retenue »). Aucune autre ligne du journal ni du brief ne porte cette décision.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 33,
+          "mots": "Indépendantes, aucune passerelle prévue ; la Ğ1 est citée comme précédent"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-reserve-de-garantie",
+    "type": "personal_communication",
+    "title": "Réserve de garantie : chaque émission de TAR ou de TSL va pour environ 80 % au propriétaire ou gestionnaire et pour 20 % à une réserve bloquée, destructible si les scores baissent durablement sans cause naturelle ; le taux est un paramètre voté ; la répartition 80/20 reste une hypothèse de travail",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 26 (« chaque émission de TAR ou de TSL va pour environ 80 % au propriétaire ou gestionnaire et pour 20 % à une réserve bloquée, destructible si les scores baissent durablement sans cause naturelle. Le taux est un paramètre voté. Reste « hypothèse de travail » (Q4). ») ; docs/audit/L3-registre-decisions.md l. 16 (« Statut de la répartition 80/20 | Hypothèse de travail »). Registre des décisions, §0 bis, Q5 bis (l. 26), et §0, Q4 (l. 16), que Q5 bis maintient. La ligne 17 (§0, Q5 : « Pas encore décidé ») est antérieure à la lecture du livre et remplacée par Q5 bis, la ligne la plus récente primant : elle n'est pas citée. Le brief (l. 126) donne le taux de la réserve comme paramètre ouvert décidé par GFG, avec 10, 20 ou 30 % pour exemples du livre.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 26,
+          "mots": "chaque émission de TAR ou de TSL va pour environ 80 % au propriétaire ou gestionnaire et pour 20 % à une réserve bloquée, destructible si les scores baissent durablement sans cause naturelle. Le taux est un paramètre voté. Reste « hypothèse de travail » (Q4)."
+        },
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 16,
+          "mots": "Statut de la répartition 80/20 | Hypothèse de travail"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-regle-de-vote",
+    "type": "personal_communication",
+    "title": "Règle de vote : deux chambres sur trois pour les décisions structurantes ; quasi-unanimité ou quorum renforcé pour les plus sensibles ; argumentaires majoritaires et minoritaires publiés ; le votant annonce sa casquette, qui est consignée",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 36 (« Deux chambres sur trois pour les décisions structurantes ; quasi-unanimité ou quorum renforcé pour les plus sensibles ; argumentaires majoritaires et minoritaires publiés. Le votant annonce sa casquette, qui est consignée. »). Registre des décisions, §0 bis, Q15 bis ; la colonne de source renvoie au livre, ch. 20 §1.2 et §2.2. Elle remplace la réponse « accord des trois collèges » conservée pour mémoire dans le même registre (§0 bis, dernier paragraphe).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 36,
+          "mots": "Deux chambres sur trois pour les décisions structurantes ; quasi-unanimité ou quorum renforcé pour les plus sensibles ; argumentaires majoritaires et minoritaires publiés. Le votant annonce sa casquette, qui est consignée."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-blockchain",
+    "type": "personal_communication",
+    "title": "Blockchain : réservée à JOURNAL, TAR, TSL, à l'accès à GFG et aux votes ; mesures et preuves dans le sommier, empreintes ancrées ; choix de la chaîne ouvert, à instruire par une décision d'architecture",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 37 (« Réservée à JOURNAL, TAR, TSL, à l'accès à GFG et aux votes ; mesures et preuves dans le sommier, empreintes ancrées ; choix de la chaîne ouvert, à instruire par une décision d'architecture »). Registre des décisions, §0 bis, Q16 (« Proposition de l'assistant, retenue »). Aucune blockchain n'existe : c'est un projet, et le choix de la chaîne n'est pas fait.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 37,
+          "mots": "Réservée à JOURNAL, TAR, TSL, à l'accès à GFG et aux votes ; mesures et preuves dans le sommier, empreintes ancrées ; choix de la chaîne ouvert, à instruire par une décision d'architecture"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-groundforest",
+    "type": "personal_communication",
+    "title": "GroundForest est un système distinct, alimenté par la plateforme Néméton",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/audit/L3-registre-decisions.md l. 15 (« GroundForest est un système distinct, alimenté par la plateforme Néméton ») ; docs/brief.md l. 26 (« GroundForest y apparaît comme le système distinct »). Registre des décisions, §0, Q3 (aucune ligne plus récente ne la remplace) ; brief, l. 26, validé par Pascal le 28/11/2026. Le sous-titre « Livre blanc GroundForest » proposé au journal l. 28 n'a pas été tranché.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/audit/L3-registre-decisions.md",
+          "ligne": 15,
+          "mots": "GroundForest est un système distinct, alimenté par la plateforme Néméton"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 26,
+          "mots": "GroundForest y apparaît comme le système distinct"
+        }
+      ]
+    }
+  },
+  {
     "id": "pascal-2026-12-01-chiffres-de-version",
     "type": "personal_communication",
     "title": "Les chiffres liés à la version vivent dans un seul paragraphe daté en fin de section 3",
@@ -1546,7 +2778,7 @@
   {
     "id": "pascal-2026-12-01-avertissement-ne-se-presente-pas-comme",
     "type": "personal_communication",
-    "title": "L'avertissement s'écrit « Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA ; il ne propose aucun jeton et ne précède aucune offre. »",
+    "title": "Formulation de la première phrase de l'avertissement",
     "author": [
       {
         "family": "Obstétar",
@@ -1719,6 +2951,42 @@
     }
   },
   {
+    "id": "pascal-2026-12-02-monnaie-du-vivant-selon-le-contexte",
+    "type": "personal_communication",
+    "title": "« La monnaie du vivant c'est le JOURNAL, TAR et TSL selon le contexte »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 02/12/2026, réponse à la question de l'orchestrateur. Ses mots : pilotage/journal.md l. 299 (« La monnaie du vivant c'est le JOURNAL, TAR et TSL selon le contexte »). La lecture en deux sens (JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part) est celle de l'orchestrateur, dite à Pascal : pilotage/journal.md l. 299 (« Lecture de l'orchestrateur, dite à Pascal : l'expression a deux sens selon le contexte, JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part »). Elle règle la contradiction entre le registre L3 (Q6) et le brief l. 76. Elle complète la décision pascal-2026-11-28-monnaie-du-vivant sans la remplacer.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 299,
+          "mots": "La monnaie du vivant c'est le JOURNAL, TAR et TSL selon le contexte"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 299,
+          "mots": "Lecture de l'orchestrateur, dite à Pascal : l'expression a deux sens selon le contexte, JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part"
+        }
+      ]
+    }
+  },
+  {
     "id": "texte-amf-crypto-actifs",
     "type": "webpage",
     "title": "Offres au public et admission à la négociation de crypto-actifs : modalités de notification à l'AMF à compter de l'entrée en application du Règlement MiCA",
@@ -1751,7 +3019,7 @@
     "note": "Page rouverte le 29/11/2026 par l'acquéreur à travers un extrait produit par un outil de lecture, et non dans son texte brut : titre, date et citations sont ceux que l'extrait a rendus et restent à recontrôler sur la page. Passage rendu : « au moins 20 jours ouvrables avant la date de publication du livre blanc ». Le brief et le journal désignent cette page par « Émission / admission de crypto-actifs », qui n'est pas le titre lu. Le règlement (UE) 2023/1114 que la page cite n'a pas pu être ouvert : il n'est pas dans ce registre."
   },
   {
-    "id": "texte-bultot-trm",
+    "id": "texte-bultot-theorie-relative-de-la-monnaie",
     "type": "manuscript",
     "title": "La théorie relative de la monnaie en détail",
     "author": [
