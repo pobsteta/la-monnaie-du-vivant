@@ -28,7 +28,11 @@ _Modèle de carte :_
   - Homme : `dev` (rédacteur)
   - Mission : la section 0 « Avertissement et mode de lecture » ; vague 3 ; section écrite et relue deux fois, en attente de Pascal
   - Moyens : brief, critique 3 ; ADR 0002 ; page de l'AMF ; le règlement MiCA reste à acquérir
-- 008 section 2 · 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
+- [008-section-2-la-boussole](missions/008-section-2-la-boussole.md) · depuis le cycle 2
+  - Homme : `dev` (rédacteur)
+  - Mission : la section 2 « La boussole » ; écrite, relue trois fois, validée par Pascal le 02/12/2026
+  - Moyens : livre ch. 16 et 17 (hors dépôt) ; décisions de Pascal au registre
+- 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
 
 ## Terminé
 
