@@ -32,7 +32,11 @@ _Modèle de carte :_
   - Homme : `dev` (rédacteur)
   - Mission : la section 2 « La boussole » ; écrite, relue trois fois, validée par Pascal le 02/12/2026
   - Moyens : livre ch. 16 et 17 (hors dépôt) ; décisions de Pascal au registre
-- 009 annexes A et C · 010 correction de l'audit — fiches à écrire avant chaque vague (voir `equipe.md`).
+- [009-annexes-a-et-c](missions/009-annexes-a-et-c.md) · depuis le cycle 2
+  - Homme : `archiviste`
+  - Mission : les annexes A (glossaire) et C (incohérences des dépôts) ; écrites, relues trois fois, validées par Pascal le 02/12/2026
+  - Moyens : registre (76 sources) ; paquet `nemeton` à `v2026.11.49` ; livre et manuscrit de Bultot hors dépôt
+- 010 correction de l'audit — fiche à écrire (voir `equipe.md`).
 
 ## Terminé
 
