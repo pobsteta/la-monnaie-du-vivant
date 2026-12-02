@@ -210,6 +210,13 @@ Aucune ne touche au sens ; chacune fixe un nom, une frontière ou une sortie pou
 - **Au relecteur :** trois contrôles que le script ne fait pas, à écrire dans sa consigne : GFG présentée comme un jeton sous une forme non listée ; un chemin nommé sans lien ni citation dans son paragraphe ; la justesse de chaque courte citation.
 - **À l'équipe :** les trente cas de la mission 002 sont à compléter (un cas par forme, un par faute nommée, les trois codes de retour) et leur contrat d'appel à aligner sur la section G ; le script de la mission 003 est plus long.
 
+## Précisions du 2026-12-02 (annexes A et C)
+
+Deux décisions de Pascal, prises après la relecture du glossaire, précisent cette décision sans la défaire.
+
+- **La note sur un mot du livre est levée** (journal l. 310). La section C annonçait que le glossaire noterait une fois que le livre dit « collège » là où le document dit « chambre ». Cette note n'est pas écrite : dans les chapitres 16 à 21 du livre, « collège » ne désigne que le collège scientifique, et le livre écrit « trois « chambres » » (ch. 20). L'emploi de ce mot pour une chambre vient de l'ancien texte, non du livre. L'exemption de la courte citation du livre reste telle quelle.
+- **L'état d'une ligne du glossaire** (journal l. 312). Au point 4 (« Grain »), pour le glossaire seulement : l'état d'une ligne est celui du terme défini. Un terme décidé et pas encore réalisé est « spécifié », même quand une citation du livre vient à l'appui ; la ligne n'est pas coupée en deux. Partout ailleurs, le point 4 s'applique tel quel.
+
 ## Le crible FRANCE
 
 | Lettre | Question | Réponse (une ligne) | Ce que ça coûte | Prêts à payer ? |
