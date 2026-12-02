@@ -8,6 +8,8 @@ Le livre note que chacune de ces trois fonctions a, tour à tour, cherché à oc
 
 Le livre dit que Néméton ne propose pas un quatrième pilier : il propose de tenir les trois. À chaque décision, la question devient, selon lui, en quatre volets : que produit cette forêt, que protège-t-elle, que permet-elle de partager, et comment éviter que l'une de ces fonctions ne dévore les deux autres. — *existe* [@livre, ch. 17 §1, « Néméton ne propose pas un quatrième pilier » ; @livre, ch. 17 §1, « il propose de tenir les trois » ; @livre, ch. 17 §1, « que produit cette forêt » ; @livre, ch. 17 §1, « que protège-t-elle » ; @livre, ch. 17 §1, « que permet-elle de partager » ; @livre, ch. 17 §1, « comment éviter que l’une de ces fonctions ne dévore les deux autres »]
 
+Pour les décisions de gestion des forêts, tenir les trois sera une règle du projet, et la question se posera en ses quatre volets, ceux du paragraphe précédent. Cette règle ne vaudra pas comme règle pour les règles de JOURNAL, l'émission de TAR et de TSL ni les votes de GFG. — *spécifié* [@pascal-2026-12-02-tenir-les-trois]
+
 Le livre dit des douze dimensions qu'elles sont, en quelque sorte, la déclinaison fine de ce triangle. — *existe* [@livre, ch. 17 §1, « sont, en quelque sorte, la déclinaison fine de ce triangle » ; @pascal-2026-11-28-ppp]
 
 ## Les trois principes
