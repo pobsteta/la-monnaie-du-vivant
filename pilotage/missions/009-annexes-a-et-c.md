@@ -38,14 +38,15 @@
 
 ## Harnais
 
-- **Peut (périmètre) :** `livre/annexe-a-glossaire.md`, `livre/annexe-c-incoherences-des-depots.md`.
+- **Peut (périmètre) :** `livre/annexe-a-glossaire.md`, `livre/annexe-c-incoherences-des-depots.md` ; sept entrées dans `outils/exceptions.json` (voir « ne doit pas »).
 - **Câblé (ne peut pas) :** le contrôle des demandes de fusion lance la commande du livre. Le reste est tenu à la main par l'orchestrateur.
 - **Ne doit pas (écrit) :**
   - inventer une définition, ou en tirer une de sa propre connaissance : chaque définition renvoie à une décision de Pascal, au livre (courte citation), au manuscrit de Bultot, ou au code du paquet ;
   - présenter au présent JOURNAL, TAR, TSL, GFG ou toute blockchain : ce sont des projets ;
   - employer un terme refusé pour le définir ; si le glossaire doit nommer un terme écarté, il le fait par une exception déclarée, demandée à l'orchestrateur et dite à Pascal ;
   - juger un dépôt : l'annexe C constate deux endroits qui ne concordent pas, sans dire lequel a tort, sauf là où une décision de Pascal dit ce qui fait foi ;
-  - toucher à `livre/sources.json` (une source manquante se demande), au script, à ses cas, à `outils/termes.json`, à `outils/exceptions.json`.
+  - toucher à `livre/sources.json` (une source manquante se demande), au script, à ses cas, à `outils/termes.json` ;
+  - toucher à `outils/exceptions.json` au-delà des sept exceptions décidées par Pascal le 02/12/2026 (journal l. 294) : dans `annexe-a-glossaire.md`, une occurrence chacune de « TRM », « monnaie libre », « collège », « jeton GFG », « livre blanc », « jetons de services » ; dans `annexe-c-incoherences-des-depots.md`, une occurrence de « Vivre en Forêt ». Il les ajoute dans la forme de l'entrée existante, et rien d'autre.
 - **Sources autorisées :** `livre/sources.json` (décisions de Pascal, clés `nemeton-…`, `livre`, `texte-…`) ; `docs/brief.md` ; `docs/spec.md` ; `docs/adr/0002-…md` et `0003-…md` ; les sections écrites (`00`, `02`, `03`) ; `docs/audit/L1-inventaire-corpus.md` pour repérer, jamais comme preuve (l'audit est antérieur à la lecture du livre) ; le clone du paquet à l'étiquette citée.
 
 ## Journal
