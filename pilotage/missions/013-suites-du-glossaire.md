@@ -34,7 +34,7 @@
 
 ## Ma réponse d'abord
 
-> À remplir par Pascal, ou à écarter par lui d'un mot.
+> Écartée. À la demande « « Sans », ou votre phrase ? », posée deux fois, Pascal a répondu « Continue » le 2 décembre 2026. L'orchestrateur le lit comme : sans réponse d'abord, et le lui a dit. Les agents appliquent les cinq décisions mot pour mot, d'après cette fiche.
 
 ## L'Homme
 
