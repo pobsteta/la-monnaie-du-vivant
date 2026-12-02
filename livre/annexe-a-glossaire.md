@@ -103,7 +103,7 @@ Le glossaire dit GFG au futur ou par des noms, comme les autres projets. — *ex
 | Terme | Définition | Origine de la définition | État et sources |
 |---|---|---|---|
 | GroundForest | Un système distinct de la plateforme Néméton, qu'elle alimentera. | décidée | *projeté* [@pascal-2026-11-28-groundforest] |
-| plateforme Néméton | Pascal atteste que la plateforme Néméton existe. Aucune source ne dit ce qu'elle est : à trancher par Pascal. | décidée ; nature à trancher par Pascal | *existe* [@pascal-2026-12-02-plateforme-nemeton-existe] |
+| plateforme Néméton | Pascal atteste que la plateforme Néméton existe. Aucune source du registre ne dit ce qu'elle est : à trancher par Pascal. | décidée ; nature à trancher par Pascal | *existe* [@pascal-2026-12-02-plateforme-nemeton-existe] |
 | plateforme Néméton | La plateforme Néméton alimentera GroundForest. | décidée | *projeté* [@pascal-2026-11-28-groundforest] |
 | blockchain | Un projet : la décision la réserve à JOURNAL, TAR, TSL, à l'accès à GFG et aux votes. | décidée | *spécifié* [@pascal-2026-11-28-blockchain] |
 | choix de la chaîne | Le choix de la chaîne est ouvert ; il sera instruit par une décision d'architecture. | décidée | *ouvert* [@pascal-2026-11-28-blockchain] |
