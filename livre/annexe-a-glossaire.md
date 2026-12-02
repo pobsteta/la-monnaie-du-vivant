@@ -2,7 +2,7 @@
 
 Ce glossaire donne, pour chaque terme du document, sa définition, l'origine de cette définition, son état et ses sources. — *transition*
 
-L'origine de la définition est dite en cinq formules : « décidée » quand une décision de Pascal la donne, « constatée dans le code » quand le paquet `nemeton` à la version citée la donne, « citée du livre » ou « citée de Bultot » quand elle vient de ces deux textes, qui restent hors du dépôt, et « à trancher par Pascal » quand aucune source ne la donne. Les cinq états sont définis dans la [section 0](00-avertissement.md) ; ils ne sont pas recopiés ici. — *existe* [@pascal-2026-12-01-definition-des-etats ; @pascal-2026-11-28-livre-hors-depot]
+L'origine de la définition est dite en cinq formules, parfois jointes : « décidée » quand une décision de Pascal la donne, « constatée dans le code » quand le paquet `nemeton` à la version citée la donne, « citée du livre » ou « citée de Bultot » quand elle vient de ces deux textes, qui restent hors du dépôt, et « à trancher par Pascal » quand aucune source ne la donne. Les cinq états sont définis dans la [section 0](00-avertissement.md) ; ils ne sont pas recopiés ici. — *existe* [@pascal-2026-12-01-definition-des-etats ; @pascal-2026-11-28-livre-hors-depot]
 
 ## Mesurer
 
@@ -19,7 +19,7 @@ Les douze familles, leur vocation et leur mesure sont dans la [section 3](03-mes
 | indicateur conditionnel | Un indicateur qui exige une source que les couches de base ne fournissent pas ; sans elle, il rend une valeur absente et le dit. | constatée dans le code | *existe* [@nemeton-indicators-core, list_indicators() l. 376 à 384] |
 | famille | Un groupe d'indicateurs, avec une lettre et un nom. Les douze familles qui font foi sont celles du paquet. | décidée | *existe* [@nemeton-indicator-config, INDICATOR_FAMILIES l. 1 ; @pascal-2026-11-28-ce-qui-fait-foi] |
 | vocation (d'une famille) | Ce que la famille a pour objet. Les douze vocations sont validées. | décidée | *spécifié* [@pascal-2026-12-01-vocations-des-familles] |
-| chacune des douze familles est rattachée à TAR, à TSL ou aux deux | La règle du brief, « d'après son sens ». Le brief l'appelle « la vocation, par famille » et le journal « vocation stable » ; la section 3 appelle « vocation » ce que la famille a pour objet (journal l. 191). Les deux emplois du mot se heurtent : le nom de cette règle est à trancher par Pascal. | décidée ; nom à trancher par Pascal | *spécifié* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-12-01-vocations-des-familles] |
+| chacune des douze familles est rattachée à TAR, à TSL ou aux deux | La règle du brief, « d'après son sens ». Le brief l'appelle « la vocation, par famille », et la décision rapportée le même jour « vocation stable » ; la [section 3](03-mesurer-la-methode-nemeton.md) appelle « vocation » ce que la famille a pour objet. Les deux emplois du mot se heurtent : le nom de cette règle est à trancher par Pascal. | décidée ; nom à trancher par Pascal | *spécifié* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-12-01-vocations-des-familles] |
 | ouverture à l'émission | Règle : une famille ne donnera lieu à des jetons que si ses indicateurs du moment mesurent un service que le gestionnaire peut améliorer. Ce constat sera daté, refait à chaque version du paquet et voté par GFG. | décidée | *spécifié* [@pascal-2026-11-28-vocation-et-ouverture] |
 | score de famille | La moyenne, par défaut, des scores de ses indicateurs disponibles. | constatée dans le code | *existe* [@nemeton-family-system, create_family_index() l. 117, 133 à 139 et 165] |
 | indice général | La moyenne des scores des familles disponibles, quand toutes viennent du même niveau de précision ; quand elles viennent de niveaux différents, chaque famille pèse selon le poids de son niveau. | constatée dans le code | *existe* [@nemeton-ndp, compute_general_index() l. 638 à 646, compute_general_index_mixed() l. 749] |
@@ -30,8 +30,8 @@ Les douze familles, leur vocation et leur mesure sont dans la [section 3](03-mes
 | fichier de référence | Le fichier qui tient l'étiquette citée, son commit, la date, la liste des fichiers surveillés et leur empreinte à cette étiquette : voir [nemeton-reference.json](nemeton-reference.json). | décidée | *existe* [@pascal-2026-11-29-version-nemeton] |
 | contrôle quotidien | Une automatisation planifiée du dépôt, qui lit la dernière étiquette du paquet, compare les empreintes des fichiers surveillés à celles du fichier de référence et, en cas d'écart, ouvre un signalement. | décidée | *existe* [@pascal-2026-11-29-version-nemeton] |
 | version citée | Une étiquette publiée de `pobsteta/nemeton`, avec son commit, jamais une version de développement en `.9000`. | décidée | *existe* [@pascal-2026-11-29-version-nemeton] |
-| étiquette | Aucune source du registre ne la définit (source à acquérir) : à trancher par Pascal. | à trancher par Pascal | *ouvert* [@pascal-2026-11-29-version-nemeton] |
-| VIVREENFORET | Le nom que ce document donne au système de mesure à douze dimensions. Le nom n'est pas dans le code du paquet. L'acrostiche du livre n'est pas une définition. | décidée | *spécifié* [@pascal-2026-11-28-vivreenforet ; @pascal-2026-12-01-vivreenforet-specifie ; @livre, ch. 17 §5, « non pas une définition précise, mais un mantra »] |
+| étiquette | Aucune source du registre ne la définit : à trancher par Pascal. | à trancher par Pascal | *ouvert* [@pascal-2026-11-29-version-nemeton] |
+| VIVREENFORET | Le nom que ce document donne au système de mesure à douze dimensions. Sous cette graphie, le nom n'est pas dans le code du paquet. L'acrostiche du livre n'est pas une définition. | décidée | *spécifié* [@pascal-2026-11-28-vivreenforet ; @pascal-2026-12-01-vivreenforet-specifie ; @livre, ch. 17 §5, « non pas une définition précise, mais un mantra »] |
 | PPP : Produire, Protéger, Partager | Le triangle qui sert de boussole, dont les douze dimensions sont la déclinaison. | décidée | *spécifié* [@pascal-2026-11-28-ppp ; @livre, ch. 17 §1, « la déclinaison fine de ce triangle »] |
 | tenir les trois | Règle du projet pour les décisions de gestion des forêts. Pour JOURNAL, TAR, TSL et GFG, Produire, Protéger, Partager reste la boussole, sans être une règle qui s'impose à eux. | décidée | *spécifié* [@pascal-2026-12-02-tenir-les-trois ; @pascal-2026-12-02-boussole-sans-regle ; @livre, ch. 17 §1, « il propose de tenir les trois »] |
 
@@ -55,7 +55,7 @@ La monnaie du vivant et les jetons sont des projets : le glossaire les dit au fu
 | Dividende Universel | Dans la théorie relative de la monnaie, la part de nouvelle monnaie que chaque individu reçoit, la même pour tous. Le manuscrit de Bultot dit qu'elle « est alors appelée dividende universel ». | citée de Bultot | *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.3, « est alors appelée dividende universel »] |
 | Dividende Universel de tous les êtres vivants de la forêt | Les mots de la décision : JOURNAL sera créée par le Dividende Universel de tous les êtres vivants de la forêt, l'homme compris. Le dividende des non-humains sera versé au compte de leur forêt, dépensable pour elle seule, sous contrôle de la gouvernance. | décidée | *spécifié* [@pascal-2026-11-28-dividende-des-vivants] |
 | taux de création (c) | Le taux sera unique et fixe, hors de portée de la gouvernance. Une étude le fixera avant le lancement ; le document ne retient aucun chiffre. Le manuscrit de Bultot dit que le nombre c « est fixé une fois pour toutes lors de la mise en place de la monnaie ». | décidée | *spécifié* [@pascal-2026-11-28-taux-unique-et-fixe ; @texte-bultot-theorie-relative-de-la-monnaie, §3.3, « est fixé une fois pour toutes lors de la mise en place de la monnaie »] |
-| Ğ1 (June) | Citée comme précédent de JOURNAL ; JOURNAL et la Ğ1 seront indépendantes, sans passerelle prévue. Aucune source du registre ne définit la Ğ1 (source à acquérir) : à trancher par Pascal. | à trancher par Pascal | *ouvert* [@pascal-2026-11-28-journal-et-g1] |
+| Ğ1 (June) | Citée comme précédent de JOURNAL ; JOURNAL et la Ğ1 seront indépendantes, sans passerelle prévue. Aucune source du registre ne définit la Ğ1 : à trancher par Pascal. | à trancher par Pascal | *ouvert* [@pascal-2026-11-28-journal-et-g1] |
 | membre (de JOURNAL) | Les membres de JOURNAL seront les humains et les hectares de forêt. L'hectare entrera quand la forêt y sera constatée et inscrite ; il sortira quand la forêt ne pourra plus y pousser. | décidée | *spécifié* [@pascal-2026-11-28-hectare-membre ; @pascal-2026-11-28-monnaie-du-vivant] |
 | massif | Sans définition décidée : à trancher par Pascal. Le dividende d'un massif ne pourra être dépensé que pour ce massif. | à trancher par Pascal | *ouvert* [@pascal-2026-11-28-comptes-de-foret] |
 | inscription (d'une forêt) | Un hectare ne pourra être inscrit qu'une fois. Qui inscrit, et où, est à trancher par Pascal. | à trancher par Pascal | *ouvert* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-hectare-membre] |
@@ -98,15 +98,13 @@ Le glossaire dit GFG au futur ou par des noms, comme les autres projets. — *ex
 
 ## Architecture
 
-La rédaction n'a pas lu le dépôt `nemetonplateforme` : ce qu'il contient est non vérifié. — *transition*
-
 | Terme | Définition | Origine de la définition | État et sources |
 |---|---|---|---|
 | GroundForest | Un système distinct de la plateforme Néméton, qu'elle alimentera. | décidée | *projeté* [@pascal-2026-11-28-groundforest] |
 | plateforme Néméton | La plateforme Néméton alimentera GroundForest. | décidée | *projeté* [@pascal-2026-11-28-groundforest] |
 | blockchain | Un projet : la décision la réserve à JOURNAL, TAR, TSL, à l'accès à GFG et aux votes. | décidée | *spécifié* [@pascal-2026-11-28-blockchain] |
 | choix de la chaîne | Le choix de la chaîne est ouvert ; il sera instruit par une décision d'architecture. | décidée | *ouvert* [@pascal-2026-11-28-blockchain] |
-| sommier | La décision sur la blockchain place les mesures et les preuves dans le sommier. Aucune source du registre ne définit le sommier (source à acquérir) : à trancher par Pascal. | à trancher par Pascal | *ouvert* [@pascal-2026-11-28-blockchain] |
+| sommier | La décision sur la blockchain place les mesures et les preuves dans le sommier. Aucune source du registre ne définit le sommier : à trancher par Pascal. | à trancher par Pascal | *ouvert* [@pascal-2026-11-28-blockchain] |
 
 ## Lire le document
 

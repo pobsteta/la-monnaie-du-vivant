@@ -4,8 +4,6 @@ Cette annexe relève des endroits où le paquet `nemeton` ne dit pas la même ch
 
 Elle constate, elle ne juge pas. Quand une décision de Pascal dit lequel des deux endroits fait foi, la colonne « Ce que dit une décision de Pascal » le rappelle ; sinon elle écrit qu'aucune décision ne tranche. Les chiffres et les niveaux de précision que l'écart touche sont ceux de la [section 3](03-mesurer-la-methode-nemeton.md), dans son paragraphe daté. — *existe* [@pascal-2026-12-01-chiffres-de-version ; @pascal-2026-11-28-autorite-code-document]
 
-La rédaction n'a lu ni le dépôt `nemetonplateforme` ni l'application `nemetonshiny` : cette annexe n'en dit rien, et ce qu'ils contiennent reste non vérifié. — *transition*
-
 | Objet | Un endroit | L'autre endroit | Ce que dit une décision de Pascal | État et sources |
 |---|---|---|---|---|
 | Numéro de version, premier écart | `CLAUDE.md` l. 7 annonce « v0.15.1.9000 ». | `DESCRIPTION` l. 4 et `NEWS.md` l. 1 donnent 2026.11.49. | Aucune décision ne tranche entre ces deux endroits du paquet. Ce document cite l'étiquette `v2026.11.49`. | *existe* [@nemeton-claude-md, l. 7 ; @nemeton-description, l. 4 ; @nemeton-news, l. 1 ; @pascal-2026-11-29-version-nemeton] |
