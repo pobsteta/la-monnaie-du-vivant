@@ -24,7 +24,7 @@ Chaque paragraphe se termine par un marqueur. Les titres n'en ont pas, ni le ré
 
 Une liste, une citation en retrait, un bloc de code ou une image suivent un paragraphe qui les annonce. Une liste porte un marqueur à chaque élément, ou aucun : sans marqueur, elle vaut par celui du paragraphe d'annonce. Il en va de même d'une citation en retrait, d'un bloc de code et d'une image. Un tableau porte son marqueur dans sa dernière colonne, sans tiret, ligne par ligne. Un paragraphe de passage, qui n'affirme rien, porte « transition » à la place d'un état. — *existe* [@pascal-2026-11-29-marqueurs]
 
-Voici deux exemples réels, copiés de la [section 3](03-mesurer-la-methode-nemeton.md) : un paragraphe, puis une ligne de tableau. — *existe* [@pascal-2026-11-29-marqueurs]
+Voici deux exemples réels, copiés de la [section 3](03-mesurer-vivreenforet.md) : un paragraphe, puis une ligne de tableau. — *existe* [@pascal-2026-11-29-marqueurs]
 
 ```
 Chaque niveau se reconnaît aux données qu'il réunit. — *existe* [@nemeton-ndp, NDP_LEVELS l. 27 à 68]

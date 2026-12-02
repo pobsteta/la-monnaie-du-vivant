@@ -36,6 +36,9 @@ _Modèle de carte :_
   - Homme : `archiviste`
   - Mission : les annexes A (glossaire) et C (incohérences des dépôts) ; écrites, relues trois fois, validées par Pascal le 02/12/2026
   - Moyens : registre (76 sources) ; paquet `nemeton` à `v2026.11.49` ; livre et manuscrit de Bultot hors dépôt
+- [013-suites-du-glossaire](missions/013-suites-du-glossaire.md) · depuis le cycle 2
+  - Homme : `acquereur`, `dev`
+  - Mission : cinq décisions de Pascal du 02/12/2026 portées dans le glossaire, la section 3, le registre et l'ADR 0002 ; validée par Pascal le 02/12/2026
 - 010 correction de l'audit — fiche à écrire (voir `equipe.md`).
 
 ## Terminé
