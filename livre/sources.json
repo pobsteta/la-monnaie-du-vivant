@@ -2970,7 +2970,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 02/12/2026, réponse à la question de l'orchestrateur. Ses mots : pilotage/journal.md l. 299 (« La monnaie du vivant c'est le JOURNAL, TAR et TSL selon le contexte »). La lecture en deux sens (JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part) est celle de l'orchestrateur, dite à Pascal : pilotage/journal.md l. 299 (« Lecture de l'orchestrateur, dite à Pascal : l'expression a deux sens selon le contexte, JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part »). Elle règle la contradiction entre le registre L3 (Q6) et le brief l. 76. Elle complète la décision pascal-2026-11-28-monnaie-du-vivant sans la remplacer.",
+    "note": "Décision de Pascal du 02/12/2026, réponse à la question de l'orchestrateur. Ses mots : pilotage/journal.md l. 299 (« La monnaie du vivant c'est le JOURNAL, TAR et TSL selon le contexte »). La lecture en deux sens (JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part) a été proposée par l'orchestrateur et dite à Pascal : pilotage/journal.md l. 299 (« Lecture de l'orchestrateur, dite à Pascal : l'expression a deux sens selon le contexte, JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part »). Pascal l'a ensuite confirmée : à la question « Votre phrase sur « la monnaie du vivant » se lit-elle en deux sens (lecture A : tantôt JOURNAL seule, tantôt l'ensemble JOURNAL, TAR et TSL), ou nomme-t-elle toujours l'ensemble (lecture B) ? », il a répondu « Lecture A » (pilotage/journal.md l. 308). Les phrases de la l. 308 après sa réponse sont de l'orchestrateur. Elle règle la contradiction entre le registre L3 (Q6) et le brief l. 76. Elle complète la décision pascal-2026-11-28-monnaie-du-vivant sans la remplacer.",
     "custom": {
       "renvois": [
         {
@@ -2982,6 +2982,160 @@
           "fichier": "pilotage/journal.md",
           "ligne": 299,
           "mots": "Lecture de l'orchestrateur, dite à Pascal : l'expression a deux sens selon le contexte, JOURNAL d'une part, l'ensemble formé par JOURNAL, TAR et TSL d'autre part"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 308,
+          "mots": "à la question « Votre phrase sur « la monnaie du vivant » se lit-elle en deux sens (lecture A : tantôt JOURNAL seule, tantôt l'ensemble JOURNAL, TAR et TSL), ou nomme-t-elle toujours l'ensemble (lecture B) ? » : « Lecture A »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-02-nemeton-methode-entiere",
+    "type": "personal_communication",
+    "title": "« Néméton » nomme la méthode entière",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 02/12/2026. Question posée : « Que désigne « Néméton » : la méthode entière, la mesure seule, ou les deux selon le contexte ? ». Réponse de Pascal : « La méthode entière ». Ce que la ligne écrit après la réponse (« qui mesure, rémunère et gouverne ; sa partie de mesure s'appelle VIVREENFORET », puis les conséquences pour la section 3) est la formulation de l'orchestrateur, présentée à Pascal comme la proposition qu'il a retenue ; le titre de cette entrée n'écrit que les mots de sa réponse. Renvoi : pilotage/journal.md l. 309. Elle règle l'écart entre le brief l. 26 et la section 3 ; elle précise la décision « en une phrase » sans la remplacer.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 309,
+          "mots": "à la question « Que désigne « Néméton » : la méthode entière, la mesure seule, ou les deux selon le contexte ? » : « La méthode entière »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 309,
+          "mots": "« Néméton » nomme la méthode entière, qui mesure, rémunère et gouverne ; sa partie de mesure s'appelle VIVREENFORET."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-02-plateforme-nemeton-existe",
+    "type": "personal_communication",
+    "title": "Pascal atteste que la plateforme Néméton existe",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 02/12/2026. Question posée : « Attestez-vous vous-même que la plateforme Néméton existe, pour que le glossaire l'écrive ? ». Réponse de Pascal : « Oui ». C'est une attestation de Pascal : aucun agent n'a lu le dépôt `nemetonplateforme`, l'affirmation repose sur sa parole et non sur un fichier que le lecteur peut ouvrir (dit à Pascal avant sa réponse, journal l. 311). Les deux lignes du glossaire (la plateforme existe ; elle alimentera GroundForest, état « projeté ») et le fait que ce qu'elle est reste à trancher par Pascal sont l'annonce de l'orchestrateur après la réponse. Renvoi : pilotage/journal.md l. 311.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 311,
+          "mots": "à la question « Attestez-vous vous-même que la plateforme Néméton existe, pour que le glossaire l'écrive ? » : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 311,
+          "mots": "Pascal atteste le 02/12/2026 que la plateforme Néméton existe."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 311,
+          "mots": "aucun agent n'a lu `nemetonplateforme`"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-02-etat-d-une-ligne-du-glossaire",
+    "type": "personal_communication",
+    "title": "Dans le glossaire, l'état d'une ligne est celui du terme défini",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 02/12/2026. Question posée : « Retenez-vous que l'état d'une ligne du glossaire est celui du terme défini ? ». Réponse de Pascal : « oui ». Ce que la ligne écrit après la réponse (« non celui de chacune de ses sources », l'exemple du terme décidé et pas encore réalisé, la précision à écrire dans l'ADR 0002, point 4) est la formulation de l'orchestrateur, présentée à Pascal avant sa réponse. Renvoi : pilotage/journal.md l. 312.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 312,
+          "mots": "à la question « Retenez-vous que l'état d'une ligne du glossaire est celui du terme défini ? » : « oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 312,
+          "mots": "Dans le glossaire, l'état d'une ligne est celui du terme défini, non celui de chacune de ses sources"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-02-note-college-levee",
+    "type": "personal_communication",
+    "title": "La note demandée le 29/11/2026 sur un mot du livre est levée",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 02/12/2026. Question posée : « Levez-vous la demande de cette note ? ». Réponse de Pascal : « Oui ». La note concernée est celle de la l. 104 du journal. Le titre n'emploie pas le mot de cette note : la décision lève une note, elle n'écarte pas ce mot (règle du journal l. 255, qui ne permet un terme refusé dans un titre que pour la décision qui l'écarte). Le constat sur les chapitres 16 à 21, l'origine de l'emploi dans l'ancien livre blanc, l'écart de l'orchestrateur sur son comptage et la précision à écrire dans l'ADR 0002 sont ce que la ligne écrit après la réponse, de la main de l'orchestrateur. Renvoi : pilotage/journal.md l. 310.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 310,
+          "mots": "à la question « Levez-vous la demande de cette note ? » : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 310,
+          "mots": "La note demandée le 29/11/2026 (l. 104 : « le livre dit « collège » là où le document dit « chambre » ») est levée"
         }
       ]
     }
