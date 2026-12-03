@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/annexe-b-table-de-passage.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire l'annexe B, qui met en face de chacune des douze dimensions du chapitre 17 du livre la famille du paquet `nemeton` à `v2026.11.49` portant la même lettre, avec les noms des deux côtés et les écarts constatés dans les libellés, pour que le lecteur du livre retrouve dans le paquet ce qu'il a lu ; sans juger lequel des deux est le bon (le code fait foi pour la mesure), et en écrivant « à trancher par Pascal » ce que les sources ne tranchent pas.
 
 ## Les trois questions (règle de staffing)
 
