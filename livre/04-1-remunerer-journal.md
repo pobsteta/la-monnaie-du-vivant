@@ -8,7 +8,7 @@ Dans cette section, « la monnaie du vivant » désigne JOURNAL seule. Ailleurs,
 
 JOURNAL sera la monnaie du vivant. Elle s'inspirera de la théorie relative de la monnaie et en reprendra le mécanisme, le Dividende Universel à taux fixe. Elle s'en écartera sur un point, dit clairement : ses membres ne seront pas seulement des humains, mais aussi les hectares de forêt. — *spécifié* [@pascal-2026-11-28-monnaie-du-vivant]
 
-Le tableau des écarts montre ce point et la conséquence que la décision en tire pour le nom, puis quatre points où la rédaction constate que JOURNAL diffère du manuscrit de Bultot. — *existe* [@pascal-2026-12-03-tableau-des-ecarts]
+Le tableau des écarts montre ce point et la conséquence que la décision en tire pour le nom, puis quatre points où la rédaction constate que JOURNAL diffère du manuscrit de Bultot. — *existe* [@pascal-2026-12-03-tableau-des-ecarts ; @claude-2026-12-03-ligne-neutralite-retiree]
 
 Pour JOURNAL, Produire, Protéger, Partager reste la boussole, sans être une règle qui s'impose à elle ([section 2](02-la-boussole.md)). — *spécifié* [@pascal-2026-12-02-boussole-sans-regle]
 
@@ -22,36 +22,34 @@ Dans le manuscrit, le dividende dépend d'un nombre noté c. Le manuscrit écrit
 
 Le manuscrit rapporte la valeur de c que suggère Stéphane Laborde : une formule « où ev représente l’espérance de vie d’un nouveau-né ». Il ajoute : « Ce raisonnement reste heuristique ». — *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.7, « où ev représente l’espérance de vie d’un nouveau-né » ; @texte-bultot-theorie-relative-de-la-monnaie, §3.7, « Ce raisonnement reste heuristique »]
 
-Le taux de création de JOURNAL sera, lui aussi, unique et fixe, hors de portée de la gouvernance. — *spécifié* [@pascal-2026-11-28-taux-unique-et-fixe]
-
 ## Les écarts à la théorie
 
-Le tableau met en face, point par point, ce qu'écrit le manuscrit de Bultot et ce que Pascal a décidé pour JOURNAL. Deux lignes viennent de la décision : l'écart des membres et, par voie de conséquence, le nom. Les quatre autres sont des rapprochements faits par la rédaction, qu'aucune décision n'appelle écart ; la quatrième colonne dit, pour chacune, qui le constate. — *existe* [@pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-12-03-tableau-des-ecarts]
+Le tableau met en face, point par point, ce qu'écrit le manuscrit de Bultot et ce que Pascal a décidé pour JOURNAL. Deux lignes viennent de la décision : l'écart des membres et, par voie de conséquence, le nom. Les quatre autres sont des rapprochements faits par la rédaction, qu'aucune décision n'appelle écart ; la quatrième colonne dit, pour chaque ligne, qui le constate. — *existe* [@pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-12-03-tableau-des-ecarts ; @claude-2026-12-03-ligne-neutralite-retiree]
 
 | Point | Ce qu'écrit le manuscrit de Bultot | Ce que Pascal a décidé | Qui le constate | État et sources |
 |---|---|---|---|---|
 | Les membres | La production de monnaie se répartit « parmi les hommes passés, présents et futurs » (§3.3). | Les membres de JOURNAL ne seront pas seulement des humains, mais aussi les hectares de forêt. | Pascal : la décision dit que JOURNAL s'en écarte sur ce point. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.3 ; @pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-11-28-hectare-membre] |
 | Le nom | « Une monnaie qui satisfait à ces principes est alors appelée libre » (§3.4), ces principes étant les libertés de l'individu que « S. Laborde énonce ». | Le document n'appelle donc pas JOURNAL « libre » au sens de Laborde. | Pascal, pour la conséquence que la décision tire de l'écart des membres. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.4 ; @pascal-2026-11-28-monnaie-du-vivant] |
 | Le bénéficiaire du versement | « chaque individu va recevoir une même part de nouvelle monnaie » (§3.3). | Le dividende des non-humains sera versé au compte de leur forêt, dépensable pour elle seule. | La rédaction. Aucune décision ne l'appelle écart. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.3 ; @pascal-2026-11-28-dividende-des-vivants] |
-| Ce que l'on compte | Le manuscrit suppose que les besoins d'échanges « dépendent directement du nombre d’individus dans la communauté » (§3.2). | Un nombre de parts fixe par hectare inscrit, identique pour toutes les forêts ; un humain vaudra une part. | Relevé lors de la préparation du brief, le 28/11/2026 ; Pascal y a répondu par sa parole sur le monde fini, sans l'appeler écart. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.2 ; @pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-monde-fini] |
+| Ce que l'on compte | Le manuscrit suppose que les besoins d'échanges « dépendent directement du nombre d’individus dans la communauté » (§3.2). | Un nombre de parts fixe par hectare inscrit, identique pour toutes les forêts ; un humain vaudra une part. | La rédaction. Aucune décision ne l'appelle écart. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.2 ; @pascal-2026-11-28-parts-et-socle] |
 | La durée qui fonde le taux | La formule suggérée par Laborde prend une durée, « où ev représente l’espérance de vie d’un nouveau-né » (§3.7). | Une étude comparera deux durées : l'espérance de vie humaine et la durée d'existence d'un hectare forestier. | La rédaction. Aucune décision ne l'appelle écart. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.7 ; @pascal-2026-11-28-taux-unique-et-fixe] |
-| La sortie | « À sa mort, Igor ne touche plus aucun dividende universel » (§3.5). Le manuscrit ne fixe pas de règle pour la monnaie du défunt. | À la sortie de l'hectare, le dividende cessera ; le solde du compte restera affecté au massif. | La rédaction : même arrêt du dividende ; le solde affecté au massif n'a pas d'équivalent dans le manuscrit. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.5 ; @pascal-2026-11-28-hectare-membre] |
+| La sortie | « À sa mort, Igor ne touche plus aucun dividende universel » (§3.5). Le manuscrit ne fixe pas de règle pour la monnaie du défunt ; il note que la croissance de la masse monétaire « permet de réduire la valeur de la monnaie accumulée par les morts » (§3.6). | À la sortie de l'hectare, le dividende cessera ; le solde du compte restera affecté au massif. | La rédaction : même arrêt du dividende ; le manuscrit ne fixe pas où va le solde, JOURNAL l'affectera au massif. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.5 ; @texte-bultot-theorie-relative-de-la-monnaie, §3.6 ; @pascal-2026-11-28-hectare-membre] |
 
 ## Le Dividende Universel de JOURNAL
 
 JOURNAL sera créée par le Dividende Universel de tous les êtres vivants de la forêt, l'homme compris. — *spécifié* [@pascal-2026-11-28-dividende-des-vivants]
 
-Les non-humains seront comptés par un nombre de parts fixe par hectare inscrit, identique pour toutes les forêts et sans lien avec les scores. Un humain vaudra une part. Le nombre de parts est un paramètre ouvert : voir le dernier tableau de cette section. — *spécifié* [@pascal-2026-11-28-parts-et-socle]
+Les non-humains seront comptés par un nombre de parts fixe par hectare inscrit, identique pour toutes les forêts et sans lien avec les scores. Un humain vaudra une part. Le nombre de parts est à fixer : voir le dernier tableau de cette section. — *spécifié* [@pascal-2026-11-28-parts-et-socle]
 
 Le dividende des non-humains sera versé au compte de leur forêt, dépensable pour elle seule, sous contrôle de la gouvernance : « une façon de rémunérer les services écosystémiques ». — *spécifié* [@pascal-2026-11-28-dividende-des-vivants]
 
 Le dividende sera un socle : il sera versé sans condition à toute forêt inscrite. TAR et TSL s'y ajouteront, selon les progrès mesurés ([section 4.2](04-2-remunerer-tar-et-tsl.md)). Le dividende ne dépendra pas des scores, et le niveau de précision minimal que GFG fixera pour émettre TAR et TSL ne le concernera pas. — *spécifié* [@pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-seuil-de-precision]
 
-Les décisions n'écrivent pas comment les parts entreront dans le calcul du dividende, à quel rythme il sera versé, comment se fera la première création de JOURNAL, ni quelle sera l'unité de compte de JOURNAL : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-monnaie-du-vivant]
+Les décisions n'écrivent pas comment les parts entreront dans le calcul du dividende, à quel rythme il sera versé, comment se fera la première création de JOURNAL, ni quelle sera l'unité monétaire de JOURNAL : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-monnaie-du-vivant]
 
-Sur le calcul quand des membres entrent et sortent, le manuscrit écrit : « nous avons fait nos analyses d’accumulation monétaire sous l’hypothèse d’une population stable ». Il note que « bien des choses se passent lorsque la population évolue », puis s'arrête sur « À compléter ». — *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.9, « nous avons fait nos analyses d’accumulation monétaire sous l’hypothèse d’une population stable » ; @texte-bultot-theorie-relative-de-la-monnaie, §3.9, « bien des choses se passent lorsque la population évolue » ; @texte-bultot-theorie-relative-de-la-monnaie, §3.9, « À compléter »]
+Sur ce que devient le calcul quand le nombre de membres change, le manuscrit écrit : « nous avons fait nos analyses d’accumulation monétaire sous l’hypothèse d’une population stable ». Il juge : « Cette hypothèse ne devrait en pratique pas tellement poser de problèmes, car nos populations croissent à un rythme faible ». Il note que « bien des choses se passent lorsque la population évolue », puis s'arrête sur « À compléter ». — *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.9, « nous avons fait nos analyses d’accumulation monétaire sous l’hypothèse d’une population stable » ; @texte-bultot-theorie-relative-de-la-monnaie, §3.9, « Cette hypothèse ne devrait en pratique pas tellement poser de problèmes, car nos populations croissent à un rythme faible » ; @texte-bultot-theorie-relative-de-la-monnaie, §3.9, « bien des choses se passent lorsque la population évolue » ; @texte-bultot-theorie-relative-de-la-monnaie, §3.9, « À compléter »]
 
-Sur le rythme du versement, le manuscrit note que « le choix de l’année comme unité de temps fondamental a un impact sur la valeur c prescrite ». — *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.7, « le choix de l’année comme unité de temps fondamental a un impact sur la valeur c prescrite »]
+Sur l'unité de temps, le manuscrit note que « le choix de l’année comme unité de temps fondamental a un impact sur la valeur c prescrite ». — *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.7, « le choix de l’année comme unité de temps fondamental a un impact sur la valeur c prescrite »]
 
 Les décisions n'écrivent pas non plus qui seront les humains membres, comment ils entreront et sortiront, ni où ira leur dividende et pour quel usage : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-dividende-des-vivants ; @pascal-2026-11-28-parts-et-socle]
 
@@ -92,9 +90,11 @@ Le taux de création sera unique et fixe, hors de portée de la gouvernance. Une
 
 Les décisions n'écrivent pas qui fera l'étude, comment deux durées donneront un taux unique, ni ce qu'est le lancement : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-taux-unique-et-fixe]
 
+Elles ne disent pas non plus si le taux employé pendant les expérimentations sera une valeur de départ provisoire ou le taux fixe, ni qui le confirmerait, le taux étant hors de portée de la gouvernance : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-taux-unique-et-fixe]
+
 ## L'indépendance vis-à-vis de la Ğ1
 
-JOURNAL et la Ğ1 (June) seront indépendantes, sans passerelle prévue. La Ğ1 est citée comme précédent. — *spécifié* [@pascal-2026-11-28-journal-et-g1]
+JOURNAL et la Ğ1 (June) seront indépendantes, sans passerelle prévue. La décision cite la Ğ1 comme précédent. — *spécifié* [@pascal-2026-11-28-journal-et-g1]
 
 Aucune source du registre ne dit ce qu'est la Ğ1, ni en quoi elle est un précédent : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-journal-et-g1]
 
@@ -104,8 +104,8 @@ Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quell
 
 | Paramètre | Qui décide | Quand | Plage connue | État et sources |
 |---|---|---|---|---|
-| Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe | Entre 1,25 % et 9,7 % par an : bornes d'illustration, que le brief dit calculées avec la formule du manuscrit de Bultot (§3.7), pas une valeur retenue | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-taux-unique-et-fixe] |
+| Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe | Entre 1,25 % et 9,7 % par an : bornes d'illustration, que le brief dit calculées avec la formule du manuscrit de Bultot, pas une valeur retenue | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-12-03-bornes-du-taux ; @pascal-2026-11-28-taux-unique-et-fixe] |
 | Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-parts-et-socle] |
 | Usages admis pour les comptes de forêt | GFG | Avant le premier dividende | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret] |
 
-Le document ne retient aucune valeur dans cette plage. Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera. Le taux de création et le nombre de parts resteront à Pascal après l'amorçage, le taux étant hors de portée de la gouvernance. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-taux-unique-et-fixe]
+Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera. Le taux de création et le nombre de parts resteront à Pascal après l'amorçage, le taux étant hors de portée de la gouvernance. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-taux-unique-et-fixe]
