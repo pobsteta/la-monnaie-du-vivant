@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/00-avertissement.md`, `livre/04-2-remunerer-tar-et-tsl.md`, `livre/07-cadre-reglementaire.md`, `livre/annexe-a-glossaire.md`, `livre/annexe-c-incoherences-des-depots.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Corriger, après vérification à leur source, les seuls écarts listés par l'orchestrateur (A à F) dans la section 0, la section 4.2, la section 7, le glossaire et l'annexe C, pour que ces fichiers disent la même chose que les sections et annexes écrites depuis, sans rien trancher à la place de Pascal.
 
 ## Les trois questions (règle de staffing)
 

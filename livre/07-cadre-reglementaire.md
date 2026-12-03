@@ -32,7 +32,9 @@ Dans son texte, cette page nomme les textes suivants. Ils sont nommés ici parce
 
 ## Les cadres nommés pour TAR et TSL
 
-Pour TAR et TSL, le brief nomme trois cadres existants : le Label Bas Carbone, les paiements pour services environnementaux et les cadres de crédits biodiversité. L'[annexe E](annexe-e-correspondance-tar-tsl.md) mettra en face de chaque mécanisme de TAR et TSL son équivalent dans ces cadres, avec leurs sources vérifiées. Les textes de ces cadres n'ont pas été ouverts pour cette section : l'annexe E les traitera. — *spécifié* [@pascal-2026-11-28-annexe-de-correspondance]
+Pour TAR et TSL, le brief demande un tableau qui mette en face de chaque mécanisme « son équivalent dans les cadres existants (Label Bas Carbone, paiements pour services environnementaux, cadres de crédits biodiversité), avec leurs sources vérifiées ». — *spécifié* [@pascal-2026-11-28-annexe-de-correspondance]
+
+Ce tableau est l'[annexe E](annexe-e-correspondance-tar-tsl.md). Elle met en regard deux cadres existants et un cadre en préparation : le Label Bas Carbone, les paiements pour services environnementaux, et les crédits « nature » que prépare la Commission européenne. Pour les crédits de biodiversité, elle s'en tient à ce cadre en préparation. Elle dit à quelle source chaque cadre a été lu, et quels textes n'ont pas pu être ouverts. Cette section n'a pas rouvert les textes de ces cadres : elle renvoie à l'annexe E. — *existe* [@texte-arrete-2025-09-05-label-bas-carbone ; @texte-ministere-paiements-pour-services-environnementaux ; @texte-commission-credits-nature]
 
 ## Ce qui reste à trancher
 
