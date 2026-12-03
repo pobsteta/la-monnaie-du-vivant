@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/06-architecture.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire la section 6, qui sépare ce qui existe (le paquet `nemeton`, la plateforme Néméton sur l'attestation de Pascal, le sommier de `sommieR` et son refus de la blockchain) de ce qui est décidé sans être fait (GroundForest alimenté par la plateforme, le périmètre de la blockchain) et de ce qui reste ouvert (nature de la plateforme, export, chaîne, sommier de la décision), pour que celui qui construira GroundForest sache ce qu'il peut utiliser, ce qu'il aura à construire et ce que Pascal doit encore trancher.
 
 ## Les trois questions (règle de staffing)
 
