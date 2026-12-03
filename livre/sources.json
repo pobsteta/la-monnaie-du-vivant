@@ -2358,7 +2358,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 120 (« Pour chacun, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur. ») ; docs/brief.md l. 131 (« Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, arrête les valeurs de départ pour les expérimentations. ») ; docs/brief.md l. 131 (« Elles sont marquées « provisoires » et GFG les confirme ou les révise dès qu'elle existe. ») ; docs/brief.md l. 124 (« Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe ») ; docs/brief.md l. 125 (« Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement ») ; docs/brief.md l. 126 (« Taux de la réserve | GFG | À chaque révision ») ; docs/brief.md l. 127 (« Pondérations de TAR et TSL | GFG | À chaque révision ») ; docs/brief.md l. 128 (« Niveau de précision minimal pour émettre | GFG | Avant la première émission ») ; docs/brief.md l. 129 (« Usages admis pour les comptes de forêt | GFG | Avant le premier dividende ») ; pilotage/journal.md l. 58 (« tableau des paramètres ouverts (qui décide, quand, plage), amorçage par Pascal avec valeurs provisoires confirmées ou révisées par GFG »). Brief, critique 6, l. 120 à 131 (« retenue par Pascal le 28/11/2026 ») ; le journal rapporte la réponse de Pascal (« Oui »). Les plages de la dernière colonne du tableau (l. 124 à 129) ne sont pas reprises ici : ce sont des exemples ou des bornes d'illustration, non des décisions.",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 120 (« Pour chacun, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur. ») ; docs/brief.md l. 131 (« Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, arrête les valeurs de départ pour les expérimentations. ») ; docs/brief.md l. 131 (« Elles sont marquées « provisoires » et GFG les confirme ou les révise dès qu'elle existe. ») ; docs/brief.md l. 124 (« Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe ») ; docs/brief.md l. 125 (« Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement ») ; docs/brief.md l. 126 (« Taux de la réserve | GFG | À chaque révision ») ; docs/brief.md l. 127 (« Pondérations de TAR et TSL | GFG | À chaque révision ») ; docs/brief.md l. 128 (« Niveau de précision minimal pour émettre | GFG | Avant la première émission ») ; docs/brief.md l. 129 (« Usages admis pour les comptes de forêt | GFG | Avant le premier dividende ») ; pilotage/journal.md l. 58 (« tableau des paramètres ouverts (qui décide, quand, plage), amorçage par Pascal avec valeurs provisoires confirmées ou révisées par GFG »). Brief, critique 6, l. 120 à 131 (« retenue par Pascal le 28/11/2026 ») ; le journal rapporte la réponse de Pascal (« Oui »). Les plages de la dernière colonne du tableau (l. 124 à 129) ne sont pas reprises ici : ce sont des exemples ou des bornes d'illustration, non des décisions. Seule la plage du taux de création est reprise, au renvoi de la l. 124 (« Entre 1,25 % et 9,7 % par an (bornes d'illustration) ») : ces bornes sont une illustration donnée par le brief, pas une valeur fixée ; le brief l. 42 dit que le document ne fixe aucun paramètre chiffré encore ouvert. La l. 75 du brief donne les mêmes bornes avec un autre arrondi (9,66 % par an pour 80 ans, 1,25 % par an pour 1000 ans) ; elle n'est pas reprise en renvoi.",
     "custom": {
       "renvois": [
         {
@@ -2380,6 +2380,11 @@
           "fichier": "docs/brief.md",
           "ligne": 124,
           "mots": "Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 124,
+          "mots": "Entre 1,25 % et 9,7 % par an (bornes d'illustration)"
         },
         {
           "fichier": "docs/brief.md",
