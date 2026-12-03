@@ -22,7 +22,7 @@ Le juriste dira, pour JOURNAL, pour TAR et pour TSL, si ce règlement s'applique
 
 L'AMF publie une page sur les « modalités de notification à l'AMF à compter de l'entrée en application du Règlement MiCA » pour les offres au public et l'admission à la négociation de crypto-actifs. Elle est datée du 23 décembre 2024. Le brief s'y appuie. — *existe* [@texte-amf-crypto-actifs ; @pascal-2026-11-28-titre-et-avertissement]
 
-Dans son texte, cette page nomme les textes suivants. Ils sont nommés ici parce que la page les nomme. Seul le règlement a été ouvert à sa source pour cette section : Légifrance a refusé l'accès à l'outil de lecture, l'instruction n'a pas été trouvée sur le site de l'AMF, et les orientations de l'ESMA n'ont pas été ouvertes. — *existe* [@texte-amf-crypto-actifs]
+Dans son texte, cette page nomme les textes suivants. Ils sont nommés ici parce que la page les nomme. Seul le règlement a été ouvert à sa source pour cette section : Légifrance a refusé l'accès à l'outil de lecture, l'instruction, à laquelle la page renvoie, n'a pas été ouverte, et les orientations de l'ESMA n'ont pas été ouvertes. — *existe* [@texte-amf-crypto-actifs]
 
 - du règlement MiCA : l'article 3, l'article 4, premier alinéa, point d), l'article 12, l'article 88, et ses titres II, III et IV ;
 - l'article L. 552-1 du code monétaire et financier ;
@@ -32,7 +32,7 @@ Dans son texte, cette page nomme les textes suivants. Ils sont nommés ici parce
 
 ## Les cadres nommés pour TAR et TSL
 
-Pour TAR et TSL, le brief nomme trois cadres existants : le Label Bas Carbone, les paiements pour services environnementaux et les cadres de crédits biodiversité. L'[annexe E](annexe-e-correspondance-tar-tsl.md) mettra en face de chaque mécanisme de TAR et TSL son équivalent dans ces cadres, avec leurs sources vérifiées. — *spécifié* [@pascal-2026-11-28-annexe-de-correspondance]
+Pour TAR et TSL, le brief nomme trois cadres existants : le Label Bas Carbone, les paiements pour services environnementaux et les cadres de crédits biodiversité. L'[annexe E](annexe-e-correspondance-tar-tsl.md) mettra en face de chaque mécanisme de TAR et TSL son équivalent dans ces cadres, avec leurs sources vérifiées. Les textes de ces cadres n'ont pas été ouverts pour cette section : l'annexe E les traitera. — *spécifié* [@pascal-2026-11-28-annexe-de-correspondance]
 
 ## Ce qui reste à trancher
 
