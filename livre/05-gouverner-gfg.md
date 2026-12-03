@@ -10,9 +10,9 @@ Cette section dit qui siégera dans chaque chambre, comment on y votera, ce que 
 
 ## Pourquoi trois chambres
 
-Le livre part d'un constat : « personne ne peut, à lui seul » représenter la forêt, ni le propriétaire, ni le scientifique, ni l'élu, ni le citoyen. Il en tire : « Il faut donc assumer cette pluralité en l’organisant. » — *existe* [@livre, ch. 20 §1, « personne ne peut, à lui seul » ; @livre, ch. 20 §1, « Ni le propriétaire » ; @livre, ch. 20 §1, « Il faut donc assumer cette pluralité en l’organisant »]
+Le livre part d'un constat : « personne ne peut, à lui seul » représenter la forêt. Il en tire qu'il faut « assumer cette pluralité en l’organisant ». — *existe* [@livre, ch. 20 §1, « personne ne peut, à lui seul » ; @livre, ch. 20 §1, « assumer cette pluralité en l’organisant »]
 
-Le livre donne à chaque chambre « une légitimité partielle, jamais totale », et ajoute : « Aucune de ces chambres n’est neutre ». Leur conflit, selon lui, « est précieux », et il écrit : « La gouvernance GFG s’appuie dessus au lieu de chercher à le lisser. » — *existe* [@livre, ch. 20 §1.1, « une légitimité partielle, jamais totale » ; @livre, ch. 20 §1.1, « Aucune de ces chambres n’est neutre » ; @livre, ch. 20 §1.1, « Mais leur conflit même est précieux » ; @livre, ch. 20 §1.1, « La gouvernance GFG s’appuie dessus au lieu de chercher à le lisser »]
+Le livre donne à chaque chambre « une légitimité partielle, jamais totale ». Il écrit qu'aucune « n’est neutre », et que leur conflit « est précieux ». — *existe* [@livre, ch. 20 §1.1, « une légitimité partielle, jamais totale » ; @livre, ch. 20 §1.1, « n’est neutre » ; @livre, ch. 20 §1.1, « leur conflit même est précieux »]
 
 ## Les trois chambres
 
@@ -22,23 +22,25 @@ Le tableau donne, pour chaque chambre, ce qu'en écrit le livre : qui y siège, 
 
 | Chambre | Qui y siège, selon le livre | D'où vient sa légitimité, selon le livre | État et sources |
 |---|---|---|---|
-| HUM | « chambre des humains : habitants, usagers, citoyens, représentants d’associations locales » | « Leur légitimité vient de l’habiter » | *existe* [@livre, ch. 20 §1.1, « chambre des humains : habitants, usagers, citoyens, représentants d’associations locales » ; @livre, ch. 20 §1.1, « Leur légitimité vient de l’habiter »] |
-| FOR | « la chambre des forestiers : propriétaires, gestionnaires publics et privés, coopératives, régies, opérateurs économiques » | « Leur légitimité vient de la responsabilité matérielle » | *existe* [@livre, ch. 20 §1.1, « la chambre des forestiers : propriétaires, gestionnaires publics et privés, coopératives, régies, opérateurs économiques » ; @livre, ch. 20 §1.1, « Leur légitimité vient de la responsabilité matérielle »] |
-| EXP | « la chambre des experts et des communs : scientifiques, naturalistes, hydrologues, climatologues, mais aussi institutions publiques (agences de l’eau, parcs naturels, collectivités) » | « Leur légitimité vient de la connaissance et du lien aux biens communs planétaires » | *existe* [@livre, ch. 20 §1.1, « la chambre des experts et des communs : scientifiques, naturalistes, hydrologues, climatologues, mais aussi institutions publiques (agences de l’eau, parcs naturels, collectivités) » ; @livre, ch. 20 §1.1, « Leur légitimité vient de la connaissance et du lien aux biens communs planétaires »] |
+| HUM | « chambre des humains » : notamment « habitants, usagers, citoyens » | « de l’habiter » | *existe* [@livre, ch. 20 §1.1, « chambre des humains » ; @livre, ch. 20 §1.1, « habitants, usagers, citoyens » ; @livre, ch. 20 §1.1, « Leur légitimité vient de l’habiter »] |
+| FOR | « la chambre des forestiers » : notamment « propriétaires », « régies », « opérateurs économiques » | « de la responsabilité matérielle » | *existe* [@livre, ch. 20 §1.1, « la chambre des forestiers » ; @livre, ch. 20 §1.1, « propriétaires, gestionnaires publics et privés, coopératives, régies, opérateurs économiques » ; @livre, ch. 20 §1.1, « Leur légitimité vient de la responsabilité matérielle »] |
+| EXP | « la chambre des experts et des communs » : « scientifiques », « mais aussi institutions publiques », dont les « collectivités » | « de la connaissance et du lien aux biens communs planétaires » | *existe* [@livre, ch. 20 §1.1, « la chambre des experts et des communs » ; @livre, ch. 20 §1.1, « mais aussi institutions publiques » ; @livre, ch. 20 §1.1, « parcs naturels, collectivités » ; @livre, ch. 20 §1.1, « Leur légitimité vient de la connaissance et du lien aux biens communs planétaires »] |
 
 L'accès à GFG et les votes font partie de ce que la décision sur la blockchain lui réserve ; le choix de la chaîne reste ouvert ([section 6](06-architecture.md)). — *spécifié* [@pascal-2026-11-28-blockchain]
 
-Les décisions n'écrivent pas comment on entrera dans une chambre, qui l'admettra, ni combien de membres elle comptera ; ni qui délivrera la carte de membre ; ni dans quelle chambre siégera un élu au titre de sa collectivité : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg]
+Le livre range les « collectivités » dans EXP, et les « propriétaires » et les « régies » dans FOR. — *existe* [@livre, ch. 20 §1.1, « parcs naturels, collectivités » ; @livre, ch. 20 §1.1, « coopératives, régies, opérateurs économiques »]
+
+Les décisions n'écrivent pas comment on entrera dans une chambre, qui l'admettra, ni combien de membres elle comptera ; ni qui délivrera la carte de membre ; ni dans quelle chambre siégera une commune propriétaire de sa forêt, ou l'élu qui la représente : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg]
 
 ## La casquette annoncée
 
-Le livre constate que les frontières entre les rôles sont « poreuses » : « un élu local est parfois aussi propriétaire forestier ». Il en conclut que chaque personne peut porter plusieurs casquettes. — *existe* [@livre, ch. 20 §1.2, « Dans la réalité, les frontières sont poreuses » ; @livre, ch. 20 §1.2, « un élu local est parfois aussi propriétaire forestier » ; @livre, ch. 20 §1.2, « chaque personne peut porter plusieurs casquettes (HUM, FOR, EXP) »]
+Le livre constate que les frontières entre les rôles sont « poreuses » : « un élu local est parfois aussi propriétaire forestier ». Il écrit que « chaque personne peut porter plusieurs casquettes ». — *existe* [@livre, ch. 20 §1.2, « les frontières sont poreuses » ; @livre, ch. 20 §1.2, « un élu local est parfois aussi propriétaire forestier » ; @livre, ch. 20 §1.2, « chaque personne peut porter plusieurs casquettes »]
 
 Au moment de voter, le votant annoncera la casquette sous laquelle il s'exprime, et cette casquette sera consignée. — *spécifié* [@pascal-2026-11-28-regle-de-vote]
 
-Le livre en donne le but : que l'on sache, « dans le temps, quelle chambre a effectivement pesé sur quelles décisions », et empêcher « qu’une chambre se déguise en une autre pour prendre le pouvoir ». Il ajoute que ce n'est « pas une garantie absolue », mais une « invitation à l’honnêteté positionnelle ». — *existe* [@livre, ch. 20 §1.2, « dans le temps, quelle chambre a effectivement pesé sur quelles décisions » ; @livre, ch. 20 §1.2, « qu’une chambre se déguise en une autre pour prendre le pouvoir » ; @livre, ch. 20 §1.2, « Ce n’est pas une garantie absolue » ; @livre, ch. 20 §1.2, « une invitation à l’honnêteté positionnelle »]
+Le livre en donne le but : savoir « quelle chambre a effectivement pesé sur quelles décisions », et empêcher « qu’une chambre se déguise en une autre ». Il ajoute que ce n'est « pas une garantie absolue ». — *existe* [@livre, ch. 20 §1.2, « quelle chambre a effectivement pesé sur quelles décisions » ; @livre, ch. 20 §1.2, « qu’une chambre se déguise en une autre » ; @livre, ch. 20 §1.2, « pas une garantie absolue »]
 
-Le livre voit aussi le risque : les multi-casquettes « peuvent enrichir (hybridation des compétences) ou corrompre (conflits d’intérêts) ». Il nomme, sans les détailler, « Transparence des rôles, règles de déport, publication des arbitrages ». — *existe* [@livre, ch. 20, conclusion du chapitre, « peuvent enrichir (hybridation des compétences) ou corrompre (conflits d’intérêts) » ; @livre, ch. 20, conclusion du chapitre, « Transparence des rôles, règles de déport, publication des arbitrages »]
+Le livre voit aussi le risque : les multi-casquettes « peuvent enrichir » ou « corrompre (conflits d’intérêts) ». Il nomme, sans les détailler, des « règles de déport » dans l'encadré final du chapitre, « Qui fait bouger la gouvernance (multi-chambres) ? ». — *existe* [@livre, ch. 20, encadré final, « peuvent enrichir » ; @livre, ch. 20, encadré final, « corrompre (conflits d’intérêts) » ; @livre, ch. 20, encadré final, « règles de déport »]
 
 Les décisions n'écrivent pas si une personne à plusieurs casquettes pourra voter dans plus d'une chambre sur une même décision, qui vérifiera la casquette annoncée, où elle sera consignée et qui pourra le lire, ni quelles règles de déport s'appliqueront : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-regle-de-vote]
 
@@ -61,19 +63,19 @@ Les décisions n'écrivent pas les points qui suivent, chacun à trancher par Pa
 
 ## Ce que GFG décidera
 
-GFG décidera de ce que le livre appelle les règles du jeu. Le livre le dit ainsi : « Les choix paramétriques sont des choix politiques ». — *existe* [@livre, ch. 20 §2, « Décider des règles du jeu » ; @livre, ch. 20 §2.1, « Les choix paramétriques sont des choix politiques »]
+Le livre appelle « règles du jeu » les paramètres, les pondérations et les réserves, et il écrit : « Les choix paramétriques sont des choix politiques ». — *existe* [@livre, ch. 20 §2, « Décider des règles du jeu : paramètres, pondérations, réserves » ; @livre, ch. 20 §2.1, « Les choix paramétriques sont des choix politiques »]
 
 Les décisions confient à GFG les choix qui suivent ; le document n'en fixe aucune valeur. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
 - la liste des usages admis pour les comptes de forêt, avant le premier dividende de JOURNAL ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
-- la contestation, par une chambre, d'une dépense d'un compte de forêt, tranchée selon la règle de vote ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-regle-de-vote]
+- la contestation, par une chambre, d'une dépense d'un compte de forêt, tranchée selon la règle de vote ; la catégorie de décision qui vaudra pour une contestation, structurante ou plus sensible, reste à trancher par Pascal ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-regle-de-vote]
 - le taux de la réserve de garantie de TAR et TSL, à chaque révision ; — *spécifié* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 - les pondérations de TAR et TSL, à chaque révision ; — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 - le niveau de précision minimal pour émettre TAR et TSL, avant la première émission ; — *spécifié* [@pascal-2026-11-28-seuil-de-precision ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 - l'ouverture de chaque famille à l'émission, constatée à chaque version du paquet `nemeton` ([section 4.2](04-2-remunerer-tar-et-tsl.md)) ; — *spécifié* [@pascal-2026-11-28-vocation-et-ouverture]
 - la confirmation ou la révision des valeurs provisoires de l'amorçage. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
-Pour la part mise en réserve, le livre donne trois exemples, « (10 %, 20 %, 30 % ?) » : ce sont des exemples, pas une plage retenue. — *existe* [@livre, ch. 20 §2.1, « Définir le pourcentage de tokens mis en réserve (10 %, 20 %, 30 % ?) »]
+Pour la part mise en réserve, le livre donne trois exemples, « (10 %, 20 %, 30 % ?) » : ce sont des exemples, pas une plage retenue. — *existe* [@livre, ch. 20 §2.1, « Définir le pourcentage de tokens mis en réserve (10 %, 20 %, 30 % ?) » ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
 ## Le collège scientifique
 
@@ -83,7 +85,11 @@ Selon le livre, ses missions « pourraient être » de valider et documenter les
 
 Le livre ajoute que le collège scientifique ne serait pas composé que de chercheurs : on y trouverait des forestiers de terrain, des représentants de collectivités, des naturalistes et des usagers. — *existe* [@livre, ch. 18 §3.3, « Ce collège ne serait pas seulement composé de chercheurs » ; @livre, ch. 18 §3.3, « des représentants de collectivités »]
 
-Aucune décision de Pascal ne dit ce que sera le collège scientifique dans GFG : qui le composera et qui en nommera les membres ; s'il votera ou s'il proposera et éclairera seulement ; comment ses avis se combineront avec les votes des chambres. En particulier, le livre lui donne à réviser les pondérations, et les décisions confient les pondérations de TAR et TSL au vote de GFG : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
+Aucune décision de Pascal ne dit ce que sera le collège scientifique dans GFG : qui le composera et qui en nommera les membres ; s'il votera ou s'il proposera et éclairera seulement ; comment ses avis se combineront avec les votes des chambres. Le livre envisage qu'il révise les pondérations, et les décisions confient les pondérations de TAR et TSL au vote de GFG : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-parametres-ouverts-et-amorcage ; @livre, ch. 18 §3.3, « réviser périodiquement les pondérations entre dimensions »]
+
+Au ch. 20 §2.2, le livre compte le collège scientifique parmi les auteurs possibles d'une proposition, et ce sont les chambres qui votent. — *existe* [@livre, ch. 20 §2.2, « par le collège scientifique, une collectivité » ; @livre, ch. 20 §2.2, « chaque chambre vote »]
+
+Retenir ou non cette articulation pour GFG reste à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres]
 
 ## L'amorçage
 
@@ -97,7 +103,7 @@ Le taux de création de JOURNAL sera unique et fixe, hors de portée de la gouve
 
 Le nombre de parts par hectare sera fixé par une étude, puis par Pascal, avant tout lancement. Le taux de création et le nombre de parts resteront à Pascal après l'amorçage. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
-Troisième principe du projet : « la gouvernance ne se substitue ni au propriétaire ni au droit ». — *spécifié* [@pascal-2026-11-29-gouvernance-ni-proprietaire-ni-droit]
+Troisième principe du projet ([section 2](02-la-boussole.md)) : « la gouvernance ne se substitue ni au propriétaire ni au droit ». — *spécifié* [@pascal-2026-11-29-gouvernance-ni-proprietaire-ni-droit]
 
 Ainsi, la dépense d'un compte de forêt sera engagée par celui qui a la charge légale de la forêt, son propriétaire ou le gestionnaire qu'il aura désigné. GFG en votera les usages admis et tranchera les contestations. — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-29-gouvernance-ni-proprietaire-ni-droit]
 
