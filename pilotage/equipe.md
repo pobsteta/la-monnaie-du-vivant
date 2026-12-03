@@ -22,6 +22,7 @@
 - **Réservé à Pascal :** toute décision de fond sur JOURNAL, TAR, TSL ou GFG qu'il n'a pas prise (le document l'écrit « à trancher par Pascal ») ; la diffusion ; la licence (toujours, même si rien n'est écrit : sa réponse d'abord ;
   rendre la main ; ce qui touche l'extérieur et ne se défait pas)
 - **Inscrite au journal le :** 03/12/2026 (l. 352)
+- **Éteinte le :** 04/12/2026, à la fusion de la section 1 (PR 29) : son terme est atteint ; Pascal tranche de nouveau tout
 
 ## Le vivier (catalogue, pas une équipe)
 

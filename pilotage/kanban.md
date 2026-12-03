@@ -6,7 +6,7 @@
 > colonne ; on change ce numéro chaque fois qu'elle change de colonne.
 > **Une carte qui ne bouge pas est souvent la mauvaise nouvelle à dire tout de suite.**
 
-**Dernier cycle :** 3 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
+**Dernier cycle :** 4 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
 rien lancé. Une carte est immobile quand dernier cycle − N ≥ 2.)_
 
 _Modèle de carte :_
@@ -24,8 +24,8 @@ _Modèle de carte :_
 
 ## Planifié
 
-- 015 section 4.2, 016 section 5, 017 annexe B (vague A) ; 018 section 6, 019 section 7, 020 annexes E et F (vague B) ; 021 section 8, 022 annexe D (vague C) ; 023 résumé et suites du glossaire (vague D) — fiches écrites sur la branche de chaque mission (voir `equipe.md`) · depuis le cycle 3
-- 011 fabrication du PDF — branche `mission/011-fabrication-du-pdf`, non fusionnée · depuis le cycle 2
+- 011 fabrication du PDF — branche `mission/011-fabrication-du-pdf`, à jour de `main`, non relue depuis sa première relecture, non fusionnée ; réglages de mise en page à trancher · depuis le cycle 2
+- 012 contrôle de concordance et fabrication sur chaque PR — fiche à écrire.
 - 010 correction de l'audit — fiche à écrire (voir `equipe.md`).
 
 ## Terminé
@@ -77,6 +77,10 @@ _Modèle de carte :_
   - Homme : `dev` (rédacteur)
   - Mission : la section 4.1 « Rémunérer : JOURNAL » ; écrite, relue trois fois, validée par l'orchestrateur par délégation de Pascal le 03/12/2026
 
+- Missions 015 à 024 (sections 4.2, 5, 6, 7, 8 et 1 ; annexes B, D, E et F ; suites des relectures) · depuis le cycle 4
+  - Homme : `dev` (rédacteur), `archiviste`, `relecteur`
+  - Mission : écrites, relues, validées par l'orchestrateur par délégation de Pascal des 3 et 4 décembre 2026 ; fiches dans `missions/` ; PR 20 à 29
+
 ## Abandonné
 
 _Avec la raison, en une ligne._
@@ -102,3 +106,6 @@ l'inscrit avec ce qu'elle nous apprend._
 - cycle 1 · mauvaise nouvelle : le contrôle quotidien n'a pas pu être lancé à la main par l'orchestrateur (403) ; son premier essai réel sera l'exécution planifiée du 30/11/2026 · pour Pascal · un travail peut être relu deux fois et rester non essayé sur le terrain.
 - cycle 2 · le script de vérification de la forme, jugé par 289 cas et quatre relectures, et le premier contrôle réel de concordance avec `nemeton` (signalement n° 11, compris par Pascal en dix secondes) · pour les rédacteurs des sections et pour Pascal · le cycle 1 livrait des cas sans script et un contrôle jamais lancé.
 - cycle 2 · mauvaise nouvelle : trois relectures de suite ont chacune trouvé un paragraphe publié sans marqueur ; le script imite Pandoc sans l'être · pour le relecteur de chaque section · « forme vérifiée » ne dispense pas de lire le rendu ; la question se reposera à l'ADR 0001.
+- cycle 3 · la section 4.1 « Rémunérer : JOURNAL » · pour celui qui construira JOURNAL et pour Pascal · première section sur la monnaie ; le cycle 2 n'avait que la mesure et la boussole.
+- cycle 4 · les seize fichiers du document écrits et fusionnés (30 000 mots), et une version de travail en PDF de 116 pages · pour Pascal, qui peut lire le document d'un bout à l'autre · le cycle 3 s'arrêtait à la section 4.1.
+- cycle 4 · mauvaise nouvelle : dix missions ont été validées par l'orchestrateur sans que Pascal lise une ligne avant fusion ; une centaine de questions restent « à trancher par Pascal » (annexe D) ; plusieurs derniers allers-retours n'ont pas été relus · pour Pascal · un document complet n'est pas un document lu : sa lecture d'ensemble est la vraie porte 3.
