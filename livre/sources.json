@@ -2032,6 +2032,42 @@
     }
   },
   {
+    "id": "pascal-2026-11-28-monde-fini",
+    "type": "personal_communication",
+    "title": "Parole de Pascal : « Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Parole de Pascal du 28/11/2026, rapportée mot pour mot. Renvois : docs/brief.md l. 72 (« Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie. ») ; pilotage/journal.md l. 46 (« Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie. »). Brief, critique 2, l. 72 (« Pascal, 28/11/2026 ») ; le journal la date du 28/11/2026 et la dit « recopiée mot pour mot ». La suite de la l. 72 du brief (« Le nombre de parts est donc borné et vérifiable ») n'est pas dans la parole : c'est la conséquence que le brief en tire, non une parole de Pascal. La l. 46 du journal ajoute « Non encore reportée au brief » ; le brief la porte depuis, à la l. 72.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 72,
+          "mots": "Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 46,
+          "mots": "Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie."
+        }
+      ]
+    }
+  },
+  {
     "id": "pascal-2026-11-28-hectare-membre",
     "type": "personal_communication",
     "title": "L'hectare de forêt est un membre : il entre quand la forêt y est constatée et inscrite, sort quand elle ne peut plus y pousser ; à la sortie, le dividende cesse et le solde du compte reste affecté au massif",
@@ -2148,13 +2184,18 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 77 (« aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif ») ; docs/brief.md l. 78 (« celui qui a la charge légale de la forêt engage la dépense, c'est-à-dire son propriétaire ou le gestionnaire qu'il a désigné. Il ne peut dépenser que pour des usages admis, dont la liste est votée par GFG ») ; pilotage/journal.md l. 51 (« pas de plafond de parts par titulaire ; un hectare inscrit une seule fois ; dépense du compte verrouillée au massif et publiée ») ; pilotage/journal.md l. 52 (« le responsable légal de la forêt (propriétaire ou gestionnaire désigné) engage la dépense du compte ; usages admis votés par GFG ; dépenses publiées et contestables par une chambre »). Brief, critique 2, l. 77 et 78 (« validée par Pascal le 28/11/2026 », « retenue par Pascal le 28/11/2026 »). Le brief laisse ouvert qui parle au nom des vivants non humains quand le propriétaire et l'intérêt de la forêt divergent : cela n'est pas décidé.",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 77 (« aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif ») ; docs/brief.md l. 78 (« celui qui a la charge légale de la forêt engage la dépense, c'est-à-dire son propriétaire ou le gestionnaire qu'il a désigné. Il ne peut dépenser que pour des usages admis, dont la liste est votée par GFG ») ; docs/brief.md l. 77 (« Limite assumée : ce choix ne répond pas à l'inquiétude d'une monnaie créée surtout sur les terres de quelques grands propriétaires ») ; pilotage/journal.md l. 51 (« pas de plafond de parts par titulaire ; un hectare inscrit une seule fois ; dépense du compte verrouillée au massif et publiée ») ; pilotage/journal.md l. 52 (« le responsable légal de la forêt (propriétaire ou gestionnaire désigné) engage la dépense du compte ; usages admis votés par GFG ; dépenses publiées et contestables par une chambre »). Brief, critique 2, l. 77 et 78 (« validée par Pascal le 28/11/2026 », « retenue par Pascal le 28/11/2026 »). Le brief laisse ouvert qui parle au nom des vivants non humains quand le propriétaire et l'intérêt de la forêt divergent : cela n'est pas décidé.",
     "custom": {
       "renvois": [
         {
           "fichier": "docs/brief.md",
           "ligne": 77,
           "mots": "aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 77,
+          "mots": "Limite assumée : ce choix ne répond pas à l'inquiétude d'une monnaie créée surtout sur les terres de quelques grands propriétaires"
         },
         {
           "fichier": "docs/brief.md",
