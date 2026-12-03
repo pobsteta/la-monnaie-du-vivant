@@ -24,11 +24,11 @@ Le tableau donne, pour chaque chambre, ce qu'en écrit le livre : qui y siège, 
 |---|---|---|---|
 | HUM | « chambre des humains » : notamment « habitants, usagers, citoyens » | « de l’habiter » | *existe* [@livre, ch. 20 §1.1, « chambre des humains » ; @livre, ch. 20 §1.1, « habitants, usagers, citoyens » ; @livre, ch. 20 §1.1, « Leur légitimité vient de l’habiter »] |
 | FOR | « la chambre des forestiers » : notamment « propriétaires », « régies », « opérateurs économiques » | « de la responsabilité matérielle » | *existe* [@livre, ch. 20 §1.1, « la chambre des forestiers » ; @livre, ch. 20 §1.1, « propriétaires, gestionnaires publics et privés, coopératives, régies, opérateurs économiques » ; @livre, ch. 20 §1.1, « Leur légitimité vient de la responsabilité matérielle »] |
-| EXP | « la chambre des experts et des communs » : « scientifiques », « mais aussi institutions publiques », dont les « collectivités » | « de la connaissance et du lien aux biens communs planétaires » | *existe* [@livre, ch. 20 §1.1, « la chambre des experts et des communs » ; @livre, ch. 20 §1.1, « mais aussi institutions publiques » ; @livre, ch. 20 §1.1, « parcs naturels, collectivités » ; @livre, ch. 20 §1.1, « Leur légitimité vient de la connaissance et du lien aux biens communs planétaires »] |
+| EXP | « la chambre des experts et des communs » : « scientifiques », « mais aussi institutions publiques », dont les « collectivités » | « de la connaissance et du lien aux biens communs planétaires » | *existe* [@livre, ch. 20 §1.1, « la chambre des experts et des communs » ; @livre, ch. 20 §1.1, « mais aussi institutions publiques » ; @livre, ch. 20 §1.1, « scientifiques, naturalistes » ; @livre, ch. 20 §1.1, « parcs naturels, collectivités » ; @livre, ch. 20 §1.1, « Leur légitimité vient de la connaissance et du lien aux biens communs planétaires »] |
 
 L'accès à GFG et les votes font partie de ce que la décision sur la blockchain lui réserve ; le choix de la chaîne reste ouvert ([section 6](06-architecture.md)). — *spécifié* [@pascal-2026-11-28-blockchain]
 
-Le livre range les « collectivités » dans EXP, et les « propriétaires » et les « régies » dans FOR. — *existe* [@livre, ch. 20 §1.1, « parcs naturels, collectivités » ; @livre, ch. 20 §1.1, « coopératives, régies, opérateurs économiques »]
+Le livre range les « collectivités » dans EXP, et les « propriétaires » et les « régies » dans FOR. — *existe* [@livre, ch. 20 §1.1, « parcs naturels, collectivités » ; @livre, ch. 20 §1.1, « propriétaires, gestionnaires publics et privés » ; @livre, ch. 20 §1.1, « coopératives, régies, opérateurs économiques »]
 
 Les décisions n'écrivent pas comment on entrera dans une chambre, qui l'admettra, ni combien de membres elle comptera ; ni qui délivrera la carte de membre ; ni dans quelle chambre siégera une commune propriétaire de sa forêt, ou l'élu qui la représente : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg]
 
@@ -48,9 +48,11 @@ Les décisions n'écrivent pas si une personne à plusieurs casquettes pourra vo
 
 Pour les décisions structurantes, il faudra l'accord de deux chambres sur trois. Les décisions les plus sensibles demanderont une quasi-unanimité ou un quorum renforcé. Les argumentaires majoritaires et minoritaires seront publiés. — *spécifié* [@pascal-2026-11-28-regle-de-vote]
 
+Le livre compte cette règle parmi les garde-fous structurels de TAR et TSL : « les décisions structurantes exigent au moins deux chambres sur trois » ([section 4.2](04-2-remunerer-tar-et-tsl.md)). — *existe* [@livre, ch. 19 §4.2, « les décisions structurantes exigent au moins deux chambres sur trois »]
+
 Le livre range parmi les décisions structurantes les « pondérations, seuils, règles d'émission ». Il donne un exemple de décision particulièrement sensible : « autoriser les TAR à servir de compensation carbone réglementaire ». — *existe* [@livre, ch. 20 §2.2, « toute décision structurante (pondérations, seuils, règles d'émission) » ; @livre, ch. 20 §2.2, « autoriser les TAR à servir de compensation carbone réglementaire »]
 
-Le livre décrit le chemin d'une décision en quatre temps : une proposition est formulée, « par le collège scientifique, une collectivité, un collectif d'habitants, une coopérative » ; elle est débattue dans les trois chambres ; chaque chambre vote ; le résultat est publié avec les argumentaires. Il conclut : « Ce n’est pas une mécanique parfaite », mais chaque paramètre important « porte la trace de qui l’a voulu, et de qui s’y est opposé ». — *existe* [@livre, ch. 20 §2.2, « par le collège scientifique, une collectivité, un collectif d'habitants, une coopérative » ; @livre, ch. 20 §2.2, « elle est débattue dans les trois chambres » ; @livre, ch. 20 §2.2, « chaque chambre vote » ; @livre, ch. 20 §2.2, « Ce n’est pas une mécanique parfaite » ; @livre, ch. 20 §2.2, « porte la trace de qui l’a voulu, et de qui s’y est opposé »]
+Le livre imagine le chemin d'une décision en quatre temps : une proposition est formulée, « par le collège scientifique, une collectivité, un collectif d'habitants, une coopérative » ; elle est débattue dans les trois chambres ; chaque chambre vote ; le résultat est publié avec les argumentaires. Il conclut : « Ce n’est pas une mécanique parfaite », mais chaque paramètre important « porte la trace de qui l’a voulu, et de qui s’y est opposé ». — *existe* [@livre, ch. 20 §2.2, « On peut imaginer un schéma simple » ; @livre, ch. 20 §2.2, « par le collège scientifique, une collectivité, un collectif d'habitants, une coopérative » ; @livre, ch. 20 §2.2, « elle est débattue dans les trois chambres » ; @livre, ch. 20 §2.2, « chaque chambre vote » ; @livre, ch. 20 §2.2, « Ce n’est pas une mécanique parfaite » ; @livre, ch. 20 §2.2, « porte la trace de qui l’a voulu, et de qui s’y est opposé »]
 
 Les décisions n'écrivent pas les points qui suivent, chacun à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-regle-de-vote]
 
@@ -59,6 +61,7 @@ Les décisions n'écrivent pas les points qui suivent, chacun à trancher par Pa
 - comment une chambre formera son vote, et avec quel quorum ;
 - qui pourra faire une proposition ;
 - où, quand et sous quelle forme le résultat et les argumentaires seront publiés ;
+- la catégorie, structurante ou plus sensible, dont relèvera la contestation d'une dépense d'un compte de forêt ;
 - ce qui se passera quand aucune majorité de chambres ne se dégagera.
 
 ## Ce que GFG décidera
@@ -68,14 +71,16 @@ Le livre appelle « règles du jeu » les paramètres, les pondérations et les 
 Les décisions confient à GFG les choix qui suivent ; le document n'en fixe aucune valeur. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
 - la liste des usages admis pour les comptes de forêt, avant le premier dividende de JOURNAL ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
-- la contestation, par une chambre, d'une dépense d'un compte de forêt, tranchée selon la règle de vote ; la catégorie de décision qui vaudra pour une contestation, structurante ou plus sensible, reste à trancher par Pascal ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-regle-de-vote]
+- la contestation, par une chambre, d'une dépense d'un compte de forêt, tranchée selon la règle de vote ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-regle-de-vote]
 - le taux de la réserve de garantie de TAR et TSL, à chaque révision ; — *spécifié* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 - les pondérations de TAR et TSL, à chaque révision ; — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 - le niveau de précision minimal pour émettre TAR et TSL, avant la première émission ; — *spécifié* [@pascal-2026-11-28-seuil-de-precision ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 - l'ouverture de chaque famille à l'émission, constatée à chaque version du paquet `nemeton` ([section 4.2](04-2-remunerer-tar-et-tsl.md)) ; — *spécifié* [@pascal-2026-11-28-vocation-et-ouverture]
 - la confirmation ou la révision des valeurs provisoires de l'amorçage. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
-Pour la part mise en réserve, le livre donne trois exemples, « (10 %, 20 %, 30 % ?) » : ce sont des exemples, pas une plage retenue. — *existe* [@livre, ch. 20 §2.1, « Définir le pourcentage de tokens mis en réserve (10 %, 20 %, 30 % ?) » ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
+Pour la part mise en réserve, le livre donne trois exemples, « (10 %, 20 %, 30 % ?) ». — *existe* [@livre, ch. 20 §2.1, « Définir le pourcentage de tokens mis en réserve (10 %, 20 %, 30 % ?) »]
+
+Ce sont des exemples, pas une plage retenue : le taux de la réserve sera décidé par GFG, à chaque révision ([section 4.2](04-2-remunerer-tar-et-tsl.md)). — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-reserve-de-garantie]
 
 ## Le collège scientifique
 
@@ -85,9 +90,9 @@ Selon le livre, ses missions « pourraient être » de valider et documenter les
 
 Le livre ajoute que le collège scientifique ne serait pas composé que de chercheurs : on y trouverait des forestiers de terrain, des représentants de collectivités, des naturalistes et des usagers. — *existe* [@livre, ch. 18 §3.3, « Ce collège ne serait pas seulement composé de chercheurs » ; @livre, ch. 18 §3.3, « des représentants de collectivités »]
 
-Aucune décision de Pascal ne dit ce que sera le collège scientifique dans GFG : qui le composera et qui en nommera les membres ; s'il votera ou s'il proposera et éclairera seulement ; comment ses avis se combineront avec les votes des chambres. Le livre envisage qu'il révise les pondérations, et les décisions confient les pondérations de TAR et TSL au vote de GFG : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-parametres-ouverts-et-amorcage ; @livre, ch. 18 §3.3, « réviser périodiquement les pondérations entre dimensions »]
+Aucune décision de Pascal ne dit ce que sera le collège scientifique dans GFG : qui le composera et qui en nommera les membres ; s'il votera ou s'il proposera et éclairera seulement ; comment ses avis se combineront avec les votes des chambres, y compris sur les pondérations de TAR et TSL. Rien ne dit non plus si les « pondérations entre dimensions » que le livre envisage de lui confier sont le même objet que les pondérations de TAR et TSL : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
-Au ch. 20 §2.2, le livre compte le collège scientifique parmi les auteurs possibles d'une proposition, et ce sont les chambres qui votent. — *existe* [@livre, ch. 20 §2.2, « par le collège scientifique, une collectivité » ; @livre, ch. 20 §2.2, « chaque chambre vote »]
+Au ch. 20 §2.2, dans le chemin d'une décision qu'il imagine, le livre compte le collège scientifique parmi les auteurs possibles d'une proposition, et ce sont les chambres qui votent. — *existe* [@livre, ch. 20 §2.2, « par le collège scientifique, une collectivité » ; @livre, ch. 20 §2.2, « chaque chambre vote » ; @livre, ch. 20 §2.2, « On peut imaginer un schéma simple »]
 
 Retenir ou non cette articulation pour GFG reste à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres]
 
@@ -95,7 +100,7 @@ Retenir ou non cette articulation pour GFG reste à trancher par Pascal. — *ou
 
 Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
-Les décisions n'écrivent pas à quoi l'on reconnaîtra que les trois chambres sont constituées, qui les constituera, ni dans quel délai GFG reprendra les valeurs provisoires. La [section 4.1](04-1-remunerer-journal.md) laisse de même ouvert qui pourra contester une dépense tant que les chambres ne seront pas constituées : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret]
+Les décisions n'écrivent pas à quoi l'on reconnaîtra que les trois chambres sont constituées, ni qui les constituera. La [section 4.1](04-1-remunerer-journal.md) laisse de même ouvert qui pourra contester une dépense tant que les chambres ne seront pas constituées : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret]
 
 ## Ce que GFG ne décidera pas
 
