@@ -6,7 +6,7 @@
 > colonne ; on change ce numéro chaque fois qu'elle change de colonne.
 > **Une carte qui ne bouge pas est souvent la mauvaise nouvelle à dire tout de suite.**
 
-**Dernier cycle :** 2 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
+**Dernier cycle :** 3 _(augmenté de 1 à la fin de chaque `/boucle`, même quand elle n'a
 rien lancé. Une carte est immobile quand dernier cycle − N ≥ 2.)_
 
 _Modèle de carte :_
@@ -24,21 +24,8 @@ _Modèle de carte :_
 
 ## Planifié
 
-- [007-section-0-avertissement](missions/007-section-0-avertissement.md) · depuis le cycle 2
-  - Homme : `dev` (rédacteur)
-  - Mission : la section 0 « Avertissement et mode de lecture » ; vague 3 ; section écrite et relue deux fois, en attente de Pascal
-  - Moyens : brief, critique 3 ; ADR 0002 ; page de l'AMF ; le règlement MiCA reste à acquérir
-- [008-section-2-la-boussole](missions/008-section-2-la-boussole.md) · depuis le cycle 2
-  - Homme : `dev` (rédacteur)
-  - Mission : la section 2 « La boussole » ; écrite, relue trois fois, validée par Pascal le 02/12/2026
-  - Moyens : livre ch. 16 et 17 (hors dépôt) ; décisions de Pascal au registre
-- [009-annexes-a-et-c](missions/009-annexes-a-et-c.md) · depuis le cycle 2
-  - Homme : `archiviste`
-  - Mission : les annexes A (glossaire) et C (incohérences des dépôts) ; écrites, relues trois fois, validées par Pascal le 02/12/2026
-  - Moyens : registre (76 sources) ; paquet `nemeton` à `v2026.11.49` ; livre et manuscrit de Bultot hors dépôt
-- [013-suites-du-glossaire](missions/013-suites-du-glossaire.md) · depuis le cycle 2
-  - Homme : `acquereur`, `dev`
-  - Mission : cinq décisions de Pascal du 02/12/2026 portées dans le glossaire, la section 3, le registre et l'ADR 0002 ; validée par Pascal le 02/12/2026
+- 015 section 4.2, 016 section 5, 017 annexe B (vague A) ; 018 section 6, 019 section 7, 020 annexes E et F (vague B) ; 021 section 8, 022 annexe D (vague C) ; 023 résumé et suites du glossaire (vague D) — fiches écrites sur la branche de chaque mission (voir `equipe.md`) · depuis le cycle 3
+- 011 fabrication du PDF — branche `mission/011-fabrication-du-pdf`, non fusionnée · depuis le cycle 2
 - 010 correction de l'audit — fiche à écrire (voir `equipe.md`).
 
 ## Terminé
@@ -70,6 +57,25 @@ _Modèle de carte :_
   - Homme : `dev` (rédacteur)
   - Mission : la section 3 « Mesurer » ; vague 3
   - Moyens : le paquet `nemeton` à la version citée, le registre, le script
+
+- [007-section-0-avertissement](missions/007-section-0-avertissement.md) · depuis le cycle 3
+  - Homme : `dev` (rédacteur)
+  - Mission : la section 0 « Avertissement et mode de lecture » ; vague 3 ; section écrite et relue deux fois, en attente de Pascal
+  - Moyens : brief, critique 3 ; ADR 0002 ; page de l'AMF ; le règlement MiCA reste à acquérir
+- [008-section-2-la-boussole](missions/008-section-2-la-boussole.md) · depuis le cycle 3
+  - Homme : `dev` (rédacteur)
+  - Mission : la section 2 « La boussole » ; écrite, relue trois fois, validée par Pascal le 02/12/2026
+  - Moyens : livre ch. 16 et 17 (hors dépôt) ; décisions de Pascal au registre
+- [009-annexes-a-et-c](missions/009-annexes-a-et-c.md) · depuis le cycle 3
+  - Homme : `archiviste`
+  - Mission : les annexes A (glossaire) et C (incohérences des dépôts) ; écrites, relues trois fois, validées par Pascal le 02/12/2026
+  - Moyens : registre (76 sources) ; paquet `nemeton` à `v2026.11.49` ; livre et manuscrit de Bultot hors dépôt
+- [013-suites-du-glossaire](missions/013-suites-du-glossaire.md) · depuis le cycle 3
+  - Homme : `acquereur`, `dev`
+  - Mission : cinq décisions de Pascal du 02/12/2026 portées dans le glossaire, la section 3, le registre et l'ADR 0002 ; validée par Pascal le 02/12/2026
+- [014-section-4-1-journal](missions/014-section-4-1-journal.md) · depuis le cycle 3
+  - Homme : `dev` (rédacteur)
+  - Mission : la section 4.1 « Rémunérer : JOURNAL » ; écrite, relue trois fois, validée par l'orchestrateur par délégation de Pascal le 03/12/2026
 
 ## Abandonné
 
