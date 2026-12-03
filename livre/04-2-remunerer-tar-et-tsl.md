@@ -22,7 +22,7 @@ Le livre décrit TAR et TSL comme deux « antennes écologiques ». Pour lui, «
 
 Il dit pourquoi il en faut deux : « TAR sans TSL risquerait d'encourager des forêts spectaculaires mais fragiles », et TSL sans TAR « pourrait financer des sanctuaires discrets mais socialement invisibles ». — *existe* [@livre, ch. 19 §2.2, « TAR sans TSL risquerait d'encourager des forêts spectaculaires mais fragiles » ; @livre, ch. 19 §2.2, « pourrait financer des sanctuaires discrets mais socialement invisibles »]
 
-Le livre répartit chaque indicateur entre les deux jetons « via une matrice de pondération », dont il donne des exemples chiffrés. Ce document n'en retient aucun : les pondérations de TAR et de TSL sont un paramètre ouvert, voté par GFG (voir le dernier tableau de cette section). — *ouvert* [@livre, ch. 19 §2.2, « via une matrice de pondération » ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
+Le livre écrit que Néméton répartit chaque indicateur entre les deux jetons « via une matrice de pondération », dont il donne des exemples chiffrés. Ce document n'en retient aucun : les pondérations de TAR et de TSL sont un paramètre ouvert, voté par GFG (voir le dernier tableau de cette section). — *ouvert* [@livre, ch. 19 §2.2, « via une matrice de pondération » ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
 ## Les douze familles dans TAR et TSL
 
@@ -91,7 +91,7 @@ Selon le livre, si les scores « baissent durablement sans cause naturelle majeu
 
 Pascal a retenu ce mécanisme. Chaque émission de TAR ou de TSL ira pour une part au propriétaire ou au gestionnaire, et pour l'autre part à une réserve bloquée. Cette réserve sera destructible si les scores baissent durablement sans cause naturelle. — *spécifié* [@pascal-2026-11-28-reserve-de-garantie]
 
-La répartition 80/20 du livre reste une hypothèse de travail. Le taux de la réserve sera un paramètre voté par GFG, à chaque révision. Le livre en donne des exemples, « (10 %, 20 %, 30 % ?) », sans en retenir aucun ; ce document n'en retient aucun non plus. — *ouvert* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage ; @livre, ch. 20 §2.1, « (10 %, 20 %, 30 % ?) »]
+La répartition 80/20 du livre reste une hypothèse de travail. Le taux de la réserve sera un paramètre voté par GFG, à chaque révision. Au ch. 20, le livre fait du pourcentage mis en réserve un choix à voter et en donne trois exemples, « (10 %, 20 %, 30 % ?) ». Ce document ne fixe aucun taux. — *ouvert* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage ; @livre, ch. 20 §2.1, « (10 %, 20 %, 30 % ?) »]
 
 Pour l'aléa, le livre écrit qu'après une tempête, un incendie d'origine naturelle ou une crise sanitaire, « l'émission de nouveaux TAR/TSL est bloquée ». La gouvernance « peut décider de ne pas brûler la réserve ». — *existe* [@livre, ch. 19 §3.3, « l'émission de nouveaux TAR/TSL est bloquée » ; @livre, ch. 19 §3.3, « peut décider de ne pas brûler la réserve »]
 
@@ -107,7 +107,7 @@ Les décisions n'écrivent pas ces points, chacun à trancher par Pascal. — *o
 
 Le livre nomme les risques : la « spéculation sur TAR/TSL », la « capture du système par les acteurs les plus riches », le « greenwashing » et la « complexité opaque ». Il juge : « Ces risques sont sérieux ». — *existe* [@livre, ch. 19 §4.1, « spéculation sur TAR/TSL » ; @livre, ch. 19 §4.1, « capture du système par les acteurs les plus riches » ; @livre, ch. 19 §4.1, « greenwashing » ; @livre, ch. 19 §4.1, « complexité opaque » ; @livre, ch. 19 §4.1, « Ces risques sont sérieux »]
 
-Il y oppose cinq garde-fous structurels, qu'il présente comme des « contre-forces à la financiarisation ». — *existe* [@livre, ch. 19 §4.2, « contre-forces à la financiarisation » ; @livre, ch. 19 §4.2, « les décisions structurantes exigent au moins deux chambres sur trois » ; @livre, ch. 19 §4.2, « préférer des marchés lents, de gré à gré, ancrés dans les territoires » ; @livre, ch. 19 §4.2, « ne sont pas totalement déterritorialisés »]
+Il esquisse cinq garde-fous structurels, qu'il dit pouvoir présenter comme des « contre-forces à la financiarisation ». — *existe* [@livre, ch. 19 §4.2, « contre-forces à la financiarisation » ; @livre, ch. 19 §4.2, « pas une seule entité chargée de produire les scores Néméton, mais un réseau d’équipes » ; @livre, ch. 19 §4.2, « publication des scores 12D, des pondérations, des émissions de tokens et de leurs détenteurs de premier rang » ; @livre, ch. 19 §4.2, « les décisions structurantes exigent au moins deux chambres sur trois » ; @livre, ch. 19 §4.2, « préférer des marchés lents, de gré à gré, ancrés dans les territoires » ; @livre, ch. 19 §4.2, « ne sont pas totalement déterritorialisés »]
 
 - la pluralité d'oracles : « pas une seule entité chargée de produire les scores Néméton, mais un réseau d’équipes » ;
 - la gouvernance multi-chambres, GFG : « les décisions structurantes exigent au moins deux chambres sur trois » ;
