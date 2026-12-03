@@ -17,11 +17,11 @@
 > Ce que Pascal demande à l'orchestrateur de trancher à sa place (skill `methode`,
 > « La délégation »). Vide : aucune délégation, Pascal tranche tout.
 
-- **Portée :** _aucune_
-- **Jusqu'à :** _…_
-- **Réservé à Pascal :** _…_ (toujours, même si rien n'est écrit : sa réponse d'abord ;
+- **Portée :** « Prends toutes les décisions nécessaires pour finir d'écrire le livre » (parole de Pascal du 03/12/2026). Lecture de l'orchestrateur, dite à Pascal : la forme, le plan, les fiches de mission et l'équipe, la validation et la fusion des PR (portes 2 et 3).
+- **Jusqu'à :** la dernière section et la dernière annexe écrites et fusionnées dans `main`.
+- **Réservé à Pascal :** toute décision de fond sur JOURNAL, TAR, TSL ou GFG qu'il n'a pas prise (le document l'écrit « à trancher par Pascal ») ; la diffusion ; la licence (toujours, même si rien n'est écrit : sa réponse d'abord ;
   rendre la main ; ce qui touche l'extérieur et ne se défait pas)
-- **Inscrite au journal le :** _…_
+- **Inscrite au journal le :** 03/12/2026 (l. 352)
 
 ## Le vivier (catalogue, pas une équipe)
 
