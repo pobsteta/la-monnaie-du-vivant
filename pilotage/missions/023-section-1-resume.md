@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/01-resume.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** Écrire en une page, sans rien ajouter aux sections, ce qu'est ce document et ce qu'il n'est pas, ce qui existe (la mesure du paquet `nemeton` à la version citée), ce qui est décidé ou voulu pour plus tard (JOURNAL, TAR, TSL, GFG, GroundForest, au futur), que rien n'est qualifié ni émis, et où lire l'état d'avancement et les questions ouvertes, chaque paragraphe portant en clair l'état et la clé de la section qui le fonde, avec un lien vers elle (le résumé n'a pas de marqueur), pour que le lecteur pressé sache ce qu'est ce document et où aller lire.
+**Redite par l'agent :** Écrire en une page, sans rien ajouter aux sections, ce qu'est ce document et ce qu'il n'est pas, ce qui existe (la mesure du paquet `nemeton` à la version citée), ce qui est décidé ou voulu pour plus tard (JOURNAL, TAR, TSL, GFG, GroundForest, au futur), que rien n'est qualifié ni émis, et où lire l'état d'avancement et les questions ouvertes, sans marqueur (ADR 0002, point 6), la langue portant l'état (présent pour ce qui existe, futur pour les projets, « à trancher par Pascal » pour ce qui est ouvert) et chaque paragraphe renvoyant par un lien à la section qui le fonde, pour que le lecteur pressé sache ce qu'est ce document et où aller lire.
 
 ## Les trois questions (règle de staffing)
 
