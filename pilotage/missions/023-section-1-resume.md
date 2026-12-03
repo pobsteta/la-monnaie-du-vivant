@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/01-resume.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire en une page, sans rien ajouter aux sections, ce qu'est ce document et ce qu'il n'est pas, ce qui existe (la mesure du paquet `nemeton` à la version citée), ce qui est décidé ou voulu pour plus tard (JOURNAL, TAR, TSL, GFG, GroundForest, au futur), que rien n'est qualifié ni émis, et où lire l'état d'avancement et les questions ouvertes, chaque paragraphe portant en clair l'état et la clé de la section qui le fonde, avec un lien vers elle (le résumé n'a pas de marqueur), pour que le lecteur pressé sache ce qu'est ce document et où aller lire.
 
 ## Les trois questions (règle de staffing)
 
