@@ -24,7 +24,7 @@
 
 ## Ma réponse d'abord
 
-> À remplir par Pascal, ou à écarter par lui d'un mot.
+> Écartée. À la question « Validez-vous la mission 014 avec un rédacteur sur opus ? », Pascal a répondu « continue l'écriture » le 3 décembre 2026. L'orchestrateur le lit comme : mission validée, sans réponse d'abord, comme pour la mission 013 (« Continue »), et le lui a dit. Le rédacteur suit la fiche.
 
 ## L'Homme
 

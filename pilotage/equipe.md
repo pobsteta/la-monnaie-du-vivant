@@ -51,6 +51,7 @@
 | 009 — annexes A (glossaire) et C (incohérences des dépôts) | `archiviste` | sonnet | donner | fiche à écrire ; dépend de 006 | 1, vague 4 |
 | 010 — corriger la matrice et le rapport de l'audit d'après le livre | `analyste` | sonnet | donner | fiche à écrire ; a besoin du livre | planifié, hors cycle 1 |
 | 013 — porter dans le document cinq décisions de Pascal du 02/12/2026 (glossaire, section 3, registre, ADR 0002) | `acquereur`, `dev` | sonnet, opus | donner | oui à vérifier au plan, oui, oui ; validée par Pascal le 02/12/2026 | hors vagues, après 009 |
+| 014 — section 4.1 « Rémunérer : JOURNAL » | `dev` (rédacteur) | opus | donner | oui à vérifier au plan, oui, oui sous condition ; validée par Pascal le 03/12/2026 | cycle 2 |
 
 ### Ce que la proposition ne couvre pas
 
