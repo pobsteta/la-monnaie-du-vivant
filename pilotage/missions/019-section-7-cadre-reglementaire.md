@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/07-cadre-reglementaire.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire une section 7 courte qui nomme, à partir des textes ouverts à leur source, ce qu'un juriste devra examiner avant toute émission, et qui dit que JOURNAL, TAR et TSL ne sont pas qualifiés, pour que le juriste sache par où commencer et que le lecteur sache qu'aucun jeton n'est qualifié ni offert.
 
 ## Les trois questions (règle de staffing)
 
