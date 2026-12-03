@@ -45,7 +45,7 @@
   - citer le livre ou le manuscrit de Bultot autrement que par de courtes citations, avec chapitre et section ;
   - toucher au script, à ses cas, à `outils/termes.json`, à `outils/exceptions.json`, aux autres fichiers de `livre/` (un écart constaté ailleurs se signale).
   - dépasser 600 mots hors marqueurs ;
-  - écrire une phrase qui ne renvoie pas à la section qui la fonde, avec sa clé et son état ;
+  - écrire une phrase qui ne renvoie pas à la section qui la fonde (le résumé n'a pas de marqueur : ADR 0002, point 6) ;
   - employer « la monnaie du vivant » sans que son sens soit clair (glossaire).
 
 - **Sources autorisées :** toutes les sections et annexes de `livre/` ; les clés qu'elles citent ; `pascal-2026-11-28-en-une-phrase` ; `docs/brief.md` (« Ce que fait La monnaie du vivant »).
