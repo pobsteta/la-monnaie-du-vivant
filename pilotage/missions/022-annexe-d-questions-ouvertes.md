@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/annexe-d-questions-ouvertes.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire l'annexe D en relevant, par un script hors dépôt, chaque paragraphe, élément de liste ou ligne de tableau à l'état « ouvert » et chaque « à trancher par Pascal » des sections et annexes écrites, pour que Pascal et GFG aient en un seul endroit, section par section, la liste complète de ce qui reste à décider, suivie du tableau des six paramètres du brief (qui décide, quand, plage).
 
 ## Les trois questions (règle de staffing)
 
