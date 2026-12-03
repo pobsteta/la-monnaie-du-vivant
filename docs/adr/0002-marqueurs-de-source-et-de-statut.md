@@ -217,6 +217,12 @@ Deux décisions de Pascal, prises après la relecture du glossaire, précisent c
 - **La note sur un mot du livre est levée.** À la question « Levez-vous la demande de cette note ? », Pascal a répondu « Oui » (journal l. 310). La section C du complément n° 1 annonçait que le glossaire noterait une fois que le livre dit « collège » là où le document dit « chambre » ; cette note n'est pas écrite. Motif, constaté par l'orchestrateur et deux relecteurs dans la reconnaissance de caractères du livre : aux chapitres 16 à 21, « collège » ne désigne que le collège scientifique, et le livre écrit « trois « chambres » » (ch. 20).
 - **L'état d'une ligne du glossaire.** À la question « Retenez-vous que l'état d'une ligne du glossaire est celui du terme défini ? », Pascal a répondu « oui » (journal l. 312). Lecture de l'orchestrateur, pour le point 4 (« Grain ») : dans le glossaire seulement, un terme décidé et pas encore réalisé est « spécifié », même quand une citation du livre vient à l'appui, et la ligne n'est pas coupée en deux ; partout ailleurs, le point 4 s'applique tel quel.
 
+## Précision du 2026-12-03 (section 4.1)
+
+Décision de l'orchestrateur, prise par délégation de Pascal (journal l. 352 et 353) ; elle précise le point 4 (« Grain ») sans le défaire.
+
+- **L'état d'une ligne qui compare une source et une décision.** Dans un tableau qui met en face ce qu'écrit une source et ce que Pascal a décidé, l'état de la ligne est celui de la décision, et la ligne n'est pas coupée en deux. Ce que cela coûte : sur ces lignes, le lecteur ne voit pas que la citation de la source est un fait constatable. Partout ailleurs, le point 4 s'applique tel quel.
+
 ## Le crible FRANCE
 
 | Lettre | Question | Réponse (une ligne) | Ce que ça coûte | Prêts à payer ? |

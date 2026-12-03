@@ -2032,6 +2032,42 @@
     }
   },
   {
+    "id": "pascal-2026-11-28-monde-fini",
+    "type": "personal_communication",
+    "title": "Parole de Pascal : « Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Parole de Pascal du 28/11/2026, rapportée mot pour mot. Renvois : docs/brief.md l. 72 (« Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie. ») ; pilotage/journal.md l. 46 (« Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie. »). Brief, critique 2, l. 72 (« Pascal, 28/11/2026 ») ; le journal la date du 28/11/2026 et la dit « recopiée mot pour mot ». La suite de la l. 72 du brief (« Le nombre de parts est donc borné et vérifiable ») n'est pas dans la parole : c'est la conséquence que le brief en tire, non une parole de Pascal. La l. 46 du journal ajoute « Non encore reportée au brief » ; le brief la porte depuis, à la l. 72.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 72,
+          "mots": "Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 46,
+          "mots": "Je m'appuie sur le fait que nous sommes dans un monde fini, donc la surface forestière est finie."
+        }
+      ]
+    }
+  },
+  {
     "id": "pascal-2026-11-28-hectare-membre",
     "type": "personal_communication",
     "title": "L'hectare de forêt est un membre : il entre quand la forêt y est constatée et inscrite, sort quand elle ne peut plus y pousser ; à la sortie, le dividende cesse et le solde du compte reste affecté au massif",
@@ -2097,7 +2133,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 75 (« Le taux reste unique et fixe. ») ; docs/brief.md l. 75 (« ne retient aucun chiffre ») ; docs/brief.md l. 131 (« le taux étant hors de portée de la gouvernance ») ; pilotage/journal.md l. 49 (« taux unique et fixe confié à une étude comparant deux durées ») ; docs/audit/L3-registre-decisions.md l. 32 (« Fixe, hors de portée de la gouvernance ; valeur arrêtée par une étude avant lancement »). Registre des décisions, §0 bis, Q11 (« Proposition de l'assistant, retenue ») ; brief, critique 2, l. 75, et critique 6, l. 131. Aucune des sources ne fixe de valeur : les bornes d'illustration du brief (l. 75) ne sont pas une décision.",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 75 (« Le taux reste unique et fixe. ») ; docs/brief.md l. 75 (« ne retient aucun chiffre ») ; docs/brief.md l. 131 (« le taux étant hors de portée de la gouvernance ») ; pilotage/journal.md l. 49 (« taux unique et fixe confié à une étude comparant deux durées ») ; docs/brief.md l. 75 (« Bornes d'illustration calculées avec la formule du manuscrit de Bultot ») ; docs/audit/L3-registre-decisions.md l. 32 (« Fixe, hors de portée de la gouvernance ; valeur arrêtée par une étude avant lancement »). Registre des décisions, §0 bis, Q11 (« Proposition de l'assistant, retenue ») ; brief, critique 2, l. 75, et critique 6, l. 131. Aucune des sources ne fixe de valeur : les bornes d'illustration du brief (l. 75) ne sont pas une décision.",
     "custom": {
       "renvois": [
         {
@@ -2124,6 +2160,11 @@
           "fichier": "docs/audit/L3-registre-decisions.md",
           "ligne": 32,
           "mots": "Fixe, hors de portée de la gouvernance ; valeur arrêtée par une étude avant lancement"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 75,
+          "mots": "Bornes d'illustration calculées avec la formule du manuscrit de Bultot"
         }
       ]
     }
@@ -2148,13 +2189,18 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 77 (« aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif ») ; docs/brief.md l. 78 (« celui qui a la charge légale de la forêt engage la dépense, c'est-à-dire son propriétaire ou le gestionnaire qu'il a désigné. Il ne peut dépenser que pour des usages admis, dont la liste est votée par GFG ») ; pilotage/journal.md l. 51 (« pas de plafond de parts par titulaire ; un hectare inscrit une seule fois ; dépense du compte verrouillée au massif et publiée ») ; pilotage/journal.md l. 52 (« le responsable légal de la forêt (propriétaire ou gestionnaire désigné) engage la dépense du compte ; usages admis votés par GFG ; dépenses publiées et contestables par une chambre »). Brief, critique 2, l. 77 et 78 (« validée par Pascal le 28/11/2026 », « retenue par Pascal le 28/11/2026 »). Le brief laisse ouvert qui parle au nom des vivants non humains quand le propriétaire et l'intérêt de la forêt divergent : cela n'est pas décidé.",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 77 (« aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif ») ; docs/brief.md l. 78 (« celui qui a la charge légale de la forêt engage la dépense, c'est-à-dire son propriétaire ou le gestionnaire qu'il a désigné. Il ne peut dépenser que pour des usages admis, dont la liste est votée par GFG ») ; docs/brief.md l. 77 (« Limite assumée : ce choix ne répond pas à l'inquiétude d'une monnaie créée surtout sur les terres de quelques grands propriétaires ») ; pilotage/journal.md l. 51 (« pas de plafond de parts par titulaire ; un hectare inscrit une seule fois ; dépense du compte verrouillée au massif et publiée ») ; pilotage/journal.md l. 52 (« le responsable légal de la forêt (propriétaire ou gestionnaire désigné) engage la dépense du compte ; usages admis votés par GFG ; dépenses publiées et contestables par une chambre »). Brief, critique 2, l. 77 et 78 (« validée par Pascal le 28/11/2026 », « retenue par Pascal le 28/11/2026 »). Le brief laisse ouvert qui parle au nom des vivants non humains quand le propriétaire et l'intérêt de la forêt divergent : cela n'est pas décidé.",
     "custom": {
       "renvois": [
         {
           "fichier": "docs/brief.md",
           "ligne": 77,
           "mots": "aucun plafond ne limite le nombre d'hectares qu'un même titulaire peut inscrire. En contrepartie, un hectare ne peut être inscrit qu'une fois, et le dividende d'un massif ne peut être dépensé que pour ce massif"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 77,
+          "mots": "Limite assumée : ce choix ne répond pas à l'inquiétude d'une monnaie créée surtout sur les terres de quelques grands propriétaires"
         },
         {
           "fichier": "docs/brief.md",
@@ -2317,7 +2363,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 120 (« Pour chacun, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur. ») ; docs/brief.md l. 131 (« Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, arrête les valeurs de départ pour les expérimentations. ») ; docs/brief.md l. 131 (« Elles sont marquées « provisoires » et GFG les confirme ou les révise dès qu'elle existe. ») ; docs/brief.md l. 124 (« Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe ») ; docs/brief.md l. 125 (« Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement ») ; docs/brief.md l. 126 (« Taux de la réserve | GFG | À chaque révision ») ; docs/brief.md l. 127 (« Pondérations de TAR et TSL | GFG | À chaque révision ») ; docs/brief.md l. 128 (« Niveau de précision minimal pour émettre | GFG | Avant la première émission ») ; docs/brief.md l. 129 (« Usages admis pour les comptes de forêt | GFG | Avant le premier dividende ») ; pilotage/journal.md l. 58 (« tableau des paramètres ouverts (qui décide, quand, plage), amorçage par Pascal avec valeurs provisoires confirmées ou révisées par GFG »). Brief, critique 6, l. 120 à 131 (« retenue par Pascal le 28/11/2026 ») ; le journal rapporte la réponse de Pascal (« Oui »). Les plages de la dernière colonne du tableau (l. 124 à 129) ne sont pas reprises ici : ce sont des exemples ou des bornes d'illustration, non des décisions.",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 120 (« Pour chacun, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur. ») ; docs/brief.md l. 131 (« Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, arrête les valeurs de départ pour les expérimentations. ») ; docs/brief.md l. 131 (« Elles sont marquées « provisoires » et GFG les confirme ou les révise dès qu'elle existe. ») ; docs/brief.md l. 124 (« Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe ») ; docs/brief.md l. 125 (« Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement ») ; docs/brief.md l. 126 (« Taux de la réserve | GFG | À chaque révision ») ; docs/brief.md l. 127 (« Pondérations de TAR et TSL | GFG | À chaque révision ») ; docs/brief.md l. 128 (« Niveau de précision minimal pour émettre | GFG | Avant la première émission ») ; docs/brief.md l. 129 (« Usages admis pour les comptes de forêt | GFG | Avant le premier dividende ») ; pilotage/journal.md l. 58 (« tableau des paramètres ouverts (qui décide, quand, plage), amorçage par Pascal avec valeurs provisoires confirmées ou révisées par GFG »). Brief, critique 6, l. 120 à 131 (« retenue par Pascal le 28/11/2026 ») ; le journal rapporte la réponse de Pascal (« Oui »). Les plages de la dernière colonne du tableau (l. 124 à 129) ne sont pas reprises ici : ce sont des exemples ou des bornes d'illustration, non des décisions. Seule la plage du taux de création est reprise, au renvoi de la l. 124 (« Entre 1,25 % et 9,7 % par an (bornes d'illustration) ») : ces bornes sont une illustration donnée par le brief, pas une valeur fixée ; le brief l. 42 dit que le document ne fixe aucun paramètre chiffré encore ouvert. La l. 75 du brief donne les mêmes bornes avec un autre arrondi (9,66 % par an pour 80 ans, 1,25 % par an pour 1000 ans) ; elle n'est pas reprise en renvoi.",
     "custom": {
       "renvois": [
         {
@@ -2339,6 +2385,11 @@
           "fichier": "docs/brief.md",
           "ligne": 124,
           "mots": "Taux de création de JOURNAL | Une étude, puis Pascal | Avant tout lancement ; ensuite fixe"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 124,
+          "mots": "Entre 1,25 % et 9,7 % par an (bornes d'illustration)"
         },
         {
           "fichier": "docs/brief.md",
@@ -3136,6 +3187,214 @@
           "fichier": "pilotage/journal.md",
           "ligne": 310,
           "mots": "La note demandée le 29/11/2026 (l. 104 : « le livre dit « collège » là où le document dit « chambre » ») est levée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-03-tableau-des-ecarts",
+    "type": "personal_communication",
+    "title": "Le tableau des écarts montre tous les points relevés par le rédacteur, chacun disant qui le constate",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 03/12/2026. Question posée : « Le tableau des écarts montre-t-il les sept points que le rédacteur a relevés, chacun disant qui le constate, ou seulement l'écart que vous avez décidé, celui des membres ? ». Réponse de Pascal : « je valide ». La lecture (il valide la proposition qui lui était faite : le tableau montre tous les points, avec une colonne qui dit pour chacun si c'est Pascal ou le rédacteur qui le constate ; le rapprochement sur « la dépense » est retiré, jugé trop fragile) est celle de l'orchestrateur, dite à Pascal après sa réponse ; le retrait du rapprochement n'est pas dans la réponse de Pascal. Correction de l'orchestrateur (journal l. 338) : le décompte dit à Pascal avant sa réponse, « un point décidé, et six constatés », était inexact ; le compte juste est un écart décidé, sa conséquence pour le nom, et cinq rapprochements de la rédaction. Depuis, une ligne a été retirée par délégation (clé `claude-2026-12-03-ligne-neutralite-retiree`) : le tableau compte quatre rapprochements ; le titre ci-dessus, « montre tous les points relevés par le rédacteur », est ce que Pascal a validé ce jour-là, antérieur au retrait de « La neutralité ». Renvois : pilotage/journal.md l. 333 (décision), l. 338 (correction du décompte).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 333,
+          "mots": "à la question « Le tableau des écarts montre-t-il les sept points que le rédacteur a relevés, chacun disant qui le constate, ou seulement l'écart que vous avez décidé, celui des membres ? » : « je valide »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 333,
+          "mots": "le tableau montre tous les points, avec une colonne qui dit pour chacun si c'est Pascal ou le rédacteur qui le constate"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 338,
+          "mots": "le compte juste est un écart décidé, sa conséquence pour le nom, et cinq rapprochements de la rédaction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-03-bornes-du-taux",
+    "type": "personal_communication",
+    "title": "La section 4.1 imprime les bornes d'illustration du taux de création, sous la forme montrée à Pascal",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 03/12/2026. Question posée : « Imprime-t-on les bornes du taux dans la section 4.1, et si oui, sous cette forme ? ». Réponse de Pascal : « Oui ». La forme est celle qui lui a été montrée, citée sur la ligne du journal. Cette réponse règle la question que l'orchestrateur avait tranchée seul ; avant sa réponse, il lui avait été dit que 9,7 % est la valeur que Bultot tire du raisonnement de Laborde et que, imprimé, ce chiffre sera lu comme une référence et cité. Renvois : pilotage/journal.md l. 341 (la question et « Oui » ; la forme montrée).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 341,
+          "mots": "à la question « Imprime-t-on les bornes du taux dans la section 4.1, et si oui, sous cette forme ? » : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 341,
+          "mots": "entre 1,25 % et 9,7 % par an : bornes d'illustration, que le brief dit calculées avec la formule du manuscrit de Bultot, pas une valeur retenue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-03-ligne-neutralite-retiree",
+    "type": "personal_communication",
+    "title": "La ligne « La neutralité » est retirée du tableau des écarts, qui compte six lignes : deux de la décision, quatre rapprochements de la rédaction",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 03/12/2026, prise par délégation de Pascal, et dite à Pascal. Ce n'est pas une décision de Pascal : sa réponse à la question « Retire-t-on la ligne « La neutralité » du tableau des écarts ? » est « Fais ce qu'il y a de mieux », qui remet cette question, et elle seule, à l'orchestrateur. La délégation écrite dans `pilotage/equipe.md` reste « aucune » : la remise ne vaut que pour cette question. Motif donné par l'orchestrateur sur la ligne 343 : le rapprochement met en face deux textes qui ne parlent pas de la même chose, et le relecteur le juge fragile. À défaire : remettre la ligne (commit 640f078). Renvois : pilotage/journal.md l. 342 (la remise de Pascal) ; l. 343 (la décision ; le décompte).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 342,
+          "mots": "à la question « Retire-t-on la ligne « La neutralité » du tableau des écarts ? » : « Fais ce qu'il y a de mieux »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 342,
+          "mots": "Pascal remet cette question, et elle seule, à l'orchestrateur"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 343,
+          "mots": "la ligne « La neutralité » est retirée du tableau des écarts"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 343,
+          "mots": "Le tableau compte six lignes : deux de la décision, quatre rapprochements de la rédaction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-03-delegation-finir-le-livre",
+    "type": "personal_communication",
+    "title": "Pascal remet à l'orchestrateur les décisions nécessaires pour finir d'écrire le livre",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Parole de Pascal du 03/12/2026, à la question en attente sur l'état des six lignes du tableau des écarts, et pour la suite : « Prends toutes les décisions nécessaires pour finir d'écrire le livre ». La portée et les réserves sont la lecture de l'orchestrateur, dite à Pascal après sa parole, et non sa parole : la délégation couvre la forme, le plan, les fiches de mission et l'équipe, la validation et la fusion des PR (portes 2 et 3), jusqu'à la dernière section écrite ; elle ne couvre ni une décision de fond sur JOURNAL, TAR, TSL ou GFG que Pascal n'a pas prise, ni la diffusion, ni la licence, ni « sa réponse d'abord », ni rendre la main. Renvois : pilotage/journal.md l. 352 (la parole ; la lecture de l'orchestrateur).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 352,
+          "mots": "« Prends toutes les décisions nécessaires pour finir d'écrire le livre »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 352,
+          "mots": "Pascal remet à l'orchestrateur les décisions nécessaires pour finir d'écrire le document"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 352,
+          "mots": "Lecture de l'orchestrateur, dite à Pascal : la délégation couvre la forme, le plan, les fiches de mission et l'équipe, la validation et la fusion des PR (portes 2 et 3), jusqu'à la dernière section écrite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-03-etat-d-une-ligne-de-comparaison",
+    "type": "personal_communication",
+    "title": "Les six lignes du tableau des écarts gardent l'état « spécifié » : l'état d'une ligne qui met en face une source et une décision est celui de la décision",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 03/12/2026, prise par délégation de Pascal, et dite à Pascal. Ce n'est pas une décision de Pascal : elle s'appuie sur sa parole du même jour, « Prends toutes les décisions nécessaires pour finir d'écrire le livre » (clé `pascal-2026-12-03-delegation-finir-le-livre`). Motif de la l. 353 : même tolérance que pour le glossaire (l. 312) ; coupé en douze lignes, le tableau ne se lirait plus comme une comparaison. Coût dit sur la ligne : le lecteur ne voit pas que la citation du manuscrit est un fait constatable. Précision écrite dans l'ADR 0002. À défaire : couper chaque ligne en deux. Renvois : pilotage/journal.md l. 353 (la décision ; son coût) ; docs/adr/0002-marqueurs-de-source-et-de-statut.md, « Précision du 2026-12-03 ».",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 353,
+          "mots": "les six lignes du tableau des écarts gardent l'état « spécifié »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 353,
+          "mots": "l'état de la ligne est celui de la décision ; la ligne n'est pas coupée en deux"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 353,
+          "mots": "Ce que cela coûte : sur ces lignes, le lecteur ne voit pas que la citation du manuscrit est un fait constatable."
+        },
+        {
+          "fichier": "docs/adr/0002-marqueurs-de-source-et-de-statut.md",
+          "ligne": 224,
+          "mots": "l'état de la ligne est celui de la décision, et la ligne n'est pas coupée en deux"
         }
       ]
     }

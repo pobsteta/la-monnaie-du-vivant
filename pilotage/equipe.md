@@ -17,11 +17,11 @@
 > Ce que Pascal demande à l'orchestrateur de trancher à sa place (skill `methode`,
 > « La délégation »). Vide : aucune délégation, Pascal tranche tout.
 
-- **Portée :** _aucune_
-- **Jusqu'à :** _…_
-- **Réservé à Pascal :** _…_ (toujours, même si rien n'est écrit : sa réponse d'abord ;
+- **Portée :** « Prends toutes les décisions nécessaires pour finir d'écrire le livre » (parole de Pascal du 03/12/2026). Lecture de l'orchestrateur, dite à Pascal : la forme, le plan, les fiches de mission et l'équipe, la validation et la fusion des PR (portes 2 et 3).
+- **Jusqu'à :** la dernière section et la dernière annexe écrites et fusionnées dans `main`.
+- **Réservé à Pascal :** toute décision de fond sur JOURNAL, TAR, TSL ou GFG qu'il n'a pas prise (le document l'écrit « à trancher par Pascal ») ; la diffusion ; la licence (toujours, même si rien n'est écrit : sa réponse d'abord ;
   rendre la main ; ce qui touche l'extérieur et ne se défait pas)
-- **Inscrite au journal le :** _…_
+- **Inscrite au journal le :** 03/12/2026 (l. 352)
 
 ## Le vivier (catalogue, pas une équipe)
 
@@ -51,6 +51,16 @@
 | 009 — annexes A (glossaire) et C (incohérences des dépôts) | `archiviste` | sonnet | donner | fiche à écrire ; dépend de 006 | 1, vague 4 |
 | 010 — corriger la matrice et le rapport de l'audit d'après le livre | `analyste` | sonnet | donner | fiche à écrire ; a besoin du livre | planifié, hors cycle 1 |
 | 013 — porter dans le document cinq décisions de Pascal du 02/12/2026 (glossaire, section 3, registre, ADR 0002) | `acquereur`, `dev` | sonnet, opus | donner | oui à vérifier au plan, oui, oui ; validée par Pascal le 02/12/2026 | hors vagues, après 009 |
+| 014 — section 4.1 « Rémunérer : JOURNAL » | `dev` (rédacteur) | opus | donner | oui à vérifier au plan, oui, oui sous condition ; validée par Pascal le 03/12/2026 | cycle 2 |
+| 015 — section 4.2 « Rémunérer : TAR et TSL » | `dev` (rédacteur) | opus | donner | oui, oui, oui sous condition (livre hors dépôt) ; validée par l'orchestrateur par délégation le 03/12/2026 | cycle 3, vague A |
+| 016 — section 5 « Gouverner : GFG » | `dev` (rédacteur) | opus | donner | idem | cycle 3, vague A |
+| 017 — annexe B (table de passage) | `archiviste` | sonnet | donner | idem | cycle 3, vague A |
+| 018 — section 6 « Architecture » | `dev` (rédacteur) | opus | donner | idem ; dépend de 015 et 016 | cycle 3, vague B |
+| 019 — section 7 « Cadre réglementaire » | `dev` (rédacteur) | opus | donner | idem ; textes à acquérir | cycle 3, vague B |
+| 020 — annexes E et F (cadres existants ; ouverture à l'émission) | `archiviste` | opus | donner | idem ; dépend de 015 | cycle 3, vague B |
+| 021 — section 8 « État d'avancement » | `dev` (rédacteur) | sonnet | donner | idem ; dépend de toutes les sections | cycle 3, vague C |
+| 022 — annexe D (questions ouvertes et paramètres) | `archiviste` | sonnet | donner | idem ; dépend de toutes les sections | cycle 3, vague C |
+| 023 — section 1 « Résumé » et suites du glossaire | `dev` (rédacteur) | opus | donner | idem ; écrit en dernier | cycle 3, vague D |
 
 ### Ce que la proposition ne couvre pas
 
