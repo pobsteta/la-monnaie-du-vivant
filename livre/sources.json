@@ -2385,6 +2385,57 @@
     }
   },
   {
+    "id": "pascal-2026-11-28-rattachement-des-familles",
+    "type": "personal_communication",
+    "title": "Rattachement des douze familles : surtout TAR pour C, L, S, P et E ; surtout TSL pour W, F, A et N ; partagées pour B, R et T",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 107 (« retenue par Pascal le 28/11/2026 ») ; docs/brief.md l. 110 (« surtout TAR : C (Carbone & Vitalité), L (Paysage), S (Social & Récréatif), P (Production), E (Énergie & Climat) ») ; docs/brief.md l. 111 (« surtout TSL : W (Eau), F (Fertilité des Sols), A (Air & Microclimat), N (Naturalité) ») ; docs/brief.md l. 112 (« partagées : B (Biodiversité), R (Risques & Résilience), T (Dynamique Temporelle) »). Brief, critique 5, l. 109 à 112 ; la règle elle-même (chaque famille rattachée à TAR, à TSL ou aux deux) est l'entrée « pascal-2026-11-28-vocation-et-ouverture ». Le journal (l. 57) ne rapporte que la règle, pas le rattachement famille par famille : cette entrée ne s'appuie que sur le brief, dont la critique 5 est dite « retenue par Pascal le 28/11/2026 » (l. 107). Les noms des familles de ces lignes ont été alignés sur ceux du code le 29/11/2026 (brief, « Correction du 29/11/2026 — noms des familles », l. 134 à 136). Le journal l. 60 porte la validation du brief et de la spécification par Pascal à la porte n° 1 (« porte n° 1 : valide le brief et la spécification (« Oui je valide ») »). Ne pas confondre avec « pascal-2026-12-01-vocations-des-familles », qui valide ce que chaque famille a pour objet.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 107,
+          "mots": "retenue par Pascal le 28/11/2026"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 110,
+          "mots": "surtout TAR : C (Carbone & Vitalité), L (Paysage), S (Social & Récréatif), P (Production), E (Énergie & Climat)"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 111,
+          "mots": "surtout TSL : W (Eau), F (Fertilité des Sols), A (Air & Microclimat), N (Naturalité)"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 112,
+          "mots": "partagées : B (Biodiversité), R (Risques & Résilience), T (Dynamique Temporelle)"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 60,
+          "mots": "porte n° 1 : valide le brief et la spécification (« Oui je valide »)"
+        }
+      ]
+    }
+  },
+  {
     "id": "pascal-2026-11-28-parametres-ouverts-et-amorcage",
     "type": "personal_communication",
     "title": "Six paramètres restent ouverts (taux de création de JOURNAL, nombre de parts par hectare, taux de la réserve, pondérations de TAR et TSL, niveau de précision minimal pour émettre, usages admis pour les comptes de forêt) : le document dit qui décide et quand, sans fixer de valeur ; tant que les trois chambres ne sont pas constituées, Pascal arrête les valeurs de départ des expérimentations, marquées « provisoires » et confirmées ou révisées par GFG",
