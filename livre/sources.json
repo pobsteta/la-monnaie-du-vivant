@@ -3673,6 +3673,131 @@
     "note": "Règlement dit MiCA. Lu le 03/12/2026 par le rédacteur de la mission 019 sur EUR-Lex, version publiée au Journal officiel, en français, à travers un extrait produit par un outil de lecture (citations de 125 caractères au plus), et non dans son texte brut. Référence de publication rendue : « JO L 150 du 9.6.2023, pp. 40–205 ». Article 1 §1 rendu en entier : « Le présent règlement établit des exigences uniformes pour l’offre au public et l’admission à la négociation » « sur une plate-forme de négociation de crypto-actifs autres que les jetons » « se référant à un ou des actifs et les jetons de monnaie électronique, de jetons se référant à un ou des actifs » « et de jetons de monnaie électronique, ainsi que des exigences applicables aux prestataires de services sur crypto-actifs. » Article 3 §1 (définitions) vu le même jour dans la version consolidée anglaise du 09/01/2024 (https://eur-lex.europa.eu/eli/reg/2023/1114/2024-01-09), points 5, 6, 7 et 9. Un premier essai sur la page française, le même jour, n'avait rendu aucun texte."
   },
   {
+    "id": "texte-sommier-readme",
+    "type": "software",
+    "title": "sommieR — README.md (présentation du paquet du sommier forestier)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "2026.11.2.9000",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          26
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/sommieR/blob/dfac77e20ea2715766fc107dfea3c2f670172557/README.md",
+    "note": "Dépôt pobsteta/sommieR, commit dfac77e du 26/11/2026 (le même que celui de l'inventaire de l'audit, docs/audit/L1-inventaire-corpus.md l. 56), version 2026.11.2.9000 selon son fichier DESCRIPTION, chemin README.md. Lu le 03/12/2026 par le rédacteur de la mission 018 dans un clone superficiel tiré hors du dépôt ; l'accès à ce dépôt par l'API GitHub a été refusé à la session, et son caractère public n'a pas été vérifié autrement. Clé « texte- » parce que la convention réserve « nemeton- » aux fichiers du dépôt nemeton (section 0, « Retrouver une source »). l. 13 à 15 : « système de registres permanents » ; l. 24 : « On n'écrase jamais, on ajoute. » ; l. 36 : « un journal à chaînage de hachages » ; l. 52 à 55 : la chaîne de hachages, « Rien, sans casser la vérification », « Un destinataire vérifie un export hors ligne » ; l. 58 à 60 : « Aucune blockchain » et ses raisons ; l. 287 : sommier_ancrer() horodate la tête de la chaîne ; l. 447 : « ancrage RFC 3161 ».",
+    "custom": {
+      "depot": "https://github.com/pobsteta/sommieR",
+      "commit": "dfac77e20ea2715766fc107dfea3c2f670172557",
+      "chemin": "README.md",
+      "reperes": [
+        {
+          "ligne": 13,
+          "mots": "système de registres permanents"
+        },
+        {
+          "ligne": 14,
+          "mots": "l'aménagement dit ce qui est prévu, le"
+        },
+        {
+          "ligne": 24,
+          "mots": "On n'écrase jamais, on ajoute."
+        },
+        {
+          "ligne": 36,
+          "mots": "un journal à chaînage de hachages"
+        },
+        {
+          "ligne": 52,
+          "mots": "Rien, sans casser la vérification"
+        },
+        {
+          "ligne": 55,
+          "mots": "Un destinataire vérifie un export hors ligne"
+        },
+        {
+          "ligne": 58,
+          "mots": "Aucune blockchain. Les acteurs sont identifiés, l'autorité de validation est"
+        },
+        {
+          "ligne": 60,
+          "mots": "eIDAS — pas par un consensus décentralisé."
+        },
+        {
+          "ligne": 287,
+          "mots": "`sommier_ancrer()` horodate la tête indépendamment de tout visa"
+        },
+        {
+          "ligne": 447,
+          "mots": "ancrage RFC 3161"
+        }
+      ]
+    }
+  },
+  {
+    "id": "texte-audit-l1-inventaire",
+    "type": "report",
+    "title": "Livrable 1 — Inventaire du corpus (audit documentaire du 28 novembre 2026)",
+    "author": [
+      {
+        "literal": "Claude (audit documentaire)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/la-monnaie-du-vivant/blob/502bfcbc17bef4e32e6fb9d74cd3272c9720dc4f/docs/audit/L1-inventaire-corpus.md",
+    "note": "Document de ce dépôt, docs/audit/L1-inventaire-corpus.md, versé le 28/11/2026 (commit 502bfcb ; pilotage/journal.md l. 26). Ce n'est pas une décision de Pascal : c'est l'inventaire de l'audit, antérieur à la lecture du livre ; le registre des décisions (L3, §0 et §0 bis) prime sur l'audit. Clé « texte- », faute d'une forme de clé prévue pour un document interne. l. 3 : date de l'audit ; l. 54 : dépôt nemetonplateforme, dernier commit du 24/11/2026 (c568329), « Poste de pilotage, ADR et documentation. Aucun code produit ».",
+    "custom": {
+      "fichier": "docs/audit/L1-inventaire-corpus.md",
+      "commit": "502bfcbc17bef4e32e6fb9d74cd3272c9720dc4f",
+      "reperes": [
+        {
+          "ligne": 3,
+          "mots": "Audit GroundForest / ForestTokenDAO, 28 novembre 2026."
+        },
+        {
+          "ligne": 54,
+          "mots": "| `nemetonplateforme` | 24/11/2026, c568329 | — | Poste de pilotage, ADR et documentation. Aucun code produit |"
+        }
+      ]
+    }
+  },
+  {
     "id": "pascal-2026-11-28-etat-des-familles-a-la-version",
     "type": "personal_communication",
     "title": "État de l'ouverture à l'émission à la version d'alors : S, P et E ne sont pas ouvertes ; T sert de garde-fou, une coupe rase détectée suspendant l'émission ; cet état est donné en annexe",
