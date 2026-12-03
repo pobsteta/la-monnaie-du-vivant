@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/04-2-remunerer-tar-et-tsl.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire la section 4.2, qui dit au futur ce que seront les jetons de progrès TAR et TSL (rattachement des familles, ouverture à l'émission, profil de référence, seuil de précision, réserve, garde-fous du livre), en séparant ce que Pascal a décidé, ce que le livre écrit et ce qui reste à trancher par Pascal, pour que celui qui les construira sache qui décidera de quoi.
 
 ## Les trois questions (règle de staffing)
 
