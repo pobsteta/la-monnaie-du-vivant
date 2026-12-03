@@ -133,7 +133,7 @@ Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quell
 
 | Paramètre | Qui décide | Quand | Plage connue | État et sources |
 |---|---|---|---|---|
-| Taux de la réserve | GFG | À chaque révision | Les exemples du livre : 10, 20 ou 30 % ; la répartition 80/20 reste une hypothèse de travail | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-reserve-de-garantie ; @livre, ch. 20 §2.1, « Définir le pourcentage de tokens mis en réserve »] |
+| Taux de la réserve | GFG | À chaque révision | 10, 20 ou 30 % (exemples du livre, ch. 20 §2.1) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-reserve-de-garantie ; @livre, ch. 20 §2.1, « Définir le pourcentage de tokens mis en réserve »] |
 | Pondérations de TAR et TSL | GFG | À chaque révision | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage] |
 | Niveau de précision minimal pour émettre | GFG | Avant la première émission | Au-dessus du niveau 0 | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-seuil-de-precision] |
 
