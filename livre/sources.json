@@ -923,6 +923,55 @@
     }
   },
   {
+    "id": "nemeton-indicators-temporal",
+    "type": "software",
+    "title": "nemeton — R/indicators-temporal.R (indicateurs de dynamique temporelle ; annexe C)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/indicators-temporal.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicators-temporal.R. Lu dans un clone à cette étiquette le 04/12/2026. l. 360 : « Sans FORMS-T, NA. » ; l. 371 et 372 : sans série FORMS-T, T2 rend NA.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/indicators-temporal.R",
+      "reperes": [
+        {
+          "ligne": 360,
+          "mots": "Sans FORMS-T, NA."
+        },
+        {
+          "ligne": 371,
+          "mots": "T2: no FORMS-T canopy-height series, returning NA"
+        }
+      ]
+    }
+  },
+  {
     "id": "nemeton-indicators-social",
     "type": "software",
     "title": "nemeton — R/indicators-social.R (indicateurs sociaux ; annexe C)",
