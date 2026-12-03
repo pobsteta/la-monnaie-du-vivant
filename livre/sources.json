@@ -3492,6 +3492,88 @@
     }
   },
   {
+    "id": "pascal-2026-11-28-section-cadre-reglementaire",
+    "type": "personal_communication",
+    "title": "Une section « cadre réglementaire » nomme les textes à examiner et inscrit la qualification de JOURNAL, TAR et TSL comme « à instruire par un juriste avant toute émission » ; le document ne conclut rien lui-même",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 95 (« nomme les textes à examiner et inscrit la qualification de JOURNAL, TAR et TSL comme « à instruire par un juriste avant toute émission ». Le document ne conclut rien lui-même. ») ; docs/brief.md l. 91 (« validée par Pascal le 28/11/2026 ») ; pilotage/journal.md l. 54 (« section « cadre réglementaire » avec qualification des jetons à instruire par un juriste »). Brief, critique 3, point 3 ; le journal rapporte la réponse de Pascal (« Je valide »). Le titre, le sous-titre et l'avertissement de la même critique relèvent de l'entrée « pascal-2026-11-28-titre-et-avertissement ».",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 95,
+          "mots": "nomme les textes à examiner et inscrit la qualification de JOURNAL, TAR et TSL comme « à instruire par un juriste avant toute émission ». Le document ne conclut rien lui-même."
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 91,
+          "mots": "validée par Pascal le 28/11/2026"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 54,
+          "mots": "section « cadre réglementaire » avec qualification des jetons à instruire par un juriste"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-annexe-de-correspondance",
+    "type": "personal_communication",
+    "title": "Une annexe de correspondance met en face de chaque mécanisme de TAR et TSL son équivalent dans les cadres existants (Label Bas Carbone, paiements pour services environnementaux, cadres de crédits biodiversité), avec leurs sources vérifiées",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 102 (« un tableau qui met en face de chaque mécanisme de TAR et TSL son équivalent dans les cadres existants (Label Bas Carbone, paiements pour services environnementaux, cadres de crédits biodiversité), avec leurs sources vérifiées ») ; docs/brief.md l. 99 (« retenue par Pascal le 28/11/2026 ») ; pilotage/journal.md l. 55 (« annexe de correspondance avec les cadres existants, à confier à un agent »). Brief, critique 4, point 2 ; le journal rapporte la réponse de Pascal (« Oui »). Le brief ajoute « Pascal valide » : cette validation n'est pas donnée par cette entrée.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 102,
+          "mots": "un tableau qui met en face de chaque mécanisme de TAR et TSL son équivalent dans les cadres existants (Label Bas Carbone, paiements pour services environnementaux, cadres de crédits biodiversité), avec leurs sources vérifiées"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 99,
+          "mots": "retenue par Pascal le 28/11/2026"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 55,
+          "mots": "annexe de correspondance avec les cadres existants, à confier à un agent"
+        }
+      ]
+    }
+  },
+  {
     "id": "texte-amf-crypto-actifs",
     "type": "webpage",
     "title": "Offres au public et admission à la négociation de crypto-actifs : modalités de notification à l'AMF à compter de l'entrée en application du Règlement MiCA",
@@ -3514,14 +3596,14 @@
       "date-parts": [
         [
           2026,
-          11,
-          29
+          12,
+          3
         ]
       ]
     },
     "language": "fr",
     "URL": "https://www.amf-france.org/fr/espace-professionnels/fintech/mes-relations-avec-lamf/emission-admission-de-crypto-actifs",
-    "note": "Page rouverte le 29/11/2026 par l'acquéreur à travers un extrait produit par un outil de lecture, et non dans son texte brut : titre, date et citations sont ceux que l'extrait a rendus et restent à recontrôler sur la page. Passage rendu : « au moins 20 jours ouvrables avant la date de publication du livre blanc ». Le brief et le journal désignent cette page par « Émission / admission de crypto-actifs », qui n'est pas le titre lu. Le règlement (UE) 2023/1114 que la page cite n'a pas pu être ouvert : il n'est pas dans ce registre."
+    "note": "Page rouverte le 29/11/2026 par l'acquéreur à travers un extrait produit par un outil de lecture, et non dans son texte brut : titre, date et citations sont ceux que l'extrait a rendus et restent à recontrôler sur la page. Passage rendu : « au moins 20 jours ouvrables avant la date de publication du livre blanc ». Le brief et le journal désignent cette page par « Émission / admission de crypto-actifs », qui n'est pas le titre lu. Le règlement (UE) 2023/1114 que la page cite n'a pas pu être ouvert : il n'est pas dans ce registre. Page rouverte le 03/12/2026 par le rédacteur de la mission 019, de la même façon (extrait d'un outil de lecture). Date affichée : « 23 décembre 2024 ». Fin du titre rendue : « à compter de l'entrée en application du Règlement MiCA ». Textes nommés dans le contenu de la page, tels que rendus : « Règlement (UE) 2023/1114 du Parlement européen et du Conseil du 31 mai 2023 sur les marchés de crypto-actifs », « Règlement MiCA » ; « article 3 », « article 4, premier alinéa, point d) », « article 12 », « article 88 » ; « titre II », « titre III », « titre IV » ; « article L. 552-1 du code monétaire et financier » ; « I de l'article L. 621-5-3 du code monétaire et financier » ; « Instruction AMF DOC-2025-01 relative aux Modalités de notification des documents relatifs à une offre au public ou à l'admission à la négociation d'un crypto-actif » ; « Orientations ESMA » (fichier lié « JC_2024_28_Guidelines_on_explanations_and_opinions__and_the_standardised_test_for_crypto-assets_under_MiCA_FR »). Le règlement (UE) 2023/1114 est désormais au registre (entrée « texte-reglement-ue-2023-1114 »)."
   },
   {
     "id": "texte-bultot-theorie-relative-de-la-monnaie",
@@ -3554,6 +3636,41 @@
     "language": "fr",
     "URL": "http://monnaie.ploc.be",
     "note": "Hors dépôt. Lu le 29/11/2026 dans le texte fourni par l'orchestrateur : titre, auteur et date en tête ; note 1 de la page 1 : « Disponible sur http://monnaie.ploc.be et publié sous licence cc-by » ; section 3.7 « Déterminer un bon coefficent c » (orthographe du manuscrit). Le lien n'a pas été rouvert. Éditeur : aucun, manuscrit diffusé par son auteur."
+  },
+  {
+    "id": "texte-reglement-ue-2023-1114",
+    "type": "legislation",
+    "title": "Règlement (UE) 2023/1114 du Parlement européen et du Conseil du 31 mai 2023 sur les marchés de crypto-actifs, et modifiant les règlements (UE) no 1093/2010 et (UE) no 1095/2010 et les directives 2013/36/UE et (UE) 2019/1937",
+    "number": "2023/1114",
+    "container-title": "Journal officiel de l'Union européenne",
+    "page": "40-205",
+    "author": [
+      {
+        "literal": "Parlement européen et Conseil de l'Union européenne"
+      }
+    ],
+    "publisher": "Office des publications de l'Union européenne (EUR-Lex)",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          5,
+          31
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/fra",
+    "note": "Règlement dit MiCA. Lu le 03/12/2026 par le rédacteur de la mission 019 sur EUR-Lex, version publiée au Journal officiel, en français, à travers un extrait produit par un outil de lecture (citations de 125 caractères au plus), et non dans son texte brut. Référence de publication rendue : « JO L 150 du 9.6.2023, pp. 40–205 ». Article 1 §1 rendu en entier : « Le présent règlement établit des exigences uniformes pour l’offre au public et l’admission à la négociation » « sur une plate-forme de négociation de crypto-actifs autres que les jetons » « se référant à un ou des actifs et les jetons de monnaie électronique, de jetons se référant à un ou des actifs » « et de jetons de monnaie électronique, ainsi que des exigences applicables aux prestataires de services sur crypto-actifs. » Article 3 §1 (définitions) vu le même jour dans la version consolidée anglaise du 09/01/2024 (https://eur-lex.europa.eu/eli/reg/2023/1114/2024-01-09), points 5, 6, 7 et 9. Un premier essai sur la page française, le même jour, n'avait rendu aucun texte."
   },
   {
     "id": "texte-sommier-readme",
