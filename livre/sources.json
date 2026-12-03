@@ -3314,6 +3314,92 @@
     }
   },
   {
+    "id": "pascal-2026-12-03-delegation-finir-le-livre",
+    "type": "personal_communication",
+    "title": "Pascal remet à l'orchestrateur les décisions nécessaires pour finir d'écrire le livre",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Parole de Pascal du 03/12/2026, à la question en attente sur l'état des six lignes du tableau des écarts, et pour la suite : « Prends toutes les décisions nécessaires pour finir d'écrire le livre ». La portée et les réserves sont la lecture de l'orchestrateur, dite à Pascal après sa parole, et non sa parole : la délégation couvre la forme, le plan, les fiches de mission et l'équipe, la validation et la fusion des PR (portes 2 et 3), jusqu'à la dernière section écrite ; elle ne couvre ni une décision de fond sur JOURNAL, TAR, TSL ou GFG que Pascal n'a pas prise, ni la diffusion, ni la licence, ni « sa réponse d'abord », ni rendre la main. Renvois : pilotage/journal.md l. 352 (la parole ; la lecture de l'orchestrateur).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 352,
+          "mots": "« Prends toutes les décisions nécessaires pour finir d'écrire le livre »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 352,
+          "mots": "Pascal remet à l'orchestrateur les décisions nécessaires pour finir d'écrire le document"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 352,
+          "mots": "Lecture de l'orchestrateur, dite à Pascal : la délégation couvre la forme, le plan, les fiches de mission et l'équipe, la validation et la fusion des PR (portes 2 et 3), jusqu'à la dernière section écrite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-03-etat-d-une-ligne-de-comparaison",
+    "type": "personal_communication",
+    "title": "Les six lignes du tableau des écarts gardent l'état « spécifié » : l'état d'une ligne qui met en face une source et une décision est celui de la décision",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 03/12/2026, prise par délégation de Pascal, et dite à Pascal. Ce n'est pas une décision de Pascal : elle s'appuie sur sa parole du même jour, « Prends toutes les décisions nécessaires pour finir d'écrire le livre » (clé `pascal-2026-12-03-delegation-finir-le-livre`). Motif de la l. 353 : même tolérance que pour le glossaire (l. 312) ; coupé en douze lignes, le tableau ne se lirait plus comme une comparaison. Coût dit sur la ligne : le lecteur ne voit pas que la citation du manuscrit est un fait constatable. Précision écrite dans l'ADR 0002. À défaire : couper chaque ligne en deux. Renvois : pilotage/journal.md l. 353 (la décision ; son coût) ; docs/adr/0002-marqueurs-de-source-et-de-statut.md, « Précision du 2026-12-03 ».",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 353,
+          "mots": "les six lignes du tableau des écarts gardent l'état « spécifié »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 353,
+          "mots": "l'état de la ligne est celui de la décision ; la ligne n'est pas coupée en deux"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 353,
+          "mots": "Ce que cela coûte : sur ces lignes, le lecteur ne voit pas que la citation du manuscrit est un fait constatable."
+        },
+        {
+          "fichier": "docs/adr/0002-marqueurs-de-source-et-de-statut.md",
+          "ligne": 224,
+          "mots": "l'état de la ligne est celui de la décision, et la ligne n'est pas coupée en deux"
+        }
+      ]
+    }
+  },
+  {
     "id": "texte-amf-crypto-actifs",
     "type": "webpage",
     "title": "Offres au public et admission à la négociation de crypto-actifs : modalités de notification à l'AMF à compter de l'entrée en application du Règlement MiCA",
