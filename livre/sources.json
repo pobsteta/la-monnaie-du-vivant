@@ -1306,6 +1306,47 @@
     }
   },
   {
+    "id": "pascal-2026-11-28-annexe-historique",
+    "type": "personal_communication",
+    "title": "La liste du livre va en annexe historique, avec la table de passage entre les douze dimensions du livre et les familles du code",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 34 (« la table de passage entre les douze dimensions du livre et les familles du code ») ; docs/brief.md l. 50 (« va en annexe historique, avec la table de passage ») ; pilotage/journal.md l. 60 (porte n° 1 : Pascal valide le brief et la spécification). Les deux lignes du brief sont dans le brief validé à la porte n° 1 ; la ligne l. 35 du journal valide la rubrique « Ce qu'il produit », qui porte l. 34.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 34,
+          "mots": "la table de passage entre les douze dimensions du livre et les familles du code"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 50,
+          "mots": "va en annexe historique, avec la table de passage"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 60,
+          "mots": "valide le brief et la spécification"
+        }
+      ]
+    }
+  },
+  {
     "id": "pascal-2026-11-28-autorite-code-document",
     "type": "personal_communication",
     "title": "Le code fait foi pour la mesure, le document pour la monnaie et la gouvernance ; l'annexe des écarts liste les incohérences internes des dépôts",
