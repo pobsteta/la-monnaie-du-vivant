@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/08-etat-d-avancement.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire la section 8, qui range en quatre tableaux ce qui existe, ce qui est spécifié, ce qui est projeté et ce qui est ouvert, chaque ligne reprenant l'état et la clé de sa section d'origine avec un lien, pour que le lecteur voie en deux minutes où en est Néméton ; les questions ouvertes restent à l'annexe D.
 
 ## Les trois questions (règle de staffing)
 
