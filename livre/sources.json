@@ -3513,5 +3513,219 @@
     "language": "fr",
     "URL": "http://monnaie.ploc.be",
     "note": "Hors dépôt. Lu le 29/11/2026 dans le texte fourni par l'orchestrateur : titre, auteur et date en tête ; note 1 de la page 1 : « Disponible sur http://monnaie.ploc.be et publié sous licence cc-by » ; section 3.7 « Déterminer un bon coefficent c » (orthographe du manuscrit). Le lien n'a pas été rouvert. Éditeur : aucun, manuscrit diffusé par son auteur."
+  },
+  {
+    "id": "pascal-2026-11-28-etat-des-familles-a-la-version",
+    "type": "personal_communication",
+    "title": "État de l'ouverture à l'émission à la version d'alors : S, P et E ne sont pas ouvertes ; T sert de garde-fou, une coupe rase détectée suspendant l'émission ; cet état est donné en annexe",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 107 (« retenue par Pascal le 28/11/2026 ») ; docs/brief.md l. 114 (« S, P et E ne sont pas ouvertes à l'émission, parce que leurs indicateurs actuels décrivent un contexte ou du bois déjà payé par le marché ; T sert de garde-fou, une coupe rase détectée suspendant l'émission. ») ; pilotage/journal.md l. 57 (« état d'aujourd'hui en annexe (S, P, E non ouvertes, T en garde-fou) »). Brief, critique 5, l. 114 ; le journal l. 57 rapporte la réponse de Pascal (« Oui ») à la règle et à cet état. La règle dont cet état est le constat est l'entrée « pascal-2026-11-28-vocation-et-ouverture ». L'état est dit « à la version d'aujourd'hui » le 28/11/2026, avant que la version citée soit fixée par l'ADR 0003 le 29/11/2026 ; le brief ne nomme pas de version du paquet. Il ne dit pas lesquelles de S, P et E décrivent un contexte et lesquelles du bois déjà payé par le marché.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 107,
+          "mots": "retenue par Pascal le 28/11/2026"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 114,
+          "mots": "S, P et E ne sont pas ouvertes à l'émission, parce que leurs indicateurs actuels décrivent un contexte ou du bois déjà payé par le marché ; T sert de garde-fou, une coupe rase détectée suspendant l'émission."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 57,
+          "mots": "état d'aujourd'hui en annexe (S, P, E non ouvertes, T en garde-fou)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-11-28-annexe-de-correspondance",
+    "type": "personal_communication",
+    "title": "Une annexe de correspondance met en face de chaque mécanisme de TAR et TSL son équivalent dans les cadres existants, avec leurs sources vérifiées",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 28/11/2026. Renvois : docs/brief.md l. 99 (« retenue par Pascal le 28/11/2026 ») ; docs/brief.md l. 102 (« un tableau qui met en face de chaque mécanisme de TAR et TSL son équivalent dans les cadres existants (Label Bas Carbone, paiements pour services environnementaux, cadres de crédits biodiversité), avec leurs sources vérifiées ») ; pilotage/journal.md l. 55 (« annexe de correspondance avec les cadres existants, à confier à un agent »). Brief, critique 4, point 2 ; le journal rapporte la réponse de Pascal (« Oui »). Le brief ajoute « Pascal valide » : cette validation n'est pas donnée par cette entrée.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 99,
+          "mots": "retenue par Pascal le 28/11/2026"
+        },
+        {
+          "fichier": "docs/brief.md",
+          "ligne": 102,
+          "mots": "un tableau qui met en face de chaque mécanisme de TAR et TSL son équivalent dans les cadres existants (Label Bas Carbone, paiements pour services environnementaux, cadres de crédits biodiversité), avec leurs sources vérifiées"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 55,
+          "mots": "annexe de correspondance avec les cadres existants, à confier à un agent"
+        }
+      ]
+    }
+  },
+  {
+    "id": "texte-arrete-2025-09-05-label-bas-carbone",
+    "type": "legislation",
+    "title": "Arrêté du 5 septembre 2025 définissant le référentiel du Label bas-carbone",
+    "author": [
+      {
+        "literal": "Ministère chargé de la transition écologique"
+      }
+    ],
+    "publisher": "Journal officiel de la République française, n° 208 du 7 septembre 2025 (NOR TECR2501836A), reproduit par AIDA (Ineris)",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          5
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://aida.ineris.fr/reglementation/arrete-050925-definissant-referentiel-label-bas-carbone",
+    "note": "Lu le 03/12/2026 dans sa reproduction par AIDA, base de textes réglementaires tenue par l'Ineris, et non au Journal officiel : la page de Légifrance (https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052212366) n'a pas pu être ouverte (refus du site), le site label-bas-carbone.ecologie.gouv.fr non plus. Lecture faite à travers des extraits produits par un outil de lecture, et non dans le texte brut ; l'outil refusant les citations de plus de 125 caractères, seules de courtes citations ont été contrôlées, chacune confirmée « exacte » par une seconde lecture : art. 2 (« Les crédits carbone ne peuvent être générés que par des projets additionnels. » ; « Un projet labellisé donne lieu, à l'issue de la phase de vérification, à des crédits carbone. ») ; art. 4 (« le préfet de région est compétent pour attribuer ou retirer le Label à un projet ») ; art. 5 I (« les co-bénéfices potentiellement générés par le projet ») ; art. 8 (« Pour démontrer l'additionnalité des crédits carbone, la méthode définit un scénario de référence. » ; « Seules les réductions d'émissions et les séquestrations allant au-delà de ce scénario de référence sont reconnues ») ; art. 9 (« Le scénario de référence est établi spécifiquement pour un projet, dont il permet de décrire précisément les effets. ») ; art. 13, intitulé « Prise en compte du risque de non-permanence » (« La méthode prend en compte le risque de non-permanence des activités de séquestration » ; « Ce rabais est au minimum de 10 % ») ; art. 22 (« La durée maximale de validité d'un projet est fixée par la méthode. ») ; art. 25 (« L'auditeur est indépendant du porteur de projet et du mandataire ») ; art. 26 (« Chaque crédit carbone vérifié peut être cédé, sans limite, par contrat de droit privé, jusqu'à son retrait. ») ; art. 27 (« Les crédits carbone retirés ne peuvent plus être utilisés ou cédés par la suite. » ; « via le registre du Label bas carbone ») ; art. 31 (« retire au projet son label » ; « En cas de fraude, d'inexactitude majeure, ou de refus du porteur de projet de se soumettre à un contrôle »). L'outil a dit n'avoir trouvé dans l'arrêté ni réserve de crédits mise de côté, ni les mots tempête, incendie ou événement naturel : ce constat d'absence n'a pas été recontrôlé. À recontrôler au Journal officiel.",
+    "custom": {
+      "legifrance": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052212366",
+      "ouvert_au_journal_officiel": false
+    }
+  },
+  {
+    "id": "texte-ministere-renforcement-label-bas-carbone",
+    "type": "webpage",
+    "title": "Renforcement du Label bas-carbone pour massifier les financements privés en faveur de la transition écologique",
+    "author": [
+      {
+        "literal": "Ministères Transition écologique, Aménagement du Territoire, Transports, Ville et Logement"
+      }
+    ],
+    "publisher": "Ministères Transition écologique, Aménagement du Territoire, Transports, Ville et Logement",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          8
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://www.ecologie.gouv.fr/presse/renforcement-du-label-bas-carbone-massifier-financements-prives-faveur-transition-ecologique",
+    "note": "Communiqué de presse, « Publié le 08 septembre 2025 ». Lu le 03/12/2026 à travers des extraits produits par un outil de lecture, et non dans le texte brut ; citations confirmées « exactes » par une seconde lecture : « L’évolution principale est de transformer les « réductions d’émission » vendues de gré à gré en crédits carbone cessibles » ; « le premier cadre de certification climatique volontaire de l’Etat en France » ; « modifiant le décret du 28 novembre 2018 créant le Label bas-carbone ». Le décret modificatif n'a pas été ouvert."
+  },
+  {
+    "id": "texte-ministere-paiements-pour-services-environnementaux",
+    "type": "webpage",
+    "title": "Paiements pour services environnementaux publics",
+    "author": [
+      {
+        "literal": "Ministères Transition écologique, Aménagement du Territoire, Transports, Ville et Logement"
+      }
+    ],
+    "publisher": "Ministères Transition écologique, Aménagement du Territoire, Transports, Ville et Logement",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          30
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://www.ecologie.gouv.fr/politiques-publiques/paiements-services-environnementaux-publics",
+    "note": "Page publiée le 30/10/2024, mise à jour le 04/12/2025 selon l'outil de lecture. Lue le 03/12/2026 à travers des extraits produits par un outil de lecture, et non dans le texte brut ; citations confirmées « exactes » par une seconde lecture : « permet de rémunérer les services environnementaux rendus par les agriculteurs » ; « repose sur l’atteinte de résultats observés chaque année sur les parcelles engagées » ; « sur une période 5 à 7 ans » ; « sous la forme d’une aide d’État » ; « par le maintien et la gestion durable de l’existant » ; « les services liés à la transition écologique de l’exploitation » ; « Il est piloté par le Commissariat général au développement durable » ; « Ce dispositif d’aides répond à 3 enjeux : », suivi d'une liste où se lisent « préservation de la ressource en eau », « protection de la biodiversité » et « stockage de carbone dans les sols ou la biomasse ». Selon l'outil, la page ne parle ni de forêt ni de propriétaire forestier, ni d'un diagnostic en début de contrat : constat d'absence non recontrôlé. Le régime d'aide (SA.115044) et les guides liés n'ont pas été ouverts."
+  },
+  {
+    "id": "texte-commission-credits-nature",
+    "type": "webpage",
+    "title": "Crédits « nature » : voir la restauration de la nature comme un investissement et non comme une dépense",
+    "author": [
+      {
+        "literal": "Commission européenne, Représentation en Belgique"
+      }
+    ],
+    "publisher": "Commission européenne",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          7
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://belgium.representation.ec.europa.eu/actualites-et-evenements/actualites/credits-nature-voir-la-restauration-de-la-nature-comme-un-investissement-et-non-comme-une-depense-2025-07-07_fr",
+    "note": "Article d'actualité du 07/07/2025 présentant la feuille de route de la Commission vers des crédits « nature » (COM(2025) 374). Lu le 03/12/2026 à travers des extraits produits par un outil de lecture, et non dans le texte brut ; citations confirmées « exactes » par une seconde lecture : « Un organisme indépendant évalue si le projet est bon pour la nature. » ; « Sur cette base, des crédits « nature » seront attribués » suivi de « et pourront être vendus » ; « La Commission européenne travaille à la mise au point d'une méthode simple et numérique de certification des projets. » ; « Elle établira aussi un nouveau groupe d'experts pour contribuer à son développement. » ; « preuve de l’impact positif de leur action sur la nature » ; « Les agriculteurs, les gestionnaires de forêts, les autorités locales et les associations ». La feuille de route elle-même, sur EUR-Lex, n'a pas pu être ouverte."
   }
 ]

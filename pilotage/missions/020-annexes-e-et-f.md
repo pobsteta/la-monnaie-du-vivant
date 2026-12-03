@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/annexe-e-correspondance-tar-tsl.md` et `livre/annexe-f-ouverture-a-l-emission.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** écrire deux annexes qui constatent sans juger : l'annexe E met en face des mécanismes de TAR et TSL, dits avec les mots de la section 4.2, ce qu'écrivent le Label Bas Carbone, les paiements pour services environnementaux et les crédits « nature », lus à leur source et écrits « non vérifié » quand ils n'ont pas pu l'être ; l'annexe F donne, famille par famille à l'étiquette `v2026.11.49`, l'état d'ouverture à l'émission que le brief décide (S, P, E non ouvertes, T en garde-fou), ce que le paquet écrit des indicateurs, et « à trancher par Pascal, puis vote de GFG » pour le reste ; pour que le lecteur situe TAR et TSL parmi ce qui existe et sache quelles familles ne donneraient aujourd'hui aucun jeton, et pourquoi. (archiviste, 03/12/2026)
 
 ## Les trois questions (règle de staffing)
 
