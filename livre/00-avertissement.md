@@ -8,13 +8,13 @@ Cette page dit ce que ce document n'est pas, puis comment le lire. — *transiti
 
 Ce document ne se présente pas comme un livre blanc sur les crypto-actifs au sens du règlement MiCA ; il ne propose aucun jeton et ne précède aucune offre. — *existe* [@pascal-2026-12-01-avertissement-ne-se-presente-pas-comme ; @pascal-2026-12-01-etat-de-l-avertissement]
 
-Ce document décrira des projets de monnaie et de jetons. — *spécifié* [@pascal-2026-12-01-aucune-emission-decidee]
+Ce document décrit des projets de monnaie et de jetons : JOURNAL dans la [section 4.1](04-1-remunerer-journal.md), TAR et TSL dans la [section 4.2](04-2-remunerer-tar-et-tsl.md). — *existe* [@pascal-2026-12-01-aucune-emission-decidee]
 
 Ce document « n'émet et ne vend aucun jeton, et ne constitue ni une offre, ni une promesse de rendement, ni un avis juridique ». Aucune émission n'est décidée au 1er décembre 2026. — *existe* [@pascal-2026-11-28-hors-perimetre ; @pascal-2026-12-01-aucune-emission-decidee]
 
-La qualification juridique de ce document et des projets qu'il décrira (JOURNAL, TAR et TSL) reste à instruire par un juriste avant toute émission. Ce document n'en conclut rien. — *ouvert* [@pascal-2026-11-28-titre-et-avertissement ; @pascal-2026-12-01-etat-de-l-avertissement]
+La qualification juridique de ce document et des projets qu'il décrit (JOURNAL, TAR et TSL) reste à instruire par un juriste avant toute émission. Ce document n'en conclut rien. — *ouvert* [@pascal-2026-11-28-titre-et-avertissement ; @pascal-2026-12-01-etat-de-l-avertissement]
 
-La [section 7](07-cadre-reglementaire.md) nommera les textes à examiner ; elle n'est pas encore écrite. — *spécifié* [@pascal-2026-11-28-titre-et-avertissement]
+La [section 7](07-cadre-reglementaire.md) nomme les textes à examiner. — *existe* [@pascal-2026-11-28-titre-et-avertissement ; @pascal-2026-11-28-section-cadre-reglementaire]
 
 ## Lire un paragraphe
 

@@ -22,7 +22,9 @@ Le livre décrit TAR et TSL comme deux « antennes écologiques ». Pour lui, «
 
 Il dit pourquoi il en faut deux : « TAR sans TSL risquerait d'encourager des forêts spectaculaires mais fragiles », et TSL sans TAR « pourrait financer des sanctuaires discrets mais socialement invisibles ». — *existe* [@livre, ch. 19 §2.2, « TAR sans TSL risquerait d'encourager des forêts spectaculaires mais fragiles » ; @livre, ch. 19 §2.2, « pourrait financer des sanctuaires discrets mais socialement invisibles »]
 
-Le livre écrit que Néméton répartit chaque indicateur entre les deux jetons « via une matrice de pondération », dont il donne des exemples chiffrés. Ce document n'en retient aucun : les pondérations de TAR et de TSL sont un paramètre ouvert, voté par GFG (voir le dernier tableau de cette section). — *ouvert* [@livre, ch. 19 §2.2, « via une matrice de pondération » ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
+Le livre écrit que Néméton répartit chaque indicateur entre les deux jetons « via une matrice de pondération », dont il donne des exemples chiffrés. — *existe* [@livre, ch. 19 §2.2, « via une matrice de pondération »]
+
+Ce document n'en retient aucun : les pondérations de TAR et de TSL sont un paramètre ouvert, voté par GFG (voir le dernier tableau de cette section). — *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
 ## Les douze familles dans TAR et TSL
 
@@ -59,7 +61,9 @@ L'état de ce constat, famille par famille, à la version citée du paquet, sera
 
 Le livre pose une règle : « On ne rémunère jamais la dégradation. » — *existe* [@livre, ch. 19 §3, « On ne rémunère jamais la dégradation. »]
 
-Le document reprend la règle du livre : un profil initial par forêt, puis la mesure des écarts. Le livre l'écrit ainsi : pour chaque forêt inscrite, « on calcule d’abord son profil 12D de référence », puis, à chaque période, « on mesure l’évolution de ses scores ». — *spécifié* [@pascal-2026-11-28-profil-de-reference ; @livre, ch. 19 §3.1, « on calcule d’abord son profil 12D de référence » ; @livre, ch. 19 §3.1, « on mesure l’évolution de ses scores »]
+Le document reprend la règle du livre : un profil initial par forêt, puis la mesure des écarts. — *spécifié* [@pascal-2026-11-28-profil-de-reference]
+
+Le livre l'écrit ainsi : pour chaque forêt inscrite, « on calcule d’abord son profil 12D de référence », puis, à chaque période, « on mesure l’évolution de ses scores ». — *existe* [@livre, ch. 19 §3.1, « on calcule d’abord son profil 12D de référence » ; @livre, ch. 19 §3.1, « on mesure l’évolution de ses scores »]
 
 Le livre lie les émissions à ces « progrès marginaux ». Si certains scores augmentent de manière significative, « la forêt devient éligible à une émission de nouveaux tokens ». S'ils stagnent, « l'émission est nulle ou très faible ». S'ils régressent, elle est suspendue. — *existe* [@livre, ch. 19 §3.1, « Les émissions de TAR et de TSL sont liées à ces progrès marginaux » ; @livre, ch. 19 §3.1, « la forêt devient éligible à une émission de nouveaux tokens » ; @livre, ch. 19 §3.1, « l'émission est nulle ou très faible »]
 
@@ -91,7 +95,9 @@ Selon le livre, si les scores « baissent durablement sans cause naturelle majeu
 
 Pascal a retenu ce mécanisme. Chaque émission de TAR ou de TSL ira pour une part au propriétaire ou au gestionnaire, et pour l'autre part à une réserve bloquée. Cette réserve sera destructible si les scores baissent durablement sans cause naturelle. — *spécifié* [@pascal-2026-11-28-reserve-de-garantie]
 
-La répartition 80/20 du livre reste une hypothèse de travail. Le taux de la réserve sera un paramètre voté par GFG, à chaque révision. Au ch. 20, le livre fait du pourcentage mis en réserve un choix à voter et en donne trois exemples, « (10 %, 20 %, 30 % ?) ». Ce document ne fixe aucun taux. — *ouvert* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage ; @livre, ch. 20 §2.1, « (10 %, 20 %, 30 % ?) »]
+Au ch. 20, le livre fait du pourcentage mis en réserve un choix à voter et en donne trois exemples, « (10 %, 20 %, 30 % ?) ». — *existe* [@livre, ch. 20 §2.1, « (10 %, 20 %, 30 % ?) »]
+
+La répartition 80/20 du livre reste une hypothèse de travail. Le taux de la réserve sera un paramètre voté par GFG, à chaque révision. Ce document ne fixe aucun taux. — *ouvert* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
 Pour l'aléa, le livre écrit qu'après une tempête, un incendie d'origine naturelle ou une crise sanitaire, « l'émission de nouveaux TAR/TSL est bloquée ». La gouvernance « peut décider de ne pas brûler la réserve ». — *existe* [@livre, ch. 19 §3.3, « l'émission de nouveaux TAR/TSL est bloquée » ; @livre, ch. 19 §3.3, « peut décider de ne pas brûler la réserve »]
 
@@ -127,7 +133,7 @@ Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quell
 
 | Paramètre | Qui décide | Quand | Plage connue | État et sources |
 |---|---|---|---|---|
-| Taux de la réserve | GFG | À chaque révision | Les exemples du livre : 10, 20 ou 30 % ; la répartition 80/20 reste une hypothèse de travail | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-reserve-de-garantie ; @livre, ch. 20 §2.1, « Définir le pourcentage de tokens mis en réserve »] |
+| Taux de la réserve | GFG | À chaque révision | 10, 20 ou 30 % (exemples du livre, ch. 20 §2.1) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-reserve-de-garantie ; @livre, ch. 20 §2.1, « Définir le pourcentage de tokens mis en réserve »] |
 | Pondérations de TAR et TSL | GFG | À chaque révision | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage] |
 | Niveau de précision minimal pour émettre | GFG | Avant la première émission | Au-dessus du niveau 0 | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-seuil-de-precision] |
 
