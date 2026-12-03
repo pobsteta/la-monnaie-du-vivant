@@ -3596,46 +3596,14 @@
       "date-parts": [
         [
           2026,
-          11,
-          29
-        ]
-      ]
-    },
-    "language": "fr",
-    "URL": "https://www.amf-france.org/fr/espace-professionnels/fintech/mes-relations-avec-lamf/emission-admission-de-crypto-actifs",
-    "note": "Page rouverte le 29/11/2026 par l'acquéreur à travers un extrait produit par un outil de lecture, et non dans son texte brut : titre, date et citations sont ceux que l'extrait a rendus et restent à recontrôler sur la page. Passage rendu : « au moins 20 jours ouvrables avant la date de publication du livre blanc ». Le brief et le journal désignent cette page par « Émission / admission de crypto-actifs », qui n'est pas le titre lu. Le règlement (UE) 2023/1114 que la page cite n'a pas pu être ouvert : il n'est pas dans ce registre."
-  },
-  {
-    "id": "texte-amf-crypto-actifs-en",
-    "type": "webpage",
-    "title": "Public offerings and admission to trading of crypto-assets: procedures for notifying the AMF from the entry into application of the MICA regulation",
-    "author": [
-      {
-        "literal": "Autorité des marchés financiers"
-      }
-    ],
-    "publisher": "Autorité des marchés financiers (AMF)",
-    "issued": {
-      "date-parts": [
-        [
-          2025,
-          3,
-          6
-        ]
-      ]
-    },
-    "accessed": {
-      "date-parts": [
-        [
-          2026,
           12,
           3
         ]
       ]
     },
-    "language": "en",
-    "URL": "https://www.amf-france.org/en/professionals/fintech/my-relations-amf/public-offerings-and-admission-trading-crypto-assets",
-    "note": "Version anglaise de la page « texte-amf-crypto-actifs ». Lue le 03/12/2026 par le rédacteur de la mission 019 à travers un extrait produit par un outil de lecture, et non dans son texte brut ; la page française n'a pas pu être rouverte ce jour-là (accès non obtenu par l'outil). Date affichée : « 06 March 2025 ». Passages rendus : « Regulation (EU) 2023/1114 of the European Parliament and of the Council of 31 May 2023 » et « Regulation MICA » ; « referred to in Article L. 552-1 of the French Monetary and Financial Code and governed by Title II of the MiCA Regulation » ; « Pursuant to I of Article L. 621-5-3 of the French Monetary and Financial Code, a fixed fee is payable » ; « The AMF instruction DOC-2025-01 set out the procedures for notifying documents relating to a public offer » ; intitulé français donné par la page : « Instruction AMF DOC-2025-01 relative aux modalités de notification des documents relatifs à une offre au public ou à l'admission à la négociation d'un crypto-actif ». Ces trois textes français n'ont pas été ouverts à leur source (Légifrance a refusé l'accès à l'outil ; l'instruction n'a pas été trouvée par la recherche sur le site de l'AMF)."
+    "language": "fr",
+    "URL": "https://www.amf-france.org/fr/espace-professionnels/fintech/mes-relations-avec-lamf/emission-admission-de-crypto-actifs",
+    "note": "Page rouverte le 29/11/2026 par l'acquéreur à travers un extrait produit par un outil de lecture, et non dans son texte brut : titre, date et citations sont ceux que l'extrait a rendus et restent à recontrôler sur la page. Passage rendu : « au moins 20 jours ouvrables avant la date de publication du livre blanc ». Le brief et le journal désignent cette page par « Émission / admission de crypto-actifs », qui n'est pas le titre lu. Le règlement (UE) 2023/1114 que la page cite n'a pas pu être ouvert : il n'est pas dans ce registre. Page rouverte le 03/12/2026 par le rédacteur de la mission 019, de la même façon (extrait d'un outil de lecture). Date affichée : « 23 décembre 2024 ». Fin du titre rendue : « à compter de l'entrée en application du Règlement MiCA ». Textes nommés dans le contenu de la page, tels que rendus : « Règlement (UE) 2023/1114 du Parlement européen et du Conseil du 31 mai 2023 sur les marchés de crypto-actifs », « Règlement MiCA » ; « article 3 », « article 4, premier alinéa, point d) », « article 12 », « article 88 » ; « titre II », « titre III », « titre IV » ; « article L. 552-1 du code monétaire et financier » ; « I de l'article L. 621-5-3 du code monétaire et financier » ; « Instruction AMF DOC-2025-01 relative aux Modalités de notification des documents relatifs à une offre au public ou à l'admission à la négociation d'un crypto-actif » ; « Orientations ESMA » (fichier lié « JC_2024_28_Guidelines_on_explanations_and_opinions__and_the_standardised_test_for_crypto-assets_under_MiCA_FR »). Le règlement (UE) 2023/1114 est désormais au registre (entrée « texte-reglement-ue-2023-1114 »)."
   },
   {
     "id": "texte-bultot-theorie-relative-de-la-monnaie",
@@ -3672,10 +3640,10 @@
   {
     "id": "texte-reglement-ue-2023-1114",
     "type": "legislation",
-    "title": "Regulation (EU) 2023/1114 of the European Parliament and of the Council of 31 May 2023 on markets in crypto-assets, and amending Regulations (EU) No 1093/2010 and (EU) No 1095/2010 and Directives 2013/36/EU and (EU) 2019/1937",
+    "title": "Règlement (UE) 2023/1114 du Parlement européen et du Conseil du 31 mai 2023 sur les marchés de crypto-actifs, et modifiant les règlements (UE) no 1093/2010 et (UE) no 1095/2010 et les directives 2013/36/UE et (UE) 2019/1937",
     "number": "2023/1114",
     "container-title": "Journal officiel de l'Union européenne",
-    "page": "40",
+    "page": "40-205",
     "author": [
       {
         "literal": "Parlement européen et Conseil de l'Union européenne"
@@ -3700,8 +3668,8 @@
         ]
       ]
     },
-    "language": "en",
-    "URL": "https://eur-lex.europa.eu/eli/reg/2023/1114/2024-01-09",
-    "note": "Règlement dit MiCA. Lu le 03/12/2026 par le rédacteur de la mission 019 sur EUR-Lex, version consolidée du 09/01/2024, en anglais, à travers un extrait produit par un outil de lecture (citations de 125 caractères au plus), et non dans son texte brut. Référence de publication rendue : « (OJ L 150 9.6.2023, p. 40) ». Article 1 §1 rendu en entier : « This Regulation lays down uniform requirements for the offer to the public and admission to trading on a trading platform » « of crypto-assets other than asset-referenced tokens and e-money tokens, of asset-referenced tokens and of e-money tokens » « , as well as requirements for crypto-asset service providers. » Article 3 §1 : définitions (points 5, 6, 7 et 9 vus). La version française (https://www.eur-lex.europa.eu/eli/reg/2023/1114/oj/fra) n'a rendu aucun texte à l'outil ; la page du Journal officiel (https://eur-lex.europa.eu/eli/reg/2023/1114/oj) n'a pas pu être ouverte (accès non obtenu par l'outil) ; le téléchargement direct a été refusé par le mandataire réseau. Le titre français n'a donc pas été lu."
+    "language": "fr",
+    "URL": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/fra",
+    "note": "Règlement dit MiCA. Lu le 03/12/2026 par le rédacteur de la mission 019 sur EUR-Lex, version publiée au Journal officiel, en français, à travers un extrait produit par un outil de lecture (citations de 125 caractères au plus), et non dans son texte brut. Référence de publication rendue : « JO L 150 du 9.6.2023, pp. 40–205 ». Article 1 §1 rendu en entier : « Le présent règlement établit des exigences uniformes pour l’offre au public et l’admission à la négociation » « sur une plate-forme de négociation de crypto-actifs autres que les jetons » « se référant à un ou des actifs et les jetons de monnaie électronique, de jetons se référant à un ou des actifs » « et de jetons de monnaie électronique, ainsi que des exigences applicables aux prestataires de services sur crypto-actifs. » Article 3 §1 (définitions) vu le même jour dans la version consolidée anglaise du 09/01/2024 (https://eur-lex.europa.eu/eli/reg/2023/1114/2024-01-09), points 5, 6, 7 et 9. Un premier essai sur la page française, le même jour, n'avait rendu aucun texte."
   }
 ]
