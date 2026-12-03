@@ -3634,5 +3634,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "texte-audit-l1-inventaire",
+    "type": "report",
+    "title": "Livrable 1 — Inventaire du corpus (audit documentaire du 28 novembre 2026)",
+    "author": [
+      {
+        "literal": "Claude (audit documentaire)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          3
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/la-monnaie-du-vivant/blob/502bfcbc17bef4e32e6fb9d74cd3272c9720dc4f/docs/audit/L1-inventaire-corpus.md",
+    "note": "Document de ce dépôt, docs/audit/L1-inventaire-corpus.md, versé le 28/11/2026 (commit 502bfcb ; pilotage/journal.md l. 26). Ce n'est pas une décision de Pascal : c'est l'inventaire de l'audit, antérieur à la lecture du livre ; le registre des décisions (L3, §0 et §0 bis) prime sur l'audit. Clé « texte- », faute d'une forme de clé prévue pour un document interne. l. 3 : date de l'audit ; l. 54 : dépôt nemetonplateforme, dernier commit du 24/11/2026 (c568329), « Poste de pilotage, ADR et documentation. Aucun code produit ».",
+    "custom": {
+      "fichier": "docs/audit/L1-inventaire-corpus.md",
+      "commit": "502bfcbc17bef4e32e6fb9d74cd3272c9720dc4f",
+      "reperes": [
+        {
+          "ligne": 3,
+          "mots": "Audit GroundForest / ForestTokenDAO, 28 novembre 2026."
+        },
+        {
+          "ligne": 54,
+          "mots": "| `nemetonplateforme` | 24/11/2026, c568329 | — | Poste de pilotage, ADR et documentation. Aucun code produit |"
+        }
+      ]
+    }
   }
 ]
