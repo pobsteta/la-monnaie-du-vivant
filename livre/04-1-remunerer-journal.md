@@ -8,7 +8,7 @@ Dans cette section, « la monnaie du vivant » désigne JOURNAL seule. Ailleurs,
 
 JOURNAL sera la monnaie du vivant. Elle s'inspirera de la théorie relative de la monnaie et en reprendra le mécanisme, le Dividende Universel à taux fixe. Elle s'en écartera sur un point, dit clairement : ses membres ne seront pas seulement des humains, mais aussi les hectares de forêt. — *spécifié* [@pascal-2026-11-28-monnaie-du-vivant]
 
-Le tableau des écarts montre ce point et la conséquence que la décision en tire pour le nom, puis cinq points où la rédaction constate que JOURNAL diffère du manuscrit de Bultot. — *existe* [@pascal-2026-12-03-tableau-des-ecarts]
+Le tableau des écarts montre ce point et la conséquence que la décision en tire pour le nom, puis quatre points où la rédaction constate que JOURNAL diffère du manuscrit de Bultot. — *existe* [@pascal-2026-12-03-tableau-des-ecarts]
 
 Pour JOURNAL, Produire, Protéger, Partager reste la boussole, sans être une règle qui s'impose à elle ([section 2](02-la-boussole.md)). — *spécifié* [@pascal-2026-12-02-boussole-sans-regle]
 
@@ -26,7 +26,7 @@ Le taux de création de JOURNAL sera, lui aussi, unique et fixe, hors de portée
 
 ## Les écarts à la théorie
 
-Le tableau met en face, point par point, ce qu'écrit le manuscrit de Bultot et ce que Pascal a décidé pour JOURNAL. Deux lignes viennent de la décision : l'écart des membres et, par voie de conséquence, le nom. Les cinq autres sont des rapprochements faits par la rédaction, qu'aucune décision n'appelle écart ; la quatrième colonne dit, pour chacune, qui le constate. — *existe* [@pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-12-03-tableau-des-ecarts]
+Le tableau met en face, point par point, ce qu'écrit le manuscrit de Bultot et ce que Pascal a décidé pour JOURNAL. Deux lignes viennent de la décision : l'écart des membres et, par voie de conséquence, le nom. Les quatre autres sont des rapprochements faits par la rédaction, qu'aucune décision n'appelle écart ; la quatrième colonne dit, pour chacune, qui le constate. — *existe* [@pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-12-03-tableau-des-ecarts]
 
 | Point | Ce qu'écrit le manuscrit de Bultot | Ce que Pascal a décidé | Qui le constate | État et sources |
 |---|---|---|---|---|
@@ -35,7 +35,6 @@ Le tableau met en face, point par point, ce qu'écrit le manuscrit de Bultot et 
 | Le bénéficiaire du versement | « chaque individu va recevoir une même part de nouvelle monnaie » (§3.3). | Le dividende des non-humains sera versé au compte de leur forêt, dépensable pour elle seule. | La rédaction. Aucune décision ne l'appelle écart. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.3 ; @pascal-2026-11-28-dividende-des-vivants] |
 | Ce que l'on compte | Le manuscrit suppose que les besoins d'échanges « dépendent directement du nombre d’individus dans la communauté » (§3.2). | Un nombre de parts fixe par hectare inscrit, identique pour toutes les forêts ; un humain vaudra une part. | Relevé lors de la préparation du brief, le 28/11/2026 ; Pascal y a répondu par sa parole sur le monde fini, sans l'appeler écart. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.2 ; @pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-monde-fini] |
 | La durée qui fonde le taux | La formule suggérée par Laborde prend une durée, « où ev représente l’espérance de vie d’un nouveau-né » (§3.7). | Une étude comparera deux durées : l'espérance de vie humaine et la durée d'existence d'un hectare forestier. | La rédaction. Aucune décision ne l'appelle écart. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.7 ; @pascal-2026-11-28-taux-unique-et-fixe] |
-| La neutralité | Une monnaie dont « sa production est gérée par tous et ainsi n’avantage personne » (§3.1). | Aucun plafond ne limitera le nombre d'hectares qu'un même titulaire pourra inscrire. La décision dit ce choix « limite assumée ». | La rédaction. La décision dit « limite assumée », non « écart ». | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.1 ; @pascal-2026-11-28-comptes-de-foret] |
 | La sortie | « À sa mort, Igor ne touche plus aucun dividende universel » (§3.5). Le manuscrit ne fixe pas de règle pour la monnaie du défunt. | À la sortie de l'hectare, le dividende cessera ; le solde du compte restera affecté au massif. | La rédaction : même arrêt du dividende ; le solde affecté au massif n'a pas d'équivalent dans le manuscrit. | *spécifié* [@texte-bultot-theorie-relative-de-la-monnaie, §3.5 ; @pascal-2026-11-28-hectare-membre] |
 
 ## Le Dividende Universel de JOURNAL
