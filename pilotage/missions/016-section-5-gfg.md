@@ -18,7 +18,7 @@
 | Sait-il comment faire ? | oui | Le fond est borné par les sources autorisées ci-dessous ; la forme par l'ADR 0002 ; les mots par le glossaire |
 | A-t-il les moyens ? | oui, sous condition | Le livre est hors dépôt : l'orchestrateur fournit la reconnaissance de caractères des ch. 18 et 20 hors de la copie de travail ; elle peut contenir des fautes de lecture |
 
-**Temps de la main :** donner — par décision de l'orchestrateur prise par délégation de Pascal (journal l. 355), l'agent rend son plan avec son texte : la liste de ce que les sources ne disent pas, et de ce qu'il a écrit « à trancher par Pascal ».
+**Temps de la main :** donner — par décision de l'orchestrateur prise par délégation de Pascal (journal l. 356), l'agent rend son plan avec son texte : la liste de ce que les sources ne disent pas, et de ce qu'il a écrit « à trancher par Pascal ».
 
 **Degré de la main :** le chef tranche.
 
@@ -34,7 +34,7 @@
 
 ## Harnais
 
-- **Peut (périmètre) :** `livre/05-gouverner-gfg.md` ; `livre/sources.json` pour y ajouter, à la forme des entrées voisines, une source qui manque (décision du journal l. 355) ; une ligne en fin de `pilotage/journal.md`.
+- **Peut (périmètre) :** `livre/05-gouverner-gfg.md` ; `livre/sources.json` pour y ajouter, à la forme des entrées voisines, une source qui manque (décision du journal l. 356) ; une ligne en fin de `pilotage/journal.md`.
 - **Câblé (ne peut pas) :** le contrôle des demandes de fusion lance la commande du livre. Le reste est tenu à la main par l'orchestrateur.
 - **Ne doit pas (écrit) :**
   - présenter au présent JOURNAL, TAR, TSL, GFG, GroundForest ou une blockchain : ce sont des projets ; futur ou tournure nominale ;
