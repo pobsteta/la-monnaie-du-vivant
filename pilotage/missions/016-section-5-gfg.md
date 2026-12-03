@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/05-gouverner-gfg.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire la section 5, qui dit au futur ce que sera GFG (trois chambres, casquette annoncée, règle de vote, ce qu'elle votera, collège scientifique, amorçage, ce qu'elle ne décidera pas) d'après les seules décisions de Pascal et le livre (ch. 18 §3.3, ch. 20), chaque silence écrit « à trancher par Pascal », pour qu'un futur membre d'une chambre sache où il siégerait, sur quoi et comment il voterait, et ce qui reste ouvert.
 
 ## Les trois questions (règle de staffing)
 
