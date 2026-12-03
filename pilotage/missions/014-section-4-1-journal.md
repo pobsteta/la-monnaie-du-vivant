@@ -8,13 +8,13 @@
 
 **Fichier :** `livre/04-1-remunerer-journal.md` (créé par la mission 005, réduit à son titre).
 
-**Redite par l'agent :** à remplir à son plan.
+**Redite par l'agent** (dev, 03/12/2026) : écrire `livre/04-1-remunerer-journal.md`, qui dit, au futur, ce que JOURNAL reprendra de la théorie relative de la monnaie et en quoi elle s'en écartera (Dividende Universel, hectare membre, comptes de forêt, taux, Ğ1, paramètres ouverts), chaque phrase tenue à une décision de Pascal ou à une courte citation de Bultot, pour que celui qui construira JOURNAL sache ce qui est décidé, ce qui est ouvert, et qui décidera.
 
 ## Les trois questions (règle de staffing)
 
 | Question | Réponse | Conséquence |
 |---|---|---|
-| Peut-il redire la mission en une phrase, avec son but ? | à vérifier à son plan | — |
+| Peut-il redire la mission en une phrase, avec son but ? | oui | — |
 | Sait-il comment faire ? (sources, conventions nommées ci-dessous) | oui | Le fond est borné par les décisions de Pascal au registre, le brief (critique 2) et le manuscrit de Bultot, §3 ; la forme par l'ADR 0002 ; les mots par le glossaire |
 | A-t-il les moyens ? (outils, données d'essai, tests) | oui, sous condition | Le manuscrit de Bultot et le livre sont hors dépôt : l'orchestrateur les fournit à l'agent dans sa session, hors de la copie de travail. Aucune source du registre ne dit ce qu'est la Ğ1 |
 
@@ -44,7 +44,7 @@
   - employer un terme refusé ; « Ğ1 (June) » à la première occurrence ;
   - combler un silence des sources : ce qui n'est pas tranché s'écrit « à trancher par Pascal », à l'état « ouvert » ;
   - toucher à `livre/sources.json` (une source manquante se demande), au script, à ses cas, à `outils/termes.json`, à `outils/exceptions.json`, au glossaire (un terme à ajouter se demande).
-- **Sources autorisées :** les décisions de Pascal au registre (`pascal-2026-11-28-monnaie-du-vivant`, `-hectare-membre`, `-taux-unique-et-fixe`, `-comptes-de-foret`, `-dividende-des-vivants`, `-parts-et-socle`, `-journal-et-g1`, `-parametres-ouverts-et-amorcage`, `pascal-2026-12-02-monnaie-du-vivant-selon-le-contexte`, `pascal-2026-12-02-boussole-sans-regle`, et celles qu'elles citent) ; `docs/brief.md` (critique 2 et paramètres ouverts) ; `docs/audit/L3-registre-decisions.md` (§0 et §0 bis, la ligne la plus récente prime) ; le manuscrit de Bultot (clé `texte-bultot-theorie-relative-de-la-monnaie`) ; le livre, ch. 19 ; `livre/annexe-a-glossaire.md` et les sections écrites, pour s'accorder.
+- **Sources autorisées :** les décisions de Pascal au registre (`pascal-2026-11-28-monnaie-du-vivant`, `-hectare-membre`, `-taux-unique-et-fixe`, `-comptes-de-foret`, `-dividende-des-vivants`, `-parts-et-socle`, `-journal-et-g1`, `-parametres-ouverts-et-amorcage`, `pascal-2026-12-02-monnaie-du-vivant-selon-le-contexte`, `pascal-2026-12-02-boussole-sans-regle`, `pascal-2026-11-28-autorite-code-document`, `pascal-2026-11-28-seuil-de-precision`, `pascal-2026-11-28-hors-perimetre`, `pascal-2026-11-28-regle-de-vote`, `pascal-2026-11-28-monde-fini` quand l'acquéreur l'aura créée, et celles qu'elles citent) ; `docs/brief.md` (critique 2 et paramètres ouverts) ; `docs/audit/L3-registre-decisions.md` (§0 et §0 bis, la ligne la plus récente prime) ; le manuscrit de Bultot, §3 entier, §3.4 compris (clé `texte-bultot-theorie-relative-de-la-monnaie`) ; le livre, ch. 19 ; `livre/annexe-a-glossaire.md` et les sections écrites, pour s'accorder.
 
 ## Journal
 
