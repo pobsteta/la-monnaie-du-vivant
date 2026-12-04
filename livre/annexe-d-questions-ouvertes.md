@@ -107,6 +107,7 @@ Cette annexe réunit ce que les sections laissent ouvert, une partie par section
 | Question | Où elle est posée | État et sources |
 |---|---|---|
 | Si le règlement (UE) 2023/1114, dit MiCA, s'appliquerait à JOURNAL, à TAR et à TSL : le juriste le dira ; le document ne répond pas. | [section 7, « Le règlement (UE) 2023/1114, dit MiCA »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire] |
+| Si chacun des textes ajoutés le 4 décembre 2026 s'appliquerait à JOURNAL, à TAR et à TSL, et comment : le juriste le dira ; le document ne répond pas. | [section 7, « La question laissée au juriste »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire ; @pascal-2026-12-04-ajoute-la-section-7] |
 | Qui choisira le juriste, quand il sera saisi et ce qui lui sera remis. | [section 7, « Ce qui reste à trancher »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire] |
 | Si l'instruction par un juriste devra précéder les expérimentations de JOURNAL, aux valeurs de départ que Pascal arrêtera. | [section 7, « Ce qui reste à trancher »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-section-cadre-reglementaire] |
 
