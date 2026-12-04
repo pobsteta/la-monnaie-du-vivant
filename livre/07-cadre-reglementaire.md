@@ -22,7 +22,7 @@ Le juriste dira, pour JOURNAL, pour TAR et pour TSL, si ce règlement s'applique
 
 L'AMF publie une page sur les « modalités de notification à l'AMF à compter de l'entrée en application du Règlement MiCA » pour les offres au public et l'admission à la négociation de crypto-actifs. Elle est datée du 23 décembre 2024. Le brief s'y appuie. — *existe* [@texte-amf-crypto-actifs ; @pascal-2026-11-28-titre-et-avertissement]
 
-Dans son texte, cette page nomme les textes suivants. Ils sont nommés ici parce que la page les nomme. Le 3 décembre 2026, seul le règlement a été ouvert à sa source pour cette section : Légifrance a refusé l'accès à l'outil de lecture, l'instruction, à laquelle la page renvoie, n'a pas été ouverte, et les orientations de l'ESMA n'ont pas été ouvertes. Elles l'ont été le 4 décembre 2026 : voir plus bas, « Les orientations JC 2024 28 ». — *existe* [@texte-amf-crypto-actifs ; @texte-orientations-jc-2024-28]
+Dans son texte, cette page nomme les textes suivants. Ils sont nommés ici parce que la page les nomme. Le 3 décembre 2026, seul le règlement a été ouvert à sa source pour cette section : Légifrance a refusé l'accès à l'outil de lecture, l'instruction, à laquelle la page renvoie, n'a pas été ouverte, et les orientations de l'ESMA n'ont pas été ouvertes. Un document de même référence l'a été le 4 décembre 2026 : voir plus bas, « Les orientations JC 2024 28 ». — *existe* [@texte-amf-crypto-actifs ; @texte-orientations-jc-2024-28]
 
 - du règlement MiCA : l'article 3, l'article 4, premier alinéa, point d), l'article 12, l'article 88, et ses titres II, III et IV ;
 - l'article L. 552-1 du code monétaire et financier ;
@@ -38,11 +38,11 @@ Ce tableau est l'[annexe E](annexe-e-correspondance-tar-tsl.md). Elle met en reg
 
 ## Les textes ajoutés le 4 décembre 2026
 
-Le 3 décembre 2026, le rédacteur de cette section avait proposé d'autres textes sans les écrire. Le 4 décembre 2026, Pascal a répondu : « Ajoute la section 7 ». Les textes qui suivent sont ces textes. Pour chacun, il est dit où il a été ouvert, ou quelle source le nomme s'il n'a pas pu l'être. — *existe* [@pascal-2026-12-04-ajoute-la-section-7]
+Le 3 décembre 2026, le rédacteur de cette section avait proposé d'autres textes sans les écrire. Le 4 décembre 2026, Pascal a écrit : « Ajoute la section 7 », ce que l'orchestrateur a lu comme l'accord pour ajouter ces textes. Les textes qui suivent sont ces textes ; pour le Label bas-carbone, le décret de 2018 et l'arrêté du 5 septembre 2025 étaient aussi proposés, ce que la ligne 378 du journal a omis et que sa rectification dit. Pour chacun, il est dit où il a été ouvert, ou quelle source le nomme s'il n'a pas pu l'être. — *existe* [@pascal-2026-12-04-ajoute-la-section-7]
 
 ### L'ordonnance du 15 octobre 2024
 
-Le projet de loi déposé au Sénat le 8 janvier 2025 nomme, dans son article unique, « l’ordonnance n° 2024-936 du 15 octobre 2024 relative aux marchés de crypto-actifs ». Une actualité de l'AMF du 17 juin 2025, en anglais, la nomme « Ordinance 2024-936 of 15 October 2024 on crypto-asset markets ». L'ordonnance n'a pas été ouverte : aucune source qui en donne le texte, Légifrance compris, n'a pu l'être. — *existe* [@texte-senat-projet-de-loi-crypto-actifs ; @texte-amf-psan-transition-mica]
+Le projet de loi déposé au Sénat le 8 janvier 2025 nomme, dans son article unique, « L’ordonnance n° 2024-936 du 15 octobre 2024 relative aux marchés de crypto-actifs ». Une actualité de l'AMF du 17 juin 2025, en anglais, la nomme « Ordinance 2024-936 of 15 October 2024 on crypto-asset markets ». L'ordonnance n'a pas été ouverte : aucune source qui en donne le texte n'a été ouverte. — *existe* [@texte-senat-projet-de-loi-crypto-actifs ; @texte-amf-psan-transition-mica]
 
 ### Le décret du 21 février 2025
 
@@ -58,11 +58,11 @@ La page de l'AMF nomme des « Orientations ESMA » et renvoie à un fichier qui 
 
 ### La directive sur la monnaie électronique
 
-Le site de la CSSF, au Luxembourg, donne son titre : « Directive 2009/110/CE du Parlement européen et du conseil du 16 septembre 2009 concernant l’accès à l’activité des établissements de monnaie électronique et son exercice ainsi que la surveillance prudentielle de ces établissements, modifiant les directives 2005/60/CE et 2006/48/CE et abrogeant la directive 2000/46/CE (Texte présentant de l’intérêt pour l’EEE) ». Sur EUR-Lex, seule sa page anglaise a été ouverte : l'outil de lecture n'en a rendu que le titre anglais et les dates, pas le texte. — *existe* [@texte-cssf-directive-2009-110-ce ; @texte-directive-2009-110-ce]
+Le site de la Commission de surveillance du secteur financier (CSSF), autorité de surveillance financière du Luxembourg, en donne le titre tel que l'écrit la CSSF ; son titre au Journal officiel de l'Union européenne n'a pas été lu : « Directive 2009/110/CE du Parlement européen et du conseil du 16 septembre 2009 concernant l’accès à l’activité des établissements de monnaie électronique et son exercice ainsi que la surveillance prudentielle de ces établissements, modifiant les directives 2005/60/CE et 2006/48/CE et abrogeant la directive 2000/46/CE (Texte présentant de l’intérêt pour l’EEE) ». Sur EUR-Lex, seule sa page anglaise a été ouverte : l'outil de lecture n'en a rendu que le titre anglais et les dates, pas le texte. — *existe* [@texte-cssf-directive-2009-110-ce ; @texte-directive-2009-110-ce]
 
 ### La directive sur les services de paiement
 
-Le site de la CSSF donne son titre : « Directive (UE) 2015/2366 du Parlement européen et du Conseil du 25 novembre 2015 concernant les services de paiement dans le marché intérieur, modifiant les directives 2002/65/CE, 2009/110/CE et 2013/36/UE et le règlement (UE) no 1093/2010, et abrogeant la directive 2007/64/CE ». Ses pages sur EUR-Lex n'ont rendu aucun texte à l'outil de lecture : la directive n'a pas été ouverte. — *existe* [@texte-cssf-directive-2015-2366]
+Le site de la CSSF en donne le titre tel que l'écrit la CSSF ; son titre au Journal officiel de l'Union européenne n'a pas été lu : « Directive (UE) 2015/2366 du Parlement européen et du Conseil du 25 novembre 2015 concernant les services de paiement dans le marché intérieur, modifiant les directives 2002/65/CE, 2009/110/CE et 2013/36/UE et le règlement (UE) no 1093/2010, et abrogeant la directive 2007/64/CE ». Ses pages sur EUR-Lex n'ont rendu aucun texte à l'outil de lecture : la directive n'a pas été ouverte. — *existe* [@texte-cssf-directive-2015-2366]
 
 Pour ces deux directives, cette section n'a pas recherché si elles ont été modifiées ou remplacées. — *existe* [@texte-directive-2009-110-ce ; @texte-cssf-directive-2015-2366]
 

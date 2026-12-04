@@ -4022,7 +4022,7 @@
   {
     "id": "pascal-2026-12-04-ajoute-la-section-7",
     "type": "personal_communication",
-    "title": "« Ajoute la section 7 » : réponse de Pascal au point de l'ajout, à la section 7, des textes proposés sans être écrits",
+    "title": "« Ajoute la section 7 » : parole de Pascal, lue par l'orchestrateur comme la réponse au point de l'ajout, à la section 7, des textes proposés sans être écrits",
     "author": [
       {
         "family": "Obstétar",
@@ -4039,7 +4039,7 @@
       ]
     },
     "language": "fr",
-    "note": "Parole de Pascal du 04/12/2026. Renvois : pilotage/journal.md l. 410 (« Ajoute la section 7 ») ; pilotage/journal.md l. 410 (« l'ajout ou non, à la section 7, des textes que le rédacteur propose sans les avoir écrits ») ; pilotage/journal.md l. 378 (les textes proposés par le rédacteur de la mission 019). Les mots de Pascal sont « Ajoute la section 7 » ; leur lecture comme l'ajout de ces textes est celle de l'orchestrateur, dite à Pascal et inscrite au journal par Claude (orchestrateur), l. 410 : « Si Pascal voulait dire autre chose, la mission 025 s'arrête. »",
+    "note": "Parole de Pascal du 04/12/2026. Renvois : pilotage/journal.md l. 410 (« Ajoute la section 7 ») ; pilotage/journal.md l. 410 (« l'ajout ou non, à la section 7, des textes que le rédacteur propose sans les avoir écrits ») ; pilotage/journal.md l. 378 (les textes proposés par le rédacteur de la mission 019). Les mots de Pascal sont « Ajoute la section 7 » ; leur lecture comme l'ajout de ces textes est celle de l'orchestrateur, dite à Pascal et inscrite au journal par Claude (orchestrateur), l. 410 : « Si Pascal voulait dire autre chose, la mission 025 s'arrête. » Rectification de la l. 378 par l'orchestrateur : pilotage/journal.md l. 412 (« le texte de création du Label Bas Carbone : décret de 2018 et arrêté du 5 septembre 2025 ») ; la l. 378 omettait ces deux textes.",
     "custom": {
       "renvois": [
         {
@@ -4056,6 +4056,11 @@
           "fichier": "pilotage/journal.md",
           "ligne": 378,
           "mots": "ajouter ou non les textes que le rédacteur propose sans les avoir écrits"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 412,
+          "mots": "le texte de création du Label Bas Carbone : décret de 2018 et arrêté du 5 septembre 2025"
         }
       ]
     }
@@ -4221,7 +4226,7 @@
     },
     "language": "en",
     "URL": "https://eur-lex.europa.eu/eli/dir/2009/110/oj/eng",
-    "note": "Ouverte le 04/12/2026 par le rédacteur de la mission 025 sur EUR-Lex, page anglaise, à travers un extrait produit par un outil de lecture. L'outil n'a rendu que les métadonnées : le titre anglais, en quatre morceaux (« Directive 2009/110/EC of the European Parliament and of the Council of 16 September 2009 » « on the taking up, pursuit and prudential supervision of the business » « of electronic money institutions amending Directives 2005/60/EC and 2006/48/EC » « and repealing Directive 2000/46/EC (Text with EEA relevance) »), une date de publication (2009-10-10) et d'entrée en vigueur (2009-10-30). Ni la référence au Journal officiel ni le texte des articles n'ont été rendus ; la page https://eur-lex.europa.eu/eli/dir/2009/110/oj n'a rendu aucun texte. La page française d'EUR-Lex n'a pas été ouverte ; le titre français est celui que donne la CSSF (entrée « texte-cssf-directive-2009-110-ce »). Les modifications ou le remplacement éventuels de cette directive n'ont pas été recherchés."
+    "note": "Ouverte le 04/12/2026 par le rédacteur de la mission 025 sur EUR-Lex, page anglaise, à travers un extrait produit par un outil de lecture. L'outil n'a rendu que les métadonnées : le titre anglais, en quatre morceaux (« Directive 2009/110/EC of the European Parliament and of the Council of 16 September 2009 » « on the taking up, pursuit and prudential supervision of the business » « of electronic money institutions amending Directives 2005/60/EC and 2006/48/EC » « and repealing Directive 2000/46/EC (Text with EEA relevance) »), une date de publication (2009-10-10) et d'entrée en vigueur (2009-10-30). Ni la référence au Journal officiel ni le texte des articles n'ont été rendus ; la page https://eur-lex.europa.eu/eli/dir/2009/110/oj n'a rendu aucun texte. La page française d'EUR-Lex n'a pas été ouverte ; le titre français est celui que donne la CSSF (entrée « texte-cssf-directive-2009-110-ce »). Les modifications ou le remplacement éventuels de cette directive n'ont pas été recherchés. La page porte aussi, rouverte le 04/12/2026, la métadonnée « meta-eli:date_no_longer_in_force » de valeur « 2017-06-25 » : la rédaction ne sait pas ce qu'elle vise."
   },
   {
     "id": "texte-cssf-directive-2009-110-ce",
@@ -4285,7 +4290,7 @@
     },
     "language": "fr",
     "URL": "https://www.cssf.lu/fr/Document/directive-eu-2015-2366-sur-les-services-de-paiement-dans-le-marche-interne-psd2/",
-    "note": "Page de la CSSF ouverte le 04/12/2026 par le rédacteur de la mission 025 à travers un extrait produit par un outil de lecture ; citations rendues en morceaux de moins de 100 caractères. Intitulé rendu : « Directive (UE) 2015/2366 du Parlement européen et du Conseil du 25 novembre 2015 » « concernant les services de paiement dans le marché intérieur, modifiant les directives » « 2002/65/CE, 2009/110/CE et 2013/36/UE et le règlement (UE) no 1093/2010, » « et abrogeant la directive 2007/64/CE ». Date affichée : « Publié le 25 novembre 2015 ». Liens donnés vers EUR-Lex : https://eur-lex.europa.eu/eli/dir/2015/2366/oj?locale=fr, ouvert le même jour sans qu'aucun texte soit rendu, et deux PDF (anglais, allemand) non ouverts. Les pages https://eur-lex.europa.eu/eli/dir/2015/2366/oj et https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng n'ont rendu aucun texte de la directive : la directive elle-même n'a pas été ouverte. Les modifications ou le remplacement éventuels de cette directive n'ont pas été recherchés."
+    "note": "Page de la CSSF ouverte le 04/12/2026 par le rédacteur de la mission 025 à travers un extrait produit par un outil de lecture ; citations rendues en morceaux de moins de 100 caractères. Intitulé rendu : « Directive (UE) 2015/2366 du Parlement européen et du Conseil du 25 novembre 2015 » « concernant les services de paiement dans le marché intérieur, modifiant les directives » « 2002/65/CE, 2009/110/CE et 2013/36/UE et le règlement (UE) no 1093/2010, » « et abrogeant la directive 2007/64/CE ». Date affichée : « Publié le 25 novembre 2015 ». Liens donnés vers EUR-Lex : https://eur-lex.europa.eu/eli/dir/2015/2366/oj?locale=fr, ouvert le même jour sans qu'aucun texte soit rendu, et deux PDF (anglais, allemand) non ouverts. Les pages https://eur-lex.europa.eu/eli/dir/2015/2366/oj et https://eur-lex.europa.eu/eli/dir/2015/2366/2025-01-17/eng n'ont rendu aucun texte de la directive : la directive elle-même n'a pas été ouverte. Les modifications ou le remplacement éventuels de cette directive n'ont pas été recherchés. Un nouvel essai d'ouverture de la page française d'EUR-Lex n'a pas été fait le 04/12/2026 (approbation demandée par l'outil, restée sans réponse pour la page de la directive 2009/110/CE)."
   },
   {
     "id": "texte-decret-2018-1043-label-bas-carbone",

@@ -33,11 +33,11 @@ Les décisions ne disent pas si TAR et TSL reprendront l'un de ces mécanismes :
 
 ## Ce qui n'a pas pu être ouvert
 
-Ces textes n'ont pas été lus. Ce qu'ils disent n'est pas dans cette annexe, et chacun reste à ouvrir à sa source. — *existe* [@texte-arrete-2025-09-05-label-bas-carbone ; @texte-ministere-renforcement-label-bas-carbone ; @texte-ministere-paiements-pour-services-environnementaux ; @texte-commission-credits-nature]
+Ces textes n'ont pas été lus pour cette annexe. Ce qu'ils disent n'est pas dans cette annexe, et chacun reste à ouvrir à sa source, sauf le décret de 2018, lu depuis. — *existe* [@texte-decret-2018-1043-label-bas-carbone ; @texte-arrete-2025-09-05-label-bas-carbone ; @texte-ministere-renforcement-label-bas-carbone ; @texte-ministere-paiements-pour-services-environnementaux ; @texte-commission-credits-nature]
 
 - l'arrêté du 5 septembre 2025 au Journal officiel, sur Légifrance, que le site a refusé à l'outil de lecture ;
 - le site du Label Bas Carbone tenu par le ministère, et les méthodes forestières du label ;
-- le décret du 28 novembre 2018 créant le Label bas-carbone, et le décret de 2025 qui le modifie ;
+- le décret du 28 novembre 2018 créant le Label bas-carbone (lu le 4 décembre 2026 dans sa reproduction AIDA : voir la [section 7](07-cadre-reglementaire.md)), et le décret de 2025 qui le modifie ;
 - le régime d'aide d'État des paiements pour services environnementaux et les guides du dispositif ;
 - la feuille de route de la Commission européenne vers des crédits « nature », sur EUR-Lex ;
 - les cadres de crédits de biodiversité hors de l'Union européenne, dont celui du panel consultatif international sur les crédits de biodiversité.
