@@ -38,7 +38,7 @@ Ce tableau est l'[annexe E](annexe-e-correspondance-tar-tsl.md). Elle met en reg
 
 ## Les textes ajoutés le 4 décembre 2026
 
-Le 3 décembre 2026, le rédacteur de cette section avait proposé d'autres textes sans les écrire. Le 4 décembre 2026, Pascal a écrit : « Ajoute la section 7 », ce que l'orchestrateur a lu comme l'accord pour ajouter ces textes. Les textes qui suivent sont ces textes ; pour le Label bas-carbone, le décret de 2018 et l'arrêté du 5 septembre 2025 étaient aussi proposés, ce que la ligne 378 du journal a omis et que sa rectification dit. Pour chacun, il est dit où il a été ouvert, ou quelle source le nomme s'il n'a pas pu l'être. — *existe* [@pascal-2026-12-04-ajoute-la-section-7]
+Pascal a décidé, le 4 décembre 2026, d'ajouter à cette section les textes qui suivent. Pour chacun, il est dit où il a été ouvert, ou quelle source le nomme s'il n'a pas pu l'être. — *existe* [@pascal-2026-12-04-ajoute-la-section-7]
 
 ### L'ordonnance du 15 octobre 2024
 

@@ -4022,7 +4022,7 @@
   {
     "id": "pascal-2026-12-04-ajoute-la-section-7",
     "type": "personal_communication",
-    "title": "« Ajoute la section 7 » : parole de Pascal, lue par l'orchestrateur comme la réponse au point de l'ajout, à la section 7, des textes proposés sans être écrits",
+    "title": "« Ajoute la section 7 » : Pascal décide d'ajouter à la section 7 les textes proposés sans être écrits ; lecture de l'orchestrateur confirmée par Pascal le même jour (« Je valide »)",
     "author": [
       {
         "family": "Obstétar",
@@ -4039,7 +4039,7 @@
       ]
     },
     "language": "fr",
-    "note": "Parole de Pascal du 04/12/2026. Renvois : pilotage/journal.md l. 410 (« Ajoute la section 7 ») ; pilotage/journal.md l. 410 (« l'ajout ou non, à la section 7, des textes que le rédacteur propose sans les avoir écrits ») ; pilotage/journal.md l. 378 (les textes proposés par le rédacteur de la mission 019). Les mots de Pascal sont « Ajoute la section 7 » ; leur lecture comme l'ajout de ces textes est celle de l'orchestrateur, dite à Pascal et inscrite au journal par Claude (orchestrateur), l. 410 : « Si Pascal voulait dire autre chose, la mission 025 s'arrête. » Rectification de la l. 378 par l'orchestrateur : pilotage/journal.md l. 412 (« le texte de création du Label Bas Carbone : décret de 2018 et arrêté du 5 septembre 2025 ») ; la l. 378 omettait ces deux textes.",
+    "note": "Parole de Pascal du 04/12/2026. Renvois : pilotage/journal.md l. 410 (« Ajoute la section 7 ») ; pilotage/journal.md l. 410 (« l'ajout ou non, à la section 7, des textes que le rédacteur propose sans les avoir écrits ») ; pilotage/journal.md l. 378 (les textes proposés par le rédacteur de la mission 019). Les mots de Pascal sont « Ajoute la section 7 » ; leur lecture comme l'ajout de ces textes est celle de l'orchestrateur, dite à Pascal et inscrite au journal par Claude (orchestrateur), l. 410 : « Si Pascal voulait dire autre chose, la mission 025 s'arrête. » Rectification de la l. 378 par l'orchestrateur : pilotage/journal.md l. 412 (« le texte de création du Label Bas Carbone : décret de 2018 et arrêté du 5 septembre 2025 ») ; la l. 378 omettait ces deux textes. Le même jour, Pascal confirme cette lecture et valide la partie ajoutée, avec le paragraphe d'ouverture « Pascal a décidé, le 4 décembre 2026, d'ajouter à cette section les textes qui suivent. » : pilotage/journal.md l. 415 (« Je valide »).",
     "custom": {
       "renvois": [
         {
@@ -4061,6 +4061,11 @@
           "fichier": "pilotage/journal.md",
           "ligne": 412,
           "mots": "le texte de création du Label Bas Carbone : décret de 2018 et arrêté du 5 septembre 2025"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 415,
+          "mots": "« Je valide »"
         }
       ]
     }
