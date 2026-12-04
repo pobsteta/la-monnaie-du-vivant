@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/07-cadre-reglementaire.md` ; et `livre/annexe-d-questions-ouvertes.md` si une question ouverte de la section 7 change.
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** ajouter à la section 7, sans rien récrire, les textes de la liste (ordonnance n° 2024-936, décret n° 2025-169, règlement (UE) 2024/3012, orientations JC 2024 28, directives sur la monnaie électronique et sur les services de paiement, décret de 2018 et arrêté du 5 septembre 2025 du Label bas-carbone), chacun dit ouvert à sa source ou nommé par une source et non ouvert, sans dire s'il s'applique, pour que le juriste ait la liste entière des textes à examiner.
 
 ## Les trois questions (règle de staffing)
 
