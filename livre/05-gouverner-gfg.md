@@ -30,6 +30,8 @@ L'accès à GFG et les votes font partie de ce que la décision sur la blockchai
 
 Le livre range les « collectivités » dans EXP, et les « propriétaires » et les « régies » dans FOR. — *existe* [@livre, ch. 20 §1.1, « parcs naturels, collectivités » ; @livre, ch. 20 §1.1, « propriétaires, gestionnaires publics et privés » ; @livre, ch. 20 §1.1, « coopératives, régies, opérateurs économiques »]
 
+Les humains membres de JOURNAL seront les propriétaires de forêt inscrite ([section 4.1](04-1-remunerer-journal.md)), alors que le livre fait de HUM la chambre des « habitants, usagers, citoyens ». Être membre de la monnaie et siéger dans une chambre sont deux choses ; ce document n'en tire rien de plus. — *spécifié* [@pascal-2026-12-04-proprietaire-humain-membre ; @pascal-2026-12-04-une-part-d-humain-par-compte ; @livre, ch. 20 §1.1, « habitants, usagers, citoyens »]
+
 Les décisions n'écrivent pas comment on entrera dans une chambre, qui l'admettra, ni combien de membres elle comptera ; ni qui délivrera la carte de membre ; ni dans quelle chambre siégera une commune propriétaire de sa forêt, ou l'élu qui la représente : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg]
 
 ## La casquette annoncée
@@ -48,6 +50,8 @@ Les décisions n'écrivent pas si une personne à plusieurs casquettes pourra vo
 
 Pour les décisions structurantes, il faudra l'accord de deux chambres sur trois. Les décisions les plus sensibles demanderont une quasi-unanimité ou un quorum renforcé. Les argumentaires majoritaires et minoritaires seront publiés. — *spécifié* [@pascal-2026-11-28-regle-de-vote]
 
+Une contestation de dépense d'un compte de forêt sera tranchée à deux chambres sur trois, la chambre qui conteste votant comme les autres. Ce que cela coûte : deux chambres d'accord pourront imposer un reversement à un propriétaire, et la chambre FOR pourra être mise en minorité sur les dépenses des siens ([section 4.1](04-1-remunerer-journal.md)). — *spécifié* [@pascal-2026-12-04-vote-d-une-contestation]
+
 Le livre compte cette règle parmi les garde-fous structurels de TAR et TSL : « les décisions structurantes exigent au moins deux chambres sur trois » ([section 4.2](04-2-remunerer-tar-et-tsl.md)). — *existe* [@livre, ch. 19 §4.2, « les décisions structurantes exigent au moins deux chambres sur trois »]
 
 Le livre range parmi les décisions structurantes les « pondérations, seuils, règles d'émission ». Il donne un exemple de décision particulièrement sensible : « autoriser les TAR à servir de compensation carbone réglementaire ». — *existe* [@livre, ch. 20 §2.2, « toute décision structurante (pondérations, seuils, règles d'émission) » ; @livre, ch. 20 §2.2, « autoriser les TAR à servir de compensation carbone réglementaire »]
@@ -61,7 +65,6 @@ Les décisions n'écrivent pas les points qui suivent, chacun à trancher par Pa
 - comment une chambre formera son vote, et avec quel quorum ;
 - qui pourra faire une proposition ;
 - où, quand et sous quelle forme le résultat et les argumentaires seront publiés ;
-- la catégorie, structurante ou plus sensible, dont relèvera la contestation d'une dépense d'un compte de forêt ;
 - ce qui se passera quand aucune majorité de chambres ne se dégagera.
 
 ## Ce que GFG décidera
@@ -71,7 +74,7 @@ Le livre appelle « règles du jeu » les paramètres, les pondérations et les 
 Les décisions confient à GFG les choix qui suivent ; le document n'en fixe aucune valeur. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 
 - la liste des usages admis pour les comptes de forêt, avant le premier dividende de JOURNAL ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
-- la contestation, par une chambre, d'une dépense d'un compte de forêt, tranchée selon la règle de vote ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-regle-de-vote]
+- la contestation, par une chambre, d'une dépense d'un compte de forêt, par un vote, dans un délai que GFG fixera, tranchée à deux chambres sur trois ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-12-04-contestation-d-une-depense ; @pascal-2026-12-04-vote-d-une-contestation]
 - le taux de la réserve de garantie de TAR et TSL, à chaque révision ; — *spécifié* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
 - les pondérations de TAR et TSL, à chaque révision ; — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
 - le niveau de précision minimal pour émettre TAR et TSL, avant la première émission ; — *spécifié* [@pascal-2026-11-28-seuil-de-precision ; @pascal-2026-11-28-parametres-ouverts-et-amorcage]
@@ -98,9 +101,13 @@ Retenir ou non cette articulation pour GFG reste à trancher par Pascal. — *ou
 
 ## L'amorçage
 
-Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
+Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera, sauf le taux de création et le nombre de parts par hectare, qui ne seront ni confirmés ni révisés par GFG : ils resteront à Pascal, qui arrêtera le taux définitif au lancement ([section 4.1](04-1-remunerer-journal.md)). — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @claude-2026-12-05-parametres-sans-nombre ; @pascal-2026-12-05-lancement-et-taux-provisoire]
 
-Les décisions n'écrivent pas à quoi l'on reconnaîtra que les trois chambres sont constituées, ni qui les constituera. La [section 4.1](04-1-remunerer-journal.md) laisse de même ouvert qui pourra contester une dépense tant que les chambres ne seront pas constituées : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret]
+Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, pourra contester une dépense d'un compte de forêt et tranchera seul. Sa décision sera marquée « provisoire » ; GFG la confirmera ou la révisera dès qu'elle existera ([section 4.1](04-1-remunerer-journal.md)). — *spécifié* [@pascal-2026-12-04-contestation-pendant-l-amorcage]
+
+Ce que cela coûte : pendant l'amorçage, une seule personne accusera et jugera ; si Pascal est lui-même propriétaire d'une forêt inscrite, personne ne pourra contester ses dépenses. — *spécifié* [@pascal-2026-12-04-contestation-pendant-l-amorcage]
+
+Les décisions n'écrivent pas à quoi l'on reconnaîtra que les trois chambres sont constituées, ni qui les constituera : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret]
 
 ## Ce que GFG ne décidera pas
 
@@ -112,4 +119,6 @@ Troisième principe du projet ([section 2](02-la-boussole.md)) : « la gouvernan
 
 Ainsi, la dépense d'un compte de forêt sera engagée par celui qui a la charge légale de la forêt, son propriétaire ou le gestionnaire qu'il aura désigné. GFG en votera les usages admis et tranchera les contestations. — *spécifié* [@pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-29-gouvernance-ni-proprietaire-ni-droit]
 
-Les décisions ne disent pas qui portera, dans les chambres, la voix des vivants non humains, en particulier quand le propriétaire et l'intérêt de la forêt divergent. Elles n'y répondent qu'en partie, par le droit de contester donné aux chambres : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-hors-perimetre ; @pascal-2026-11-28-comptes-de-foret]
+Personne ne représentera à lui seul les vivants non humains. Leur voix passera par deux choses : le droit de chaque chambre de contester une dépense, et la mesure VIVREENFORET, publiée, qui montrera si la forêt progresse ou régresse. — *spécifié* [@pascal-2026-12-04-voix-des-non-humains]
+
+Ce que cela coûte : si aucune chambre ne conteste, personne ne défendra la forêt contre son propriétaire ; et la mesure ne dit que ce qu'elle sait mesurer. — *spécifié* [@pascal-2026-12-04-voix-des-non-humains]

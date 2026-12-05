@@ -76,10 +76,12 @@ L'arrêté du 5 septembre 2025 définissant le référentiel du Label bas-carbon
 
 Le juriste dira, pour chacun de ces textes, s'il s'appliquerait à JOURNAL, à TAR et à TSL, et comment. Ce document ne répond pas à cette question. — *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire ; @pascal-2026-12-04-ajoute-la-section-7]
 
+## L'émission et le juriste
+
+Dans ce document, une émission est toute création d'unités de JOURNAL, de TAR ou de TSL attribuées à un compte, expérimentations comprises ([glossaire](annexe-a-glossaire.md)). — *spécifié* [@pascal-2026-12-04-sens-d-emission]
+
+La [section 4.1](04-1-remunerer-journal.md) prévoit des expérimentations de JOURNAL, aux valeurs de départ que Pascal arrêtera. Une émission comprenant les expérimentations, l'instruction par un juriste devra précéder les expérimentations de JOURNAL. Ce que cela coûte : rien ne s'expérimentera avant d'avoir saisi un juriste. — *spécifié* [@pascal-2026-12-04-sens-d-emission ; @pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-section-cadre-reglementaire]
+
 ## Ce qui reste à trancher
 
-Ce que le mot « émission » recouvre n'est pas défini ; le [glossaire](annexe-a-glossaire.md) le dit. À trancher par Pascal. — *ouvert* [@pascal-2026-12-01-aucune-emission-decidee]
-
 Qui choisira le juriste, quand il sera saisi et ce qui lui sera remis : les sources ne le disent pas. À trancher par Pascal. — *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire]
-
-La [section 4.1](04-1-remunerer-journal.md) prévoit des expérimentations de JOURNAL, aux valeurs de départ que Pascal arrêtera. Les sources ne disent pas si l'instruction par un juriste devra les précéder : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-section-cadre-reglementaire]
