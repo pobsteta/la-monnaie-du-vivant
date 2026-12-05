@@ -7796,7 +7796,7 @@
         ]
       ]
     },
-    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicators-productive.R. Lu dans un clone à cette étiquette le 05/12/2026 (mission 028). l. 298 : troisième mode de P2, source = \"ifn_fh\", optionnel ; l. 306 : colonne P2_rse, erreur type relative en pour cent, de l'estimation Fay-Herriot de la sylvoécorégion, non de l'unité ; l. 436 : la colonne est remplie.",
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicators-productive.R. Lu dans un clone à cette étiquette le 05/12/2026 (mission 028). l. 298 : troisième mode de P2, source = \"ifn_fh\", optionnel ; l. 306 : colonne P2_rse, erreur type relative en pour cent, de l'estimation Fay-Herriot de la sylvoécorégion, non de l'unité ; l. 307 et 308 : colonne P2_provenance, échelon de l'estimation (sylvoécorégion, grande région écologique ou national) ; l. 436 : la colonne est remplie.",
     "custom": {
       "depot": "https://github.com/pobsteta/nemeton",
       "etiquette": "v2026.11.49",
@@ -7810,6 +7810,10 @@
         {
           "ligne": 306,
           "mots": "\\code{P2_rse} (relative standard error, percent),"
+        },
+        {
+          "ligne": 307,
+          "mots": "\\code{P2_provenance} (\\code{\"ifn_prod_ser\"},"
         },
         {
           "ligne": 436,

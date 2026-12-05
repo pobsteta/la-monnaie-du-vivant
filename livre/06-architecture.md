@@ -58,7 +58,7 @@ Ce qui sera transmis à GroundForest : pour chaque compte de forêt et chaque p�
 
 GroundForest sera un logiciel libre, aux formats ouverts. Ce que cela coûte : la règle écarte un prestataire au code fermé. — *spécifié* [@claude-2026-12-05-groundforest-logiciel-libre]
 
-La blockchain fera partie de GroundForest, puisqu'elle est réservée à ce que GroundForest portera : JOURNAL, TAR, TSL, l'accès à GFG et les votes. Ce que cela coûte : GroundForest ne pourra pas exister sans le choix de la chaîne. — *spécifié* [@claude-2026-12-05-blockchain-dans-groundforest ; @pascal-2026-11-28-blockchain]
+La blockchain fera partie de GroundForest, puisqu'elle sera réservée à ce que GroundForest portera : JOURNAL, TAR, TSL, l'accès à GFG et les votes. Ce que cela coûte : GroundForest ne pourra pas exister sans le choix de la chaîne. — *spécifié* [@claude-2026-12-05-blockchain-dans-groundforest ; @pascal-2026-11-28-blockchain]
 
 Une empreinte sera prise de chaque mesure publiée (scores, version du paquet, données) et ancrée sur la chaîne retenue, à chaque mesure. Ce que cela coûte : rien ne sera ancré tant que la chaîne ne sera pas choisie. — *spécifié* [@claude-2026-12-05-empreintes]
 
