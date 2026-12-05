@@ -59,6 +59,8 @@ Le rattachement ne suffira pas pour émettre. Une famille ne donnera lieu à des
 
 L'état de ce constat, famille par famille, à la version citée du paquet, sera donné en annexe et non dans le corps du texte : voir l'[annexe F](annexe-f-ouverture-a-l-emission.md). — *spécifié* [@pascal-2026-11-28-vocation-et-ouverture]
 
+L'ouverture de C, B, W, A, F, L, R et N à l'émission sera votée par GFG, à chaque version du paquet, comme Pascal l'a décidé pour toute famille ; pendant l'amorçage, Pascal l'arrêtera à titre provisoire. Le document ne dit pas aujourd'hui lesquelles seront ouvertes. Ce que cela coûte : aucune émission ne sera possible avant ce vote. — *spécifié* [@claude-2026-12-05-ouverture-des-huit-familles ; @pascal-2026-11-28-vocation-et-ouverture]
+
 ## Récompenser les progrès
 
 Le livre pose une règle : « On ne rémunère jamais la dégradation. » — *existe* [@livre, ch. 19 §3, « On ne rémunère jamais la dégradation. »]
@@ -121,6 +123,8 @@ Quand un hectare sortira, ou quand son propriétaire le retirera, la part de la 
 
 Les règles du livre pour l'aléa seront reprises : après une tempête, un incendie d'origine naturelle ou une crise sanitaire, constatés par GFG, l'émission sera bloquée pour la période, et la réserve ne sera pas détruite. Ce que cela coûte : une forêt sinistrée ne recevra ni jeton ni sanction ; le dividende de JOURNAL, lui, continuera. — *spécifié* [@claude-2026-12-05-alea-naturel]
 
+Pendant l'amorçage, c'est Pascal qui constatera un aléa naturel, à titre provisoire, comme il constatera une cause naturelle. Ce que cela coûte : un rôle de plus pour Pascal pendant l'amorçage. — *spécifié* [@claude-2026-12-05-amorcage-alea-et-propositions]
+
 ## Les garde-fous du livre
 
 Le livre nomme les risques : la « spéculation sur TAR/TSL », la « capture du système par les acteurs les plus riches », le « greenwashing » et la « complexité opaque ». Il juge : « Ces risques sont sérieux ». — *existe* [@livre, ch. 19 §4.1, « spéculation sur TAR/TSL » ; @livre, ch. 19 §4.1, « capture du système par les acteurs les plus riches » ; @livre, ch. 19 §4.1, « greenwashing » ; @livre, ch. 19 §4.1, « complexité opaque » ; @livre, ch. 19 §4.1, « Ces risques sont sérieux »]
@@ -148,7 +152,7 @@ Ce que cela coûte : deux des quatre garde-fous ne sont pas encore des règles. 
 
 TAR et TSL ne pourront pas être cédés tant que le juriste n'aura pas rendu son avis. La cession, et le marché où elle se ferait, se décideront après cet avis. Ce que cela coûte : tant que la cession ne sera pas ouverte, un jeton ne rapportera rien à qui le reçoit ; le livre, lui, écrit des jetons « libres d’usage ». — *spécifié* [@claude-2026-12-05-cession-apres-avis-du-juriste ; @livre, ch. 19 §3.2, « au propriétaire ou au gestionnaire, libres d’usage »]
 
-Après l'avis du juriste, à trancher par Pascal : si TAR et TSL pourront être cédés, et sur quel marché ; si la limitation des usages spéculatifs sera retenue, et sous quelle forme. — *ouvert* [@claude-2026-12-05-cession-apres-avis-du-juriste ; @claude-2026-12-05-autres-garde-fous]
+Ce qui se décidera après l'avis du juriste, à trancher par Pascal : si TAR et TSL pourront être cédés, et sur quel marché ; si la limitation des usages spéculatifs sera retenue, et sous quelle forme. — *ouvert* [@claude-2026-12-05-cession-apres-avis-du-juriste ; @claude-2026-12-05-autres-garde-fous]
 
 ## Les paramètres ouverts de TAR et TSL
 

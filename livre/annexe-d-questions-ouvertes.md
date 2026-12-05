@@ -2,7 +2,7 @@
 
 Cette annexe réunit ce que les sections laissent ouvert, une partie par section ou annexe d'origine, dans l'ordre du document, puis le tableau des paramètres ouverts. Chaque question est dite dans les mots de sa section, avec un lien vers elle et les clés qu'elle cite ; une question posée dans deux endroits n'est écrite qu'une fois, avec ses liens. Cette annexe ne répond à aucune question et n'en ajoute aucune. Elle est le relevé des sections à la date de sa dernière mise à jour, le 5 décembre 2026 ; les sections font foi. — *transition*
 
-Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par délégation de Pascal, n'y figurent plus : les sections les écrivent sous leur clé `claude-2026-12-05-…`, et ces décisions attendent la lecture de Pascal ([section 0](00-avertissement.md)). Restent ici ce que la délégation laisse à Pascal ou au juriste, la Ğ1 (June), l'ouverture à l'émission de huit familles, et les paramètres. — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
+Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par délégation de Pascal, n'y figurent plus : les sections les écrivent sous leur clé `claude-2026-12-05-…`, et ces décisions attendent la lecture de Pascal ([section 0](00-avertissement.md)). Restent ici ce que la délégation laisse à Pascal ou au juriste, ce qui se décidera après l'avis du juriste, la Ğ1 (June), et les paramètres. — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
 
 ## Section 0 : Avertissement et mode de lecture
 
@@ -24,7 +24,7 @@ Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par déléga
 | Les pondérations de TAR et de TSL sont un paramètre ouvert, voté par GFG : voir le tableau des paramètres, en fin d'annexe. Le livre en donne des exemples chiffrés, que le document ne retient pas. | [section 4.2, « Ce qu'écrit le livre »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @livre, ch. 19 §2.2, « via une matrice de pondération »] |
 | Quel niveau de précision, au-dessus du niveau 0, sera exigé pour émettre : GFG le dira. Voir le tableau des paramètres, en fin d'annexe. | [section 4.2, « Le seuil de précision pour émettre »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-seuil-de-precision ; @pascal-2026-11-28-parametres-ouverts-et-amorcage] |
 | La répartition 80/20 du livre reste une hypothèse de travail. Le taux de la réserve est un paramètre : voir le tableau des paramètres, en fin d'annexe. | [section 4.2, « La réserve de garantie »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage] |
-| Après l'avis du juriste : si TAR et TSL pourront être cédés, et sur quel marché ; si la limitation des usages spéculatifs sera retenue, et sous quelle forme. | [section 4.2, « Les garde-fous du livre »](04-2-remunerer-tar-et-tsl.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@claude-2026-12-05-cession-apres-avis-du-juriste ; @claude-2026-12-05-autres-garde-fous] |
+| Ce qui se décidera après l'avis du juriste, à trancher par Pascal : si TAR et TSL pourront être cédés, et sur quel marché ; si la limitation des usages spéculatifs sera retenue, et sous quelle forme. | [section 4.2, « Les garde-fous du livre »](04-2-remunerer-tar-et-tsl.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@claude-2026-12-05-cession-apres-avis-du-juriste ; @claude-2026-12-05-autres-garde-fous] |
 
 ## Section 6 : Architecture
 
@@ -51,19 +51,6 @@ Trois termes du glossaire restent ouverts ([glossaire](annexe-a-glossaire.md)). 
 | [Ğ1 (June)](annexe-a-glossaire.md) | Même question que celle de la section 4.1 (ce qu'est la Ğ1 (June), qu'une mission à venir décrira), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources] |
 | [plateforme Néméton](annexe-a-glossaire.md) | Même question que celle de la section 6 (ce qu'est la plateforme Néméton), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe] |
 | [sommier](annexe-a-glossaire.md) | Ce qu'est le sommier de la décision sur la blockchain : aucune source du registre ne le définit. Si c'est celui que décrit le README de `sommieR` : même question que celle de la section 6, écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-blockchain ; @texte-sommier-readme, l. 13, « système de registres permanents »] |
-
-## Annexe F : État d'ouverture à l'émission, famille par famille, à la version citée du paquet
-
-Pour huit familles, l'ouverture à l'émission est à trancher par Pascal, puis à voter par GFG ([annexe F](annexe-f-ouverture-a-l-emission.md)). Ce sont les familles suivantes. — *ouvert* [@pascal-2026-11-28-etat-des-familles-a-la-version ; @pascal-2026-11-28-vocation-et-ouverture]
-
-- C, Carbone & Vitalité
-- B, Biodiversité
-- W, Eau
-- A, Air & Microclimat
-- F, Fertilité des Sols
-- L, Paysage
-- R, Risques & Résilience
-- N, Naturalité
 
 ## Tableau des paramètres ouverts
 

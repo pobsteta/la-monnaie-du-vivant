@@ -158,7 +158,9 @@ Le lancement sera la première émission qui n'est pas une expérimentation. Pen
 
 Les JOURNAL créés pendant une expérimentation seront gardés tels quels au lancement ; le taux définitif s'appliquera à partir du lancement, à la masse monétaire qui existera alors. Ce que cela coûte : les comptes de l'essai garderont leur avance ; aucune conversion ne sera à faire. — *spécifié* [@claude-2026-12-05-journal-crees-a-l-essai]
 
-Une expérimentation sera annoncée comme telle par Pascal avant de commencer, avec sa durée et la liste fermée des comptes de forêt qui y prendront part. Le lancement sera l'ouverture de l'inscription à toute forêt dont le propriétaire le demandera. Ce que cela coûte : rien ne bornera le nombre ni la taille des expérimentations. — *spécifié* [@claude-2026-12-05-experimentation-et-lancement]
+Une expérimentation sera annoncée comme telle par Pascal avant de commencer, avec sa durée et la liste fermée des comptes de forêt qui y prendront part. Ce que cela coûte : rien ne bornera le nombre ni la taille des expérimentations. — *spécifié* [@claude-2026-12-05-experimentation-et-lancement]
+
+La définition du lancement est celle que Pascal a validée : la première émission qui n'est pas une expérimentation. À partir du lancement, l'inscription sera ouverte à toute forêt dont le propriétaire le demandera. — *spécifié* [@claude-2026-12-05-lancement-une-seule-definition ; @pascal-2026-12-05-lancement-et-taux-provisoire ; @claude-2026-12-05-experimentation-et-lancement]
 
 ## L'indépendance vis-à-vis de la Ğ1
 

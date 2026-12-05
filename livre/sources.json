@@ -5914,7 +5914,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 453, sur : 9, expérimentation et lancement (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 453 : rien ne borne le nombre ni la taille des expérimentations. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 453 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 453, sur : 9, expérimentation et lancement (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 453 : rien ne borne le nombre ni la taille des expérimentations. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 453 (la décision, ce qu'elle coûte) ; l. 444 (la délégation). Rectifiée par la l. 494 (entrée « claude-2026-12-05-lancement-une-seule-definition ») : la définition du lancement est celle que Pascal a validée (l. 439) ; la seconde phrase de la formule se lit « à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande ».",
     "custom": {
       "renvois": [
         {
@@ -5931,6 +5931,11 @@
           "fichier": "pilotage/journal.md",
           "ligne": 444,
           "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 494,
+          "mots": "elle se lit ainsi : à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande"
         }
       ]
     }
@@ -7114,7 +7119,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 483, sur : annexe B, contenus sans famille (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 483 : le document ne promet aucun indicateur. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 483 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 483, sur : annexe B, contenus sans famille (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 483 : le document ne promet aucun indicateur. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 483 (la décision, ce qu'elle coûte) ; l. 444 (la délégation). Rectifiée par la l. 496 (entrée « claude-2026-12-05-contenus-sous-d-autres-lettres ») : la l. 483 disait à tort qu'aucun n'était mesuré.",
     "custom": {
       "renvois": [
         {
@@ -7131,6 +7136,11 @@
           "fichier": "pilotage/journal.md",
           "ligne": 444,
           "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 496,
+          "mots": "la l. 483 disait à tort qu'aucun n'était mesuré"
         }
       ]
     }
@@ -7246,6 +7256,206 @@
           "fichier": "pilotage/journal.md",
           "ligne": 486,
           "mots": "à v2026.11.49, T3 dépend d'un produit de données : sans lui, aucune forêt ne recevrait de jeton."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-lancement-une-seule-definition",
+    "type": "personal_communication",
+    "title": "La définition du lancement est celle que Pascal a validée (l. 439) : la première émission qui n'est pas une expérimentation. La l. 453 en donnait une autre ; elle se lit ainsi : à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 494, sur : rectification de la l. 453, qui reste : le lancement. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 494 : l'orchestrateur avait écrit deux définitions d'un même mot. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 494 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 494,
+          "mots": "« La définition du lancement est celle que Pascal a validée (l. 439) : la première émission qui n'est pas une expérimentation. La l. 453 en donnait une autre ; elle se lit ainsi : à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 494,
+          "mots": "l'orchestrateur avait écrit deux définitions d'un même mot."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-decisions-les-plus-sensibles",
+    "type": "personal_communication",
+    "title": "Entre « quasi-unanimité » et « quorum renforcé », mots de Pascal du 28 novembre, le document retient l'accord des trois chambres. L'exemple que le livre donne d'une décision des plus sensibles s'ajoute à la liste, dans ses mots",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 495, sur : précision de la l. 469 : les décisions les plus sensibles. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 495 : c'est un choix de l'orchestrateur entre deux termes que Pascal avait laissés ouverts. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 495 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 495,
+          "mots": "« Entre « quasi-unanimité » et « quorum renforcé », mots de Pascal du 28 novembre, le document retient l'accord des trois chambres. L'exemple que le livre donne d'une décision des plus sensibles s'ajoute à la liste, dans ses mots. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 495,
+          "mots": "c'est un choix de l'orchestrateur entre deux termes que Pascal avait laissés ouverts."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-contenus-sous-d-autres-lettres",
+    "type": "personal_communication",
+    "title": "Les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit ne sont pas mesurés sous ces noms par le paquet à la version citée ; quelques points se lisent sous d'autres lettres, que le troisième tableau de l'annexe B relève. Aucun n'est abandonné",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 496, sur : rectification de la l. 483, qui reste : contenus sans famille. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 496 : la l. 483 disait à tort qu'aucun n'était mesuré. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 496 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 496,
+          "mots": "« Les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit ne sont pas mesurés sous ces noms par le paquet à la version citée ; quelques points se lisent sous d'autres lettres, que le troisième tableau de l'annexe B relève. Aucun n'est abandonné. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 496,
+          "mots": "la l. 483 disait à tort qu'aucun n'était mesuré."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-amorcage-alea-et-propositions",
+    "type": "personal_communication",
+    "title": "Pendant l'amorçage, c'est Pascal qui constate un aléa naturel, à titre provisoire, comme il constate une cause naturelle. Pendant l'amorçage, il n'y a pas de proposition : Pascal décide à titre provisoire",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 497, sur : précision des l. 462 et 471 : l'amorçage. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 497 : un rôle de plus pour Pascal pendant l'amorçage. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 497 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 497,
+          "mots": "« Pendant l'amorçage, c'est Pascal qui constate un aléa naturel, à titre provisoire, comme il constate une cause naturelle. Pendant l'amorçage, il n'y a pas de proposition : Pascal décide à titre provisoire. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 497,
+          "mots": "un rôle de plus pour Pascal pendant l'amorçage."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-ouverture-des-huit-familles",
+    "type": "personal_communication",
+    "title": "L'ouverture de C, B, W, A, F, L, R et N à l'émission sera votée par GFG, à chaque version du paquet, comme Pascal l'a décidé pour toute famille ; pendant l'amorçage, Pascal l'arrête à titre provisoire. Le document ne dit pas aujourd'hui lesquelles seront ouvertes",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 498, sur : ouverture des huit familles que le brief ne tranche pas (annexe F). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 498 : la question sort de ce que Pascal doit trancher maintenant ; aucune émission n'est possible avant ce vote. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 498 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 498,
+          "mots": "« L'ouverture de C, B, W, A, F, L, R et N à l'émission sera votée par GFG, à chaque version du paquet, comme Pascal l'a décidé pour toute famille ; pendant l'amorçage, Pascal l'arrête à titre provisoire. Le document ne dit pas aujourd'hui lesquelles seront ouvertes. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 498,
+          "mots": "la question sort de ce que Pascal doit trancher maintenant ; aucune émission n'est possible avant ce vote."
         },
         {
           "fichier": "pilotage/journal.md",
