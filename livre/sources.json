@@ -5351,5 +5351,90 @@
         }
       ]
     }
+  },
+  {
+    "id": "claude-2026-12-05-parametres-sans-nombre",
+    "type": "personal_communication",
+    "title": "Le document ne compte plus ses paramètres ouverts ; il les donne dans un tableau",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), et inscrite au journal l. 487. Ce n'est pas une décision de Pascal. Ce qu'elle coûte, selon la l. 487 : la décision du 28 novembre parlait de six paramètres. La même ligne ajoute d'autres paramètres ; la mission 026 n'écrit que les deux nés des réponses de Pascal (montant de départ, délai de contestation), et la règle qui laisse le taux de création et le nombre de parts par hectare à Pascal. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 487 ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 487,
+          "mots": "« Le document ne compte plus ses paramètres ouverts ; il les donne dans un tableau."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 487,
+          "mots": "Le taux de création et le nombre de parts par hectare ne sont ni confirmés ni révisés par GFG : ils restent à Pascal. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 487,
+          "mots": "la décision du 28 novembre parlait de six paramètres"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-part-d-humain-par-compte",
+    "type": "personal_communication",
+    "title": "Dans le calcul du dividende, « une part par humain membre » s'entend : une part d'humain par compte de forêt, au titre de son propriétaire",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), et inscrite au journal l. 488 ; elle accorde les réponses 9 et 15 de Pascal (entrées « pascal-2026-12-04-calcul-du-dividende » et « pascal-2026-12-04-une-part-d-humain-par-compte ») dans le sens de la plus récente. Ce n'est pas une décision de Pascal. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 488 ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 488,
+          "mots": "« Dans le calcul du dividende, « une part par humain membre » s'entend : une part d'humain par compte de forêt, au titre de son propriétaire. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 488,
+          "mots": "accorde deux formules validées par Pascal, dans le sens de la plus récente"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
   }
 ]

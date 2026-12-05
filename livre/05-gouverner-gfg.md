@@ -30,6 +30,8 @@ L'accès à GFG et les votes font partie de ce que la décision sur la blockchai
 
 Le livre range les « collectivités » dans EXP, et les « propriétaires » et les « régies » dans FOR. — *existe* [@livre, ch. 20 §1.1, « parcs naturels, collectivités » ; @livre, ch. 20 §1.1, « propriétaires, gestionnaires publics et privés » ; @livre, ch. 20 §1.1, « coopératives, régies, opérateurs économiques »]
 
+Les humains membres de JOURNAL seront les propriétaires de forêt inscrite ([section 4.1](04-1-remunerer-journal.md)), alors que le livre fait de HUM la chambre des « habitants, usagers, citoyens ». Être membre de la monnaie et siéger dans une chambre sont deux choses ; ce document n'en tire rien de plus. — *spécifié* [@pascal-2026-12-04-proprietaire-humain-membre ; @pascal-2026-12-04-une-part-d-humain-par-compte ; @livre, ch. 20 §1.1, « habitants, usagers, citoyens »]
+
 Les décisions n'écrivent pas comment on entrera dans une chambre, qui l'admettra, ni combien de membres elle comptera ; ni qui délivrera la carte de membre ; ni dans quelle chambre siégera une commune propriétaire de sa forêt, ou l'élu qui la représente : à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg]
 
 ## La casquette annoncée
@@ -99,7 +101,7 @@ Retenir ou non cette articulation pour GFG reste à trancher par Pascal. — *ou
 
 ## L'amorçage
 
-Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
+Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera, sauf le taux de création et le nombre de parts par hectare, qui ne seront ni confirmés ni révisés par GFG : ils resteront à Pascal, qui arrêtera le taux définitif au lancement ([section 4.1](04-1-remunerer-journal.md)). — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @claude-2026-12-05-parametres-sans-nombre ; @pascal-2026-12-05-lancement-et-taux-provisoire]
 
 Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, pourra contester une dépense d'un compte de forêt et tranchera seul. Sa décision sera marquée « provisoire » ; GFG la confirmera ou la révisera dès qu'elle existera ([section 4.1](04-1-remunerer-journal.md)). — *spécifié* [@pascal-2026-12-04-contestation-pendant-l-amorcage]
 

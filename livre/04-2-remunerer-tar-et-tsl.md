@@ -129,7 +129,7 @@ Les décisions ne disent pas si les quatre autres seront retenus pour TAR et TSL
 
 ## Les paramètres ouverts de TAR et TSL
 
-Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur. Trois paramètres concernent TAR et TSL. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
+Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quelle plage si elle est connue. Il ne fixe aucune valeur. Il ne compte pas ses paramètres : il les donne dans le tableau. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @claude-2026-12-05-parametres-sans-nombre]
 
 | Paramètre | Qui décide | Quand | Plage connue | État et sources |
 |---|---|---|---|---|
@@ -137,6 +137,6 @@ Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quell
 | Pondérations de TAR et TSL | GFG | À chaque révision | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage] |
 | Niveau de précision minimal pour émettre | GFG | Avant la première émission | Au-dessus du niveau 0 | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-seuil-de-precision] |
 
-Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage]
+Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera, sauf le taux de création et le nombre de parts par hectare, qui ne seront ni confirmés ni révisés par GFG : ils resteront à Pascal, qui arrêtera le taux définitif au lancement ([section 4.1](04-1-remunerer-journal.md)). — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @claude-2026-12-05-parametres-sans-nombre ; @pascal-2026-12-05-lancement-et-taux-provisoire]
 
 La qualification juridique de TAR et de TSL reste à instruire par un juriste avant toute émission ([section 0](00-avertissement.md)). Ce document n'en conclut rien. — *ouvert* [@pascal-2026-11-28-titre-et-avertissement ; @pascal-2026-12-01-etat-de-l-avertissement]
