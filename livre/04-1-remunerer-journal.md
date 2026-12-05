@@ -158,7 +158,9 @@ JOURNAL et la Ğ1 (June) seront indépendantes, sans passerelle prévue. La déc
 
 Pascal a décidé, le 5 décembre 2026, que le document dirait ce qu'est la Ğ1 d'après ses propres sources publiques, lues et citées. — *spécifié* [@pascal-2026-12-05-g1-decrite-d-apres-ses-sources]
 
-Aucune source du registre ne dit encore ce qu'est la Ğ1, ni en quoi elle est un précédent : une mission à venir l'écrira. — *ouvert* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources]
+Selon le site du logiciel Duniter, en anglais, Duniter fait fonctionner la Ğ1 depuis le 8 mars 2017 : « Since 8 March 2017 (International Women's Rights Day), Duniter has been operating ». Il « adopts an egalitarian monetary creation in the form of a daily Universal Dividend » : une création monétaire égale pour tous, sous la forme d'un Dividende Universel quotidien. Le même site présente la théorie relative de la monnaie comme un article publié en 2010 par Stéphane Laborde : « The Relative Theory of Money is an article published in 2010 by French theorist Stéphane Laborde. » La licence de la Ğ1, version 0.2.9, dit que ses unités sont produites par un Dividende Universel pour chaque membre humain : « Units of Ğ1 are produced by a Universal Dividend (DU) for any human member ». — *existe* [@texte-duniter-accueil, page d'accueil, consultée le 5 décembre 2026 ; @texte-licence-g1, version 0.2.9, « Units of Ğ1 are produced by a Universal Dividend (DU) for any human member »]
+
+La décision cite la Ğ1 comme précédent, et Pascal a dit en quoi : « une monnaie à Dividende Universel qui fonctionne, selon la théorie relative de la monnaie ». JOURNAL reprendra ce mécanisme, le Dividende Universel à taux fixe. — *spécifié* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources ; @pascal-2026-11-28-monnaie-du-vivant]
 
 ## Les paramètres ouverts de JOURNAL
 
