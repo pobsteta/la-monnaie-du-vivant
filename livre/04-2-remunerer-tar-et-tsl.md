@@ -10,7 +10,7 @@ TAR et TSL s'ajouteront au dividende de JOURNAL, qui sera un socle versé sans c
 
 Deux règles du projet encadrent la section. La première est un principe : « on ne commence pas par vendre un jeton ». La seconde : pour TAR et TSL, Produire, Protéger, Partager reste la boussole, sans être une règle qui s'impose à eux ([section 2](02-la-boussole.md)). — *spécifié* [@pascal-2026-11-29-pas-de-jeton-d-abord ; @pascal-2026-12-02-boussole-sans-regle]
 
-Aucune source ne définit ce que recouvrent les mots « jeton » et « émission » : à trancher par Pascal. Le [glossaire](annexe-a-glossaire.md) les laisse ouverts de même. — *ouvert* [@pascal-2026-11-29-jetons-de-progres ; @pascal-2026-12-01-aucune-emission-decidee]
+Dans ce document, le mot « jeton » désigne TAR et TSL, et eux seuls : un jeton sera une unité attribuée à une forêt pour un progrès mesuré. Une émission est toute création d'unités de JOURNAL, de TAR ou de TSL attribuées à un compte, expérimentations comprises. Le [glossaire](annexe-a-glossaire.md) donne les deux définitions. — *spécifié* [@pascal-2026-12-04-sens-de-jeton ; @pascal-2026-12-04-sens-d-emission]
 
 ## Ce qu'écrit le livre
 

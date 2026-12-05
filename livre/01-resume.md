@@ -12,7 +12,7 @@ Ce qui existe, c'est d'abord la mesure, et pour elle le code fait foi. Le paquet
 
 Pascal atteste que la plateforme Néméton existe ; l'inventaire de l'audit décrit son dépôt ainsi : « Poste de pilotage, ADR et documentation. Aucun code produit ». Ce qu'elle est reste à trancher par Pascal ([section 6](06-architecture.md)).
 
-Les trois paragraphes qui suivent disent ce qui est décidé, mais pas encore fait. JOURNAL sera une monnaie inspirée de la théorie relative de la monnaie, dont elle reprendra le mécanisme, le Dividende Universel à taux fixe. Ses membres ne seront pas seulement des humains, mais aussi les hectares de forêt. Le dividende sera un socle, versé sans condition à toute forêt inscrite ([section 4.1](04-1-remunerer-journal.md)).
+Les trois paragraphes qui suivent disent ce qui est décidé, mais pas encore fait. JOURNAL sera une monnaie inspirée de la théorie relative de la monnaie, dont elle reprendra le mécanisme, le Dividende Universel à taux fixe. Ses membres ne seront pas seulement des humains, mais aussi les hectares de forêt. Les humains membres seront les propriétaires de forêt, une part par compte de forêt, et toute la monnaie naîtra dans ces comptes, dépensables pour la forêt seule. Le dividende sera un socle, versé une fois par an et sans condition à toute forêt inscrite ([section 4.1](04-1-remunerer-journal.md)).
 
 TAR, « Arbres & canopée », et TSL, « Sols & eau », seront des jetons de progrès. Ils s'ajouteront au dividende, selon les progrès mesurés depuis un profil de référence par forêt. Une part de chaque émission ira à une réserve de garantie bloquée. Au niveau de précision 0, aucune émission ne sera possible ([section 4.2](04-2-remunerer-tar-et-tsl.md)).
 

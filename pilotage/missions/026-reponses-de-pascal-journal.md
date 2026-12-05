@@ -8,7 +8,7 @@
 
 **Fichier :** `livre/04-1-remunerer-journal.md`, `livre/annexe-a-glossaire.md`, `livre/05-gouverner-gfg.md`, `livre/07-cadre-reglementaire.md`, `livre/04-2-remunerer-tar-et-tsl.md` et `livre/06-architecture.md` (pour les seuls renvois et les questions que les réponses ferment), `livre/08-etat-d-avancement.md`, `livre/01-resume.md`, `livre/annexe-d-questions-ouvertes.md`.
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire dans le livre, dans les mots du journal (l. 417 à 439) et au futur, les 23 décisions de Pascal des 4 et 5 décembre 2026 sur JOURNAL (une clé du registre chacune), fermer les questions qu'elles ferment et ouvrir les six points qu'elles font naître, pour que le lecteur de la section 4.1 sache qui est membre, comment le dividende se calcule et se verse, comment une dépense se contrôle, et ce qui reste à trancher ; la Ğ1 (question 24) reste à la mission 027.
 
 ## Les trois questions (règle de staffing)
 

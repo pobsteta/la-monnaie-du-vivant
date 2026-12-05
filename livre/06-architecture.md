@@ -61,4 +61,6 @@ Les décisions n'écrivent pas ces points d'architecture, chacun à trancher par
 - de quoi les empreintes seront prises, où et quand elles seront ancrées ;
 - qui prendra la décision d'architecture sur la chaîne, sur quels critères, et avant quelle étape.
 
-D'autres questions ouvertes touchent l'architecture sans relever d'elle seule : qui calculera les scores qui fondent une émission de TAR ou de TSL, et qui l'autorisera ([section 4.2](04-2-remunerer-tar-et-tsl.md)) ; qui tiendra les comptes de forêt ([section 4.1](04-1-remunerer-journal.md)) ; qui délivrera la carte de membre de GFG ([section 5](05-gouverner-gfg.md)). — *ouvert* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-gfg]
+D'autres questions ouvertes touchent l'architecture sans relever d'elle seule : qui calculera les scores qui fondent une émission de TAR ou de TSL, et qui l'autorisera ([section 4.2](04-2-remunerer-tar-et-tsl.md)) ; qui délivrera la carte de membre de GFG ([section 5](05-gouverner-gfg.md)). — *ouvert* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-11-28-gfg]
+
+Le registre des hectares inscrits et les comptes de forêt seront tenus dans GroundForest ([section 4.1](04-1-remunerer-journal.md)). Rien ne pourra y être inscrit tant que GroundForest n'existera pas, même pour une expérimentation. — *spécifié* [@pascal-2026-12-04-registre-dans-groundforest]

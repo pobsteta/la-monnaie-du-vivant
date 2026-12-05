@@ -4327,5 +4327,1029 @@
     "custom": {
       "ouvert_au_journal_officiel": false
     }
+  },
+  {
+    "id": "pascal-2026-12-04-sens-de-jeton",
+    "type": "personal_communication",
+    "title": "Jeton : dans ce document, le mot désigne TAR et TSL, et eux seuls ; un jeton sera une unité attribuée à une forêt pour un progrès mesuré",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 417 (« « Jeton : dans ce document, le mot désigne TAR et TSL, et eux seuls. Un jeton sera une unité attribuée à une forêt pour un progrès mesuré. JOURNAL sera une monnaie, pas un jeton ; GFG n'est pas un jeton. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 417 (« la définition ne dit rien de la technique ni de la cession ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 417,
+          "mots": "« Jeton : dans ce document, le mot désigne TAR et TSL, et eux seuls. Un jeton sera une unité attribuée à une forêt pour un progrès mesuré. JOURNAL sera une monnaie, pas un jeton ; GFG n'est pas un jeton. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 417,
+          "mots": "la définition ne dit rien de la technique ni de la cession"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-sens-d-emission",
+    "type": "personal_communication",
+    "title": "Émission : toute création d'unités de JOURNAL, de TAR ou de TSL attribuées à un compte, expérimentations comprises",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Ce que la réponse règle pour la section 7 a été dit à Pascal avant sa réponse. Renvois : pilotage/journal.md l. 418 (« « Émission : toute création d'unités de JOURNAL, de TAR ou de TSL attribuées à un compte, expérimentations comprises. » Réponse de Pascal : « Oui je valide » ») ; pilotage/journal.md l. 418 (« la réponse règle aussi la question de la section 7 : l'instruction par un juriste devra précéder les expérimentations de JOURNAL ; ce que cela coûte : rien ne s'expérimente avant d'avoir saisi un juriste ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 418,
+          "mots": "« Émission : toute création d'unités de JOURNAL, de TAR ou de TSL attribuées à un compte, expérimentations comprises. » Réponse de Pascal : « Oui je valide »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 418,
+          "mots": "la réponse règle aussi la question de la section 7 : l'instruction par un juriste devra précéder les expérimentations de JOURNAL ; ce que cela coûte : rien ne s'expérimente avant d'avoir saisi un juriste"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-massif",
+    "type": "personal_communication",
+    "title": "Massif : un ensemble boisé d'un seul tenant, quel que soit le nombre de ses propriétaires",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 419 (« « Massif : un ensemble boisé d'un seul tenant, quel que soit le nombre de ses propriétaires. » Réponse de Pascal : « Oui je valide » ») ; pilotage/journal.md l. 419 (« la borne de la dépense devient géographique ; un propriétaire présent dans deux massifs ne peut pas dépenser dans l'un le dividende de l'autre ») ; pilotage/journal.md l. 419 (« il faudra dire qui trace la limite d'un massif ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 419,
+          "mots": "« Massif : un ensemble boisé d'un seul tenant, quel que soit le nombre de ses propriétaires. » Réponse de Pascal : « Oui je valide »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 419,
+          "mots": "la borne de la dépense devient géographique ; un propriétaire présent dans deux massifs ne peut pas dépenser dans l'un le dividende de l'autre"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 419,
+          "mots": "il faudra dire qui trace la limite d'un massif"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-compte-par-proprietaire-et-par-massif",
+    "type": "personal_communication",
+    "title": "Un compte de forêt par propriétaire et par massif : il réunit les hectares qu'un même propriétaire a inscrits dans un même massif",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 420 (« « Un compte de forêt par propriétaire et par massif : il réunit les hectares qu'un même propriétaire a inscrits dans un même massif. » Réponse de Pascal : « Je valide » ») ; pilotage/journal.md l. 420 (« un propriétaire présent dans trois massifs a trois comptes ; un massif à dix propriétaires a dix comptes ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 420,
+          "mots": "« Un compte de forêt par propriétaire et par massif : il réunit les hectares qu'un même propriétaire a inscrits dans un même massif. » Réponse de Pascal : « Je valide »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 420,
+          "mots": "un propriétaire présent dans trois massifs a trois comptes ; un massif à dix propriétaires a dix comptes"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-solde-d-un-hectare-sorti",
+    "type": "personal_communication",
+    "title": "Tant que le propriétaire garde au moins un hectare inscrit dans ce massif, le solde reste sur son compte ; s'il n'en garde aucun, le solde est réparti à parts égales entre les hectares encore inscrits du massif",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. La question est née des réponses 3 et 4 ; elle n'était pas à l'annexe D. Renvois : pilotage/journal.md l. 421 (« « Tant que le propriétaire garde au moins un hectare inscrit dans ce massif, le solde reste sur son compte. S'il n'en garde aucun, le solde est réparti à parts égales entre les hectares encore inscrits du massif. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 421 (« celui qui défriche tout perd son solde au profit de ses voisins du massif ; le cas où aucun hectare inscrit ne reste dans le massif n'est pas réglé ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 421,
+          "mots": "« Tant que le propriétaire garde au moins un hectare inscrit dans ce massif, le solde reste sur son compte. S'il n'en garde aucun, le solde est réparti à parts égales entre les hectares encore inscrits du massif. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 421,
+          "mots": "celui qui défriche tout perd son solde au profit de ses voisins du massif ; le cas où aucun hectare inscrit ne reste dans le massif n'est pas réglé"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-qui-inscrit",
+    "type": "personal_communication",
+    "title": "L'inscription d'un hectare est demandée par son propriétaire, ou par le gestionnaire qu'il a désigné ; personne d'autre ne peut inscrire une forêt",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 422 (« « L'inscription d'un hectare est demandée par son propriétaire, ou par le gestionnaire qu'il a désigné. Personne d'autre ne peut inscrire une forêt. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 422 (« une forêt dont le propriétaire ne demande rien, ou est introuvable, reste dehors, et ses vivants non humains ne reçoivent pas de dividende ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 422,
+          "mots": "« L'inscription d'un hectare est demandée par son propriétaire, ou par le gestionnaire qu'il a désigné. Personne d'autre ne peut inscrire une forêt. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 422,
+          "mots": "une forêt dont le propriétaire ne demande rien, ou est introuvable, reste dehors, et ses vivants non humains ne reçoivent pas de dividende"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-constat-de-la-foret",
+    "type": "personal_communication",
+    "title": "La forêt est constatée sur un hectare quand la carte forestière publique en vigueur (la BD Forêt de l'IGN) l'y montre ; le propriétaire peut contester la carte par un relevé de terrain",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Les seuils et le rythme de mise à jour de la BD Forêt n'ont pas été lus à la source : le 5 décembre 2026, la demande de lecture de la page de l'IGN par le rédacteur de la mission 026 est restée sans approbation. Renvois : pilotage/journal.md l. 423 (« « La forêt est constatée sur un hectare quand la carte forestière publique en vigueur (la BD Forêt de l'IGN) l'y montre. Le propriétaire peut contester la carte par un relevé de terrain. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 423 (« le choix de cette carte est une idée de l'orchestrateur, qu'aucune source ne nomme ; la carte a ses seuils et son retard de mise à jour, un jeune boisement ou une petite parcelle peuvent ne pas y figurer ; il faudra dire qui examine un relevé de terrain ») ; pilotage/journal.md l. 423 (« Non vérifié par l'orchestrateur : les seuils et le rythme de mise à jour de la BD Forêt, à acquérir à la source avant d'écrire ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 423,
+          "mots": "« La forêt est constatée sur un hectare quand la carte forestière publique en vigueur (la BD Forêt de l'IGN) l'y montre. Le propriétaire peut contester la carte par un relevé de terrain. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 423,
+          "mots": "le choix de cette carte est une idée de l'orchestrateur, qu'aucune source ne nomme ; la carte a ses seuils et son retard de mise à jour, un jeune boisement ou une petite parcelle peuvent ne pas y figurer ; il faudra dire qui examine un relevé de terrain"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 423,
+          "mots": "Non vérifié par l'orchestrateur : les seuils et le rythme de mise à jour de la BD Forêt, à acquérir à la source avant d'écrire"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-registre-dans-groundforest",
+    "type": "personal_communication",
+    "title": "Le registre des hectares inscrits et les comptes de forêt seront tenus dans GroundForest",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 424 (« « Le registre des hectares inscrits et les comptes de forêt seront tenus dans GroundForest. » Réponse de Pascal : « oui » ») ; pilotage/journal.md l. 424 (« la proposition ne dit pas qui construira ni qui exploitera GroundForest ; rien ne peut être inscrit tant que GroundForest n'existe pas, même pour une expérimentation ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 424,
+          "mots": "« Le registre des hectares inscrits et les comptes de forêt seront tenus dans GroundForest. » Réponse de Pascal : « oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 424,
+          "mots": "la proposition ne dit pas qui construira ni qui exploitera GroundForest ; rien ne peut être inscrit tant que GroundForest n'existe pas, même pour une expérimentation"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-calcul-du-dividende",
+    "type": "personal_communication",
+    "title": "À chaque période, la monnaie créée est le taux de création appliqué à la masse monétaire, divisée par le nombre total de parts : une par humain membre, plus le nombre de parts par hectare multiplié par le nombre d'hectares inscrits",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 425 (« « À chaque période, la monnaie créée est le taux de création appliqué à la masse monétaire. Elle est divisée par le nombre total de parts : une par humain membre, plus le nombre de parts par hectare multiplié par le nombre d'hectares inscrits. Chaque humain reçoit une part ; chaque compte de forêt reçoit les parts de ses hectares. » Réponse de Pascal : « oui » ») ; pilotage/journal.md l. 425 (« c'est la formule du manuscrit de Bultot, des parts comptées au lieu des individus ; plus il y a d'hectares inscrits, plus la part de chacun, humain compris, est petite ; le nombre de parts par hectare règle le partage entre humains et forêts ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 425,
+          "mots": "« À chaque période, la monnaie créée est le taux de création appliqué à la masse monétaire. Elle est divisée par le nombre total de parts : une par humain membre, plus le nombre de parts par hectare multiplié par le nombre d'hectares inscrits. Chaque humain reçoit une part ; chaque compte de forêt reçoit les parts de ses hectares. » Réponse de Pascal : « oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 425,
+          "mots": "c'est la formule du manuscrit de Bultot, des parts comptées au lieu des individus ; plus il y a d'hectares inscrits, plus la part de chacun, humain compris, est petite ; le nombre de parts par hectare règle le partage entre humains et forêts"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-dividende-annuel",
+    "type": "personal_communication",
+    "title": "Le dividende est calculé et versé une fois par an",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; le journal dit que c'est le rythme du manuscrit de Bultot (§3.3). Renvois : pilotage/journal.md l. 426 (« « Le dividende est calculé et versé une fois par an. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 426 (« un humain membre attend un an son premier dividende, un hectare inscrit en cours d'année aussi, et il faudra dire s'il touche au prorata ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 426,
+          "mots": "« Le dividende est calculé et versé une fois par an. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 426,
+          "mots": "un humain membre attend un an son premier dividende, un hectare inscrit en cours d'année aussi, et il faudra dire s'il touche au prorata"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-premiere-creation",
+    "type": "personal_communication",
+    "title": "À la première année, chaque part reçoit un même montant de départ, que Pascal arrêtera avec les autres valeurs de départ ; à partir de la deuxième année, la formule s'applique",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 427 (« « À la première année, chaque part reçoit un même montant de départ, que Pascal arrêtera avec les autres valeurs de départ. À partir de la deuxième année, la formule s'applique. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 427 (« la masse monétaire est nulle au premier jour, la formule seule ne démarre pas ; le montant de départ fixe l'échelle des prix, pas le partage ; c'est un paramètre de plus à la charge de Pascal, et la première émission, que le juriste regardera ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 427,
+          "mots": "« À la première année, chaque part reçoit un même montant de départ, que Pascal arrêtera avec les autres valeurs de départ. À partir de la deuxième année, la formule s'applique. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 427,
+          "mots": "la masse monétaire est nulle au premier jour, la formule seule ne démarre pas ; le montant de départ fixe l'échelle des prix, pas le partage ; c'est un paramètre de plus à la charge de Pascal, et la première émission, que le juriste regardera"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-unite-journal",
+    "type": "personal_communication",
+    "title": "L'unité monétaire porte le nom de la monnaie : un JOURNAL ; les comptes sont tenus en JOURNAL",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 428 (« « L'unité monétaire porte le nom de la monnaie : un JOURNAL. Les comptes sont tenus en JOURNAL ; un montant peut aussi s'exprimer en dividendes de l'année. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 428 (« l'expression en dividendes reste possible sans être l'unité des comptes ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 428,
+          "mots": "« L'unité monétaire porte le nom de la monnaie : un JOURNAL. Les comptes sont tenus en JOURNAL ; un montant peut aussi s'exprimer en dividendes de l'année. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 428,
+          "mots": "l'expression en dividendes reste possible sans être l'unité des comptes"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-proprietaire-humain-membre",
+    "type": "personal_communication",
+    "title": "« Tout propriétaire de forêt est un homme faisant partie du compte » : les humains membres de JOURNAL sont les propriétaires de forêt",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Mots de Pascal : il écarte la proposition de l'orchestrateur (les habitants d'une commune où se trouve un hectare inscrit) et répond dans ses mots. La lecture « les humains membres sont les propriétaires de forêt, et non les habitants » est celle de l'orchestrateur, dite à Pascal ; le journal la dit « à confirmer » et liste ce que la réponse ne dit pas. Les réponses 14 et 15 (entrées « pascal-2026-12-04-part-du-proprietaire-au-compte » et « pascal-2026-12-04-une-part-d-humain-par-compte ») le disent ; la page présentée à Pascal avant la l. 441 dit « JOURNAL ne compte plus d'humains hors des propriétaires ». Renvois : pilotage/journal.md l. 429 (« Pascal écarte la proposition et répond dans ses mots : « Tout propriétaire de forêt est un homme faisant partie du compte » ») ; pilotage/journal.md l. 429 (« les humains membres sont les propriétaires de forêt, et non les habitants ») ; pilotage/journal.md l. 441 (« JOURNAL ne compte plus d'humains hors des propriétaires ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 429,
+          "mots": "Pascal écarte la proposition et répond dans ses mots : « Tout propriétaire de forêt est un homme faisant partie du compte »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 429,
+          "mots": "les humains membres sont les propriétaires de forêt, et non les habitants"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "JOURNAL ne compte plus d'humains hors des propriétaires"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-part-du-proprietaire-au-compte",
+    "type": "personal_communication",
+    "title": "La part du propriétaire rejoint le compte de sa forêt, dépensable pour elle seule",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Avis donné à la demande de Pascal : à sa première réponse, « Je ne sais pas quoi penser. À toi de me dire », l'orchestrateur a donné son avis, la lecture A, et ses raisons, puis demandé « Je retiens A ? » ; Pascal a répondu « Oui ». Renvois : pilotage/journal.md l. 430 (« A, la part du propriétaire rejoint le compte de sa forêt, dépensable pour elle seule ») ; pilotage/journal.md l. 430 (« Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 430 (« avec A le propriétaire n'est pas payé pour lui-même par le dividende ; l'écart avec la théorie relative de la monnaie grandit (la monnaie naît dans des comptes affectés, non chez des personnes libres de la dépenser) et s'ajoutera au tableau des écarts ; JOURNAL circule ensuite entre personnes dès qu'un compte paie un chantier ») ; pilotage/journal.md l. 430 (« « Je ne sais pas quoi penser. À toi de me dire » ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 430,
+          "mots": "A, la part du propriétaire rejoint le compte de sa forêt, dépensable pour elle seule"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 430,
+          "mots": "Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 430,
+          "mots": "avec A le propriétaire n'est pas payé pour lui-même par le dividende ; l'écart avec la théorie relative de la monnaie grandit (la monnaie naît dans des comptes affectés, non chez des personnes libres de la dépenser) et s'ajoutera au tableau des écarts ; JOURNAL circule ensuite entre personnes dès qu'un compte paie un chantier"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 430,
+          "mots": "« Je ne sais pas quoi penser. À toi de me dire »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-une-part-d-humain-par-compte",
+    "type": "personal_communication",
+    "title": "Chaque compte de forêt reçoit une part d'humain, et une seule, quel que soit son propriétaire : une personne, plusieurs, une commune ou un groupement",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. « ils entrent et sortent avec le compte, et leur part y est versée » est une conséquence relevée par l'orchestrateur. Renvois : pilotage/journal.md l. 431 (« « Chaque compte de forêt reçoit une part d'humain, et une seule, quel que soit son propriétaire : une personne, plusieurs, une commune ou un groupement. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 431 (« une indivision à cinq vaut une part ; une forêt communale a sa part ; un propriétaire présent dans trois massifs apporte une part à chacun de ses trois comptes ; la part devient une part fixe par compte, qui avantage les petites forêts et peut pousser à découper un bois en plusieurs comptes ») ; pilotage/journal.md l. 431 (« ils entrent et sortent avec le compte, et leur part y est versée ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 431,
+          "mots": "« Chaque compte de forêt reçoit une part d'humain, et une seule, quel que soit son propriétaire : une personne, plusieurs, une commune ou un groupement. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 431,
+          "mots": "une indivision à cinq vaut une part ; une forêt communale a sa part ; un propriétaire présent dans trois massifs apporte une part à chacun de ses trois comptes ; la part devient une part fixe par compte, qui avantage les petites forêts et peut pousser à découper un bois en plusieurs comptes"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 431,
+          "mots": "ils entrent et sortent avec le compte, et leur part y est versée"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-voix-des-non-humains",
+    "type": "personal_communication",
+    "title": "Personne ne représente à lui seul les vivants non humains ; leur voix passe par le droit de chaque chambre de contester une dépense, et par la mesure VIVREENFORET, publiée",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 432 (« « Personne ne représente à lui seul les vivants non humains. Leur voix passe par deux choses : le droit de chaque chambre de contester une dépense, et la mesure VIVREENFORET, publiée, qui montre si la forêt progresse ou régresse. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 432 (« si aucune chambre ne conteste, personne ne défend la forêt contre son propriétaire ; la mesure ne dit que ce qu'elle sait mesurer ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 432,
+          "mots": "« Personne ne représente à lui seul les vivants non humains. Leur voix passe par deux choses : le droit de chaque chambre de contester une dépense, et la mesure VIVREENFORET, publiée, qui montre si la forêt progresse ou régresse. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 432,
+          "mots": "si aucune chambre ne conteste, personne ne défend la forêt contre son propriétaire ; la mesure ne dit que ce qu'elle sait mesurer"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-publication-des-depenses",
+    "type": "personal_communication",
+    "title": "Chaque dépense d'un compte de forêt est publiée dans GroundForest le jour où elle est faite : sa date, son montant, le massif, et l'usage admis dont elle relève",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 433 (« « Chaque dépense d'un compte de forêt est publiée dans GroundForest le jour où elle est faite : sa date, son montant, le massif, et l'usage admis dont elle relève. Le nom du propriétaire et celui de qui est payé ne sont pas publiés ; une chambre qui conteste peut les demander. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 433 (« dans un petit massif à un seul propriétaire, le massif désigne la personne ; il faudra dire qui, dans GroundForest, remet les noms à la chambre ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 433,
+          "mots": "« Chaque dépense d'un compte de forêt est publiée dans GroundForest le jour où elle est faite : sa date, son montant, le massif, et l'usage admis dont elle relève. Le nom du propriétaire et celui de qui est payé ne sont pas publiés ; une chambre qui conteste peut les demander. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 433,
+          "mots": "dans un petit massif à un seul propriétaire, le massif désigne la personne ; il faudra dire qui, dans GroundForest, remet les noms à la chambre"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-contestation-d-une-depense",
+    "type": "personal_communication",
+    "title": "Une chambre conteste une dépense par un vote, dans un délai que GFG fixera ; la contestation n'annule pas la dépense déjà faite ; si GFG donne raison à la chambre, le propriétaire reverse la somme à son compte de forêt",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 434 (« « Une chambre conteste une dépense par un vote, dans un délai que GFG fixera. La contestation n'annule pas la dépense déjà faite. Si GFG donne raison à la chambre, le propriétaire reverse la somme à son compte de forêt ; tant qu'il ne l'a pas fait, ce compte ne peut plus rien dépenser. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 434 (« celui qui a été payé de bonne foi garde son dû ; un propriétaire qui ne reverse jamais garde un compte bloqué dont les hectares continuent de recevoir un dividende que personne ne dépense ; il faudra dire dans quelle monnaie il reverse ; le délai est un paramètre de plus pour GFG ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 434,
+          "mots": "« Une chambre conteste une dépense par un vote, dans un délai que GFG fixera. La contestation n'annule pas la dépense déjà faite. Si GFG donne raison à la chambre, le propriétaire reverse la somme à son compte de forêt ; tant qu'il ne l'a pas fait, ce compte ne peut plus rien dépenser. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 434,
+          "mots": "celui qui a été payé de bonne foi garde son dû ; un propriétaire qui ne reverse jamais garde un compte bloqué dont les hectares continuent de recevoir un dividende que personne ne dépense ; il faudra dire dans quelle monnaie il reverse ; le délai est un paramètre de plus pour GFG"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-vote-d-une-contestation",
+    "type": "personal_communication",
+    "title": "Une contestation est tranchée à deux chambres sur trois, la chambre qui conteste votant comme les autres",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 435 (« « Une contestation est tranchée à deux chambres sur trois, la chambre qui conteste votant comme les autres. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 435 (« deux chambres d'accord peuvent imposer un reversement à un propriétaire ; la chambre FOR peut être mise en minorité sur les dépenses des siens ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 435,
+          "mots": "« Une contestation est tranchée à deux chambres sur trois, la chambre qui conteste votant comme les autres. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 435,
+          "mots": "deux chambres d'accord peuvent imposer un reversement à un propriétaire ; la chambre FOR peut être mise en minorité sur les dépenses des siens"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-04-contestation-pendant-l-amorcage",
+    "type": "personal_communication",
+    "title": "Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, peut contester une dépense et tranche seul ; sa décision est marquée « provisoire »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 04/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 436 (« « Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, peut contester une dépense et tranche seul. Sa décision est marquée « provisoire » ; GFG la confirmera ou la révisera dès qu'elle existera. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 436 (« une seule personne accuse et juge ; si Pascal est lui-même propriétaire d'une forêt inscrite, personne ne peut contester ses dépenses ; cela devra être dit en clair dans le document ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 436,
+          "mots": "« Tant que les trois chambres ne sont pas constituées, Pascal, porteur du projet, peut contester une dépense et tranche seul. Sa décision est marquée « provisoire » ; GFG la confirmera ou la révisera dès qu'elle existera. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 436,
+          "mots": "une seule personne accuse et juge ; si Pascal est lui-même propriétaire d'une forêt inscrite, personne ne peut contester ses dépenses ; cela devra être dit en clair dans le document"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-05-auteur-de-l-etude",
+    "type": "personal_communication",
+    "title": "L'étude qui fonde le taux de création est faite par un auteur extérieur au projet, choisi par Pascal, et publiée avec ses données et son calcul avant que Pascal arrête le taux",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 05/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Rectification de l'orchestrateur à la l. 439 : avec la réponse 23, l'étude doit précéder le taux définitif, donc le lancement, et non les expérimentations. Renvois : pilotage/journal.md l. 437 (« « L'étude est faite par un auteur extérieur au projet, choisi par Pascal. Elle est publiée avec ses données et son calcul avant que Pascal arrête le taux. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 437 (« il faut trouver et sans doute payer cet auteur, et attendre son travail avant tout lancement, expérimentations comprises ») ; pilotage/journal.md l. 439 (« avec la réponse 23, l'étude doit précéder le taux définitif, donc le lancement, et non les expérimentations, qui emploient un taux provisoire ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 437,
+          "mots": "« L'étude est faite par un auteur extérieur au projet, choisi par Pascal. Elle est publiée avec ses données et son calcul avant que Pascal arrête le taux. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 437,
+          "mots": "il faut trouver et sans doute payer cet auteur, et attendre son travail avant tout lancement, expérimentations comprises"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 439,
+          "mots": "avec la réponse 23, l'étude doit précéder le taux définitif, donc le lancement, et non les expérimentations, qui emploient un taux provisoire"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-05-deux-durees-un-taux",
+    "type": "personal_communication",
+    "title": "L'étude calcule le taux pour chacune des deux durées avec la formule du manuscrit, puis propose une façon argumentée de les ramener à un seul taux ; Pascal arrête le taux au vu des deux",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 05/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 438 (« « L'étude calcule le taux pour chacune des deux durées avec la formule du manuscrit, puis propose une façon argumentée de les ramener à un seul taux. Pascal arrête le taux au vu des deux. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 438 (« la méthode n'est pas tranchée avant l'étude ; le point le plus délicat du taux reste ouvert jusqu'à elle ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 438,
+          "mots": "« L'étude calcule le taux pour chacune des deux durées avec la formule du manuscrit, puis propose une façon argumentée de les ramener à un seul taux. Pascal arrête le taux au vu des deux. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 438,
+          "mots": "la méthode n'est pas tranchée avant l'étude ; le point le plus délicat du taux reste ouvert jusqu'à elle"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-05-lancement-et-taux-provisoire",
+    "type": "personal_communication",
+    "title": "Le lancement est la première émission qui n'est pas une expérimentation ; pendant les expérimentations, le taux est une valeur de départ provisoire, arrêtée par Pascal ; au lancement, Pascal arrête le taux définitif",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 05/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Renvois : pilotage/journal.md l. 439 (« « Le lancement est la première émission qui n'est pas une expérimentation. Pendant les expérimentations, le taux est une valeur de départ provisoire, arrêtée par Pascal. Au lancement, Pascal arrête le taux définitif, au vu de l'étude et des expérimentations ; il ne change plus ensuite. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 439 (« il faudra dire ce que deviennent, au lancement, les JOURNAL créés à l'essai avec un autre taux, et ce qui distingue une expérimentation d'un lancement ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 439,
+          "mots": "« Le lancement est la première émission qui n'est pas une expérimentation. Pendant les expérimentations, le taux est une valeur de départ provisoire, arrêtée par Pascal. Au lancement, Pascal arrête le taux définitif, au vu de l'étude et des expérimentations ; il ne change plus ensuite. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 439,
+          "mots": "il faudra dire ce que deviennent, au lancement, les JOURNAL créés à l'essai avec un autre taux, et ce qui distingue une expérimentation d'un lancement"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-05-g1-decrite-d-apres-ses-sources",
+    "type": "personal_communication",
+    "title": "Le document dira en un court paragraphe ce qu'est la Ğ1, d'après ses propres sources publiques, lues et citées",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 05/12/2026. Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Entrée ajoutée par la mission 026 pour la seule phrase de la section 4.1 qui dit que la description de la Ğ1 est décidée et confiée à une mission à venir ; rien de la Ğ1 n'est écrit d'après elle. Renvois : pilotage/journal.md l. 440 (« « Le document dit en un court paragraphe ce qu'est la Ğ1, d'après ses propres sources publiques, lues et citées ; et il dit en quoi elle est un précédent : une monnaie à Dividende Universel qui fonctionne, selon la théorie relative de la monnaie. » Réponse de Pascal : « Oui » ») ; pilotage/journal.md l. 440 (« la phrase « en quoi elle est un précédent » ne s'écrira que si les sources lues la portent ») ; pilotage/journal.md l. 441 (« La Ğ1 (question 24) fera une mission à part, 027 ») ; pilotage/journal.md l. 441 (« À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui » »).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 440,
+          "mots": "« Le document dit en un court paragraphe ce qu'est la Ğ1, d'après ses propres sources publiques, lues et citées ; et il dit en quoi elle est un précédent : une monnaie à Dividende Universel qui fonctionne, selon la théorie relative de la monnaie. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 440,
+          "mots": "la phrase « en quoi elle est un précédent » ne s'écrira que si les sources lues la portent"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "La Ğ1 (question 24) fera une mission à part, 027"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 441,
+          "mots": "À la question « j'écris ces 24 décisions dans le livre ? », réponse de Pascal : « Oui »"
+        }
+      ]
+    }
   }
 ]
