@@ -2,6 +2,8 @@
 
 Cette annexe réunit ce que les sections laissent ouvert, une partie par section ou annexe d'origine, dans l'ordre du document, puis le tableau des paramètres ouverts. Chaque question est dite dans les mots de sa section, avec un lien vers elle et les clés qu'elle cite ; une question posée dans deux endroits n'est écrite qu'une fois, avec ses liens. Cette annexe ne répond à aucune question et n'en ajoute aucune. Elle est le relevé des sections à la date de sa dernière mise à jour, le 5 décembre 2026 ; les sections font foi. — *transition*
 
+Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par délégation de Pascal, n'y figurent plus : les sections les écrivent sous leur clé `claude-2026-12-05-…`, et ces décisions attendent la lecture de Pascal ([section 0](00-avertissement.md)). Restent ici ce que la délégation laisse à Pascal ou au juriste, ce qui se décidera après l'avis du juriste, et les paramètres. — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
+
 ## Section 0 : Avertissement et mode de lecture
 
 | Question | Où elle est posée | État et sources |
@@ -12,77 +14,25 @@ Cette annexe réunit ce que les sections laissent ouvert, une partie par section
 
 | Question | Où elle est posée | État et sources |
 |---|---|---|
-| Si un hectare inscrit en cours d'année touchera son premier dividende au prorata. | [section 4.1, « Le Dividende Universel de JOURNAL »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-12-04-dividende-annuel] |
-| Qui examinera un relevé de terrain. | [section 4.1, « L'hectare de forêt membre »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-12-04-constat-de-la-foret] |
-| Qui tracera la limite d'un massif. | [section 4.1, « Le massif et le compte de forêt »](04-1-remunerer-journal.md); [glossaire, « Rémunérer : la monnaie et les jetons »](annexe-a-glossaire.md) | *ouvert* [@pascal-2026-12-04-massif] |
-| Ce que deviendra le solde quand aucun hectare inscrit ne restera dans le massif. | [section 4.1, « Le massif et le compte de forêt »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-12-04-solde-d-un-hectare-sorti] |
-| Qui, dans GroundForest, remettra les noms à la chambre qui les demande. | [section 4.1, « Les dépenses des comptes de forêt »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-12-04-publication-des-depenses] |
-| Dans quelle monnaie le propriétaire reversera une dépense contestée, et ce qui arrivera s'il ne reverse jamais. | [section 4.1, « Les dépenses des comptes de forêt »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-12-04-contestation-d-une-depense] |
-| Ce que deviendront, au lancement, les JOURNAL créés à l'essai avec un autre taux. | [section 4.1, « Le taux de création »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-12-05-lancement-et-taux-provisoire] |
-| Ce qui distinguera une expérimentation d'un lancement. | [section 4.1, « Le taux de création »](04-1-remunerer-journal.md); [glossaire, « Rémunérer : la monnaie et les jetons »](annexe-a-glossaire.md) | *ouvert* [@pascal-2026-12-05-lancement-et-taux-provisoire] |
-| Les paramètres ouverts de cette section (taux de création de JOURNAL, nombre de parts par hectare, usages admis pour les comptes de forêt, montant de départ de la première année, délai de contestation d'une dépense) : qui décide, quand, dans quelle plage. Voir le tableau des paramètres, en fin d'annexe. | [section 4.1, « Les paramètres ouverts de JOURNAL »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-12-03-bornes-du-taux ; @pascal-2026-11-28-taux-unique-et-fixe ; @pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-comptes-de-foret ; @pascal-2026-12-04-premiere-creation ; @pascal-2026-12-04-contestation-d-une-depense ; @claude-2026-12-05-parametres-sans-nombre] |
+| Les paramètres ouverts de cette section (taux de création de JOURNAL, nombre de parts par hectare, usages admis pour les comptes de forêt, montant de départ de la première année, délai de contestation d'une dépense ou d'une émission) : qui décide, quand, dans quelle plage. Voir le tableau des paramètres, en fin d'annexe. | [section 4.1, « Les paramètres ouverts de JOURNAL »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-12-03-bornes-du-taux ; @pascal-2026-11-28-taux-unique-et-fixe ; @pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-comptes-de-foret ; @pascal-2026-12-04-premiere-creation ; @pascal-2026-12-04-contestation-d-une-depense ; @claude-2026-12-05-parametres-sans-nombre] |
 
 ## Section 4.2 : Rémunérer : TAR et TSL
 
 | Question | Où elle est posée | État et sources |
 |---|---|---|
 | Les pondérations de TAR et de TSL sont un paramètre ouvert, voté par GFG : voir le tableau des paramètres, en fin d'annexe. Le livre en donne des exemples chiffrés, que le document ne retient pas. | [section 4.2, « Ce qu'écrit le livre »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @livre, ch. 19 §2.2, « via une matrice de pondération »] |
-| Le nom de la règle de rattachement des familles à TAR, à TSL ou aux deux : les sources nomment « vocation » à la fois ce rattachement et ce que la famille a pour objet. | [section 4.2, « Les douze familles dans TAR et TSL »](04-2-remunerer-tar-et-tsl.md); [glossaire, « Mesurer »](annexe-a-glossaire.md) | *ouvert* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-12-01-vocations-des-familles] |
-| La façon d'établir le profil de référence et de le faire vérifier. | [section 4.2, « Récompenser les progrès »](04-2-remunerer-tar-et-tsl.md); [glossaire, « Rémunérer : la monnaie et les jetons »](annexe-a-glossaire.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@pascal-2026-11-28-profil-de-reference] |
-| La durée d'une période de mesure. | [section 4.2, « Récompenser les progrès »](04-2-remunerer-tar-et-tsl.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@pascal-2026-11-28-profil-de-reference ; @pascal-2026-11-28-vocation-et-ouverture] |
-| Ce qu'est un progrès « significatif », et sur quelles familles il se lit. | [section 4.2, « Récompenser les progrès »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-profil-de-reference ; @pascal-2026-11-28-vocation-et-ouverture] |
-| Comment un progrès se convertira en un nombre de jetons. | [section 4.2, « Récompenser les progrès »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-profil-de-reference ; @pascal-2026-11-28-vocation-et-ouverture] |
-| Qui calculera les scores qui fondent une émission de TAR ou de TSL, et qui l'autorisera. | [section 4.2, « Récompenser les progrès »](04-2-remunerer-tar-et-tsl.md); [section 6, « Ce qui reste à décider »](06-architecture.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@pascal-2026-11-28-profil-de-reference ; @pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-11-28-comptes-de-foret ; @pascal-2026-11-28-gfg] |
-| Si les règles du livre pour la stagnation et la régression seront reprises telles quelles. | [section 4.2, « Récompenser les progrès »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-profil-de-reference ; @pascal-2026-11-28-vocation-et-ouverture ; @livre, ch. 19 §3.1, « l'émission est nulle ou très faible »] |
 | Quel niveau de précision, au-dessus du niveau 0, sera exigé pour émettre : GFG le dira. Voir le tableau des paramètres, en fin d'annexe. | [section 4.2, « Le seuil de précision pour émettre »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-seuil-de-precision ; @pascal-2026-11-28-parametres-ouverts-et-amorcage] |
 | La répartition 80/20 du livre reste une hypothèse de travail. Le taux de la réserve est un paramètre : voir le tableau des paramètres, en fin d'annexe. | [section 4.2, « La réserve de garantie »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-28-parametres-ouverts-et-amorcage] |
-| Ce qu'est une baisse « durable » des scores, et sur quelle durée elle se juge. | [section 4.2, « La réserve de garantie »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-reserve-de-garantie] |
-| Qui constatera une cause naturelle, et qui décidera de détruire une part de la réserve. | [section 4.2, « La réserve de garantie »](04-2-remunerer-tar-et-tsl.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@pascal-2026-11-28-reserve-de-garantie] |
-| Quelle part de la réserve pourra être détruite. | [section 4.2, « La réserve de garantie »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-reserve-de-garantie] |
-| Ce que deviendra la réserve quand une forêt quittera le système. | [section 4.2, « La réserve de garantie »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-28-reserve-de-garantie] |
-| Si les règles du livre pour l'aléa naturel seront reprises telles quelles. | [section 4.2, « La réserve de garantie »](04-2-remunerer-tar-et-tsl.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@pascal-2026-11-28-reserve-de-garantie ; @livre, ch. 19 §3.3, « l'émission de nouveaux TAR/TSL est bloquée »] |
-| Si les quatre autres garde-fous du livre seront retenus pour TAR et TSL, et sous quelle forme. | [section 4.2, « Les garde-fous du livre »](04-2-remunerer-tar-et-tsl.md) | *ouvert* [@pascal-2026-11-29-jetons-de-progres ; @pascal-2026-11-28-regle-de-vote] |
-| Si TAR et TSL pourront être cédés, et sur quel marché. | [section 4.2, « Les garde-fous du livre »](04-2-remunerer-tar-et-tsl.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@pascal-2026-11-29-jetons-de-progres ; @pascal-2026-11-28-regle-de-vote] |
-
-## Section 5 : Gouverner : GFG
-
-| Question | Où elle est posée | État et sources |
-|---|---|---|
-| Comment on entrera dans une chambre. | [section 5, « Les trois chambres »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg] |
-| Qui admettra les membres d'une chambre. | [section 5, « Les trois chambres »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg] |
-| Combien de membres une chambre comptera. | [section 5, « Les trois chambres »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg] |
-| Qui délivrera la carte de membre. | [section 5, « Les trois chambres »](05-gouverner-gfg.md); [section 6, « Ce qui reste à décider »](06-architecture.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg ; @pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-11-28-comptes-de-foret] |
-| Dans quelle chambre siégera une commune propriétaire de sa forêt, ou l'élu qui la représente. | [section 5, « Les trois chambres »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-gfg] |
-| Si une personne à plusieurs casquettes pourra voter dans plus d'une chambre sur une même décision. | [section 5, « La casquette annoncée »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Qui vérifiera la casquette annoncée. | [section 5, « La casquette annoncée »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Où la casquette annoncée sera consignée, et qui pourra le lire. | [section 5, « La casquette annoncée »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Quelles règles de déport s'appliqueront. | [section 5, « La casquette annoncée »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| La liste des décisions structurantes et celle des décisions les plus sensibles, et qui classera une décision dans l'une ou l'autre. | [section 5, « La règle de vote »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Entre quasi-unanimité et quorum renforcé, laquelle s'appliquera, et à quel seuil. | [section 5, « La règle de vote »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Comment une chambre formera son vote, et avec quel quorum. | [section 5, « La règle de vote »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Qui pourra faire une proposition. | [section 5, « La règle de vote »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Où, quand et sous quelle forme le résultat et les argumentaires seront publiés. | [section 5, « La règle de vote »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Ce qui se passera quand aucune majorité de chambres ne se dégagera. | [section 5, « La règle de vote »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-regle-de-vote] |
-| Qui composera le collège scientifique, et qui en nommera les membres. | [section 5, « Le collège scientifique »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-parametres-ouverts-et-amorcage] |
-| Si le collège scientifique votera, ou s'il proposera et éclairera seulement. | [section 5, « Le collège scientifique »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-parametres-ouverts-et-amorcage] |
-| Comment les avis du collège scientifique se combineront avec les votes des chambres, y compris sur les pondérations de TAR et TSL. | [section 5, « Le collège scientifique »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-parametres-ouverts-et-amorcage] |
-| Si les « pondérations entre dimensions » que le livre envisage de confier au collège scientifique sont le même objet que les pondérations de TAR et TSL. | [section 5, « Le collège scientifique »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @pascal-2026-11-28-parametres-ouverts-et-amorcage ; @livre, ch. 18 §3.3, « réviser périodiquement les pondérations entre dimensions »] |
-| Retenir ou non, pour GFG, l'articulation que le livre imagine entre le collège scientifique, qui peut faire une proposition, et les chambres, qui votent. | [section 5, « Le collège scientifique »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-chambres ; @livre, ch. 20 §2.2, « On peut imaginer un schéma simple »] |
-| À quoi l'on reconnaîtra que les trois chambres sont constituées. | [section 5, « L'amorçage »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret] |
-| Qui constituera les trois chambres. | [section 5, « L'amorçage »](05-gouverner-gfg.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret] |
+| Ce qui se décidera après l'avis du juriste, à trancher par Pascal : si TAR et TSL pourront être cédés, et sur quel marché ; si la limitation des usages spéculatifs sera retenue, et sous quelle forme. | [section 4.2, « Les garde-fous du livre »](04-2-remunerer-tar-et-tsl.md); [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@claude-2026-12-05-cession-apres-avis-du-juriste ; @claude-2026-12-05-autres-garde-fous] |
 
 ## Section 6 : Architecture
 
 | Question | Où elle est posée | État et sources |
 |---|---|---|
 | Ce qu'est la plateforme Néméton : de quoi elle est faite, si elle comprend le paquet `nemeton`, son application ou le sommier de `sommieR`, et si elle est la « plateforme » que nomment les consignes du paquet. | [section 6, « Ce qui existe aujourd'hui »](06-architecture.md); [glossaire, « Architecture »](annexe-a-glossaire.md) | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe] |
-| Le choix de la chaîne : il sera instruit par une décision d'architecture. | [section 6, « Ce qui irait sur une blockchain »](06-architecture.md); [glossaire, « Architecture »](annexe-a-glossaire.md) | *ouvert* [@pascal-2026-11-28-blockchain] |
-| Ce que la plateforme transmettra à GroundForest, sous quelle forme, à quel rythme, et qui écrira et tiendra cet échange. | [section 6, « Ce qui reste à décider »](06-architecture.md) | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @pascal-2026-11-28-blockchain] |
-| Ce que sera GroundForest comme logiciel, qui le construira, qui l'exploitera et où il fonctionnera. | [section 6, « Ce qui reste à décider »](06-architecture.md); [section 4.1, « L'hectare de forêt membre »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @pascal-2026-11-28-blockchain ; @pascal-2026-12-04-registre-dans-groundforest] |
-| Si la blockchain fera partie de GroundForest. | [section 6, « Ce qui reste à décider »](06-architecture.md) | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @pascal-2026-11-28-blockchain] |
+| Qui écrira et tiendra l'échange entre la plateforme et GroundForest. Ce qui sera transmis est décidé. | [section 6, « Ce qui reste à décider »](06-architecture.md) | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @claude-2026-12-05-echange-plateforme-groundforest] |
+| Qui construira GroundForest, qui l'exploitera et où il fonctionnera. GroundForest sera un logiciel libre, aux formats ouverts. | [section 6, « Ce qui reste à décider »](06-architecture.md); [section 4.1, « L'hectare de forêt membre »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-11-28-groundforest ; @pascal-2026-12-04-registre-dans-groundforest ; @claude-2026-12-05-groundforest-logiciel-libre] |
 | Si le sommier de la décision est celui que tient `sommieR`, et comment les mesures et les preuves y entreront. | [section 6, « Ce qui reste à décider »](06-architecture.md); [glossaire, « Architecture »](annexe-a-glossaire.md) | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @pascal-2026-11-28-blockchain] |
-| De quoi les empreintes seront prises, où et quand elles seront ancrées. | [section 6, « Ce qui reste à décider »](06-architecture.md) | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @pascal-2026-11-28-blockchain] |
-| Qui prendra la décision d'architecture sur la chaîne, sur quels critères, et avant quelle étape. | [section 6, « Ce qui reste à décider »](06-architecture.md) | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @pascal-2026-11-28-blockchain] |
 
 ## Section 7 : Cadre réglementaire
 
@@ -90,59 +40,16 @@ Cette annexe réunit ce que les sections laissent ouvert, une partie par section
 |---|---|---|
 | Si le règlement (UE) 2023/1114, dit MiCA, s'appliquerait à JOURNAL, à TAR et à TSL : le juriste le dira ; le document ne répond pas. | [section 7, « Le règlement (UE) 2023/1114, dit MiCA »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire] |
 | Si chacun des textes ajoutés le 4 décembre 2026 s'appliquerait à JOURNAL, à TAR et à TSL, et comment : le juriste le dira ; le document ne répond pas. | [section 7, « La question laissée au juriste »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire ; @pascal-2026-12-04-ajoute-la-section-7] |
-| Qui choisira le juriste, quand il sera saisi et ce qui lui sera remis. | [section 7, « Ce qui reste à trancher »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire] |
 
-## Glossaire : neuf termes à trancher par Pascal
+## Glossaire : termes ouverts
 
-Neuf termes du glossaire portent un point « à trancher par Pascal » ([glossaire](annexe-a-glossaire.md)). Cinq d'entre eux posent une question déjà écrite dans une autre partie : elle n'y est pas répétée. — *ouvert* [@pascal-2026-11-29-version-nemeton ; @pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-12-01-vocations-des-familles ; @pascal-2026-12-04-massif ; @pascal-2026-12-05-lancement-et-taux-provisoire ; @pascal-2026-11-28-profil-de-reference ; @pascal-2026-11-29-jetons-de-progres ; @pascal-2026-11-28-dividende-des-vivants ; @pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-blockchain ; @pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-12-02-monnaie-du-vivant-selon-le-contexte ; @pascal-2026-11-28-titre-et-avertissement]
+Cinq termes du glossaire restent ouverts ([glossaire](annexe-a-glossaire.md)) : la plateforme Néméton et le sommier, pour ce qu'ils sont ; « dimension », « collège scientifique » et GroundForest, pour l'état de leur ligne. La question de la plateforme est déjà écrite dans une autre partie : elle n'y est pas répétée. — *ouvert* [@claude-2026-12-05-non-tranche-sous-delegation ; @pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-blockchain]
 
 | Terme | Question | État et sources |
 |---|---|---|
-| [chacune des douze familles est rattachée à TAR, à TSL ou aux deux](annexe-a-glossaire.md) | Même question que celle de la section 4.2 (le nom de la règle de rattachement), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-12-01-vocations-des-familles] |
-| [étiquette](annexe-a-glossaire.md) | Ce qu'est une « étiquette » : aucune source du registre ne la définit. | *ouvert* [@pascal-2026-11-29-version-nemeton] |
-| [monnaie du vivant](annexe-a-glossaire.md) | Dans quel sens le titre du document, « La monnaie du vivant », emploie l'expression : JOURNAL seule, ou l'ensemble formé par JOURNAL, TAR et TSL. | *ouvert* [@pascal-2026-11-28-monnaie-du-vivant ; @pascal-2026-12-02-monnaie-du-vivant-selon-le-contexte ; @pascal-2026-11-28-titre-et-avertissement] |
-| [massif](annexe-a-glossaire.md) | Même question que celle de la section 4.1 (qui tracera la limite d'un massif), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-12-04-massif] |
-| [lancement](annexe-a-glossaire.md) | Même question que celle de la section 4.1 (ce qui distinguera une expérimentation d'un lancement), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-12-05-lancement-et-taux-provisoire] |
-| [établissement du profil de référence](annexe-a-glossaire.md) | Même question que celle de la section 4.2 (le profil de référence), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-profil-de-reference] |
-| [services écosystémiques](annexe-a-glossaire.md) | Ce que recouvre le nom « services écosystémiques », celui de ce que les jetons de progrès rémunéreront. Le document n'en donne pas d'autre définition. | *ouvert* [@pascal-2026-11-29-jetons-de-progres ; @pascal-2026-11-28-dividende-des-vivants] |
 | [plateforme Néméton](annexe-a-glossaire.md) | Même question que celle de la section 6 (ce qu'est la plateforme Néméton), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe] |
 | [sommier](annexe-a-glossaire.md) | Ce qu'est le sommier de la décision sur la blockchain : aucune source du registre ne le définit. Si c'est celui que décrit le README de `sommieR` : même question que celle de la section 6, écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-blockchain ; @texte-sommier-readme, l. 13, « système de registres permanents »] |
-
-## Annexe B : Table de passage entre les douze dimensions du livre et les familles du paquet (historique)
-
-| Question | Où elle est posée | État et sources |
-|---|---|---|
-| Ce que deviennent les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit : s'ils sont écartés, ou s'ils attendent un indicateur dans une famille du paquet. | [annexe B, « Ce que les sources ne disent pas »](annexe-b-table-de-passage.md) | *ouvert* [@pascal-2026-11-28-ce-qui-fait-foi ; @pascal-2026-12-01-definition-des-etats] |
-
-## Annexe E : Correspondance de TAR et TSL avec les cadres existants
-
-| Question | Où elle est posée | État et sources |
-|---|---|---|
-| Le choix des crédits « nature » de la Commission européenne pour tenir lieu des « cadres de crédits biodiversité » que nomme le brief est un choix de la rédaction. S'il convient. | [annexe E](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@pascal-2026-11-28-annexe-de-correspondance] |
-| Si TAR et TSL reprendront l'un de ces mécanismes des cadres existants : scénario de référence, rabais pour risque, auditeur indépendant, registre des retraits. | [annexe E, « Les mécanismes en regard »](annexe-e-correspondance-tar-tsl.md) | *ouvert* [@pascal-2026-11-28-annexe-de-correspondance ; @pascal-2026-11-28-profil-de-reference] |
-
-Six autres questions de cette annexe sont celles de la section 4.2 : elles ne sont écrites qu'une fois, plus haut, avec un lien vers cette annexe. — *ouvert* [@pascal-2026-11-28-profil-de-reference ; @pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-11-28-reserve-de-garantie ; @pascal-2026-11-29-jetons-de-progres]
-
-## Annexe F : État d'ouverture à l'émission, famille par famille, à la version citée du paquet
-
-| Question | Où elle est posée | État et sources |
-|---|---|---|
-| La lecture, pour l'étiquette `v2026.11.49`, de l'état que le brief donne « à la version d'aujourd'hui » : à confirmer par Pascal. | [annexe F](annexe-f-ouverture-a-l-emission.md) | *ouvert* [@pascal-2026-11-28-etat-des-familles-a-la-version ; @pascal-2026-11-29-version-nemeton] |
-| Lesquelles de S, P et E décrivent un contexte, et lesquelles du bois déjà payé par le marché. | [annexe F](annexe-f-ouverture-a-l-emission.md) | *ouvert* [@pascal-2026-11-28-etat-des-familles-a-la-version ; @pascal-2026-11-29-version-nemeton] |
-| Si T sera aussi ouverte à l'émission. | [annexe F, « Les douze familles à l'étiquette v2026.11.49 »](annexe-f-ouverture-a-l-emission.md) | *ouvert* [@pascal-2026-11-28-etat-des-familles-a-la-version] |
-| Ce qu'est une coupe rase détectée, et par quel indicateur. | [annexe F, « Les douze familles à l'étiquette v2026.11.49 »](annexe-f-ouverture-a-l-emission.md) | *ouvert* [@pascal-2026-11-28-etat-des-familles-a-la-version] |
-| Ce que la suspension couvrira et pour combien de temps. | [annexe F, « Les douze familles à l'étiquette v2026.11.49 »](annexe-f-ouverture-a-l-emission.md) | *ouvert* [@pascal-2026-11-28-etat-des-familles-a-la-version] |
-
-Pour huit familles, l'ouverture à l'émission est à trancher par Pascal, puis à voter par GFG ([annexe F](annexe-f-ouverture-a-l-emission.md)). Ce sont les familles suivantes. — *ouvert* [@pascal-2026-11-28-etat-des-familles-a-la-version ; @pascal-2026-11-28-vocation-et-ouverture]
-
-- C, Carbone & Vitalité
-- B, Biodiversité
-- W, Eau
-- A, Air & Microclimat
-- F, Fertilité des Sols
-- L, Paysage
-- R, Risques & Résilience
-- N, Naturalité
+| [dimension, collège scientifique, GroundForest](annexe-a-glossaire.md) | L'état des lignes « dimension » et « collège scientifique », et celui de la ligne « GroundForest » (*projeté* ou *spécifié*), est à trancher par Pascal. | *ouvert* [@claude-2026-12-05-non-tranche-sous-delegation] |
 
 ## Tableau des paramètres ouverts
 
@@ -157,4 +64,6 @@ Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quell
 | [Niveau de précision minimal pour émettre](04-2-remunerer-tar-et-tsl.md) | GFG | Avant la première émission | Au-dessus du niveau 0 | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-seuil-de-precision] |
 | [Usages admis pour les comptes de forêt](04-1-remunerer-journal.md) | GFG | Avant le premier dividende | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret] |
 | [Montant de départ de la première année](04-1-remunerer-journal.md) | Pascal | Avec les autres valeurs de départ | Aucune | *ouvert* [@pascal-2026-12-04-premiere-creation] |
-| [Délai de contestation d'une dépense](04-1-remunerer-journal.md) | GFG | À fixer par GFG | Aucune | *ouvert* [@pascal-2026-12-04-contestation-d-une-depense] |
+| [Délai de contestation d'une dépense ou d'une émission](04-1-remunerer-journal.md) | GFG | À fixer par GFG | Aucune | *ouvert* [@pascal-2026-12-04-contestation-d-une-depense ; @claude-2026-12-05-contestation-d-une-emission] |
+| [Barème de conversion : nombre de jetons par point de progrès et par hectare](04-2-remunerer-tar-et-tsl.md) | GFG | Non dit | Aucune | *ouvert* [@claude-2026-12-05-conversion-en-jetons ; @claude-2026-12-05-parametres-sans-nombre] |
+| [Quorum d'une chambre](05-gouverner-gfg.md) | GFG ; valeur de départ, provisoire, par Pascal | Non dit | Aucune | *ouvert* [@claude-2026-12-05-vote-d-une-chambre ; @claude-2026-12-05-parametres-sans-nombre] |

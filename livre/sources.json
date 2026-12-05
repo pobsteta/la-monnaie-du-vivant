@@ -120,7 +120,7 @@
         ]
       ]
     },
-    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/ndp.R. Lu dans un clone à cette étiquette le 29/11/2026. l. 7 : pondération de Fibonacci et confiance ; l. 155 : fonction get_ndp_confidence.",
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/ndp.R. Lu dans un clone à cette étiquette le 29/11/2026. l. 7 : pondération de Fibonacci et confiance ; l. 155 : fonction get_ndp_confidence. l. 140 : la confiance d'un niveau est le rapport du poids de Fibonacci cumulé au total (repère ajouté par la mission 028).",
     "custom": {
       "depot": "https://github.com/pobsteta/nemeton",
       "etiquette": "v2026.11.49",
@@ -134,6 +134,10 @@
         {
           "ligne": 155,
           "mots": "get_ndp_confidence <- function("
+        },
+        {
+          "ligne": 140,
+          "mots": "Returns the cumulative confidence phi, calculated as the ratio of"
         }
       ]
     }
@@ -5427,13 +5431,18 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), et inscrite au journal l. 487. Ce n'est pas une décision de Pascal. Ce qu'elle coûte, selon la l. 487 : la décision du 28 novembre parlait de six paramètres. La même ligne ajoute d'autres paramètres ; la mission 026 n'écrit que les deux nés des réponses de Pascal (montant de départ, délai de contestation), et la règle qui laisse le taux de création et le nombre de parts par hectare à Pascal. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 487 ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), et inscrite au journal l. 487. Ce n'est pas une décision de Pascal. Ce qu'elle coûte, selon la l. 487 : la décision du 28 novembre parlait de six paramètres. La même ligne ajoute d'autres paramètres ; la mission 026 a écrit les deux nés des réponses de Pascal (montant de départ, délai de contestation), et la règle qui laisse le taux de création et le nombre de parts par hectare à Pascal ; la mission 028 ajoute aux tableaux les deux autres, le barème de conversion (entrée « claude-2026-12-05-conversion-en-jetons ») et le quorum d'une chambre (entrée « claude-2026-12-05-vote-d-une-chambre »). À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 487 ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
           "ligne": 487,
           "mots": "« Le document ne compte plus ses paramètres ouverts ; il les donne dans un tableau."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 487,
+          "mots": "S'y ajoutent : le montant de départ de la première année (Pascal), le délai de contestation, le barème de conversion, le quorum d'une chambre (GFG, valeur de départ par Pascal)."
         },
         {
           "fichier": "pilotage/journal.md",
@@ -5489,6 +5498,2326 @@
           "fichier": "pilotage/journal.md",
           "ligne": 444,
           "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-05-profil-de-reference",
+    "type": "personal_communication",
+    "title": "Le profil de référence d'un compte de forêt est la première mesure VIVREENFORET faite après son inscription, par le paquet nemeton à sa version du moment ; il est publié avec la version du paquet et les données employées, et ne se modifie plus",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 05/12/2026 (question 25 posée à Pascal). Proposition de l'orchestrateur, validée par Pascal ; la formule est celle de la proposition. Ce qui a été dit à Pascal avant sa réponse est à la même ligne. Renvois : pilotage/journal.md l. 442 (la proposition et la réponse « Oui » ; ce qui a été dit à Pascal).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 442,
+          "mots": "« Le profil de référence d'un compte de forêt est la première mesure VIVREENFORET faite après son inscription, par le paquet `nemeton` à sa version du moment. Il est publié avec la version du paquet et les données employées, et ne se modifie plus. » Réponse de Pascal : « Oui »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 442,
+          "mots": "la vérification, c'est de pouvoir recalculer le profil, non un audit ; une forêt dégradée juste avant l'inscription part d'un profil bas, et sa simple remontée comptera comme progrès ; un changement de version du paquet rend l'ancienne mesure et la nouvelle difficiles à comparer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-05-periode-de-cinq-ans",
+    "type": "personal_communication",
+    "title": "« Comme pour les mesures de placettes permanentes prévoir 5 ans entre chaque mesure pour éviter de mesurer du bruit » : la durée d'une période de mesure est de cinq ans",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Pascal du 05/12/2026 (question 26 posée à Pascal), dans ses mots : il écarte la proposition de l'orchestrateur (un paramètre voté par GFG) ; la durée de cinq ans est une décision ferme de Pascal. Les conséquences et le point non vérifié sont relevés par l'orchestrateur à la même ligne ; la référence aux placettes permanentes n'est portée par aucune source du registre. Renvois : pilotage/journal.md l. 443.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 443,
+          "mots": "Pascal écarte la proposition et répond dans ses mots : « Comme pour les mesures de placettes permanentes prévoir 5 ans entre chaque mesure pour éviter de mesurer du bruit »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 443,
+          "mots": "La durée d'une période de mesure est donc de cinq ans : décision ferme de Pascal, non un paramètre voté par GFG"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 443,
+          "mots": "la première mesure d'un progrès vient cinq ans après le profil de référence, donc aucun TAR ni TSL ne pourrait être émis pour une forêt avant cinq ans ; le dividende de JOURNAL, lui, reste annuel"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 443,
+          "mots": "Non vérifié : la référence aux placettes permanentes n'est portée par aucune source du registre ; si le document la cite, il faudra une source"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pascal-2026-12-05-delegation-questions-restantes",
+    "type": "personal_communication",
+    "title": "Délégation du 5 décembre 2026 : « Répond au mieux à toutes les questions et va au bout des 70 questions »",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Parole de Pascal du 05/12/2026, à la question 27 et pour toutes les suivantes : Pascal remet à l'orchestrateur la réponse aux questions qui restent à l'annexe D. Ce n'est pas une décision de fond : les décisions prises sous cette délégation portent des clés « claude-2026-12-05-… ». La portée (réponse à chaque question restante, écriture par une mission relue, fusion des PR) et ce qu'elle ne couvre pas sont la lecture de l'orchestrateur, dite à Pascal. Inscrite dans pilotage/equipe.md. Renvois : pilotage/journal.md l. 444.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "à la question 27 (ce qu'est un progrès « significatif »), et pour toutes les suivantes : « Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "Pascal remet à l'orchestrateur la réponse aux questions qui restent à l'annexe D"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "Lecture de l'orchestrateur, dite à Pascal : la délégation couvre la réponse à chaque question restante, son écriture dans le document par une mission relue, et la fusion des PR"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "elle ne couvre pas ce que seul Pascal sait (ce qu'est la plateforme Néméton, si le sommier de la décision est celui de `sommieR`, qui construira GroundForest), ni ce que le juriste dira, ni la valeur d'un paramètre, ni la diffusion, ni la licence"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "avec cette délégation, celles qui suivent le sont toutes, sans sa lecture préalable"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-progres-significatif",
+    "type": "personal_communication",
+    "title": "Un progrès est significatif quand l'écart mesuré entre deux périodes dépasse l'incertitude de la mesure, au niveau de précision où elle a été faite ; en dessous, il compte pour nul. Un indicateur dont le paquet ne donne pas l'incertitude ne peut pas fonder une émission. Le progrès se lit sur les seules familles ouvertes à l'émission",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 445, sur : 16, progrès « significatif » (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 445 : le seuil découle de la qualité de la mesure, non d'un chiffre choisi ; non vérifié : que le paquet à v2026.11.49 donne l'incertitude de chaque indicateur ; s'il ne la donne pas, aucune émission n'est possible tant que ce n'est pas fait. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 445 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 445,
+          "mots": "« Un progrès est significatif quand l'écart mesuré entre deux périodes dépasse l'incertitude de la mesure, au niveau de précision où elle a été faite ; en dessous, il compte pour nul. Un indicateur dont le paquet ne donne pas l'incertitude ne peut pas fonder une émission. Le progrès se lit sur les seules familles ouvertes à l'émission. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 445,
+          "mots": "le seuil découle de la qualité de la mesure, non d'un chiffre choisi ; non vérifié : que le paquet à v2026.11.49 donne l'incertitude de chaque indicateur ; s'il ne la donne pas, aucune émission n'est possible tant que ce n'est pas fait."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-pas-de-prorata",
+    "type": "personal_communication",
+    "title": "Un hectare inscrit à la date du versement annuel reçoit ses parts entières ; il n'y a pas de prorata",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 446, sur : 2, hectare inscrit en cours d'année (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 446 : une inscription faite la veille du versement vaut une année entière ; la règle est simple à tenir. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 446 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 446,
+          "mots": "« Un hectare inscrit à la date du versement annuel reçoit ses parts entières ; il n'y a pas de prorata. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 446,
+          "mots": "une inscription faite la veille du versement vaut une année entière ; la règle est simple à tenir."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-examen-du-releve-de-terrain",
+    "type": "personal_communication",
+    "title": "Un relevé de terrain qui conteste la carte est examiné par une personne compétente que GFG désigne ; pendant l'amorçage, Pascal la désigne. Le relevé et la décision sont publiés",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 447, sur : 3, relevé de terrain (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 447 : un rôle de plus à pourvoir ; pendant l'amorçage, il dépend de Pascal. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 447 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 447,
+          "mots": "« Un relevé de terrain qui conteste la carte est examiné par une personne compétente que GFG désigne ; pendant l'amorçage, Pascal la désigne. Le relevé et la décision sont publiés. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 447,
+          "mots": "un rôle de plus à pourvoir ; pendant l'amorçage, il dépend de Pascal."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-limite-d-un-massif",
+    "type": "personal_communication",
+    "title": "La limite d'un massif se lit sur la même carte forestière publique : un massif est un ensemble de surfaces forestières qui se touchent sur cette carte. Elle se conteste comme le constat de la forêt, par un relevé de terrain",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 448, sur : 4, limite d'un massif (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 448 : une route ou une coupure sur la carte peut séparer en deux ce qu'un forestier tient pour un seul massif ; les règles de la carte n'ont pas été lues. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 448 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 448,
+          "mots": "« La limite d'un massif se lit sur la même carte forestière publique : un massif est un ensemble de surfaces forestières qui se touchent sur cette carte. Elle se conteste comme le constat de la forêt, par un relevé de terrain. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 448,
+          "mots": "une route ou une coupure sur la carte peut séparer en deux ce qu'un forestier tient pour un seul massif ; les règles de la carte n'ont pas été lues."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-solde-sans-hectare-restant",
+    "type": "personal_communication",
+    "title": "Quand aucun hectare inscrit ne reste dans un massif, GFG affecte le solde, par un vote, à un ou plusieurs massifs voisins",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 449, sur : 5, solde sans hectare restant (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 449 : un vote par cas ; rien n'est dit de ce qu'est un massif voisin. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 449 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 449,
+          "mots": "« Quand aucun hectare inscrit ne reste dans un massif, GFG affecte le solde, par un vote, à un ou plusieurs massifs voisins. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 449,
+          "mots": "un vote par cas ; rien n'est dit de ce qu'est un massif voisin."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-remise-des-noms",
+    "type": "personal_communication",
+    "title": "Les noms du propriétaire et de qui est payé sont remis à la chambre qui conteste par celui qui exploitera GroundForest, sur le vote de contestation de cette chambre, et à elle seule",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 450, sur : 6, remise des noms (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 450 : qui exploitera GroundForest n'est pas dit ; des données personnelles circulent dans une chambre. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 450 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 450,
+          "mots": "« Les noms du propriétaire et de qui est payé sont remis à la chambre qui conteste par celui qui exploitera GroundForest, sur le vote de contestation de cette chambre, et à elle seule. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 450,
+          "mots": "qui exploitera GroundForest n'est pas dit ; des données personnelles circulent dans une chambre."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-reversement-en-journal",
+    "type": "personal_communication",
+    "title": "Le propriétaire reverse en JOURNAL. Tant qu'il n'a pas reversé, le compte reste bloqué et son dividende s'y accumule ; il n'y a pas d'autre sanction. GFG peut lever le blocage par un vote à deux chambres sur trois",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 451, sur : 7, reversement (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 451 : un propriétaire qui ne reverse jamais gèle l'argent de sa forêt ; la forêt en pâtit, non lui. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 451 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 451,
+          "mots": "« Le propriétaire reverse en JOURNAL. Tant qu'il n'a pas reversé, le compte reste bloqué et son dividende s'y accumule ; il n'y a pas d'autre sanction. GFG peut lever le blocage par un vote à deux chambres sur trois. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 451,
+          "mots": "un propriétaire qui ne reverse jamais gèle l'argent de sa forêt ; la forêt en pâtit, non lui."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-journal-crees-a-l-essai",
+    "type": "personal_communication",
+    "title": "Les JOURNAL créés pendant une expérimentation sont gardés tels quels au lancement ; le taux définitif s'applique à partir du lancement, à la masse monétaire qui existe alors",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 452, sur : 8, JOURNAL créés à l'essai (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 452 : les comptes de l'essai gardent leur avance ; aucune conversion n'est à faire. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 452 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 452,
+          "mots": "« Les JOURNAL créés pendant une expérimentation sont gardés tels quels au lancement ; le taux définitif s'applique à partir du lancement, à la masse monétaire qui existe alors. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 452,
+          "mots": "les comptes de l'essai gardent leur avance ; aucune conversion n'est à faire."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-experimentation-et-lancement",
+    "type": "personal_communication",
+    "title": "Une expérimentation est annoncée comme telle par Pascal avant de commencer, avec sa durée et la liste fermée des comptes de forêt qui y prennent part. Le lancement est l'ouverture de l'inscription à toute forêt dont le propriétaire le demande",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 453, sur : 9, expérimentation et lancement (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 453 : rien ne borne le nombre ni la taille des expérimentations. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 453 (la décision, ce qu'elle coûte) ; l. 444 (la délégation). Rectifiée par la l. 500 (entrée « claude-2026-12-05-lancement-une-seule-definition ») : la définition du lancement est celle que Pascal a validée (l. 439) ; la seconde phrase de la formule se lit « à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande ».",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 453,
+          "mots": "« Une expérimentation est annoncée comme telle par Pascal avant de commencer, avec sa durée et la liste fermée des comptes de forêt qui y prennent part. Le lancement est l'ouverture de l'inscription à toute forêt dont le propriétaire le demande. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 453,
+          "mots": "rien ne borne le nombre ni la taille des expérimentations."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 500,
+          "mots": "elle se lit ainsi : à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-nom-du-rattachement",
+    "type": "personal_communication",
+    "title": "La règle par laquelle chaque famille est rattachée à TAR, à TSL ou aux deux s'appelle le « rattachement ». « Vocation » est gardé pour ce que la famille a pour objet",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 454, sur : 13, nom de la règle de rattachement (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 454 : les sources emploient « vocation » dans les deux sens ; le document en fixe un. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 454 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 454,
+          "mots": "« La règle par laquelle chaque famille est rattachée à TAR, à TSL ou aux deux s'appelle le « rattachement ». « Vocation » est gardé pour ce que la famille a pour objet. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 454,
+          "mots": "les sources emploient « vocation » dans les deux sens ; le document en fixe un."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-conversion-en-jetons",
+    "type": "personal_communication",
+    "title": "Le nombre de jetons émis pour un compte de forêt est proportionnel au progrès significatif de chaque famille ouverte, à la pondération de cette famille pour TAR ou pour TSL, et à la surface inscrite du compte. Le barème, nombre de jetons par point de progrès et par hectare, est un paramètre voté par GFG",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 455, sur : 17, conversion d'un progrès en jetons (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 455 : un paramètre de plus ; le livre parle d'une « matrice de pondération » sans donner cette formule. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 455 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 455,
+          "mots": "« Le nombre de jetons émis pour un compte de forêt est proportionnel au progrès significatif de chaque famille ouverte, à la pondération de cette famille pour TAR ou pour TSL, et à la surface inscrite du compte. Le barème, nombre de jetons par point de progrès et par hectare, est un paramètre voté par GFG. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 455,
+          "mots": "un paramètre de plus ; le livre parle d'une « matrice de pondération » sans donner cette formule."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-calcul-des-scores-et-autorisation",
+    "type": "personal_communication",
+    "title": "Les scores sont calculés par le paquet `nemeton`, à une version publiée, sur des données publiées : quiconque peut refaire le calcul. Une émission découle de l'application des règles votées ; GFG vote les règles, non chaque émission. Une chambre peut contester une émission comme elle conteste une dépense",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 456, sur : 18, calcul des scores et autorisation (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 456 : personne n'audite forêt par forêt ; le contrôle repose sur la possibilité de recalculer et sur la contestation. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 456 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 456,
+          "mots": "« Les scores sont calculés par le paquet `nemeton`, à une version publiée, sur des données publiées : quiconque peut refaire le calcul. Une émission découle de l'application des règles votées ; GFG vote les règles, non chaque émission. Une chambre peut contester une émission comme elle conteste une dépense. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 456,
+          "mots": "personne n'audite forêt par forêt ; le contrôle repose sur la possibilité de recalculer et sur la contestation."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-stagnation-et-regression",
+    "type": "personal_communication",
+    "title": "Sans progrès significatif, l'émission est nulle. Après une régression, aucune émission n'a lieu tant que les scores n'ont pas retrouvé le dernier niveau qui a donné lieu à des jetons",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 457, sur : 19, stagnation et régression (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 457 : le livre écrit « nulle ou très faible » : le document retient « nulle » ; un même progrès n'est jamais payé deux fois. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 457 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 457,
+          "mots": "« Sans progrès significatif, l'émission est nulle. Après une régression, aucune émission n'a lieu tant que les scores n'ont pas retrouvé le dernier niveau qui a donné lieu à des jetons. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 457,
+          "mots": "le livre écrit « nulle ou très faible » : le document retient « nulle » ; un même progrès n'est jamais payé deux fois."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-baisse-durable",
+    "type": "personal_communication",
+    "title": "Une baisse est durable quand elle est significative et constatée à deux mesures de suite, soit dix ans",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 458, sur : 22, baisse « durable » (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 458 : la réserve reste bloquée dix ans avant qu'on puisse y toucher. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 458 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 458,
+          "mots": "« Une baisse est durable quand elle est significative et constatée à deux mesures de suite, soit dix ans. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 458,
+          "mots": "la réserve reste bloquée dix ans avant qu'on puisse y toucher."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-cause-naturelle-et-destruction",
+    "type": "personal_communication",
+    "title": "GFG constate une cause naturelle et décide de détruire une part de la réserve, par un vote à deux chambres sur trois, après un avis publié du collège scientifique. Pendant l'amorçage, Pascal décide à titre provisoire",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 459, sur : 23, cause naturelle et destruction (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 459 : deux chambres peuvent détruire la réserve d'un propriétaire contre l'avis de la chambre FOR. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 459 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 459,
+          "mots": "« GFG constate une cause naturelle et décide de détruire une part de la réserve, par un vote à deux chambres sur trois, après un avis publié du collège scientifique. Pendant l'amorçage, Pascal décide à titre provisoire. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 459,
+          "mots": "deux chambres peuvent détruire la réserve d'un propriétaire contre l'avis de la chambre FOR."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-part-destructible",
+    "type": "personal_communication",
+    "title": "La part de la réserve qui peut être détruite est en proportion du progrès perdu : toute la réserve si tout le progrès récompensé est perdu",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 460, sur : 24, part destructible (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 460 : aucun chiffre ; la proportion se calcule sur les mêmes mesures. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 460 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 460,
+          "mots": "« La part de la réserve qui peut être détruite est en proportion du progrès perdu : toute la réserve si tout le progrès récompensé est perdu. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 460,
+          "mots": "aucun chiffre ; la proportion se calcule sur les mêmes mesures."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-reserve-d-une-foret-qui-sort",
+    "type": "personal_communication",
+    "title": "Quand un hectare sort, ou quand son propriétaire le retire, la part de la réserve qui lui correspond est détruite",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 461, sur : 25, réserve d'une forêt qui sort (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 461 : un retrait volontaire coûte la réserve : elle garantit la durée. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 461 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 461,
+          "mots": "« Quand un hectare sort, ou quand son propriétaire le retire, la part de la réserve qui lui correspond est détruite. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 461,
+          "mots": "un retrait volontaire coûte la réserve : elle garantit la durée."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-alea-naturel",
+    "type": "personal_communication",
+    "title": "Les règles du livre pour l'aléa sont reprises : après une tempête, un incendie d'origine naturelle ou une crise sanitaire, constatés par GFG, l'émission est bloquée pour la période, et la réserve n'est pas détruite",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 462, sur : 26, aléa naturel (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 462 : une forêt sinistrée ne reçoit ni jeton ni sanction ; le dividende de JOURNAL, lui, continue. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 462 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 462,
+          "mots": "« Les règles du livre pour l'aléa sont reprises : après une tempête, un incendie d'origine naturelle ou une crise sanitaire, constatés par GFG, l'émission est bloquée pour la période, et la réserve n'est pas détruite. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 462,
+          "mots": "une forêt sinistrée ne reçoit ni jeton ni sanction ; le dividende de JOURNAL, lui, continue."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-autres-garde-fous",
+    "type": "personal_communication",
+    "title": "Pluralité d'oracles : retenue sous la forme du calcul que quiconque peut refaire, sans réseau d'équipes décidé. Transparence : retenue ; scores, pondérations et émissions sont publiés, par compte de forêt et sans nom. Limitation des usages spéculatifs : attend l'avis du juriste, avec la cession. Ancrage territorial des validateurs : renvoyé à la décision d'architecture sur la chaîne, comme un de ses critères",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 463, sur : 27, autres garde-fous du livre (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 463 : deux des quatre garde-fous ne sont pas encore des règles. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 463 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 463,
+          "mots": "« Pluralité d'oracles : retenue sous la forme du calcul que quiconque peut refaire, sans réseau d'équipes décidé. Transparence : retenue ; scores, pondérations et émissions sont publiés, par compte de forêt et sans nom. Limitation des usages spéculatifs : attend l'avis du juriste, avec la cession. Ancrage territorial des validateurs : renvoyé à la décision d'architecture sur la chaîne, comme un de ses critères. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 463,
+          "mots": "deux des quatre garde-fous ne sont pas encore des règles."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-cession-apres-avis-du-juriste",
+    "type": "personal_communication",
+    "title": "TAR et TSL ne peuvent pas être cédés tant que le juriste n'a pas rendu son avis. La cession, et le marché où elle se ferait, se décideront après cet avis",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 464, sur : 28, cession de TAR et TSL (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 464 : tant que la cession n'est pas ouverte, un jeton ne rapporte rien à qui le reçoit ; le livre, lui, écrit des jetons « libres d'usage ». À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 464 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 464,
+          "mots": "« TAR et TSL ne peuvent pas être cédés tant que le juriste n'a pas rendu son avis. La cession, et le marché où elle se ferait, se décideront après cet avis. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 464,
+          "mots": "tant que la cession n'est pas ouverte, un jeton ne rapporte rien à qui le reçoit ; le livre, lui, écrit des jetons « libres d'usage »."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-entree-dans-une-chambre",
+    "type": "personal_communication",
+    "title": "On entre dans une chambre sur sa demande, en justifiant de la qualité qui y donne droit. Chaque chambre admet ses membres ; elle n'a pas de nombre de membres fixé. La carte de membre est délivrée par celui qui exploitera GroundForest, sur l'admission prononcée par la chambre",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 465, sur : 29 à 32, entrée dans une chambre (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 465 : une chambre peut se fermer en refusant d'admettre ; rien ne l'en empêche dans cette règle. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 465 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 465,
+          "mots": "« On entre dans une chambre sur sa demande, en justifiant de la qualité qui y donne droit. Chaque chambre admet ses membres ; elle n'a pas de nombre de membres fixé. La carte de membre est délivrée par celui qui exploitera GroundForest, sur l'admission prononcée par la chambre. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 465,
+          "mots": "une chambre peut se fermer en refusant d'admettre ; rien ne l'en empêche dans cette règle."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-plusieurs-casquettes",
+    "type": "personal_communication",
+    "title": "Une personne qui a droit à plusieurs chambres vote dans une seule par décision, celle de la casquette qu'elle annonce pour ce vote. Une commune propriétaire de sa forêt peut ainsi voter en FOR ou en EXP, non dans les deux",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 466, sur : 33 et 34, plusieurs casquettes (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 466 : une même personne peut changer de chambre d'un vote à l'autre, pourvu qu'elle l'annonce. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 466 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 466,
+          "mots": "« Une personne qui a droit à plusieurs chambres vote dans une seule par décision, celle de la casquette qu'elle annonce pour ce vote. Une commune propriétaire de sa forêt peut ainsi voter en FOR ou en EXP, non dans les deux. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 466,
+          "mots": "une même personne peut changer de chambre d'un vote à l'autre, pourvu qu'elle l'annonce."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-casquette-verifiee-et-consignee",
+    "type": "personal_communication",
+    "title": "La chambre où le vote est émis vérifie la casquette. Elle est consignée avec le vote dans GroundForest et publiée ; le nom du votant est lisible par les membres des trois chambres, il n'est pas publié",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 467, sur : 35 et 36, casquette vérifiée et consignée (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 467 : le public voit les casquettes, non les personnes. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 467 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 467,
+          "mots": "« La chambre où le vote est émis vérifie la casquette. Elle est consignée avec le vote dans GroundForest et publiée ; le nom du votant est lisible par les membres des trois chambres, il n'est pas publié. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 467,
+          "mots": "le public voit les casquettes, non les personnes."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-deport",
+    "type": "personal_communication",
+    "title": "Un membre ne vote pas sur la contestation d'une dépense ou d'une émission de son propre compte de forêt. Les autres cas de déport seront votés par GFG",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 468, sur : 37, déport (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 468 : la règle ne couvre qu'un cas. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 468 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 468,
+          "mots": "« Un membre ne vote pas sur la contestation d'une dépense ou d'une émission de son propre compte de forêt. Les autres cas de déport seront votés par GFG. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 468,
+          "mots": "la règle ne couvre qu'un cas."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-deux-niveaux-de-decision",
+    "type": "personal_communication",
+    "title": "Toute décision de GFG est structurante, à deux chambres sur trois, sauf trois, les plus sensibles, qui demandent l'accord des trois chambres : changer la règle de vote, changer la composition des chambres, lever un garde-fou. Ajouter une décision à cette liste est une décision des plus sensibles",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 469, sur : 38 et 39, deux niveaux de décision (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 469 : une seule chambre peut bloquer ces trois décisions. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 469 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 469,
+          "mots": "« Toute décision de GFG est structurante, à deux chambres sur trois, sauf trois, les plus sensibles, qui demandent l'accord des trois chambres : changer la règle de vote, changer la composition des chambres, lever un garde-fou. Ajouter une décision à cette liste est une décision des plus sensibles. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 469,
+          "mots": "une seule chambre peut bloquer ces trois décisions."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-vote-d-une-chambre",
+    "type": "personal_communication",
+    "title": "Une chambre forme son vote à la majorité des suffrages exprimés de ses membres. Le quorum est un paramètre voté par GFG ; Pascal en arrête la valeur de départ, provisoire",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 470, sur : 40, vote d'une chambre (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 470 : un paramètre de plus. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 470 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 470,
+          "mots": "« Une chambre forme son vote à la majorité des suffrages exprimés de ses membres. Le quorum est un paramètre voté par GFG ; Pascal en arrête la valeur de départ, provisoire. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 470,
+          "mots": "un paramètre de plus."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-proposition-publication-sans-majorite",
+    "type": "personal_communication",
+    "title": "Peuvent faire une proposition : tout membre d'une chambre, le collège scientifique, et Pascal pendant l'amorçage. Le résultat, chambre par chambre, et les argumentaires majoritaire et minoritaire sont publiés dans GroundForest le jour du vote. Sans majorité de chambres, la proposition est rejetée et rien ne change",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 471, sur : 41 à 43, proposition, publication, absence de majorité (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 471 : rien ne limite le nombre de propositions. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 471 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 471,
+          "mots": "« Peuvent faire une proposition : tout membre d'une chambre, le collège scientifique, et Pascal pendant l'amorçage. Le résultat, chambre par chambre, et les argumentaires majoritaire et minoritaire sont publiés dans GroundForest le jour du vote. Sans majorité de chambres, la proposition est rejetée et rien ne change. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 471,
+          "mots": "rien ne limite le nombre de propositions."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-college-scientifique",
+    "type": "personal_communication",
+    "title": "Les membres du collège scientifique sont nommés par GFG, à deux chambres sur trois. Il ne vote pas : il fait des propositions et rend des avis, publiés avant le vote des chambres ; ce sont les chambres qui votent. Le document ne connaît qu'un jeu de pondérations, celles de TAR et de TSL : le collège scientifique peut en proposer la révision, GFG la vote. Il n'y a pas de collège scientifique pendant l'amorçage",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 472, sur : 44 à 48, collège scientifique (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 472 : le collège n'a aucun pouvoir propre ; la lecture des « pondérations entre dimensions » du livre comme celles de TAR et TSL est celle de l'orchestrateur, que seul l'auteur du livre peut confirmer. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 472 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 472,
+          "mots": "« Les membres du collège scientifique sont nommés par GFG, à deux chambres sur trois. Il ne vote pas : il fait des propositions et rend des avis, publiés avant le vote des chambres ; ce sont les chambres qui votent. Le document ne connaît qu'un jeu de pondérations, celles de TAR et de TSL : le collège scientifique peut en proposer la révision, GFG la vote. Il n'y a pas de collège scientifique pendant l'amorçage. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 472,
+          "mots": "le collège n'a aucun pouvoir propre ; la lecture des « pondérations entre dimensions » du livre comme celles de TAR et TSL est celle de l'orchestrateur, que seul l'auteur du livre peut confirmer."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-constitution-des-chambres",
+    "type": "personal_communication",
+    "title": "Pascal constitue les trois chambres : il en admet les premiers membres ; ensuite chaque chambre admet les siens. Les chambres sont constituées quand chacune compte le nombre de membres que Pascal aura annoncé avant d'ouvrir les admissions",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 473, sur : 49 et 50, constitution des chambres (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 473 : Pascal choisit les premiers membres des trois chambres et le seuil ; la fin de l'amorçage dépend de lui. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 473 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 473,
+          "mots": "« Pascal constitue les trois chambres : il en admet les premiers membres ; ensuite chaque chambre admet les siens. Les chambres sont constituées quand chacune compte le nombre de membres que Pascal aura annoncé avant d'ouvrir les admissions. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 473,
+          "mots": "Pascal choisit les premiers membres des trois chambres et le seuil ; la fin de l'amorçage dépend de lui."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-choix-de-la-chaine",
+    "type": "personal_communication",
+    "title": "Pascal choisit la chaîne par une décision d'architecture, après l'avis du juriste et avant la première émission. Elle dira ses critères, dont l'ancrage territorial des validateurs et la préférence du dépôt pour les logiciels libres et les formats ouverts",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 474, sur : 52 et 58, choix de la chaîne (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 474 : aucune chaîne n'est nommée ; l'ordre est fixé : juriste, puis chaîne, puis émission. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 474 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 474,
+          "mots": "« Pascal choisit la chaîne par une décision d'architecture, après l'avis du juriste et avant la première émission. Elle dira ses critères, dont l'ancrage territorial des validateurs et la préférence du dépôt pour les logiciels libres et les formats ouverts. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 474,
+          "mots": "aucune chaîne n'est nommée ; l'ordre est fixé : juriste, puis chaîne, puis émission."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-echange-plateforme-groundforest",
+    "type": "personal_communication",
+    "title": "Ce qui est transmis à GroundForest : pour chaque compte de forêt et chaque période, les scores, la version du paquet et les données employées, dans un format ouvert et publié, à chaque mesure. Qui écrira et tiendra cet échange reste à trancher par Pascal",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 475, sur : 53, échange entre la plateforme et GroundForest (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 475 : le contenu est fixé, non l'outil. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 475 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 475,
+          "mots": "« Ce qui est transmis à GroundForest : pour chaque compte de forêt et chaque période, les scores, la version du paquet et les données employées, dans un format ouvert et publié, à chaque mesure. Qui écrira et tiendra cet échange reste à trancher par Pascal. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 475,
+          "mots": "le contenu est fixé, non l'outil."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-groundforest-logiciel-libre",
+    "type": "personal_communication",
+    "title": "GroundForest sera un logiciel libre, aux formats ouverts. Qui le construira, qui l'exploitera et où il fonctionnera restent à trancher par Pascal",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 476, sur : 54, GroundForest comme logiciel (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 476 : la règle écarte un prestataire au code fermé. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 476 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 476,
+          "mots": "« GroundForest sera un logiciel libre, aux formats ouverts. Qui le construira, qui l'exploitera et où il fonctionnera restent à trancher par Pascal. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 476,
+          "mots": "la règle écarte un prestataire au code fermé."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-blockchain-dans-groundforest",
+    "type": "personal_communication",
+    "title": "La blockchain fera partie de GroundForest, puisqu'elle est réservée à ce que GroundForest portera : JOURNAL, TAR, TSL, l'accès à GFG et les votes",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 477, sur : 55, blockchain et GroundForest (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 477 : GroundForest ne peut pas exister sans le choix de la chaîne. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 477 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 477,
+          "mots": "« La blockchain fera partie de GroundForest, puisqu'elle est réservée à ce que GroundForest portera : JOURNAL, TAR, TSL, l'accès à GFG et les votes. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 477,
+          "mots": "GroundForest ne peut pas exister sans le choix de la chaîne."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-empreintes",
+    "type": "personal_communication",
+    "title": "Une empreinte est prise de chaque mesure publiée (scores, version du paquet, données) et ancrée sur la chaîne retenue, à chaque mesure",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 478, sur : 57, empreintes (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 478 : rien n'est ancré tant que la chaîne n'est pas choisie. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 478 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 478,
+          "mots": "« Une empreinte est prise de chaque mesure publiée (scores, version du paquet, données) et ancrée sur la chaîne retenue, à chaque mesure. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 478,
+          "mots": "rien n'est ancré tant que la chaîne n'est pas choisie."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-le-juriste",
+    "type": "personal_communication",
+    "title": "Pascal choisit le juriste et le saisit avant toute émission, expérimentations comprises. Il lui remet ce document dans son état du jour, avec l'annexe D",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 479, sur : 61, le juriste (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 479 : rien ne commence avant cette saisie. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 479 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 479,
+          "mots": "« Pascal choisit le juriste et le saisit avant toute émission, expérimentations comprises. Il lui remet ce document dans son état du jour, avec l'annexe D. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 479,
+          "mots": "rien ne commence avant cette saisie."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-etiquette",
+    "type": "personal_communication",
+    "title": "Une étiquette est le nom donné, dans le dépôt du paquet `nemeton`, à un état précis du code ; le document cite le paquet à l'étiquette v2026.11.49",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 480, sur : étiquette (glossaire) (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 480 : définition de fait, tirée de l'usage du document. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 480 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 480,
+          "mots": "« Une étiquette est le nom donné, dans le dépôt du paquet `nemeton`, à un état précis du code ; le document cite le paquet à l'étiquette v2026.11.49. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 480,
+          "mots": "définition de fait, tirée de l'usage du document."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-monnaie-du-vivant-dans-le-titre",
+    "type": "personal_communication",
+    "title": "Dans le titre du document, « La monnaie du vivant » s'entend au sens de l'ensemble : JOURNAL, TAR et TSL",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 481, sur : monnaie du vivant dans le titre (glossaire) (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 481 : lecture de l'orchestrateur d'un titre que Pascal a choisi ; il peut la corriger d'un mot. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 481 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 481,
+          "mots": "« Dans le titre du document, « La monnaie du vivant » s'entend au sens de l'ensemble : JOURNAL, TAR et TSL. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 481,
+          "mots": "lecture de l'orchestrateur d'un titre que Pascal a choisi ; il peut la corriger d'un mot."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-services-ecosystemiques",
+    "type": "personal_communication",
+    "title": "Le document n'en donne pas de définition et ne s'appuie sur aucune classification : l'expression n'y figure que dans les mots de Pascal",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 482, sur : services écosystémiques (glossaire) (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 482 : le terme reste sans contenu propre ; il sort des termes à trancher. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 482 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 482,
+          "mots": "« Le document n'en donne pas de définition et ne s'appuie sur aucune classification : l'expression n'y figure que dans les mots de Pascal. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 482,
+          "mots": "le terme reste sans contenu propre ; il sort des termes à trancher."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-contenus-sans-famille",
+    "type": "personal_communication",
+    "title": "Les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit ne sont pas mesurés par le paquet à la version citée. Ils ne sont pas abandonnés ; leur entrée dans la mesure relève du développement du paquet, hors de ce document",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 483, sur : annexe B, contenus sans famille (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 483 : le document ne promet aucun indicateur. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 483 (la décision, ce qu'elle coûte) ; l. 444 (la délégation). Rectifiée par la l. 502 (entrée « claude-2026-12-05-contenus-sous-d-autres-lettres ») : la l. 483 disait à tort qu'aucun n'était mesuré.",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 483,
+          "mots": "« Les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit ne sont pas mesurés par le paquet à la version citée. Ils ne sont pas abandonnés ; leur entrée dans la mesure relève du développement du paquet, hors de ce document. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 483,
+          "mots": "le document ne promet aucun indicateur."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 502,
+          "mots": "la l. 483 disait à tort qu'aucun n'était mesuré"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-cadres-existants",
+    "type": "personal_communication",
+    "title": "Le choix des crédits « nature » de la Commission européenne pour tenir lieu des cadres de crédits de biodiversité est gardé. Des mécanismes des cadres existants : pas de scénario de référence, le profil de référence en tient lieu ; pas de rabais pour risque, la réserve en tient lieu ; pas d'auditeur indépendant, le calcul refaisable et la contestation en tiennent lieu ; le registre des retraits attend la décision sur la cession",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 484, sur : annexe E, crédits « nature » et mécanismes des cadres (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 484 : TAR et TSL ne reprennent aucun des contrôles par un tiers que ces cadres exigent. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 484 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 484,
+          "mots": "« Le choix des crédits « nature » de la Commission européenne pour tenir lieu des cadres de crédits de biodiversité est gardé. Des mécanismes des cadres existants : pas de scénario de référence, le profil de référence en tient lieu ; pas de rabais pour risque, la réserve en tient lieu ; pas d'auditeur indépendant, le calcul refaisable et la contestation en tiennent lieu ; le registre des retraits attend la décision sur la cession. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 484,
+          "mots": "TAR et TSL ne reprennent aucun des contrôles par un tiers que ces cadres exigent."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-lecture-pour-v2026-11-49",
+    "type": "personal_communication",
+    "title": "L'état que le brief donne « à la version d'aujourd'hui » vaut pour l'étiquette v2026.11.49. S décrit un contexte ; P et E décrivent du bois déjà payé par le marché",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 485, sur : annexe F, lecture pour v2026.11.49 (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 485 : lecture de l'orchestrateur d'une parole du 28 novembre ; le classement de S, P et E est le sien. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 485 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 485,
+          "mots": "« L'état que le brief donne « à la version d'aujourd'hui » vaut pour l'étiquette v2026.11.49. S décrit un contexte ; P et E décrivent du bois déjà payé par le marché. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 485,
+          "mots": "lecture de l'orchestrateur d'une parole du 28 novembre ; le classement de S, P et E est le sien."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-famille-t-garde-fou",
+    "type": "personal_communication",
+    "title": "T n'est pas ouverte à l'émission : elle sert de garde-fou seulement. Une coupe rase est détectée par l'indicateur T3. Elle suspend toute émission de TAR et de TSL pour le compte de forêt, jusqu'à la mesure suivante. Quand T3 ne rend pas de valeur pour un compte, le garde-fou ne peut pas jouer et aucune émission n'a lieu pour ce compte",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 486, sur : annexe F, famille T (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 486 : à v2026.11.49, T3 dépend d'un produit de données : sans lui, aucune forêt ne recevrait de jeton. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 486 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 486,
+          "mots": "« T n'est pas ouverte à l'émission : elle sert de garde-fou seulement. Une coupe rase est détectée par l'indicateur T3. Elle suspend toute émission de TAR et de TSL pour le compte de forêt, jusqu'à la mesure suivante. Quand T3 ne rend pas de valeur pour un compte, le garde-fou ne peut pas jouer et aucune émission n'a lieu pour ce compte. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 486,
+          "mots": "à v2026.11.49, T3 dépend d'un produit de données : sans lui, aucune forêt ne recevrait de jeton."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-lancement-une-seule-definition",
+    "type": "personal_communication",
+    "title": "La définition du lancement est celle que Pascal a validée (l. 439) : la première émission qui n'est pas une expérimentation. La l. 453 en donnait une autre ; elle se lit ainsi : à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 500, sur : rectification de la l. 453, qui reste : le lancement. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 500 : l'orchestrateur avait écrit deux définitions d'un même mot. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 500 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 500,
+          "mots": "« La définition du lancement est celle que Pascal a validée (l. 439) : la première émission qui n'est pas une expérimentation. La l. 453 en donnait une autre ; elle se lit ainsi : à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 500,
+          "mots": "l'orchestrateur avait écrit deux définitions d'un même mot."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-decisions-les-plus-sensibles",
+    "type": "personal_communication",
+    "title": "Entre « quasi-unanimité » et « quorum renforcé », mots de Pascal du 28 novembre, le document retient l'accord des trois chambres. L'exemple que le livre donne d'une décision des plus sensibles s'ajoute à la liste, dans ses mots",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 501, sur : précision de la l. 469 : les décisions les plus sensibles. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 501 : c'est un choix de l'orchestrateur entre deux termes que Pascal avait laissés ouverts. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 501 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 501,
+          "mots": "« Entre « quasi-unanimité » et « quorum renforcé », mots de Pascal du 28 novembre, le document retient l'accord des trois chambres. L'exemple que le livre donne d'une décision des plus sensibles s'ajoute à la liste, dans ses mots. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 501,
+          "mots": "c'est un choix de l'orchestrateur entre deux termes que Pascal avait laissés ouverts."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-contenus-sous-d-autres-lettres",
+    "type": "personal_communication",
+    "title": "Les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit ne sont pas mesurés sous ces noms par le paquet à la version citée ; quelques points se lisent sous d'autres lettres, que le troisième tableau de l'annexe B relève. Aucun n'est abandonné",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 502, sur : rectification de la l. 483, qui reste : contenus sans famille. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 502 : la l. 483 disait à tort qu'aucun n'était mesuré. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 502 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 502,
+          "mots": "« Les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit ne sont pas mesurés sous ces noms par le paquet à la version citée ; quelques points se lisent sous d'autres lettres, que le troisième tableau de l'annexe B relève. Aucun n'est abandonné. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 502,
+          "mots": "la l. 483 disait à tort qu'aucun n'était mesuré."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-amorcage-alea-et-propositions",
+    "type": "personal_communication",
+    "title": "Pendant l'amorçage, c'est Pascal qui constate un aléa naturel, à titre provisoire, comme il constate une cause naturelle. Pendant l'amorçage, il n'y a pas de proposition : Pascal décide à titre provisoire",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 503, sur : précision des l. 462 et 471 : l'amorçage. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 503 : un rôle de plus pour Pascal pendant l'amorçage. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 503 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 503,
+          "mots": "« Pendant l'amorçage, c'est Pascal qui constate un aléa naturel, à titre provisoire, comme il constate une cause naturelle. Pendant l'amorçage, il n'y a pas de proposition : Pascal décide à titre provisoire. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 503,
+          "mots": "un rôle de plus pour Pascal pendant l'amorçage."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-ouverture-des-huit-familles",
+    "type": "personal_communication",
+    "title": "L'ouverture de C, B, W, A, F, L, R et N à l'émission sera votée par GFG, à chaque version du paquet, comme Pascal l'a décidé pour toute famille ; pendant l'amorçage, Pascal l'arrête à titre provisoire. Le document ne dit pas aujourd'hui lesquelles seront ouvertes",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 504, sur : ouverture des huit familles que le brief ne tranche pas (annexe F). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 504 : la question sort de ce que Pascal doit trancher maintenant ; aucune émission n'est possible avant ce vote. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 504 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 504,
+          "mots": "« L'ouverture de C, B, W, A, F, L, R et N à l'émission sera votée par GFG, à chaque version du paquet, comme Pascal l'a décidé pour toute famille ; pendant l'amorçage, Pascal l'arrête à titre provisoire. Le document ne dit pas aujourd'hui lesquelles seront ouvertes. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 504,
+          "mots": "la question sort de ce que Pascal doit trancher maintenant ; aucune émission n'est possible avant ce vote."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-reserve-selon-la-cause-de-sortie",
+    "type": "personal_communication",
+    "title": "Quand un hectare sort par une cause naturelle constatée, la part de la réserve qui lui correspond n'est pas détruite : elle reste au compte de forêt. Quand il sort du fait de son propriétaire, défrichement, artificialisation ou retrait, elle est détruite",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 506, sur : la réserve d'un hectare qui sort, précision de la l. 461. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 506 : il faut constater la cause de chaque sortie ; la l. 461 détruisait la réserve même après une submersion, contre la règle de l'aléa (l. 462). À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 506 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 506,
+          "mots": "« Quand un hectare sort par une cause naturelle constatée, la part de la réserve qui lui correspond n'est pas détruite : elle reste au compte de forêt. Quand il sort du fait de son propriétaire, défrichement, artificialisation ou retrait, elle est détruite. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 506,
+          "mots": "il faut constater la cause de chaque sortie ; la l. 461 détruisait la réserve même après une submersion, contre la règle de l'aléa (l. 462)."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-pas-de-destruction-sans-college",
+    "type": "personal_communication",
+    "title": "Aucune part de réserve n'est détruite pendant l'amorçage, ni tant que le collège scientifique n'est pas nommé : une destruction ne se défait pas. Pendant l'amorçage, Pascal constate une cause naturelle à titre provisoire, sans rien détruire",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 507, sur : la destruction de la réserve pendant l'amorçage et sans collège scientifique, rectification de la l. 459, qui reste. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 507 : une baisse durable sans cause naturelle reste sans effet tant que GFG et le collège scientifique n'existent pas. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 507 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 507,
+          "mots": "« Aucune part de réserve n'est détruite pendant l'amorçage, ni tant que le collège scientifique n'est pas nommé : une destruction ne se défait pas. Pendant l'amorçage, Pascal constate une cause naturelle à titre provisoire, sans rien détruire. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 507,
+          "mots": "une baisse durable sans cause naturelle reste sans effet tant que GFG et le collège scientifique n'existent pas."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-contestation-d-une-emission",
+    "type": "personal_communication",
+    "title": "Une émission se conteste comme une dépense : par un vote d'une chambre, dans le même délai, tranchée à deux chambres sur trois. Si GFG donne raison à la chambre, les jetons émis à tort sont détruits. Pendant l'amorçage, Pascal conteste et tranche seul, à titre provisoire, sans rien détruire",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 508, sur : la contestation d'une émission, précision de la l. 456. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 508 : le délai de contestation vaut pour les dépenses et pour les émissions ; pendant l'amorçage, une émission contestée reste en l'état. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 508 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 508,
+          "mots": "« Une émission se conteste comme une dépense : par un vote d'une chambre, dans le même délai, tranchée à deux chambres sur trois. Si GFG donne raison à la chambre, les jetons émis à tort sont détruits. Pendant l'amorçage, Pascal conteste et tranche seul, à titre provisoire, sans rien détruire. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 508,
+          "mots": "le délai de contestation vaut pour les dépenses et pour les émissions ; pendant l'amorçage, une émission contestée reste en l'état."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-inscription-avant-le-lancement",
+    "type": "personal_communication",
+    "title": "Une forêt peut être inscrite dès que GroundForest tient le registre, avant le lancement. Pendant une expérimentation, seuls les comptes de sa liste reçoivent des JOURNAL. À partir du lancement, tous les comptes inscrits en reçoivent",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 509, sur : l'inscription avant le lancement, rectification de la ligne sur le lancement écrite ce jour, qui reste. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 509 : la phrase « à partir du lancement, l'inscription est ouverte » rendait la première émission impossible hors des comptes d'essai. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 509 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 509,
+          "mots": "« Une forêt peut être inscrite dès que GroundForest tient le registre, avant le lancement. Pendant une expérimentation, seuls les comptes de sa liste reçoivent des JOURNAL. À partir du lancement, tous les comptes inscrits en reçoivent. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 509,
+          "mots": "la phrase « à partir du lancement, l'inscription est ouverte » rendait la première émission impossible hors des comptes d'essai."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-aucune-incertitude-a-v2026-11-49",
+    "type": "personal_communication",
+    "title": "Le paquet `nemeton` à v2026.11.49 ne donne d'incertitude de mesure pour aucun de ses indicateurs (constat du relecteur de la mission 028 dans R/ndp.R, R/fay_herriot.R, R/ifn_production.R et les fichiers indicators-*.R). La règle du progrès significatif (l. 445) est gardée : à cette version, aucun indicateur ne peut donc fonder une émission de TAR ou de TSL",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 510, sur : constat du relecteur sur l'incertitude, à dire à Pascal. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 510 : aucun jeton n'est possible tant que le paquet ne donne pas l'incertitude de ses mesures ; c'est un travail à faire dans le paquet, hors de ce document. Rectifiée par la l. 515 : la formule dit « aucun de ses indicateurs » ; en mode optionnel, P2 rend une erreur type relative, pour la sylvoécorégion et non pour l'unité mesurée ; la conséquence ne change pas, P n'étant pas ouverte à l'émission. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 510 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 510,
+          "mots": "« Le paquet `nemeton` à v2026.11.49 ne donne d'incertitude de mesure pour aucun de ses indicateurs (constat du relecteur de la mission 028 dans R/ndp.R, R/fay_herriot.R, R/ifn_production.R et les fichiers indicators-*.R). La règle du progrès significatif (l. 445) est gardée : à cette version, aucun indicateur ne peut donc fonder une émission de TAR ou de TSL. »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 510,
+          "mots": "aucun jeton n'est possible tant que le paquet ne donne pas l'incertitude de ses mesures ; c'est un travail à faire dans le paquet, hors de ce document."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 515,
+          "mots": "Le rédacteur de la mission 028 a trouvé une exception : en mode optionnel, l'indicateur P2 rend une erreur type relative, pour la sylvoécorégion et non pour l'unité mesurée (R/indicators-productive.R)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "claude-2026-12-05-non-tranche-sous-delegation",
+    "type": "personal_communication",
+    "title": "Ce qui n'est pas tranché sous la délégation du 5 décembre 2026, et reste à Pascal ou au juriste",
+    "author": [
+      {
+        "literal": "Claude (orchestrateur)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "fr",
+    "note": "Constat de Claude (orchestrateur) du 05/12/2026, inscrit au journal l. 489, sous la délégation de Pascal (journal l. 444) : la liste de ce que l'orchestrateur n'a pas tranché et laisse à Pascal ou au juriste. Ce n'est pas une décision de Pascal. Renvois : pilotage/journal.md l. 489 ; l. 444 (la délégation).",
+    "custom": {
+      "renvois": [
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 489,
+          "mots": "non tranché sous délégation, et laissé à Pascal ou au juriste : ce qu'est la plateforme Néméton ; si le sommier de la décision sur la blockchain est celui de `sommieR` ; qui construira et exploitera GroundForest, et où ; qui tiendra l'échange entre la plateforme et GroundForest ; la valeur de chaque paramètre ; la qualification juridique et l'application de chaque texte de la section 7 ; l'état des lignes « dimension » et « collège scientifique » du glossaire, et « projeté » ou « spécifié » pour GroundForest. La Ğ1 attend la mission 027."
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 444,
+          "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nemeton-indicators-productive",
+    "type": "software",
+    "title": "nemeton — R/indicators-productive.R (indicateurs de production)",
+    "author": [
+      {
+        "family": "Obstétar",
+        "given": "Pascal"
+      }
+    ],
+    "version": "v2026.11.49",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ]
+    },
+    "language": "fr",
+    "URL": "https://github.com/pobsteta/nemeton/blob/7e272f189e465cf976bfae5ea5866ede987fd51c/R/indicators-productive.R",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "note": "Dépôt pobsteta/nemeton, étiquette v2026.11.49, commit 7e272f1, chemin R/indicators-productive.R. Lu dans un clone à cette étiquette le 05/12/2026 (mission 028). l. 298 : troisième mode de P2, source = \"ifn_fh\", optionnel ; l. 306 : colonne P2_rse, erreur type relative en pour cent, de l'estimation Fay-Herriot de la sylvoécorégion, non de l'unité ; l. 307 et 308 : colonne P2_provenance, échelon de l'estimation (sylvoécorégion, grande région écologique ou national) ; l. 436 : la colonne est remplie.",
+    "custom": {
+      "depot": "https://github.com/pobsteta/nemeton",
+      "etiquette": "v2026.11.49",
+      "commit": "7e272f189e465cf976bfae5ea5866ede987fd51c",
+      "chemin": "R/indicators-productive.R",
+      "reperes": [
+        {
+          "ligne": 298,
+          "mots": "A third mode, \\code{source = \"ifn_fh\"} (spec 054), returns"
+        },
+        {
+          "ligne": 306,
+          "mots": "\\code{P2_rse} (relative standard error, percent),"
+        },
+        {
+          "ligne": 307,
+          "mots": "\\code{P2_provenance} (\\code{\"ifn_prod_ser\"},"
+        },
+        {
+          "ligne": 436,
+          "mots": "result[[\"P2_rse\"]] <- r$rse"
         }
       ]
     }

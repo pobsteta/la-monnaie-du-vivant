@@ -82,6 +82,8 @@ Dans ce document, une émission est toute création d'unités de JOURNAL, de TAR
 
 La [section 4.1](04-1-remunerer-journal.md) prévoit des expérimentations de JOURNAL, aux valeurs de départ que Pascal arrêtera. Une émission comprenant les expérimentations, l'instruction par un juriste devra précéder les expérimentations de JOURNAL. Ce que cela coûte : rien ne s'expérimentera avant d'avoir saisi un juriste. — *spécifié* [@pascal-2026-12-04-sens-d-emission ; @pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-section-cadre-reglementaire]
 
-## Ce qui reste à trancher
+## Le choix du juriste
 
-Qui choisira le juriste, quand il sera saisi et ce qui lui sera remis : les sources ne le disent pas. À trancher par Pascal. — *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire]
+Pascal choisira le juriste et le saisira avant toute émission, expérimentations comprises. Il lui remettra ce document dans son état du jour, avec l'[annexe D](annexe-d-questions-ouvertes.md). Ce que cela coûte : rien ne commencera avant cette saisie. — *spécifié* [@claude-2026-12-05-le-juriste ; @pascal-2026-11-28-section-cadre-reglementaire]
+
+Cette règle est une décision prise par l'orchestrateur le 5 décembre 2026, par délégation de Pascal, et non par Pascal ; elle attend sa lecture ([section 0](00-avertissement.md)). — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
