@@ -3687,6 +3687,62 @@
     "note": "Hors dépôt. Lu le 29/11/2026 dans le texte fourni par l'orchestrateur : titre, auteur et date en tête ; note 1 de la page 1 : « Disponible sur http://monnaie.ploc.be et publié sous licence cc-by » ; section 3.7 « Déterminer un bon coefficent c » (orthographe du manuscrit). Le lien n'a pas été rouvert. Éditeur : aucun, manuscrit diffusé par son auteur."
   },
   {
+    "id": "texte-duniter-accueil",
+    "type": "webpage",
+    "title": "Duniter | Home",
+    "author": [
+      {
+        "literal": "Duniter"
+      }
+    ],
+    "publisher": "Duniter",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://duniter.org/",
+    "note": "Site du logiciel Duniter, page d'accueil, en anglais (un lien mène à un site en français, duniter.fr, qui n'a pas pu être ouvert : demande d'accès restée sans réponse). Aucune date de publication affichée. Lue le 05/12/2026 par le rédacteur de la mission 027 à travers des extraits produits par un outil de lecture, et non dans le texte brut (le téléchargement direct a été refusé par le serveur mandataire de la session) ; citations confirmées « exactes » par une seconde puis une troisième lecture, dans le texte visible de la page : titre de partie « Ğ1: the very first libre currency » ; « Duniter is inspired by these cryptocurrencies, but adopts an egalitarian monetary creation » suivi de « in the form of a daily Universal Dividend defined by a sound monetary theory. » ; « Since 8 March 2017 (International Women's Rights Day), Duniter has been operating the first libre currency » suivi de « in human history in the sense given by the RTM. » ; « The Relative Theory of Money is an article published in 2010 by French theorist Stéphane Laborde. » (en italique dans la page : Relative Theory of Money). La page donne aussi un nombre de participants, qui change et n'est pas repris. Page liée « Duniter | Ğ1 » (https://duniter.org/g1/) ouverte le même jour, non retenue : « The Ğ1 currency is a \"libre currency\" powered by Duniter software. »"
+  },
+  {
+    "id": "texte-licence-g1",
+    "type": "webpage",
+    "title": "License Ğ1 - v0.2.9",
+    "author": [
+      {
+        "literal": "Duniter"
+      }
+    ],
+    "publisher": "Duniter",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          8,
+          21
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "language": "en",
+    "version": "0.2.9",
+    "URL": "https://duniter.org/wiki/g1/license-txt/",
+    "note": "Licence de la monnaie Ğ1, texte, en anglais ; titre de la page « Duniter | License (text format) ». En tête du texte, selon l'outil de lecture : « :Date: 2017-08-21 16:59 », « :Modified: 2021-04-20 21:00 ». Lue le 05/12/2026 par le rédacteur de la mission 027 à travers des extraits produits par un outil de lecture, et non dans le texte brut (téléchargement direct refusé par le serveur mandataire de la session) ; citations confirmées « exactes » par une seconde lecture : « License Ğ1 - v0.2.9 » ; « Currency licensing and liability commitment. » ; « Units of Ğ1 are produced by a Universal Dividend (DU) for any human member » (la phrase continue par « , which is of the form: ») ; « The amount of DU is identical each day until the next equinox ». Selon l'outil, l'expression Relative Theory of Money n'y figure pas. Page de présentation « Duniter | Ğ1 License » (https://duniter.org/wiki/g1/g1-license/) ouverte le même jour, non retenue."
+  },
+  {
     "id": "texte-reglement-ue-2023-1114",
     "type": "legislation",
     "title": "Règlement (UE) 2023/1114 du Parlement européen et du Conseil du 31 mai 2023 sur les marchés de crypto-actifs, et modifiant les règlements (UE) no 1093/2010 et (UE) no 1095/2010 et les directives 2013/36/UE et (UE) 2019/1937",

@@ -158,7 +158,7 @@ JOURNAL et la Ğ1 (June) seront indépendantes, sans passerelle prévue. La déc
 
 Pascal a décidé, le 5 décembre 2026, que le document dirait ce qu'est la Ğ1 d'après ses propres sources publiques, lues et citées. — *spécifié* [@pascal-2026-12-05-g1-decrite-d-apres-ses-sources]
 
-Aucune source du registre ne dit encore ce qu'est la Ğ1, ni en quoi elle est un précédent : une mission à venir l'écrira. — *ouvert* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources]
+Le site du logiciel Duniter, en anglais, présente la Ğ1 ainsi : « Ğ1: the very first libre currency ». Duniter « adopts an egalitarian monetary creation in the form of a daily Universal Dividend » : la monnaie y naît d'un Dividende Universel versé chaque jour. Le site date son fonctionnement : « Since 8 March 2017 (International Women's Rights Day), Duniter has been operating the first libre currency in human history in the sense given by the RTM ». La RTM y est la théorie relative de la monnaie : « The Relative Theory of Money is an article published in 2010 by French theorist Stéphane Laborde. » La licence de la Ğ1, version 0.2.9, dit qui reçoit le dividende : « Units of Ğ1 are produced by a Universal Dividend (DU) for any human member », c'est-à-dire chaque membre humain. — *existe* [@texte-duniter-accueil, page d'accueil, consultée le 5 décembre 2026 ; @texte-licence-g1, version 0.2.9, « Units of Ğ1 are produced by a Universal Dividend (DU) for any human member »]
 
 ## Les paramètres ouverts de JOURNAL
 
