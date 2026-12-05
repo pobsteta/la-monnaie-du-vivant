@@ -24,6 +24,13 @@
 - **Inscrite au journal le :** 03/12/2026 (l. 352)
 - **Éteinte le :** 04/12/2026, à la fusion de la section 1 (PR 29) : son terme est atteint ; Pascal tranche de nouveau tout
 
+### Délégation du 5 décembre 2026
+
+- **Portée :** « Répond au mieux à toutes les questions et va au bout des 70 questions » (parole de Pascal du 05/12/2026). Lecture de l'orchestrateur, dite à Pascal : répondre à chaque question restante de l'annexe D, faire écrire les réponses par une mission relue, fusionner les PR.
+- **Jusqu'à :** la fusion de la mission qui écrit ces réponses dans le document.
+- **Réservé à Pascal :** ce que lui seul sait (la plateforme Néméton, le sommier, qui construira GroundForest) ; la valeur des paramètres ; ce que le juriste dira ; la diffusion ; la licence (toujours : sa réponse d'abord ; rendre la main ; ce qui touche l'extérieur et ne se défait pas).
+- **Inscrite au journal le :** 05/12/2026 (l. 444)
+
 ## Le vivier (catalogue, pas une équipe)
 
 | Agent | A / plan | Modèle | Écrit du code ? |
