@@ -5974,7 +5974,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 453, sur : 9, expérimentation et lancement (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 453 : rien ne borne le nombre ni la taille des expérimentations. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 453 (la décision, ce qu'elle coûte) ; l. 444 (la délégation). Rectifiée par la l. 496 (entrée « claude-2026-12-05-lancement-une-seule-definition ») : la définition du lancement est celle que Pascal a validée (l. 439) ; la seconde phrase de la formule se lit « à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande ».",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 453, sur : 9, expérimentation et lancement (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 453 : rien ne borne le nombre ni la taille des expérimentations. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 453 (la décision, ce qu'elle coûte) ; l. 444 (la délégation). Rectifiée par la l. 500 (entrée « claude-2026-12-05-lancement-une-seule-definition ») : la définition du lancement est celle que Pascal a validée (l. 439) ; la seconde phrase de la formule se lit « à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande ».",
     "custom": {
       "renvois": [
         {
@@ -5994,7 +5994,7 @@
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 496,
+          "ligne": 500,
           "mots": "elle se lit ainsi : à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande"
         }
       ]
@@ -7179,7 +7179,7 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 483, sur : annexe B, contenus sans famille (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 483 : le document ne promet aucun indicateur. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 483 (la décision, ce qu'elle coûte) ; l. 444 (la délégation). Rectifiée par la l. 498 (entrée « claude-2026-12-05-contenus-sous-d-autres-lettres ») : la l. 483 disait à tort qu'aucun n'était mesuré.",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 483, sur : annexe B, contenus sans famille (numéro de la question dans l'annexe D du 5 décembre 2026, ou partie). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 483 : le document ne promet aucun indicateur. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 483 (la décision, ce qu'elle coûte) ; l. 444 (la délégation). Rectifiée par la l. 502 (entrée « claude-2026-12-05-contenus-sous-d-autres-lettres ») : la l. 483 disait à tort qu'aucun n'était mesuré.",
     "custom": {
       "renvois": [
         {
@@ -7199,7 +7199,7 @@
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 498,
+          "ligne": 502,
           "mots": "la l. 483 disait à tort qu'aucun n'était mesuré"
         }
       ]
@@ -7344,17 +7344,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 496, sur : rectification de la l. 453, qui reste : le lancement. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 496 : l'orchestrateur avait écrit deux définitions d'un même mot. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 496 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 500, sur : rectification de la l. 453, qui reste : le lancement. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 500 : l'orchestrateur avait écrit deux définitions d'un même mot. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 500 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 496,
+          "ligne": 500,
           "mots": "« La définition du lancement est celle que Pascal a validée (l. 439) : la première émission qui n'est pas une expérimentation. La l. 453 en donnait une autre ; elle se lit ainsi : à partir du lancement, l'inscription est ouverte à toute forêt dont le propriétaire le demande. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 496,
+          "ligne": 500,
           "mots": "l'orchestrateur avait écrit deux définitions d'un même mot."
         },
         {
@@ -7384,17 +7384,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 497, sur : précision de la l. 469 : les décisions les plus sensibles. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 497 : c'est un choix de l'orchestrateur entre deux termes que Pascal avait laissés ouverts. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 497 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 501, sur : précision de la l. 469 : les décisions les plus sensibles. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 501 : c'est un choix de l'orchestrateur entre deux termes que Pascal avait laissés ouverts. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 501 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 497,
+          "ligne": 501,
           "mots": "« Entre « quasi-unanimité » et « quorum renforcé », mots de Pascal du 28 novembre, le document retient l'accord des trois chambres. L'exemple que le livre donne d'une décision des plus sensibles s'ajoute à la liste, dans ses mots. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 497,
+          "ligne": 501,
           "mots": "c'est un choix de l'orchestrateur entre deux termes que Pascal avait laissés ouverts."
         },
         {
@@ -7424,17 +7424,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 498, sur : rectification de la l. 483, qui reste : contenus sans famille. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 498 : la l. 483 disait à tort qu'aucun n'était mesuré. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 498 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 502, sur : rectification de la l. 483, qui reste : contenus sans famille. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 502 : la l. 483 disait à tort qu'aucun n'était mesuré. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 502 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 498,
+          "ligne": 502,
           "mots": "« Les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit ne sont pas mesurés sous ces noms par le paquet à la version citée ; quelques points se lisent sous d'autres lettres, que le troisième tableau de l'annexe B relève. Aucun n'est abandonné. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 498,
+          "ligne": 502,
           "mots": "la l. 483 disait à tort qu'aucun n'était mesuré."
         },
         {
@@ -7464,17 +7464,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 499, sur : précision des l. 462 et 471 : l'amorçage. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 499 : un rôle de plus pour Pascal pendant l'amorçage. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 499 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 503, sur : précision des l. 462 et 471 : l'amorçage. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 503 : un rôle de plus pour Pascal pendant l'amorçage. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 503 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 499,
+          "ligne": 503,
           "mots": "« Pendant l'amorçage, c'est Pascal qui constate un aléa naturel, à titre provisoire, comme il constate une cause naturelle. Pendant l'amorçage, il n'y a pas de proposition : Pascal décide à titre provisoire. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 499,
+          "ligne": 503,
           "mots": "un rôle de plus pour Pascal pendant l'amorçage."
         },
         {
@@ -7504,17 +7504,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 500, sur : ouverture des huit familles que le brief ne tranche pas (annexe F). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 500 : la question sort de ce que Pascal doit trancher maintenant ; aucune émission n'est possible avant ce vote. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 500 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 504, sur : ouverture des huit familles que le brief ne tranche pas (annexe F). Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 504 : la question sort de ce que Pascal doit trancher maintenant ; aucune émission n'est possible avant ce vote. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 504 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 500,
+          "ligne": 504,
           "mots": "« L'ouverture de C, B, W, A, F, L, R et N à l'émission sera votée par GFG, à chaque version du paquet, comme Pascal l'a décidé pour toute famille ; pendant l'amorçage, Pascal l'arrête à titre provisoire. Le document ne dit pas aujourd'hui lesquelles seront ouvertes. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 500,
+          "ligne": 504,
           "mots": "la question sort de ce que Pascal doit trancher maintenant ; aucune émission n'est possible avant ce vote."
         },
         {
@@ -7544,17 +7544,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 502, sur : la réserve d'un hectare qui sort, précision de la l. 461. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 502 : il faut constater la cause de chaque sortie ; la l. 461 détruisait la réserve même après une submersion, contre la règle de l'aléa (l. 462). À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 502 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 506, sur : la réserve d'un hectare qui sort, précision de la l. 461. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 506 : il faut constater la cause de chaque sortie ; la l. 461 détruisait la réserve même après une submersion, contre la règle de l'aléa (l. 462). À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 506 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 502,
+          "ligne": 506,
           "mots": "« Quand un hectare sort par une cause naturelle constatée, la part de la réserve qui lui correspond n'est pas détruite : elle reste au compte de forêt. Quand il sort du fait de son propriétaire, défrichement, artificialisation ou retrait, elle est détruite. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 502,
+          "ligne": 506,
           "mots": "il faut constater la cause de chaque sortie ; la l. 461 détruisait la réserve même après une submersion, contre la règle de l'aléa (l. 462)."
         },
         {
@@ -7584,17 +7584,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 503, sur : la destruction de la réserve pendant l'amorçage et sans collège scientifique, rectification de la l. 459, qui reste. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 503 : une baisse durable sans cause naturelle reste sans effet tant que GFG et le collège scientifique n'existent pas. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 503 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 507, sur : la destruction de la réserve pendant l'amorçage et sans collège scientifique, rectification de la l. 459, qui reste. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 507 : une baisse durable sans cause naturelle reste sans effet tant que GFG et le collège scientifique n'existent pas. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 507 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 503,
+          "ligne": 507,
           "mots": "« Aucune part de réserve n'est détruite pendant l'amorçage, ni tant que le collège scientifique n'est pas nommé : une destruction ne se défait pas. Pendant l'amorçage, Pascal constate une cause naturelle à titre provisoire, sans rien détruire. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 503,
+          "ligne": 507,
           "mots": "une baisse durable sans cause naturelle reste sans effet tant que GFG et le collège scientifique n'existent pas."
         },
         {
@@ -7624,17 +7624,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 504, sur : la contestation d'une émission, précision de la l. 456. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 504 : le délai de contestation vaut pour les dépenses et pour les émissions ; pendant l'amorçage, une émission contestée reste en l'état. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 504 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 508, sur : la contestation d'une émission, précision de la l. 456. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 508 : le délai de contestation vaut pour les dépenses et pour les émissions ; pendant l'amorçage, une émission contestée reste en l'état. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 508 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 504,
+          "ligne": 508,
           "mots": "« Une émission se conteste comme une dépense : par un vote d'une chambre, dans le même délai, tranchée à deux chambres sur trois. Si GFG donne raison à la chambre, les jetons émis à tort sont détruits. Pendant l'amorçage, Pascal conteste et tranche seul, à titre provisoire, sans rien détruire. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 504,
+          "ligne": 508,
           "mots": "le délai de contestation vaut pour les dépenses et pour les émissions ; pendant l'amorçage, une émission contestée reste en l'état."
         },
         {
@@ -7664,17 +7664,17 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 505, sur : l'inscription avant le lancement, rectification de la ligne sur le lancement écrite ce jour, qui reste. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 505 : la phrase « à partir du lancement, l'inscription est ouverte » rendait la première émission impossible hors des comptes d'essai. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 505 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 509, sur : l'inscription avant le lancement, rectification de la ligne sur le lancement écrite ce jour, qui reste. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 509 : la phrase « à partir du lancement, l'inscription est ouverte » rendait la première émission impossible hors des comptes d'essai. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 509 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 505,
+          "ligne": 509,
           "mots": "« Une forêt peut être inscrite dès que GroundForest tient le registre, avant le lancement. Pendant une expérimentation, seuls les comptes de sa liste reçoivent des JOURNAL. À partir du lancement, tous les comptes inscrits en reçoivent. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 505,
+          "ligne": 509,
           "mots": "la phrase « à partir du lancement, l'inscription est ouverte » rendait la première émission impossible hors des comptes d'essai."
         },
         {
@@ -7704,23 +7704,28 @@
       ]
     },
     "language": "fr",
-    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 506, sur : constat du relecteur sur l'incertitude, à dire à Pascal. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 506 : aucun jeton n'est possible tant que le paquet ne donne pas l'incertitude de ses mesures ; c'est un travail à faire dans le paquet, hors de ce document. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 506 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
+    "note": "Décision de Claude (orchestrateur) du 05/12/2026, prise par délégation de Pascal (journal l. 444), non une décision de Pascal ; inscrite au journal l. 510, sur : constat du relecteur sur l'incertitude, à dire à Pascal. Pascal ne l'a pas lue. Ce qu'elle coûte ou ce qui n'est pas vérifié, selon la l. 510 : aucun jeton n'est possible tant que le paquet ne donne pas l'incertitude de ses mesures ; c'est un travail à faire dans le paquet, hors de ce document. Rectifiée par la l. 515 : la formule dit « aucun de ses indicateurs » ; en mode optionnel, P2 rend une erreur type relative, pour la sylvoécorégion et non pour l'unité mesurée ; la conséquence ne change pas, P n'étant pas ouverte à l'émission. À défaire : reposer la question à Pascal. Renvois : pilotage/journal.md l. 510 (la décision, ce qu'elle coûte) ; l. 444 (la délégation).",
     "custom": {
       "renvois": [
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 506,
+          "ligne": 510,
           "mots": "« Le paquet `nemeton` à v2026.11.49 ne donne d'incertitude de mesure pour aucun de ses indicateurs (constat du relecteur de la mission 028 dans R/ndp.R, R/fay_herriot.R, R/ifn_production.R et les fichiers indicators-*.R). La règle du progrès significatif (l. 445) est gardée : à cette version, aucun indicateur ne peut donc fonder une émission de TAR ou de TSL. »"
         },
         {
           "fichier": "pilotage/journal.md",
-          "ligne": 506,
+          "ligne": 510,
           "mots": "aucun jeton n'est possible tant que le paquet ne donne pas l'incertitude de ses mesures ; c'est un travail à faire dans le paquet, hors de ce document."
         },
         {
           "fichier": "pilotage/journal.md",
           "ligne": 444,
           "mots": "« Répond au mieux à toutes les questions et va au bout des 70 questions »"
+        },
+        {
+          "fichier": "pilotage/journal.md",
+          "ligne": 515,
+          "mots": "Le rédacteur de la mission 028 a trouvé une exception : en mode optionnel, l'indicateur P2 rend une erreur type relative, pour la sylvoécorégion et non pour l'unité mesurée (R/indicators-productive.R)."
         }
       ]
     }

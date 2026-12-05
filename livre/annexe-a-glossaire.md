@@ -2,7 +2,7 @@
 
 Ce glossaire donne, pour chaque terme du document, sa définition, l'origine de cette définition, son état et ses sources. — *transition*
 
-L'origine de la définition est dite en six formules, parfois jointes : « décidée » quand une décision de Pascal la donne, « décidée par délégation » quand une décision de l'orchestrateur, prise par délégation de Pascal, la donne, « constatée dans le code » quand le paquet `nemeton` à la version citée la donne, « citée du livre » ou « citée de Bultot » quand elle vient de ces deux textes, qui restent hors du dépôt, et « à trancher par Pascal » quand aucune source ne la donne. Les cinq états sont définis dans la [section 0](00-avertissement.md) ; ils ne sont pas recopiés ici. — *existe* [@pascal-2026-12-01-definition-des-etats ; @pascal-2026-11-28-livre-hors-depot]
+L'origine de la définition est dite en sept formules, parfois jointes : « décidée » quand une décision de Pascal la donne, « décidée par délégation » quand une décision de l'orchestrateur, prise par délégation de Pascal, la donne, « constatée dans le code » quand le paquet `nemeton` à la version citée la donne, « citée du livre » ou « citée de Bultot » quand elle vient de ces deux textes, qui restent hors du dépôt, pour la Ğ1 (June) « citée du site de Duniter et de la licence de la Ğ1 », et « à trancher par Pascal » quand aucune source ne la donne. Les cinq états sont définis dans la [section 0](00-avertissement.md) ; ils ne sont pas recopiés ici. — *existe* [@pascal-2026-12-01-definition-des-etats ; @pascal-2026-11-28-livre-hors-depot ; @texte-duniter-accueil ; @texte-licence-g1]
 
 L'état d'une ligne est celui du terme défini. — *spécifié* [@pascal-2026-12-02-etat-d-une-ligne-du-glossaire]
 

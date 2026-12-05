@@ -2,7 +2,7 @@
 
 Cette annexe réunit ce que les sections laissent ouvert, une partie par section ou annexe d'origine, dans l'ordre du document, puis le tableau des paramètres ouverts. Chaque question est dite dans les mots de sa section, avec un lien vers elle et les clés qu'elle cite ; une question posée dans deux endroits n'est écrite qu'une fois, avec ses liens. Cette annexe ne répond à aucune question et n'en ajoute aucune. Elle est le relevé des sections à la date de sa dernière mise à jour, le 5 décembre 2026 ; les sections font foi. — *transition*
 
-Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par délégation de Pascal, n'y figurent plus : les sections les écrivent sous leur clé `claude-2026-12-05-…`, et ces décisions attendent la lecture de Pascal ([section 0](00-avertissement.md)). Restent ici ce que la délégation laisse à Pascal ou au juriste, ce qui se décidera après l'avis du juriste, la Ğ1 (June), et les paramètres. — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
+Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par délégation de Pascal, n'y figurent plus : les sections les écrivent sous leur clé `claude-2026-12-05-…`, et ces décisions attendent la lecture de Pascal ([section 0](00-avertissement.md)). Restent ici ce que la délégation laisse à Pascal ou au juriste, ce qui se décidera après l'avis du juriste, et les paramètres. — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
 
 ## Section 0 : Avertissement et mode de lecture
 
@@ -14,7 +14,6 @@ Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par déléga
 
 | Question | Où elle est posée | État et sources |
 |---|---|---|
-| Ce qu'est la Ğ1 (June), et en quoi elle est un précédent de JOURNAL. Aucune source du registre ne le dit. | [section 4.1, « L'indépendance vis-à-vis de la Ğ1 »](04-1-remunerer-journal.md); [glossaire, « Rémunérer : la monnaie et les jetons »](annexe-a-glossaire.md) | *ouvert* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources] |
 | Les paramètres ouverts de cette section (taux de création de JOURNAL, nombre de parts par hectare, usages admis pour les comptes de forêt, montant de départ de la première année, délai de contestation d'une dépense ou d'une émission) : qui décide, quand, dans quelle plage. Voir le tableau des paramètres, en fin d'annexe. | [section 4.1, « Les paramètres ouverts de JOURNAL »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-12-03-bornes-du-taux ; @pascal-2026-11-28-taux-unique-et-fixe ; @pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-comptes-de-foret ; @pascal-2026-12-04-premiere-creation ; @pascal-2026-12-04-contestation-d-une-depense ; @claude-2026-12-05-parametres-sans-nombre] |
 
 ## Section 4.2 : Rémunérer : TAR et TSL
@@ -44,11 +43,10 @@ Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par déléga
 
 ## Glossaire : termes ouverts
 
-Six termes du glossaire restent ouverts ([glossaire](annexe-a-glossaire.md)) : la Ğ1 (June), la plateforme Néméton et le sommier, pour ce qu'ils sont ; « dimension », « collège scientifique » et GroundForest, pour l'état de leur ligne. Deux questions sont déjà écrites dans une autre partie : elles n'y sont pas répétées. — *ouvert* [@claude-2026-12-05-non-tranche-sous-delegation ; @pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources ; @pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-blockchain]
+Cinq termes du glossaire restent ouverts ([glossaire](annexe-a-glossaire.md)) : la plateforme Néméton et le sommier, pour ce qu'ils sont ; « dimension », « collège scientifique » et GroundForest, pour l'état de leur ligne. La question de la plateforme est déjà écrite dans une autre partie : elle n'y est pas répétée. — *ouvert* [@claude-2026-12-05-non-tranche-sous-delegation ; @pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-blockchain]
 
 | Terme | Question | État et sources |
 |---|---|---|
-| [Ğ1 (June)](annexe-a-glossaire.md) | Même question que celle de la section 4.1 (ce qu'est la Ğ1 (June), qu'une mission à venir décrira), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources] |
 | [plateforme Néméton](annexe-a-glossaire.md) | Même question que celle de la section 6 (ce qu'est la plateforme Néméton), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe] |
 | [sommier](annexe-a-glossaire.md) | Ce qu'est le sommier de la décision sur la blockchain : aucune source du registre ne le définit. Si c'est celui que décrit le README de `sommieR` : même question que celle de la section 6, écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-blockchain ; @texte-sommier-readme, l. 13, « système de registres permanents »] |
 | [dimension, collège scientifique, GroundForest](annexe-a-glossaire.md) | L'état des lignes « dimension » et « collège scientifique », et celui de la ligne « GroundForest » (*projeté* ou *spécifié*), est à trancher par Pascal. | *ouvert* [@claude-2026-12-05-non-tranche-sous-delegation] |
