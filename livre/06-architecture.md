@@ -46,21 +46,30 @@ La décision écrit de la blockchain qu'elle est « Réservée à JOURNAL, TAR, 
 
 Ce document ne choisit pas de blockchain : il en décrit le périmètre, et laisse la chaîne à instruire. — *existe* [@pascal-2026-11-28-hors-perimetre]
 
-Le choix de la chaîne est ouvert ; il sera instruit par une décision d'architecture. — *ouvert* [@pascal-2026-11-28-blockchain]
+Pascal choisira la chaîne par une décision d'architecture, après l'avis du juriste et avant la première émission. Elle dira ses critères, dont l'ancrage territorial des validateurs et la préférence du dépôt pour les logiciels libres et les formats ouverts. Ce que cela coûte : aucune chaîne n'est nommée ; l'ordre est fixé : juriste, puis chaîne, puis émission. — *spécifié* [@pascal-2026-11-28-blockchain ; @claude-2026-12-05-choix-de-la-chaine]
 
 La décision ne donne pas ses raisons. Le sommier de `sommieR`, lui, se passe de blockchain, et son README dit les siennes. — *existe* [@pascal-2026-11-28-blockchain ; @texte-sommier-readme, l. 58 à 60, « Aucune blockchain »]
 
+## Ce qui est décidé par délégation
+
+Les paragraphes de cette partie disent des décisions prises par l'orchestrateur le 5 décembre 2026, par délégation de Pascal, et non par Pascal ; elles attendent sa lecture ([section 0](00-avertissement.md)). — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
+
+Ce qui sera transmis à GroundForest : pour chaque compte de forêt et chaque période, les scores, la version du paquet et les données employées, dans un format ouvert et publié, à chaque mesure. Ce que cela coûte : le contenu est fixé, non l'outil. — *spécifié* [@claude-2026-12-05-echange-plateforme-groundforest]
+
+GroundForest sera un logiciel libre, aux formats ouverts. Ce que cela coûte : la règle écarte un prestataire au code fermé. — *spécifié* [@claude-2026-12-05-groundforest-logiciel-libre]
+
+La blockchain fera partie de GroundForest, puisqu'elle est réservée à ce que GroundForest portera : JOURNAL, TAR, TSL, l'accès à GFG et les votes. Ce que cela coûte : GroundForest ne pourra pas exister sans le choix de la chaîne. — *spécifié* [@claude-2026-12-05-blockchain-dans-groundforest ; @pascal-2026-11-28-blockchain]
+
+Une empreinte sera prise de chaque mesure publiée (scores, version du paquet, données) et ancrée sur la chaîne retenue, à chaque mesure. Ce que cela coûte : rien ne sera ancré tant que la chaîne ne sera pas choisie. — *spécifié* [@claude-2026-12-05-empreintes]
+
+Deux décisions prises ailleurs touchent l'architecture. Les scores qui fondent une émission de TAR ou de TSL seront calculés par le paquet `nemeton`, à une version publiée, sur des données publiées ; GFG votera les règles, non chaque émission ([section 4.2](04-2-remunerer-tar-et-tsl.md)). La carte de membre de GFG sera délivrée par celui qui exploitera GroundForest, sur l'admission prononcée par la chambre ([section 5](05-gouverner-gfg.md)). — *spécifié* [@claude-2026-12-05-calcul-des-scores-et-autorisation ; @claude-2026-12-05-entree-dans-une-chambre]
+
 ## Ce qui reste à décider
 
-Les décisions n'écrivent pas ces points d'architecture, chacun à trancher par Pascal. — *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @pascal-2026-11-28-blockchain]
+Ces points d'architecture restent à trancher par Pascal. — *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-groundforest ; @pascal-2026-11-28-blockchain ; @claude-2026-12-05-echange-plateforme-groundforest ; @claude-2026-12-05-groundforest-logiciel-libre]
 
-- ce que la plateforme transmettra à GroundForest, sous quelle forme, à quel rythme, et qui écrira et tiendra cet échange ;
-- ce que sera GroundForest comme logiciel, qui le construira et où il fonctionnera ;
-- si la blockchain fera partie de GroundForest ;
-- si le sommier de la décision est celui que tient `sommieR`, et comment les mesures et les preuves y entreront ;
-- de quoi les empreintes seront prises, où et quand elles seront ancrées ;
-- qui prendra la décision d'architecture sur la chaîne, sur quels critères, et avant quelle étape.
-
-D'autres questions ouvertes touchent l'architecture sans relever d'elle seule : qui calculera les scores qui fondent une émission de TAR ou de TSL, et qui l'autorisera ([section 4.2](04-2-remunerer-tar-et-tsl.md)) ; qui délivrera la carte de membre de GFG ([section 5](05-gouverner-gfg.md)). — *ouvert* [@pascal-2026-11-28-vocation-et-ouverture ; @pascal-2026-11-28-gfg]
+- qui écrira et tiendra l'échange entre la plateforme et GroundForest ;
+- qui construira GroundForest, qui l'exploitera et où il fonctionnera ;
+- si le sommier de la décision est celui que tient `sommieR`, et comment les mesures et les preuves y entreront.
 
 Le registre des hectares inscrits et les comptes de forêt seront tenus dans GroundForest ([section 4.1](04-1-remunerer-journal.md)). Rien ne pourra y être inscrit tant que GroundForest n'existera pas, même pour une expérimentation. — *spécifié* [@pascal-2026-12-04-registre-dans-groundforest]

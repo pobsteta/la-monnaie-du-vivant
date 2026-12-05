@@ -14,12 +14,14 @@ Pascal atteste que la plateforme Néméton existe ; l'inventaire de l'audit déc
 
 Les trois paragraphes qui suivent disent ce qui est décidé, mais pas encore fait. JOURNAL sera une monnaie inspirée de la théorie relative de la monnaie, dont elle reprendra le mécanisme, le Dividende Universel à taux fixe. Ses membres ne seront pas seulement des humains, mais aussi les hectares de forêt. Les humains membres seront les propriétaires de forêt, une part d'humain par compte, et toute la monnaie naîtra dans ces comptes, dépensables pour la forêt seule. Le dividende sera un socle, versé une fois par an et sans condition à toute forêt inscrite ([section 4.1](04-1-remunerer-journal.md)).
 
-TAR, « Arbres & canopée », et TSL, « Sols & eau », seront des jetons de progrès. Ils s'ajouteront au dividende, selon les progrès mesurés depuis un profil de référence par forêt. Une part de chaque émission ira à une réserve de garantie bloquée. Au niveau de précision 0, aucune émission ne sera possible ([section 4.2](04-2-remunerer-tar-et-tsl.md)).
+TAR, « Arbres & canopée », et TSL, « Sols & eau », seront des jetons de progrès. Ils s'ajouteront au dividende, selon les progrès mesurés tous les cinq ans depuis un profil de référence par forêt. Une part de chaque émission ira à une réserve de garantie bloquée. Au niveau de précision 0, aucune émission ne sera possible ([section 4.2](04-2-remunerer-tar-et-tsl.md)).
 
-GFG sera la gouvernance, à trois chambres, HUM, FOR et EXP, et ne sera pas un jeton. Les décisions structurantes demanderont l'accord de deux chambres sur trois. GFG ne décidera ni le taux de création, unique et fixe, hors de portée de la gouvernance, ni le nombre de parts par hectare : une étude, puis Pascal, les fixeront avant tout lancement ([section 5](05-gouverner-gfg.md)).
+GFG sera la gouvernance, à trois chambres, HUM, FOR et EXP, et ne sera pas un jeton. Les décisions structurantes demanderont l'accord de deux chambres sur trois. GFG ne décidera ni le taux de création ni le nombre de parts par hectare : une étude, puis Pascal, les fixeront avant tout lancement ([section 5](05-gouverner-gfg.md)).
 
 GroundForest sera un système distinct de la plateforme Néméton, qui l'alimentera : « le système distinct qui portera la monnaie et les jetons ». Il est voulu pour plus tard, sans que le détail soit arrêté ([section 6](06-architecture.md)).
 
 Rien n'est qualifié : la qualification juridique de ce document, de JOURNAL, de TAR et de TSL reste à instruire par un juriste avant toute émission, et ce document n'en conclut rien ([section 0](00-avertissement.md), [section 7](07-cadre-reglementaire.md)).
 
-Ce qui n'est pas tranché s'écrit « à trancher par Pascal ». Pour chaque paramètre ouvert, le document dit qui décide et quand ; il ne fixe aucune valeur. La [section 8](08-etat-d-avancement.md) range l'état d'avancement, et l'[annexe D](annexe-d-questions-ouvertes.md) réunit les questions ouvertes et le tableau des paramètres.
+Une partie des règles de JOURNAL, TAR, TSL et GFG a été décidée le 5 décembre 2026 par l'orchestrateur, sur délégation de Pascal, et attend sa lecture ([section 0](00-avertissement.md)).
+
+Pour chaque paramètre ouvert, le document dit qui décide et quand ; il ne fixe aucune valeur. La [section 8](08-etat-d-avancement.md) range l'état d'avancement, et l'[annexe D](annexe-d-questions-ouvertes.md) réunit ce qui reste à Pascal ou au juriste et le tableau des paramètres.

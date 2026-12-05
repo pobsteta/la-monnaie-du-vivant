@@ -70,6 +70,8 @@ Une clé commence par un mot qui dit de quelle sorte de source il s'agit. Il y e
 
 Une décision est toujours celle de Pascal. Claude n'apparaît que s'il a décidé par délégation. — *existe* [@pascal-2026-11-29-autorite-des-decisions]
 
+Les décisions qui portent une clé `claude-2026-12-05-…` ont été prises par Claude, l'orchestrateur de la rédaction, sur la délégation que Pascal lui a donnée le 5 décembre 2026 : « Répond au mieux à toutes les questions et va au bout des 70 questions ». Elles ne sont pas des décisions de Pascal, et attendent sa lecture. L'[annexe D](annexe-d-questions-ouvertes.md) dit ce qui reste à Pascal ou au juriste. — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
+
 Le registre est le fichier [sources.json](sources.json). Il décrit chaque source : titre, auteur, date et, selon le cas, adresse ou ISBN. Dans le fichier comme sur la page du dépôt, les clés s'affichent telles quelles : on les y cherche. — *existe* [@pascal-2026-11-29-marqueurs ; @pascal-2026-11-28-citations-du-livre]
 
 ## Ce que le contrôle vérifie

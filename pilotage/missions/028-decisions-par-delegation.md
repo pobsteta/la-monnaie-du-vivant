@@ -8,7 +8,7 @@
 
 **Fichier :** tous les fichiers de `livre/` que ces décisions touchent (sections 4.1, 4.2, 5, 6, 7, 8, résumé ; annexes A, B, D, E, F), et `livre/sources.json`.
 
-**Redite par l'agent :** _à remplir par l'agent avant d'écrire._
+**Redite par l'agent :** Écrire au futur, dans les mots du journal (l. 442 à 488), les réponses 25 et 26 de Pascal sous des clés `pascal-2026-12-05-…` et les 42 décisions que l'orchestrateur a prises par sa délégation du 5 décembre sous des clés `claude-2026-12-05-…`, à la place des paragraphes « ouvert » qu'elles ferment, avec leur coût, pour que le lecteur sache qui a décidé quoi et que l'annexe D ne garde que ce qui reste à Pascal ou au juriste (l. 489), la Ğ1 et les valeurs des paramètres.
 
 ## Les trois questions (règle de staffing)
 

@@ -66,4 +66,6 @@ Ce tableau réunit les points que la rédaction a relevés, dans les libellés e
 
 ## Ce que les sources ne disent pas
 
-Aucune décision lue ne dit ce que deviennent les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit : s'ils sont écartés, ou s'ils attendent un indicateur dans une famille du paquet. Une absence de preuve n'est jamais une preuve d'abandon. Cela est à trancher par Pascal. — *ouvert* [@pascal-2026-11-28-ce-qui-fait-foi ; @pascal-2026-12-01-definition-des-etats]
+L'orchestrateur a décidé, le 5 décembre 2026, par délégation de Pascal et non comme décision de Pascal, ce que deviennent ces contenus ; la décision attend la lecture de Pascal ([section 0](00-avertissement.md)). — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
+
+Les contenus que le livre range sous Trame, Santé, Patrimoine, Éducation et Nuit ne sont pas mesurés par le paquet à la version citée. Ils ne sont pas abandonnés ; leur entrée dans la mesure relève du développement du paquet, hors de ce document. Ce que cela coûte : le document ne promet aucun indicateur. — *spécifié* [@claude-2026-12-05-contenus-sans-famille ; @pascal-2026-12-01-definition-des-etats]

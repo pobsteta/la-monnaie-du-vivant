@@ -14,6 +14,8 @@ Le tableau des écarts montre ce point et la conséquence que la décision en ti
 
 Pour JOURNAL, Produire, Protéger, Partager reste la boussole, sans être une règle qui s'impose à elle ([section 2](02-la-boussole.md)). — *spécifié* [@pascal-2026-12-02-boussole-sans-regle]
 
+Les paragraphes de cette section qui citent une clé `claude-2026-12-05-…` disent des décisions prises par l'orchestrateur le 5 décembre 2026, par délégation de Pascal, et non par Pascal ; elles attendent sa lecture ([section 0](00-avertissement.md)). — *existe* [@pascal-2026-12-05-delegation-questions-restantes]
+
 ## Le Dividende Universel dans le manuscrit de Bultot
 
 Le manuscrit de Bultot écrit que la théorie relative de la monnaie propose « de créer régulièrement de la nouvelle monnaie qui sera à tout moment partagée équitablement parmi l’ensemble des individus ». — *existe* [@texte-bultot-theorie-relative-de-la-monnaie, §3.3, « de créer régulièrement de la nouvelle monnaie qui sera à tout moment partagée équitablement parmi l’ensemble des individus »]
@@ -66,7 +68,7 @@ C'est la formule du manuscrit de Bultot, avec des parts comptées au lieu des in
 
 Le dividende sera calculé et versé une fois par an. C'est le rythme du manuscrit de Bultot : « Chaque année, chaque individu va recevoir une même part de nouvelle monnaie ». Un humain membre attendra un an son premier dividende, un hectare inscrit en cours d'année aussi. — *spécifié* [@pascal-2026-12-04-dividende-annuel ; @texte-bultot-theorie-relative-de-la-monnaie, §3.3, « Chaque année, chaque individu va recevoir une même part de nouvelle monnaie »]
 
-Si un hectare inscrit en cours d'année touchera son premier dividende au prorata : à trancher par Pascal. — *ouvert* [@pascal-2026-12-04-dividende-annuel]
+Un hectare inscrit à la date du versement annuel recevra ses parts entières ; il n'y aura pas de prorata. Ce que cela coûte : une inscription faite la veille du versement vaudra une année entière ; la règle sera simple à tenir. — *spécifié* [@claude-2026-12-05-pas-de-prorata]
 
 À la première année, chaque part recevra un même montant de départ, que Pascal arrêtera avec les autres valeurs de départ. À partir de la deuxième année, la formule s'appliquera. — *spécifié* [@pascal-2026-12-04-premiere-creation]
 
@@ -86,13 +88,15 @@ La forêt sera constatée sur un hectare quand la carte forestière publique en 
 
 Le choix de cette carte pour constater la forêt ne vient d'aucune décision antérieure ; ses seuils et son rythme de mise à jour n'ont pas été lus à la source : le 5 décembre 2026, la lecture de la page de l'IGN n'a pas abouti. Ce que cela coûte, dit à Pascal avant sa réponse : la carte a ses seuils et son retard de mise à jour, et un jeune boisement ou une petite parcelle peuvent ne pas y figurer. — *existe* [@pascal-2026-12-04-constat-de-la-foret]
 
-Qui examinera un relevé de terrain : à trancher par Pascal. — *ouvert* [@pascal-2026-12-04-constat-de-la-foret]
+Un relevé de terrain qui conteste la carte sera examiné par une personne compétente que GFG désignera ; pendant l'amorçage, Pascal la désignera. Le relevé et la décision seront publiés. Ce que cela coûte : un rôle de plus à pourvoir ; pendant l'amorçage, il dépendra de Pascal. — *spécifié* [@claude-2026-12-05-examen-du-releve-de-terrain]
 
 L'inscription d'un hectare sera demandée par son propriétaire, ou par le gestionnaire qu'il aura désigné. Personne d'autre ne pourra inscrire une forêt. Ce que cela coûte : une forêt dont le propriétaire ne demandera rien, ou sera introuvable, restera dehors, et ses vivants non humains ne recevront pas de dividende. — *spécifié* [@pascal-2026-12-04-qui-inscrit]
 
 Le registre des hectares inscrits et les comptes de forêt seront tenus dans GroundForest. Rien ne pourra être inscrit tant que GroundForest n'existera pas, même pour une expérimentation. — *spécifié* [@pascal-2026-12-04-registre-dans-groundforest]
 
-La décision ne dit pas qui construira ni qui exploitera GroundForest ; la [section 6](06-architecture.md) laisse de même ouvert ce que sera GroundForest comme logiciel, qui le construira et où il fonctionnera : à trancher par Pascal. — *ouvert* [@pascal-2026-12-04-registre-dans-groundforest ; @pascal-2026-11-28-groundforest]
+GroundForest sera un logiciel libre, aux formats ouverts ([section 6](06-architecture.md)). — *spécifié* [@claude-2026-12-05-groundforest-logiciel-libre]
+
+Qui construira GroundForest, qui l'exploitera et où il fonctionnera : à trancher par Pascal. — *ouvert* [@pascal-2026-12-04-registre-dans-groundforest ; @pascal-2026-11-28-groundforest ; @claude-2026-12-05-groundforest-logiciel-libre]
 
 L'hectare sortira quand la forêt ne pourra plus y pousser : submersion, défrichement, artificialisation. Un incendie ou une tempête ne le feront pas sortir, puisque la forêt y repousse. — *spécifié* [@pascal-2026-11-28-hectare-membre]
 
@@ -108,13 +112,15 @@ Un compte de forêt par propriétaire et par massif : il réunira les hectares q
 
 La borne de la dépense deviendra géographique : un propriétaire présent dans deux massifs ne pourra pas dépenser dans l'un le dividende de l'autre. — *spécifié* [@pascal-2026-12-04-massif ; @pascal-2026-11-28-comptes-de-foret]
 
-Qui tracera la limite d'un massif : à trancher par Pascal. — *ouvert* [@pascal-2026-12-04-massif]
+La limite d'un massif se lira sur la même carte forestière publique : un massif sera un ensemble de surfaces forestières qui se touchent sur cette carte. Elle se contestera comme le constat de la forêt, par un relevé de terrain. Ce que cela coûte : une route ou une coupure sur la carte pourra séparer en deux ce qu'un forestier tient pour un seul massif. — *spécifié* [@claude-2026-12-05-limite-d-un-massif]
+
+Les règles de la carte n'ont pas été lues. — *existe* [@claude-2026-12-05-limite-d-un-massif]
 
 À la sortie, le dividende cessera. Le solde du compte restera affecté au massif dont l'hectare dépendait. — *spécifié* [@pascal-2026-11-28-hectare-membre]
 
 Tant que le propriétaire gardera au moins un hectare inscrit dans ce massif, le solde restera sur son compte. S'il n'en garde aucun, le solde sera réparti à parts égales entre les hectares encore inscrits du massif. Ce que cela coûte : celui qui défrichera tout perdra son solde au profit de ses voisins du massif. — *spécifié* [@pascal-2026-12-04-solde-d-un-hectare-sorti]
 
-Ce que deviendra le solde quand aucun hectare inscrit ne restera dans le massif : à trancher par Pascal. — *ouvert* [@pascal-2026-12-04-solde-d-un-hectare-sorti]
+Quand aucun hectare inscrit ne restera dans un massif, GFG affectera le solde, par un vote, à un ou plusieurs massifs voisins. Ce que cela coûte : un vote par cas ; rien n'est dit de ce qu'est un massif voisin. — *spécifié* [@claude-2026-12-05-solde-sans-hectare-restant]
 
 ## Les dépenses des comptes de forêt
 
@@ -122,13 +128,13 @@ Celui qui a la charge légale de la forêt engagera la dépense du compte : son 
 
 Chaque dépense d'un compte de forêt sera publiée dans GroundForest le jour où elle sera faite : sa date, son montant, le massif, et l'usage admis dont elle relève. Le nom du propriétaire et celui de qui est payé ne seront pas publiés ; une chambre qui conteste pourra les demander. Ce que cela coûte : dans un petit massif à un seul propriétaire, le massif désignera la personne. — *spécifié* [@pascal-2026-12-04-publication-des-depenses]
 
-Qui, dans GroundForest, remettra les noms à la chambre qui les demande : à trancher par Pascal. — *ouvert* [@pascal-2026-12-04-publication-des-depenses]
+Les noms du propriétaire et de qui est payé seront remis à la chambre qui conteste par celui qui exploitera GroundForest, sur le vote de contestation de cette chambre, et à elle seule. Ce que cela coûte : qui exploitera GroundForest n'est pas dit ; des données personnelles circuleront dans une chambre. — *spécifié* [@claude-2026-12-05-remise-des-noms]
 
 Une chambre contestera une dépense par un vote, dans un délai que GFG fixera. La contestation n'annulera pas la dépense déjà faite : celui qui a été payé de bonne foi gardera son dû. — *spécifié* [@pascal-2026-12-04-contestation-d-une-depense]
 
 Si GFG donne raison à la chambre, le propriétaire reversera la somme à son compte de forêt ; tant qu'il ne l'aura pas fait, ce compte ne pourra plus rien dépenser. — *spécifié* [@pascal-2026-12-04-contestation-d-une-depense]
 
-Dans quelle monnaie le propriétaire reversera, et ce qui arrivera s'il ne reverse jamais : à trancher par Pascal. Sans autre règle, il garderait un compte bloqué dont les hectares continueraient de recevoir un dividende que personne ne dépense. — *ouvert* [@pascal-2026-12-04-contestation-d-une-depense]
+Le propriétaire reversera en JOURNAL. Tant qu'il n'aura pas reversé, le compte restera bloqué et son dividende s'y accumulera ; il n'y aura pas d'autre sanction. GFG pourra lever le blocage par un vote à deux chambres sur trois. Ce que cela coûte : un propriétaire qui ne reverse jamais gèlera l'argent de sa forêt ; la forêt en pâtira, non lui. — *spécifié* [@claude-2026-12-05-reversement-en-journal]
 
 Une contestation sera tranchée à deux chambres sur trois, la chambre qui conteste votant comme les autres. Ce que cela coûte : deux chambres d'accord pourront imposer un reversement à un propriétaire, et la chambre FOR pourra être mise en minorité sur les dépenses des siens. — *spécifié* [@pascal-2026-12-04-vote-d-une-contestation]
 
@@ -150,7 +156,9 @@ L'étude calculera le taux pour chacune des deux durées avec la formule du manu
 
 Le lancement sera la première émission qui n'est pas une expérimentation. Pendant les expérimentations, le taux sera une valeur de départ provisoire, arrêtée par Pascal. Au lancement, Pascal arrêtera le taux définitif, au vu de l'étude et des expérimentations ; il ne changera plus ensuite. — *spécifié* [@pascal-2026-12-05-lancement-et-taux-provisoire]
 
-Ce que deviendront, au lancement, les JOURNAL créés à l'essai avec un autre taux, et ce qui distinguera une expérimentation d'un lancement : à trancher par Pascal. — *ouvert* [@pascal-2026-12-05-lancement-et-taux-provisoire]
+Les JOURNAL créés pendant une expérimentation seront gardés tels quels au lancement ; le taux définitif s'appliquera à partir du lancement, à la masse monétaire qui existera alors. Ce que cela coûte : les comptes de l'essai garderont leur avance ; aucune conversion ne sera à faire. — *spécifié* [@claude-2026-12-05-journal-crees-a-l-essai]
+
+Une expérimentation sera annoncée comme telle par Pascal avant de commencer, avec sa durée et la liste fermée des comptes de forêt qui y prendront part. Le lancement sera l'ouverture de l'inscription à toute forêt dont le propriétaire le demandera. Ce que cela coûte : rien ne bornera le nombre ni la taille des expérimentations. — *spécifié* [@claude-2026-12-05-experimentation-et-lancement]
 
 ## L'indépendance vis-à-vis de la Ğ1
 
