@@ -89,7 +89,8 @@ Les décisions confient à GFG les choix qui suivent ; le document n'en fixe auc
 - le quorum d'une chambre ; — *spécifié* [@claude-2026-12-05-vote-d-une-chambre]
 - la personne compétente qui examinera un relevé de terrain, et l'affectation du solde d'un massif où aucun hectare inscrit ne reste ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@claude-2026-12-05-examen-du-releve-de-terrain ; @claude-2026-12-05-solde-sans-hectare-restant]
 - la levée du blocage d'un compte de forêt, à deux chambres sur trois ([section 4.1](04-1-remunerer-journal.md)) ; — *spécifié* [@claude-2026-12-05-reversement-en-journal]
-- le constat d'une cause naturelle et la destruction d'une part de la réserve, à deux chambres sur trois ([section 4.2](04-2-remunerer-tar-et-tsl.md)) ; — *spécifié* [@claude-2026-12-05-cause-naturelle-et-destruction]
+- le constat d'une cause naturelle et la destruction d'une part de la réserve, à deux chambres sur trois, jamais pendant l'amorçage ni tant que le collège scientifique ne sera pas nommé ([section 4.2](04-2-remunerer-tar-et-tsl.md)) ; — *spécifié* [@claude-2026-12-05-cause-naturelle-et-destruction ; @claude-2026-12-05-pas-de-destruction-sans-college]
+- la contestation d'une émission de TAR ou de TSL, comme celle d'une dépense, et la destruction des jetons émis à tort ([section 4.2](04-2-remunerer-tar-et-tsl.md)) ; — *spécifié* [@claude-2026-12-05-contestation-d-une-emission]
 - les cas de déport autres que celui du propre compte de forêt ; — *spécifié* [@claude-2026-12-05-deport]
 - la nomination des membres du collège scientifique, à deux chambres sur trois. — *spécifié* [@claude-2026-12-05-college-scientifique]
 

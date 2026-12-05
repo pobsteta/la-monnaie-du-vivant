@@ -8,6 +8,10 @@ Aucune émission de TAR ou de TSL n'est décidée au 1er décembre 2026. — *ex
 
 Quelle que soit la famille, aucune émission ne sera possible au niveau de précision 0, celui des données publiques seules. Le niveau minimal exigé au-dessus sera fixé par GFG avant la première émission. — *spécifié* [@pascal-2026-11-28-seuil-de-precision]
 
+À cette étiquette, le paquet ne donne d'incertitude de mesure pour aucun indicateur d'une unité ([section 4.2](04-2-remunerer-tar-et-tsl.md)). — *existe* [@nemeton-ndp, l. 140 ; @nemeton-indicators-productive, l. 306 ; @claude-2026-12-05-aucune-incertitude-a-v2026-11-49]
+
+La règle du progrès significatif étant gardée, aucun indicateur ne peut donc fonder une émission à cette étiquette, quelle que soit la famille. — *spécifié* [@claude-2026-12-05-aucune-incertitude-a-v2026-11-49 ; @claude-2026-12-05-progres-significatif]
+
 Le brief a donné l'état de quatre familles le 28 novembre 2026 : « S, P et E ne sont pas ouvertes à l'émission, parce que leurs indicateurs actuels décrivent un contexte ou du bois déjà payé par le marché ; T sert de garde-fou, une coupe rase détectée suspendant l'émission ». — *spécifié* [@pascal-2026-11-28-etat-des-familles-a-la-version]
 
 Le brief donne cet état « à la version d'aujourd'hui », sans nommer de version du paquet, et la veille du jour où la version citée a été fixée. — *existe* [@pascal-2026-11-28-etat-des-familles-a-la-version ; @pascal-2026-11-29-version-nemeton]

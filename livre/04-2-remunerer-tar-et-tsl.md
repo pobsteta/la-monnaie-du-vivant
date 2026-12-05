@@ -61,6 +61,8 @@ L'état de ce constat, famille par famille, à la version citée du paquet, sera
 
 L'ouverture de C, B, W, A, F, L, R et N à l'émission sera votée par GFG, à chaque version du paquet, comme Pascal l'a décidé pour toute famille ; pendant l'amorçage, Pascal l'arrêtera à titre provisoire. Le document ne dit pas aujourd'hui lesquelles seront ouvertes. Ce que cela coûte : aucune émission ne sera possible avant ce vote. — *spécifié* [@claude-2026-12-05-ouverture-des-huit-familles ; @pascal-2026-11-28-vocation-et-ouverture]
 
+La famille T ne sera pas ouverte à l'émission : elle servira de garde-fou, par l'indicateur T3 des coupes rases. Ce que cela coûte : quand T3 ne rendra pas de valeur pour un compte, aucun jeton ne sera émis pour ce compte ; à `v2026.11.49`, T3 dépend d'un produit de données ([annexe F](annexe-f-ouverture-a-l-emission.md)). — *spécifié* [@claude-2026-12-05-famille-t-garde-fou]
+
 ## Récompenser les progrès
 
 Le livre pose une règle : « On ne rémunère jamais la dégradation. » — *existe* [@livre, ch. 19 §3, « On ne rémunère jamais la dégradation. »]
@@ -79,15 +81,21 @@ Ce que cela coûte, dit à Pascal avant sa réponse : la vérification, ce sera 
 
 Sur la durée d'une période de mesure, Pascal a répondu : « Comme pour les mesures de placettes permanentes prévoir 5 ans entre chaque mesure pour éviter de mesurer du bruit ». La durée d'une période de mesure sera donc de cinq ans. Ce n'est pas un paramètre voté par GFG. — *spécifié* [@pascal-2026-12-05-periode-de-cinq-ans]
 
+La référence aux placettes permanentes n'est portée par aucune source du registre. — *existe* [@pascal-2026-12-05-periode-de-cinq-ans]
+
 Il en découle que la première mesure d'un progrès viendra cinq ans après le profil de référence : aucun TAR ni TSL ne pourrait être émis pour une forêt avant cinq ans. Le dividende de JOURNAL, lui, restera annuel ([section 4.1](04-1-remunerer-journal.md)). — *spécifié* [@pascal-2026-12-05-periode-de-cinq-ans ; @pascal-2026-12-04-dividende-annuel]
 
 Un progrès sera significatif quand l'écart mesuré entre deux périodes dépassera l'incertitude de la mesure, au niveau de précision où elle aura été faite ; en dessous, il comptera pour nul. Un indicateur dont le paquet ne donne pas l'incertitude ne pourra pas fonder une émission. Le progrès se lira sur les seules familles ouvertes à l'émission. Ce que cela coûte : le seuil découlera de la qualité de la mesure, non d'un chiffre choisi. — *spécifié* [@claude-2026-12-05-progres-significatif]
 
-Non vérifié : que le paquet à `v2026.11.49` donne l'incertitude de chaque indicateur ; s'il ne la donne pas, aucune émission ne sera possible tant que ce n'est pas fait. — *existe* [@claude-2026-12-05-progres-significatif]
+À `v2026.11.49`, le paquet ne donne d'incertitude de mesure pour aucun indicateur d'une unité. Ce qu'il appelle « confidence », pour chaque niveau de précision, est le poids cumulé du niveau, non une incertitude. Une seule colonne s'en approche : dans un mode optionnel, P2 donne l'erreur type relative de l'estimation de l'inventaire forestier pour la sylvoécorégion de l'unité, non pour l'unité elle-même ; et la famille P n'est pas ouverte à l'émission. — *existe* [@nemeton-ndp, NDP_LEVELS l. 27 à 68, l. 140 ; @nemeton-indicators-productive, l. 298, 306 et 436 ; @claude-2026-12-05-aucune-incertitude-a-v2026-11-49]
+
+La règle du progrès significatif est gardée : à cette version, aucun indicateur ne peut donc fonder une émission de TAR ou de TSL. Ce que cela coûte : aucun jeton ne sera possible tant que le paquet ne donnera pas l'incertitude de ses mesures ; c'est un travail à faire dans le paquet, hors de ce document. — *spécifié* [@claude-2026-12-05-aucune-incertitude-a-v2026-11-49 ; @claude-2026-12-05-progres-significatif]
 
 Le nombre de jetons émis pour un compte de forêt sera proportionnel au progrès significatif de chaque famille ouverte, à la pondération de cette famille pour TAR ou pour TSL, et à la surface inscrite du compte. Le barème, nombre de jetons par point de progrès et par hectare, sera un paramètre voté par GFG (voir le dernier tableau de cette section). Ce que cela coûte : un paramètre de plus ; le livre parle d'une « matrice de pondération » sans donner cette formule. — *spécifié* [@claude-2026-12-05-conversion-en-jetons ; @livre, ch. 19 §2.2, « via une matrice de pondération »]
 
 Les scores seront calculés par le paquet `nemeton`, à une version publiée, sur des données publiées : quiconque pourra refaire le calcul. Une émission découlera de l'application des règles votées ; GFG votera les règles, non chaque émission. Une chambre pourra contester une émission comme elle contestera une dépense. Ce que cela coûte : personne n'auditera forêt par forêt ; le contrôle reposera sur la possibilité de recalculer et sur la contestation. — *spécifié* [@claude-2026-12-05-calcul-des-scores-et-autorisation]
+
+Une émission se contestera comme une dépense : par un vote d'une chambre, dans le même délai, tranchée à deux chambres sur trois. Si GFG donne raison à la chambre, les jetons émis à tort seront détruits. Pendant l'amorçage, Pascal contestera et tranchera seul, à titre provisoire, sans rien détruire. Ce que cela coûte : le délai de contestation vaudra pour les dépenses et pour les émissions ; pendant l'amorçage, une émission contestée restera en l'état. — *spécifié* [@claude-2026-12-05-contestation-d-une-emission]
 
 Sans progrès significatif, l'émission sera nulle. Après une régression, aucune émission n'aura lieu tant que les scores n'auront pas retrouvé le dernier niveau qui a donné lieu à des jetons. Ce que cela coûte : le livre écrit « nulle ou très faible » : le document retient « nulle » ; un même progrès ne sera jamais payé deux fois. — *spécifié* [@claude-2026-12-05-stagnation-et-regression ; @livre, ch. 19 §3.1, « l'émission est nulle ou très faible »]
 
@@ -115,11 +123,13 @@ Pour l'aléa, le livre écrit qu'après une tempête, un incendie d'origine natu
 
 Une baisse sera durable quand elle sera significative et constatée à deux mesures de suite, soit dix ans. Ce que cela coûte : la réserve restera bloquée dix ans avant qu'on puisse y toucher. — *spécifié* [@claude-2026-12-05-baisse-durable ; @pascal-2026-12-05-periode-de-cinq-ans]
 
-GFG constatera une cause naturelle et décidera de détruire une part de la réserve, par un vote à deux chambres sur trois, après un avis publié du collège scientifique. Pendant l'amorçage, Pascal décidera à titre provisoire. Ce que cela coûte : deux chambres pourront détruire la réserve d'un propriétaire contre l'avis de la chambre FOR. — *spécifié* [@claude-2026-12-05-cause-naturelle-et-destruction]
+GFG constatera une cause naturelle et décidera de détruire une part de la réserve, par un vote à deux chambres sur trois, après un avis publié du collège scientifique. Ce que cela coûte : deux chambres pourront détruire la réserve d'un propriétaire contre l'avis de la chambre FOR. — *spécifié* [@claude-2026-12-05-cause-naturelle-et-destruction]
+
+Aucune part de réserve ne sera détruite pendant l'amorçage, ni tant que le collège scientifique ne sera pas nommé : une destruction ne se défait pas. Pendant l'amorçage, Pascal constatera une cause naturelle à titre provisoire, sans rien détruire. Ce que cela coûte : une baisse durable sans cause naturelle restera sans effet tant que GFG et le collège scientifique n'existeront pas. — *spécifié* [@claude-2026-12-05-pas-de-destruction-sans-college]
 
 La part de la réserve qui pourra être détruite sera en proportion du progrès perdu : toute la réserve si tout le progrès récompensé est perdu. Ce que cela coûte : aucun chiffre ; la proportion se calculera sur les mêmes mesures. — *spécifié* [@claude-2026-12-05-part-destructible]
 
-Quand un hectare sortira, ou quand son propriétaire le retirera, la part de la réserve qui lui correspond sera détruite. Ce que cela coûte : un retrait volontaire coûtera la réserve : elle garantira la durée. — *spécifié* [@claude-2026-12-05-reserve-d-une-foret-qui-sort]
+Quand un hectare sortira par une cause naturelle constatée, la part de la réserve qui lui correspond ne sera pas détruite : elle restera au compte de forêt. Quand il sortira du fait de son propriétaire, défrichement, artificialisation ou retrait, elle sera détruite. Ce que cela coûte : il faudra constater la cause de chaque sortie ; un retrait volontaire coûtera la réserve : elle garantira la durée. — *spécifié* [@claude-2026-12-05-reserve-selon-la-cause-de-sortie ; @claude-2026-12-05-reserve-d-une-foret-qui-sort]
 
 Les règles du livre pour l'aléa seront reprises : après une tempête, un incendie d'origine naturelle ou une crise sanitaire, constatés par GFG, l'émission sera bloquée pour la période, et la réserve ne sera pas détruite. Ce que cela coûte : une forêt sinistrée ne recevra ni jeton ni sanction ; le dividende de JOURNAL, lui, continuera. — *spécifié* [@claude-2026-12-05-alea-naturel]
 

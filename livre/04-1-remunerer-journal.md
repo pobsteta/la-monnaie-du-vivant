@@ -66,7 +66,7 @@ Pour accorder ce calcul à la part d'humain de chaque compte, « une part par hu
 
 C'est la formule du manuscrit de Bultot, avec des parts comptées au lieu des individus. Plus il y aura d'hectares inscrits, plus la part de chacun, humain compris, sera petite ; le nombre de parts par hectare réglera le partage entre humains et forêts. — *spécifié* [@pascal-2026-12-04-calcul-du-dividende ; @texte-bultot-theorie-relative-de-la-monnaie, §3.3, « chaque individu reçoit le dividende universel »]
 
-Le dividende sera calculé et versé une fois par an. C'est le rythme du manuscrit de Bultot : « Chaque année, chaque individu va recevoir une même part de nouvelle monnaie ». Un humain membre attendra un an son premier dividende, un hectare inscrit en cours d'année aussi. — *spécifié* [@pascal-2026-12-04-dividende-annuel ; @texte-bultot-theorie-relative-de-la-monnaie, §3.3, « Chaque année, chaque individu va recevoir une même part de nouvelle monnaie »]
+Le dividende sera calculé et versé une fois par an. C'est le rythme du manuscrit de Bultot : « Chaque année, chaque individu va recevoir une même part de nouvelle monnaie ». Un humain membre attendra jusqu'à un an son premier dividende, un hectare inscrit en cours d'année aussi. — *spécifié* [@pascal-2026-12-04-dividende-annuel ; @claude-2026-12-05-pas-de-prorata ; @texte-bultot-theorie-relative-de-la-monnaie, §3.3, « Chaque année, chaque individu va recevoir une même part de nouvelle monnaie »]
 
 Un hectare inscrit à la date du versement annuel recevra ses parts entières ; il n'y aura pas de prorata. Ce que cela coûte : une inscription faite la veille du versement vaudra une année entière ; la règle sera simple à tenir. — *spécifié* [@claude-2026-12-05-pas-de-prorata]
 
@@ -160,7 +160,9 @@ Les JOURNAL créés pendant une expérimentation seront gardés tels quels au la
 
 Une expérimentation sera annoncée comme telle par Pascal avant de commencer, avec sa durée et la liste fermée des comptes de forêt qui y prendront part. Ce que cela coûte : rien ne bornera le nombre ni la taille des expérimentations. — *spécifié* [@claude-2026-12-05-experimentation-et-lancement]
 
-La définition du lancement est celle que Pascal a validée : la première émission qui n'est pas une expérimentation. À partir du lancement, l'inscription sera ouverte à toute forêt dont le propriétaire le demandera. — *spécifié* [@claude-2026-12-05-lancement-une-seule-definition ; @pascal-2026-12-05-lancement-et-taux-provisoire ; @claude-2026-12-05-experimentation-et-lancement]
+La définition du lancement est celle que Pascal a validée : la première émission qui n'est pas une expérimentation. — *spécifié* [@claude-2026-12-05-lancement-une-seule-definition ; @pascal-2026-12-05-lancement-et-taux-provisoire]
+
+Une forêt pourra être inscrite dès que GroundForest tiendra le registre, avant le lancement. Pendant une expérimentation, seuls les comptes de sa liste recevront des JOURNAL. À partir du lancement, tous les comptes inscrits en recevront. — *spécifié* [@claude-2026-12-05-inscription-avant-le-lancement ; @claude-2026-12-05-experimentation-et-lancement]
 
 ## L'indépendance vis-à-vis de la Ğ1
 
@@ -180,6 +182,6 @@ Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quell
 | Nombre de parts par hectare | Une étude, puis Pascal | Avant tout lancement | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-parts-et-socle] |
 | Usages admis pour les comptes de forêt | GFG | Avant le premier dividende | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret] |
 | Montant de départ de la première année | Pascal | Avec les autres valeurs de départ | Aucune | *ouvert* [@pascal-2026-12-04-premiere-creation] |
-| Délai de contestation d'une dépense | GFG | À fixer par GFG | Aucune | *ouvert* [@pascal-2026-12-04-contestation-d-une-depense] |
+| Délai de contestation d'une dépense ou d'une émission | GFG | À fixer par GFG | Aucune | *ouvert* [@pascal-2026-12-04-contestation-d-une-depense ; @claude-2026-12-05-contestation-d-une-emission] |
 
 Tant que les trois chambres ne seront pas constituées, Pascal, porteur du projet, arrêtera les valeurs de départ des expérimentations. Elles seront marquées « provisoires », et GFG les confirmera ou les révisera dès qu'elle existera. Le taux de création et le nombre de parts par hectare ne seront ni confirmés ni révisés par GFG : ils resteront à Pascal, le taux étant hors de portée de la gouvernance, et c'est Pascal qui arrêtera le taux définitif au lancement. — *spécifié* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-taux-unique-et-fixe ; @claude-2026-12-05-parametres-sans-nombre ; @pascal-2026-12-05-lancement-et-taux-provisoire]

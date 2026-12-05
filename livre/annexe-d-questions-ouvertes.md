@@ -15,7 +15,7 @@ Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par déléga
 | Question | Où elle est posée | État et sources |
 |---|---|---|
 | Ce qu'est la Ğ1 (June), et en quoi elle est un précédent de JOURNAL. Aucune source du registre ne le dit. | [section 4.1, « L'indépendance vis-à-vis de la Ğ1 »](04-1-remunerer-journal.md); [glossaire, « Rémunérer : la monnaie et les jetons »](annexe-a-glossaire.md) | *ouvert* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources] |
-| Les paramètres ouverts de cette section (taux de création de JOURNAL, nombre de parts par hectare, usages admis pour les comptes de forêt, montant de départ de la première année, délai de contestation d'une dépense) : qui décide, quand, dans quelle plage. Voir le tableau des paramètres, en fin d'annexe. | [section 4.1, « Les paramètres ouverts de JOURNAL »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-12-03-bornes-du-taux ; @pascal-2026-11-28-taux-unique-et-fixe ; @pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-comptes-de-foret ; @pascal-2026-12-04-premiere-creation ; @pascal-2026-12-04-contestation-d-une-depense ; @claude-2026-12-05-parametres-sans-nombre] |
+| Les paramètres ouverts de cette section (taux de création de JOURNAL, nombre de parts par hectare, usages admis pour les comptes de forêt, montant de départ de la première année, délai de contestation d'une dépense ou d'une émission) : qui décide, quand, dans quelle plage. Voir le tableau des paramètres, en fin d'annexe. | [section 4.1, « Les paramètres ouverts de JOURNAL »](04-1-remunerer-journal.md) | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-12-03-bornes-du-taux ; @pascal-2026-11-28-taux-unique-et-fixe ; @pascal-2026-11-28-parts-et-socle ; @pascal-2026-11-28-comptes-de-foret ; @pascal-2026-12-04-premiere-creation ; @pascal-2026-12-04-contestation-d-une-depense ; @claude-2026-12-05-parametres-sans-nombre] |
 
 ## Section 4.2 : Rémunérer : TAR et TSL
 
@@ -42,15 +42,16 @@ Les questions que l'orchestrateur a tranchées le 5 décembre 2026, par déléga
 | Si le règlement (UE) 2023/1114, dit MiCA, s'appliquerait à JOURNAL, à TAR et à TSL : le juriste le dira ; le document ne répond pas. | [section 7, « Le règlement (UE) 2023/1114, dit MiCA »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire] |
 | Si chacun des textes ajoutés le 4 décembre 2026 s'appliquerait à JOURNAL, à TAR et à TSL, et comment : le juriste le dira ; le document ne répond pas. | [section 7, « La question laissée au juriste »](07-cadre-reglementaire.md) | *ouvert* [@pascal-2026-11-28-section-cadre-reglementaire ; @pascal-2026-12-04-ajoute-la-section-7] |
 
-## Glossaire : trois termes ouverts
+## Glossaire : termes ouverts
 
-Trois termes du glossaire restent ouverts ([glossaire](annexe-a-glossaire.md)). Deux d'entre eux posent une question déjà écrite dans une autre partie : elle n'y est pas répétée. — *ouvert* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources ; @pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-blockchain]
+Six termes du glossaire restent ouverts ([glossaire](annexe-a-glossaire.md)) : la Ğ1 (June), la plateforme Néméton et le sommier, pour ce qu'ils sont ; « dimension », « collège scientifique » et GroundForest, pour l'état de leur ligne. Deux questions sont déjà écrites dans une autre partie : elles n'y sont pas répétées. — *ouvert* [@claude-2026-12-05-non-tranche-sous-delegation ; @pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources ; @pascal-2026-12-02-plateforme-nemeton-existe ; @pascal-2026-11-28-blockchain]
 
 | Terme | Question | État et sources |
 |---|---|---|
 | [Ğ1 (June)](annexe-a-glossaire.md) | Même question que celle de la section 4.1 (ce qu'est la Ğ1 (June), qu'une mission à venir décrira), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-journal-et-g1 ; @pascal-2026-12-05-g1-decrite-d-apres-ses-sources] |
 | [plateforme Néméton](annexe-a-glossaire.md) | Même question que celle de la section 6 (ce qu'est la plateforme Néméton), écrite une seule fois plus haut. | *ouvert* [@pascal-2026-12-02-plateforme-nemeton-existe] |
 | [sommier](annexe-a-glossaire.md) | Ce qu'est le sommier de la décision sur la blockchain : aucune source du registre ne le définit. Si c'est celui que décrit le README de `sommieR` : même question que celle de la section 6, écrite une seule fois plus haut. | *ouvert* [@pascal-2026-11-28-blockchain ; @texte-sommier-readme, l. 13, « système de registres permanents »] |
+| [dimension, collège scientifique, GroundForest](annexe-a-glossaire.md) | L'état des lignes « dimension » et « collège scientifique », et celui de la ligne « GroundForest » (*projeté* ou *spécifié*), est à trancher par Pascal. | *ouvert* [@claude-2026-12-05-non-tranche-sous-delegation] |
 
 ## Tableau des paramètres ouverts
 
@@ -65,6 +66,6 @@ Pour chaque paramètre ouvert, le document dit qui décide, quand, et dans quell
 | [Niveau de précision minimal pour émettre](04-2-remunerer-tar-et-tsl.md) | GFG | Avant la première émission | Au-dessus du niveau 0 | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-seuil-de-precision] |
 | [Usages admis pour les comptes de forêt](04-1-remunerer-journal.md) | GFG | Avant le premier dividende | Aucune | *ouvert* [@pascal-2026-11-28-parametres-ouverts-et-amorcage ; @pascal-2026-11-28-comptes-de-foret] |
 | [Montant de départ de la première année](04-1-remunerer-journal.md) | Pascal | Avec les autres valeurs de départ | Aucune | *ouvert* [@pascal-2026-12-04-premiere-creation] |
-| [Délai de contestation d'une dépense](04-1-remunerer-journal.md) | GFG | À fixer par GFG | Aucune | *ouvert* [@pascal-2026-12-04-contestation-d-une-depense] |
-| [Barème de conversion d'un progrès en jetons](04-2-remunerer-tar-et-tsl.md) | GFG | Non dit | Aucune | *ouvert* [@claude-2026-12-05-conversion-en-jetons ; @claude-2026-12-05-parametres-sans-nombre] |
+| [Délai de contestation d'une dépense ou d'une émission](04-1-remunerer-journal.md) | GFG | À fixer par GFG | Aucune | *ouvert* [@pascal-2026-12-04-contestation-d-une-depense ; @claude-2026-12-05-contestation-d-une-emission] |
+| [Barème de conversion : nombre de jetons par point de progrès et par hectare](04-2-remunerer-tar-et-tsl.md) | GFG | Non dit | Aucune | *ouvert* [@claude-2026-12-05-conversion-en-jetons ; @claude-2026-12-05-parametres-sans-nombre] |
 | [Quorum d'une chambre](05-gouverner-gfg.md) | GFG ; valeur de départ, provisoire, par Pascal | Non dit | Aucune | *ouvert* [@claude-2026-12-05-vote-d-une-chambre ; @claude-2026-12-05-parametres-sans-nombre] |
